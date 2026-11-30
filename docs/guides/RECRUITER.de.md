@@ -22,7 +22,7 @@ Die vollständige Einstufung (nachgewiesene Erfahrung, übertragbare Kompetenz, 
 ## Kurzfakten
 
 - **Haupt-Stack:** PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter · AWS · Terraform · Kubernetes · Docker · n8n · LangGraph/MCP. Details nach Bereich im [Technologie-Stack](../../README.de.md#stack).
-- **Modus:** remote oder hybrid, je nach Projekt.
+- **Modus:** remote oder hybrid, je nach Aufgabe oder Projekt.
 - **Lebenslauf:** Das [Portfolio](https://vladimiracunadev-create.github.io/) bietet PDFs in 22 Sprachen.
 
 ## In 5 Minuten prüfen

@@ -177,11 +177,20 @@ My dual background —**Computer & Informatics Engineering + Business Administra
 
 ## 📌 Availability
 
-**Open to:** Senior Full-Stack · Architecture · Legacy modernization · Platform/IDP · Application SRE · pragmatic DevOps · Automation · AI Automation · business/functional analysis · IT project coordination · Product Operations · digital transformation · solutions consulting/presales · technical education · quality and continuous improvement · AI adoption and governance
+**Available per task or project**, remote or hybrid: from a consultation or a one-off assignment to an end-to-end project.
 
-**Evaluated according to each role’s scope:** Product Owner / technical Product Manager · Service Delivery · IT Operations · GRC / technology risk · administration and operations · management control · public-sector modernization. Executive and general-management titles are future development goals, not claimed experience.
+| When you need to… | I take care of… |
+|---|---|
+| 🧭 **Decide** | reviewing architecture, risks and alternatives, and giving you a clear recommendation |
+| 🏚️ **Modernise** | evolving a live system in stages, without stopping it |
+| 🛠️ **Build** | designing, developing and delivering software with tests and documentation |
+| 🤖 **Automate** | creating integrations, workflows and AI agents with controls and human validation |
+| 🗂️ **Organise** | gathering requirements, planning and coordinating delivery |
+| 🎓 **Train** | preparing material and giving your team technical support |
 
-**Modality:** remote or hybrid, depending on the project.
+**To get started**, write to me with the task, the result you expect and the deadline. I will tell you how I would approach it and what falls outside my scope.
+
+👉 **[How I work and what to include for a quote](docs/guides/FREELANCE.en.md)**
 
 ## 📬 Contact
 

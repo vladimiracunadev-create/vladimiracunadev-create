@@ -175,13 +175,22 @@ Nền tảng kép —**Kỹ sư Máy tính và Tin học + Quản trị kinh doa
 
 👉 **[Xem ma trận vị trí đầy đủ](PROFESIONAL_ROLES.vi.md)** · [Quản lý không lập trình](docs/MANAGEMENT.vi.md)
 
-## 📌Tính khả năng
+## 📌 Tính sẵn sàng
 
-**Mở cửa:**Người đầy đủ cao cấp·Kiến trúc·Sự hiện đại hóa di sản·Nền tảng/IDP·Ứng dụng SRE·Thực tế DevOps·Tự động hoá·Tự động hoá Al·phân tích doanh nghiệp/ chức năng·Sự phối hợp của dự án IT·Thao tác sản xuất·Sự chuyển đổi số·Giải pháp cho các nhà tư vấn/góa·Giáo dục kỹ thuật·chất lượng và sự cải tiến liên tục·Nhận nuôi và quản trị AI
+**Sẵn sàng theo công việc hoặc dự án**, làm từ xa hoặc kết hợp: từ một buổi tư vấn hay một việc đơn lẻ đến dự án trọn gói.
 
-**Đánh giá thấp theo phạm vi của mỗi vai trò:**Chủ sản xuất/ quản lý sản phẩm kỹ thuật·Giao dịch·Bộ xử lý IT·GC/ Công nghệ mạo hiểm·quản lý và thao tác·Điều khiển bộ quản lý·Hiện đại hóa xã hội. Điều hành và các chức danh tổng quát là mục tiêu phát triển tương lai, chứ không phải kinh nghiệm.
+| Khi bạn cần… | Tôi đảm nhận… |
+|---|---|
+| 🧭 **Ra quyết định** | rà soát kiến trúc, rủi ro và phương án, rồi đưa ra khuyến nghị rõ ràng |
+| 🏚️ **Hiện đại hóa** | phát triển từng bước hệ thống đang vận hành mà không dừng nó |
+| 🛠️ **Xây dựng** | thiết kế, phát triển và bàn giao phần mềm có kiểm thử và tài liệu |
+| 🤖 **Tự động hóa** | tạo tích hợp, luồng công việc và tác nhân AI có kiểm soát và con người xác nhận |
+| 🗂️ **Sắp xếp** | thu thập yêu cầu, lập kế hoạch và điều phối bàn giao |
+| 🎓 **Đào tạo** | soạn tài liệu và hỗ trợ kỹ thuật cho đội của bạn |
 
-**Nhân khẩu:**tùy thuộc vào dự án.
+**Để bắt đầu**, hãy gửi cho tôi công việc, kết quả mong muốn và thời hạn. Tôi sẽ cho biết cách tiếp cận và phần nào nằm ngoài khả năng của tôi.
+
+👉 **[Cách tôi làm việc và cần gửi gì để báo giá](docs/guides/FREELANCE.vi.md)**
 
 ## 📬Liên hệ
 

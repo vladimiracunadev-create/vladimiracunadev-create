@@ -37,7 +37,7 @@ Tôi giải quyết vấn đề phần mềm từ đầu đến cuối: chẩn �
 
 - Các dự án trong hồ sơ là của riêng tôi và là sản phẩm phòng thí nghiệm; không phải trường hợp khách hàng.
 - Nếu có điều gì nằm ngoài khả năng tôi có thể đảm bảo, tôi sẽ nói trước khi bắt đầu.
-- Hình thức: từ xa hoặc kết hợp, tùy dự án.
+- Hình thức: từ xa hoặc kết hợp, tùy công việc hoặc dự án.
 
 ## Bước tiếp theo
 

@@ -22,7 +22,7 @@ Klasifikasi lengkap (pengalaman terbukti, kompetensi yang dapat ditransfer, kemu
 ## Fakta singkat
 
 - **Stack utama:** PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter · AWS · Terraform · Kubernetes · Docker · n8n · LangGraph/MCP. Rincian per area di [Tumpukan teknologi](../../README.id.md#stack).
-- **Mode:** jarak jauh atau hibrida, sesuai proyek.
+- **Mode:** jarak jauh atau hibrida, sesuai tugas atau proyek.
 - **CV:** [portofolio](https://vladimiracunadev-create.github.io/) menyediakan PDF dalam 22 bahasa.
 
 ## Periksa dalam 5 menit

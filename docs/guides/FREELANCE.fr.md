@@ -37,7 +37,7 @@ Je résous des problèmes logiciels de bout en bout : diagnostic d'abord, livrai
 
 - Les projets du profil sont personnels et de laboratoire ; ce ne sont pas des cas clients.
 - Si quelque chose dépasse ce que je peux garantir, je le dis avant de commencer.
-- Modalité : à distance ou hybride, selon le projet.
+- Modalité : à distance ou hybride, selon la tâche ou le projet.
 
 ## Prochaine étape
 

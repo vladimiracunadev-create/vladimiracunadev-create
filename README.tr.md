@@ -175,13 +175,22 @@ Profilin uygulamalı işleri ayrı bir belgede yer alır: indirilip kurulan yaz�
 
 👉 **[Tüm görev matrisini gör](PROFESIONAL_ROLES.tr.md)** · [Programlama dışı yönetim](docs/MANAGEMENT.tr.md)
 
-## 📌Kullanılabilirlik
+## 📌 Uygunluk
 
-**Open to:** Senior Full-Stack · Architecture · Legacy modernization · Platform/IDP · Application SRE · pragmatic DevOps · Automation · AI Automation · business/functional analysis · IT project coordination · Product Operations · digital transformation · solutions consulting/presales · technical education · quality and continuous improvement · AI adoption and governance
+**Göreve veya projeye göre uygunum**, uzaktan veya hibrit: bir danışmadan ya da tek seferlik işten uçtan uca projeye kadar.
 
-**Her role göre Evaluated:**Ürün Sahibi / Teknik Ürün Yöneticisi·Servis Teslimatı·IT Operations·GRC / teknoloji riski·Yönetim ve operasyonlar·yönetim kontrolü·Kamu-sector modernizasyon. Yönetici ve genel yönetim başlıkları gelecekteki gelişim hedefleridir, deneyim iddia edilmez.
+| İhtiyacınız olan… | Üstlendiğim… |
+|---|---|
+| 🧭 **Karar vermek** | mimariyi, riskleri ve seçenekleri incelemek ve net bir öneri sunmak |
+| 🏚️ **Modernleştirmek** | çalışan bir sistemi durdurmadan aşama aşama geliştirmek |
+| 🛠️ **İnşa etmek** | testli ve belgeli yazılım tasarlamak, geliştirmek ve teslim etmek |
+| 🤖 **Otomatikleştirmek** | denetimli ve insan onaylı entegrasyonlar, akışlar ve YZ ajanları kurmak |
+| 🗂️ **Düzenlemek** | gereksinimleri toplamak, planlamak ve teslimi koordine etmek |
+| 🎓 **Eğitmek** | materyal hazırlamak ve ekibinize teknik destek vermek |
 
-**Modality:**Uzak veya hibrit, projeye bağlı olarak.
+**Başlamak için** görevi, beklediğiniz sonucu ve süreyi yazın. Nasıl ele alacağımı ve neyin kapsamım dışında kaldığını söyleyeyim.
+
+👉 **[Nasıl çalışırım ve teklif için ne gerekir](docs/guides/FREELANCE.tr.md)**
 
 ## 📬İletişim
 

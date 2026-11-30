@@ -37,7 +37,7 @@ Ich löse Softwareprobleme von Anfang bis Ende: erst die Diagnose, dann eine rep
 
 - Die Projekte des Profils sind eigene Arbeiten und Labore; es sind keine Kundenfälle.
 - Wenn etwas über das hinausgeht, wofür ich einstehen kann, sage ich es vor dem Start.
-- Modus: remote oder hybrid, je nach Projekt.
+- Modus: remote oder hybrid, je nach Aufgabe oder Projekt.
 
 ## Nächster Schritt
 

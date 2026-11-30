@@ -37,7 +37,7 @@ Yazılım sorunlarını uçtan uca çözerim: önce teşhis, sonra ekibinizin s�
 
 - Profildeki projeler kendi çalışmalarım ve laboratuvar işleridir; müşteri vakası değildir.
 - Savunabileceğim kapsamın dışında bir şey varsa başlamadan önce söylerim.
-- Çalışma şekli: projeye göre uzaktan veya hibrit.
+- Çalışma şekli: göreve veya projeye göre uzaktan veya hibrit.
 
 ## Sonraki adım
 

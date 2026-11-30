@@ -175,13 +175,22 @@ Moje podwójne wykształcenie —**Inżynieria informatyczna + Zarządzanie prze
 
 👉 **[Zobacz pełną macierz stanowisk](PROFESIONAL_ROLES.pl.md)** · [Zarządzanie bez programowania](docs/MANAGEMENT.pl.md)
 
-## 📌Dostępność
+## 📌 Dostępność
 
-**Otwórz na:**Senior Full- Stack·Architektura·Modernizacja dziedzictwa·Platforma / IDP·Program SRE·devops pragmatic·Automatyzacja·Automatyzacja AI·analiza biznesowa / funkcjonalna·Koordynacja projektów informatycznych·Operacje produktu·transformacja cyfrowa·rozwiązania konsultingowe / presales·kształcenie techniczne·jakość i ciągłe doskonalenie·Przyjęcie i zarządzanie ptasią grypą
+**Dostępność zależy od zadania lub projektu** — zdalnie lub hybrydowo: od konsultacji czy pojedynczego zlecenia po projekt od początku do końca.
 
-**Oceniany w zależności od zakresu każdej roli:**Właściciel produktu / techniczny menedżer produktu·Dostawa usług·Operacje informatyczne·Ryzyko związane z technologią·administracja i operacje·kontrola zarządzania·modernizacja sektora publicznego. Tytuły wykonawcze i ogólne zarządzania są przyszłymi celami rozwoju, a nie deklarowane doświadczenie.
+| Gdy chcesz… | Biorę na siebie… |
+|---|---|
+| 🧭 **Podjąć decyzję** | przegląd architektury, ryzyk i alternatyw oraz jasną rekomendację |
+| 🏚️ **Unowocześnić** | etapową rozbudowę działającego systemu bez jego zatrzymywania |
+| 🛠️ **Zbudować** | projekt, wytworzenie i dostarczenie oprogramowania z testami i dokumentacją |
+| 🤖 **Zautomatyzować** | integracje, przepływy i agentów AI z kontrolami i weryfikacją przez człowieka |
+| 🗂️ **Uporządkować** | zebranie wymagań, planowanie i koordynację dostarczenia |
+| 🎓 **Przeszkolić** | przygotowanie materiałów i wsparcie techniczne dla zespołu |
 
-**Moduł:**zdalne lub hybrydowe, w zależności od projektu.
+**Na początek** napisz, jakie to zadanie, jakiego wyniku oczekujesz i w jakim terminie. Powiem, jak bym to zrobił i co jest poza moim zakresem.
+
+👉 **[Jak pracuję i co dołączyć do wyceny](docs/guides/FREELANCE.pl.md)**
 
 ## 📬Kontakt
 

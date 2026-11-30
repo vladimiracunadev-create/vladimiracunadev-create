@@ -22,7 +22,7 @@ A classificação completa (experiência comprovada, competência transferível,
 ## Dados rápidos
 
 - **Stack principal:** PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter · AWS · Terraform · Kubernetes · Docker · n8n · LangGraph/MCP. Detalhes por área no [Stack tecnológico](../../README.pt.md#stack).
-- **Modalidade:** remoto ou híbrido, conforme o projeto.
+- **Modalidade:** remoto ou híbrido, conforme a tarefa ou o projeto.
 - **CV:** o [portfólio](https://vladimiracunadev-create.github.io/) oferece PDFs em 22 idiomas.
 
 ## Confira em 5 minutos

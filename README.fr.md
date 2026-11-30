@@ -176,11 +176,20 @@ Ma double formation —**Ingénierie informatique + Administration des entrepris
 
 ## 📌 Disponibilité
 
-**Ouvert à :** Senior Full-Stack · Architecture · Modernisation legacy · Platform/IDP · SRE · DevOps · Automatisation · AI Automation · business/functional analysis · coordination de projets IT · Product Operations · transformation numérique · avant-vente/solutions · formation technique · qualité · adoption et gouvernance IA
+**Disponible selon la tâche ou le projet**, à distance ou en hybride : d'une consultation ou d'une mission ponctuelle à un projet de bout en bout.
 
-**Évalué selon le périmètre :** Product Owner/Manager technique · Service Delivery · IT Operations · GRC/risque · administration/opérations · contrôle de gestion · modernisation publique. Les postes de direction sont des objectifs futurs, pas une expérience déclarée.
+| Quand vous devez… | Je prends en charge… |
+|---|---|
+| 🧭 **Décider** | l'examen de l'architecture, des risques et des options, avec une recommandation claire |
+| 🏚️ **Moderniser** | l'évolution par étapes d'un système en production, sans l'arrêter |
+| 🛠️ **Construire** | la conception, le développement et la livraison de logiciels testés et documentés |
+| 🤖 **Automatiser** | la création d'intégrations, de flux et d'agents IA avec contrôles et validation humaine |
+| 🗂️ **Structurer** | le recueil des besoins, la planification et la coordination de la livraison |
+| 🎓 **Former** | la préparation de supports et l'accompagnement technique de votre équipe |
 
-**Modalité :** remote ou hybride, selon le projet.
+**Pour commencer**, écrivez-moi la tâche, le résultat attendu et le délai. Je vous dirai comment je l'aborderais et ce qui sort de mon périmètre.
+
+👉 **[Ma façon de travailler et ce qu'il faut joindre pour un devis](docs/guides/FREELANCE.fr.md)**
 
 ## 📬 Contact
 

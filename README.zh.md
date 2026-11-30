@@ -174,13 +174,22 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 👉 **[查看完整岗位矩阵](PROFESIONAL_ROLES.zh.md)** · [无需编程的管理岗位](docs/MANAGEMENT.zh.md)
 
-## 📌 可合作方向
+## 📌 可合作方式
 
-**开放方向：** Senior Full-Stack · Architecture · Legacy modernization · Platform/IDP · SRE · DevOps · Automation · AI Automation · business/functional analysis · IT 项目协调 · Product Operations · 数字化转型 · 解决方案咨询/售前 · 技术教育 · 质量与持续改进 · AI 采用与治理
+**按任务或项目合作**，远程或混合均可：从一次咨询或单项委托，到端到端的完整项目。
 
-**根据职位范围评估：**技术 Product Owner/Manager · Service Delivery · IT Operations · GRC/technology risk · 行政与运营 · management control · 公共部门现代化。高管与综合管理职位属于未来发展目标，并非已声明经验。
+| 当你需要… | 我负责… |
+|---|---|
+| 🧭 **做决策** | 评审架构、风险和备选方案，给出明确建议 |
+| 🏚️ **做现代化改造** | 分阶段演进正在运行的系统，不中断业务 |
+| 🛠️ **做开发** | 设计、开发并交付带测试和文档的软件 |
+| 🤖 **做自动化** | 搭建带控制和人工确认的集成、流程与 AI 智能体 |
+| 🗂️ **理清头绪** | 梳理需求、制定计划并协调交付 |
+| 🎓 **培养团队** | 准备学习材料，并为团队提供技术辅导 |
 
-**模式：** remote 或 hybrid，按项目而定。
+**开始合作**：请写明任务、期望结果和期限。我会说明打算如何处理，以及哪些超出我的能力范围。
+
+👉 **[我的工作方式与报价所需信息](docs/guides/FREELANCE.zh.md)**
 
 ## 📬 联系方式
 

@@ -175,13 +175,22 @@ Meine Doppelausbildung —**Informatik-Ingenieurwesen + Betriebswirtschaft**— 
 
 👉 **[Vollständige Rollenmatrix ansehen](PROFESIONAL_ROLES.de.md)** · [Management ohne Programmierung](docs/MANAGEMENT.de.md)
 
-## 📌Verfügbarkeit
+## 📌 Verfügbarkeit
 
-**Offen für:**Senior Full-Stack·Architektur·Legacy Modernisierung·Plattform/IDP·Antrag SRE·pragmatische DevOps·Automatisierung·AI Automation·Business/Funktionalanalyse·IT Projektkoordinierung·Produktoperationen·Digitale Transformation·Solutions Consulting/Presales·technische Ausbildung·Qualität und kontinuierliche Verbesserung·KI-Adoption und Governance
+**Verfügbar je nach Aufgabe oder Projekt**, remote oder hybrid: von der Beratung oder einem einzelnen Auftrag bis zum Projekt von Anfang bis Ende.
 
-**Bewertet nach dem Umfang jeder Rolle:**Product Owner / technischer Produktmanager·Service Delivery·IT-Betrieb·GRC / Technologierisiko·Verwaltung und Operationen·Verwaltungskontrolle·Modernisierung des öffentlichen Sektors. Executive und General Management Titel sind zukünftige Entwicklungsziele, nicht beanspruchte Erfahrung.
+| Wenn Sie … | Ich übernehme … |
+|---|---|
+| 🧭 **entscheiden müssen** | die Prüfung von Architektur, Risiken und Alternativen samt klarer Empfehlung |
+| 🏚️ **modernisieren wollen** | die schrittweise Weiterentwicklung eines laufenden Systems, ohne es anzuhalten |
+| 🛠️ **etwas bauen wollen** | Entwurf, Entwicklung und Lieferung von Software mit Tests und Dokumentation |
+| 🤖 **automatisieren wollen** | Integrationen, Abläufe und KI-Agenten mit Kontrollen und menschlicher Prüfung |
+| 🗂️ **Ordnung brauchen** | Anforderungserhebung, Planung und Koordination der Lieferung |
+| 🎓 **Ihr Team schulen wollen** | Lernmaterial und technische Begleitung für Ihr Team |
 
-**Modalität:**Remote oder Hybrid, je nach Projekt.
+**Zum Start** schreiben Sie mir die Aufgabe, das erwartete Ergebnis und die Frist. Ich sage Ihnen, wie ich vorgehen würde und was außerhalb meines Rahmens liegt.
+
+👉 **[So arbeite ich und was ein Angebot braucht](docs/guides/FREELANCE.de.md)**
 
 ## 📬Kontakt
 

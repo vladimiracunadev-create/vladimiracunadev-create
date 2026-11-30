@@ -37,7 +37,7 @@ Risolvo problemi software end to end: prima la diagnosi, poi una consegna riprod
 
 - I progetti del profilo sono propri e di laboratorio; non sono casi di clienti.
 - Se qualcosa esula da ciò che posso garantire, lo dico prima di iniziare.
-- Modalità: remoto o ibrido, secondo il progetto.
+- Modalità: remoto o ibrido, secondo il compito o il progetto.
 
 ## Passo successivo
 

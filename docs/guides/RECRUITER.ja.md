@@ -22,7 +22,7 @@
 ## 要点
 
 - **主なスタック：**PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter · AWS · Terraform · Kubernetes · Docker · n8n · LangGraph/MCP。領域別の詳細は[技術スタック](../../README.ja.md#stack)を参照。
-- **働き方：**プロジェクトに応じてリモートまたはハイブリッド。
+- **働き方：**タスクやプロジェクトに応じてリモートまたはハイブリッド。
 - **履歴書：**[ポートフォリオ](https://vladimiracunadev-create.github.io/)では 22 言語の PDF を提供しています。
 
 ## 5 分で確認する

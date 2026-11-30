@@ -22,7 +22,7 @@ De volledige indeling (aangetoonde ervaring, overdraagbare vaardigheid, sollicit
 ## Snelle feiten
 
 - **Hoofdstack:** PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter · AWS · Terraform · Kubernetes · Docker · n8n · LangGraph/MCP. Details per gebied in de [Technologiestack](../../README.nl.md#stack).
-- **Werkwijze:** remote of hybride, afhankelijk van het project.
+- **Werkwijze:** remote of hybride, afhankelijk van de taak of het project.
 - **CV:** het [portfolio](https://vladimiracunadev-create.github.io/) biedt pdf's in 22 talen.
 
 ## Controleer het in 5 minuten

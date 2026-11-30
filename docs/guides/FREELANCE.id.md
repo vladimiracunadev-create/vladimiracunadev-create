@@ -37,7 +37,7 @@ Saya menyelesaikan masalah perangkat lunak dari ujung ke ujung: diagnosis dahulu
 
 - Proyek di profil adalah milik sendiri dan karya laboratorium; bukan kasus klien.
 - Jika sesuatu di luar yang dapat saya pertanggungjawabkan, saya katakan sebelum mulai.
-- Mode: jarak jauh atau hibrida, sesuai proyek.
+- Mode: jarak jauh atau hibrida, sesuai tugas atau proyek.
 
 ## Langkah berikutnya
 

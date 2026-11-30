@@ -37,7 +37,7 @@ Resuelvo problemas de software de punta a punta: diagnóstico primero, entrega r
 
 - Los proyectos del perfil son propios y de laboratorio; no son casos de clientes.
 - Si algo queda fuera de lo que puedo respaldar, lo digo antes de empezar.
-- Modalidad: remoto o híbrido, según proyecto.
+- Modalidad: remoto o híbrido, según la tarea o el proyecto.
 
 ## Siguiente paso
 

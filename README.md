@@ -177,11 +177,20 @@ Mi formación dual —**Ingeniería en Informática y Computación + Administrac
 
 ## 📌 Disponibilidad
 
-**Abierto a:** Senior Full-Stack · Arquitectura · Modernización de legado · Platform/IDP · SRE de aplicaciones · DevOps pragmático · Automatización · AI Automation · análisis de negocio/funcional · coordinación de proyectos TI · Product Operations · transformación digital · preventa de soluciones · formación tecnológica · calidad y mejora continua · adopción y gobierno de IA
+**Disponible según la tarea o el proyecto**, en remoto o híbrido: desde una consulta o un encargo puntual hasta un proyecto de punta a punta.
 
-**En evaluación según alcance y evidencia exigida:** Product Owner / Product Manager técnico · Service Delivery · operaciones TI · GRC / riesgo tecnológico · administración y operaciones · control de gestión · proyectos de modernización pública. Los cargos de gerencia y dirección se presentan como desarrollo futuro, no como experiencia ya acreditada.
+| Cuando necesitas… | Me hago cargo de… |
+|---|---|
+| 🧭 **Decidir** | revisar arquitectura, riesgos y alternativas, y dejarte una recomendación clara |
+| 🏚️ **Modernizar** | evolucionar por etapas un sistema en operación, sin detenerlo |
+| 🛠️ **Construir** | diseñar, desarrollar y entregar software con pruebas y documentación |
+| 🤖 **Automatizar** | crear integraciones, flujos y agentes de IA con controles y validación humana |
+| 🗂️ **Ordenar** | levantar requisitos, planificar y coordinar la entrega |
+| 🎓 **Formar** | preparar material y acompañar técnicamente a tu equipo |
 
-**Modalidad:** remoto o híbrido, según proyecto.
+**Para empezar**, escríbeme con la tarea, el resultado que esperas y el plazo. Te diré cómo la abordaría y qué queda fuera de mi alcance.
+
+👉 **[Cómo trabajo y qué incluir para cotizar](docs/guides/FREELANCE.md)**
 
 ## 📬 Contacto
 

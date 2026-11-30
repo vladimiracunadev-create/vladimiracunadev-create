@@ -37,7 +37,7 @@ Ik los softwareproblemen van begin tot eind op: eerst diagnose, daarna reproduce
 
 - De projecten in het profiel zijn eigen werk en labwerk; het zijn geen klantcases.
 - Valt iets buiten wat ik kan waarmaken, dan zeg ik dat vóór de start.
-- Werkwijze: remote of hybride, afhankelijk van het project.
+- Werkwijze: remote of hybride, afhankelijk van de taak of het project.
 
 ## Volgende stap
 

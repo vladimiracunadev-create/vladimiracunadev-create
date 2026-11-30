@@ -37,7 +37,7 @@ Rozwiązuję problemy z oprogramowaniem od początku do końca: najpierw diagnoz
 
 - Projekty w profilu są moje własne i laboratoryjne; nie są przypadkami klientów.
 - Jeśli coś wykracza poza to, za co mogę ręczyć, powiem o tym przed startem.
-- Tryb: zdalnie lub hybrydowo, zależnie od projektu.
+- Tryb: zdalnie lub hybrydowo, zależnie od zadania lub projektu.
 
 ## Następny krok
 

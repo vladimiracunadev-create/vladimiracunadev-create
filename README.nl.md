@@ -175,13 +175,22 @@ Mijn dubbele opleiding —**Informatica-ingenieur + Bedrijfskunde**— stelt me 
 
 👉 **[Bekijk de volledige functiematrix](PROFESIONAL_ROLES.nl.md)** · [Management zonder programmeren](docs/MANAGEMENT.nl.md)
 
-## 📌Beschikbaarheid
+## 📌 Beschikbaarheid
 
-**Openen voor:**Senior Full-Stack·Architectuur·Modernisering van de legacy·Platform/IDP·Toepassing SRE·pragmatische DevOps·Automatisering·Automatisering van AI·bedrijfs/functionele analyse·Coördinatie van IT-projecten·Productbewerkingen·digitale transformatie·Oplossingen advies/voorverkoop·technisch onderwijs·kwaliteit en continue verbetering·AI-adoptie en -bestuur
+**Beschikbaar per taak of project**, op afstand of hybride: van een adviesvraag of losse opdracht tot een project van begin tot eind.
 
-**Geevalueerd naar gelang van de rolomvang:**Product Eigenaar / technische Product Manager·Dienstverlening·IT-operaties·GRC / technologierisico·Administratie en operaties·beheerscontrole·modernisering van de openbare sector. Executive en algemeen beheer titels zijn toekomstige ontwikkelingsdoelstellingen, niet geclaimde ervaring.
+| Wanneer je wilt… | Ik neem op me… |
+|---|---|
+| 🧭 **Beslissen** | architectuur, risico's en alternativen beoordelen en een helder advies geven |
+| 🏚️ **Moderniseren** | een draaiend systeem stapsgewijs doorontwikkelen, zonder het stil te leggen |
+| 🛠️ **Bouwen** | software ontwerpen, ontwikkelen en opleveren met tests en documentatie |
+| 🤖 **Automatiseren** | integraties, workflows en AI-agenten maken met controles en menselijke validatie |
+| 🗂️ **Structureren** | eisen verzamelen, plannen en de oplevering coördineren |
+| 🎓 **Opleiden** | materiaal maken en je team technisch begeleiden |
 
-**Modaliteit:**remote of hybride, afhankelijk van het project.
+**Om te beginnen** stuur je me de taak, het gewenste resultaat en de termijn. Ik zeg hoe ik het zou aanpakken en wat buiten mijn bereik valt.
+
+👉 **[Hoe ik werk en wat een offerte nodig heeft](docs/guides/FREELANCE.nl.md)**
 
 ## 📬Contactpersoon
 

@@ -176,11 +176,20 @@ La mia doppia formazione —**Ingegneria Informatica + Amministrazione d'Impresa
 
 ## 📌 Disponibilità
 
-**Aperto a:** Senior Full-Stack · Architettura · Modernizzazione legacy · Platform/IDP · SRE · DevOps · Automazione · AI Automation · business/functional analysis · coordinamento progetti IT · Product Operations · trasformazione digitale · presales/solutions · formazione tecnica · qualità · adozione e governance IA
+**Disponibile in base al compito o al progetto**, da remoto o in modalità ibrida: da una consulenza o un incarico puntuale a un progetto completo.
 
-**Valutato in base al perimetro:** Product Owner/Manager tecnico · Service Delivery · IT Operations · GRC/risk · amministrazione/operations · management control · modernizzazione pubblica. I ruoli dirigenziali sono obiettivi futuri, non esperienza dichiarata.
+| Quando ti serve… | Mi occupo di… |
+|---|---|
+| 🧭 **Decidere** | esaminare architettura, rischi e alternative e lasciarti una raccomandazione chiara |
+| 🏚️ **Modernizzare** | far evolvere per fasi un sistema in esercizio, senza fermarlo |
+| 🛠️ **Costruire** | progettare, sviluppare e consegnare software con test e documentazione |
+| 🤖 **Automatizzare** | creare integrazioni, flussi e agenti di IA con controlli e validazione umana |
+| 🗂️ **Organizzare** | raccogliere requisiti, pianificare e coordinare la consegna |
+| 🎓 **Formare** | preparare materiale e affiancare tecnicamente il tuo team |
 
-**Modalità:** remoto o ibrido, secondo il progetto.
+**Per iniziare**, scrivimi il compito, il risultato atteso e la scadenza. Ti dirò come lo affronterei e cosa resta fuori dalla mia portata.
+
+👉 **[Come lavoro e cosa includere per un preventivo](docs/guides/FREELANCE.it.md)**
 
 ## 📬 Contatto
 

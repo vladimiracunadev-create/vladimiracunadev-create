@@ -37,7 +37,7 @@ I solve software problems end to end: diagnosis first, reproducible delivery aft
 
 - The profile's projects are my own and lab work; they are not client cases.
 - If something falls outside what I can stand behind, I say so before starting.
-- Mode: remote or hybrid, depending on the project.
+- Mode: remote or hybrid, depending on the task or project.
 
 ## Next step
 

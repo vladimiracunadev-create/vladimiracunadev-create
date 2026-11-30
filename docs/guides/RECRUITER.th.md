@@ -22,7 +22,7 @@
 ## ข้อมูลโดยสรุป
 
 - **สแตกหลัก:** PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter · AWS · Terraform · Kubernetes · Docker · n8n · LangGraph/MCP รายละเอียดแยกตามด้านอยู่ใน[เทคโนโลยีสแตก](../../README.th.md#stack)
-- **รูปแบบ:** รีโมตหรือไฮบริด ตามโปรเจกต์
+- **รูปแบบ:** รีโมตหรือไฮบริด ตามงานหรือโครงการ
 - **ประวัติย่อ:** [พอร์ตโฟลิโอ](https://vladimiracunadev-create.github.io/)มี PDF ใน 22 ภาษา
 
 ## ตรวจสอบได้ใน 5 นาที

@@ -175,13 +175,22 @@ Latar ganda saya —**Teknik Informatika dan Komputer + Administrasi Bisnis**—
 
 👉 **[Lihat matriks jabatan lengkap](PROFESIONAL_ROLES.id.md)** · [Manajemen tanpa pemrograman](docs/MANAGEMENT.id.md)
 
-## 📌Ketersediaan
+## 📌 Ketersediaan
 
-**Buka ke:**Senior Full- Stack·Arsitektur·Modernisasi Legacy·Platform / IDP·Aplikasi SRE·DevOps pragmatis·Automatisasi·ADE AutomatisName·analisis bisnis / fungsional·Koordinat proyek IT·Operasi Produk·transformasi digital·solusi konsultasi / prapenjualan·pendidikan teknis·perbaikan kualitas dan kontinyu·Adopsi dan pemerintahan AI
+**Tersedia sesuai tugas atau proyek**, jarak jauh atau hibrida: dari konsultasi atau pekerjaan satu kali hingga proyek dari awal sampai akhir.
 
-**Dievaluasi menurut setiap lingkup peran:**Manajer Produk Pemilik / teknis·Pengiriman Layanan·Operasi IT·GRC / teknologi berisiko·administrasi dan operasi·kontrol manajemen·public-sektor modernisasi. Judul manajemen eksekutif dan general adalah tujuan pembangunan masa depan, bukan pengalaman yang diklaim.
+| Saat Anda perlu… | Saya menangani… |
+|---|---|
+| 🧭 **Memutuskan** | meninjau arsitektur, risiko, dan alternatif, lalu memberi rekomendasi yang jelas |
+| 🏚️ **Memodernisasi** | mengembangkan sistem yang sedang berjalan secara bertahap tanpa menghentikannya |
+| 🛠️ **Membangun** | merancang, mengembangkan, dan menyerahkan perangkat lunak dengan tes dan dokumentasi |
+| 🤖 **Mengotomatisasi** | membuat integrasi, alur kerja, dan agen AI dengan kontrol serta validasi manusia |
+| 🗂️ **Menata** | menggali kebutuhan, merencanakan, dan mengoordinasikan serah terima |
+| 🎓 **Melatih** | menyiapkan materi dan mendampingi tim Anda secara teknis |
 
-**Modalitas:**remote atau hybrid, tergantung pada proyek.
+**Untuk memulai**, kirimkan tugas, hasil yang diharapkan, dan tenggatnya. Saya akan menjelaskan cara saya mengerjakannya dan apa yang di luar jangkauan saya.
+
+👉 **[Cara saya bekerja dan apa yang perlu disertakan untuk penawaran](docs/guides/FREELANCE.id.md)**
 
 ## 📬Kontak
 
