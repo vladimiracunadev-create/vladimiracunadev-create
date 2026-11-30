@@ -145,14 +145,6 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 👉 **[Δείτε ολόκληρο το οικοσύστημα](docs/ECOSYSTEM.el.md)** · [🍴 Forks έργων τρίτων](docs/ECOSYSTEM.el.md#forks)
 
-<a id="hackathon"></a>
-
-## 🛰️ Hackathon NASA Space Apps 2026
-
-![🛰️ Hackathon NASA Space Apps 2026](docs/img/hackathon.el.0319b608.svg)
-
-👉 **[Αναλυτική τεκμηρίωση](docs/HACKATHON.el.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Διαδικτυακή εφαρμογή](https://spherex-planet-x-tau.vercel.app/) · [Αποθετήριο ομάδας](https://github.com/mauriciovalenzuela742/SPHEREX)
-
 ## 🧠Πρότυπα που εφαρμόζω σε όλα τα αποθετήρια
 
 - **DX πρώτα**— εάν δεν είναι εύκολο να τρέξει, δεν είναι χρήσιμο ως demo ή ως βάση ομάδας.
@@ -164,6 +156,14 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 - **Τα σκοινιά είναι σήματα, όχι στοιχεία.**— κάθε συμφωνία επαναλήψεως δηλώνει επίσης**τι δεν κάνει**.
 - **Υπόδειγμα προς τα έξω**— ο τομέας έχει σχεδιαστεί πρώτος· η διεπαφή είναι μια προβολή.
 - **Οι εξωτερικές εργασίες δηλώνονται ως εξωτερικές** — τα [65 forks](docs/ECOSYSTEM.el.md#forks) έργων τρίτων περιγράφονται ένα προς ένα και μένουν εκτός όλων των αριθμών ιδίου έργου αυτού του προφίλ.
+
+<a id="hackathon"></a>
+
+## 🛰️ Hackathon NASA Space Apps 2026
+
+![🛰️ Hackathon NASA Space Apps 2026](docs/img/hackathon.el.0319b608.svg)
+
+👉 **[Αναλυτική τεκμηρίωση](docs/HACKATHON.el.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Διαδικτυακή εφαρμογή](https://spherex-planet-x-tau.vercel.app/) · [Αποθετήριο ομάδας](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 <a id="scope"></a>
 

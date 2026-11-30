@@ -145,14 +145,6 @@ Het praktische werk van dit profiel staat in een eigen document: software die je
 
 👉 **[Bekijk het volledige ecosysteem](docs/ECOSYSTEM.nl.md)** · [🍴 Forks van projecten van derden](docs/ECOSYSTEM.nl.md#forks)
 
-<a id="hackathon"></a>
-
-## 🛰️ NASA Space Apps-hackathon 2026
-
-![🛰️ NASA Space Apps Hackathon 2026](docs/img/hackathon.nl.917f8885.svg)
-
-👉 **[Verdiepende documentatie](docs/HACKATHON.nl.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Webapplicatie](https://spherex-planet-x-tau.vercel.app/) · [Teamrepository](https://github.com/mauriciovalenzuela742/SPHEREX)
-
 ## 🧠Standaarden die ik toepaste in alle repositories
 
 - **DX eerst**
@@ -164,6 +156,14 @@ Het praktische werk van dit profiel staat in een eigen document: software die je
 - **Badges zijn signalen, geen bewijs.****wat het NIET doet**.
 - **Model naar buiten**. . het domein is eerst ontworpen; de interface is een projectie.
 - **Extern werk wordt als extern aangegeven** — de [65 forks](docs/ECOSYSTEM.nl.md#forks) van projecten van derden worden één voor één beschreven en vallen buiten alle cijfers van eigen werk in dit profiel.
+
+<a id="hackathon"></a>
+
+## 🛰️ NASA Space Apps-hackathon 2026
+
+![🛰️ NASA Space Apps Hackathon 2026](docs/img/hackathon.nl.917f8885.svg)
+
+👉 **[Verdiepende documentatie](docs/HACKATHON.nl.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Webapplicatie](https://spherex-planet-x-tau.vercel.app/) · [Teamrepository](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 <a id="scope"></a>
 

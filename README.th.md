@@ -145,14 +145,6 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 👉 **[ดูระบบนิเวศทั้งหมด](docs/ECOSYSTEM.th.md)** · [🍴 Fork ของโปรเจกต์บุคคลที่สาม](docs/ECOSYSTEM.th.md#forks)
 
-<a id="hackathon"></a>
-
-## 🛰️ แฮกกาธอน NASA Space Apps 2026
-
-![🛰️ แฮกกาธอน NASA Space Apps 2026](docs/img/hackathon.th.96abe078.svg)
-
-👉 **[เอกสารเชิงลึก](docs/HACKATHON.th.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [เว็บแอป](https://spherex-planet-x-tau.vercel.app/) · [คลังโค้ดของทีม](https://github.com/mauriciovalenzuela742/SPHEREX)
-
 ## 🧠มาตรฐานที่ผมใช้ในทุกคลัง
 
 - **DX ก่อน**-ถ้าไม่ง่ายในการวิ่ง มันก็ไม่มีประโยชน์ที่จะเข้ารับบทเป็นเดโม หรือเป็นฐานทีม
@@ -164,6 +156,14 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 - **แบดเจอร์เป็นสัญญาณ ไม่ใช่หลักฐาน**-การยึดทรัพย์สินของแต่ละฝ่ายยังประกาศ**สิ่งที่มันไม่ทํา**.
 - **โมเดลภายนอก**— โดเมน ถูก ออก แบบ มา ก่อน ส่วน ต่อ นี้ เป็น การ ฉาย ภาพ.
 - **งานภายนอกถูกประกาศเป็นภายนอก** — [65 fork](docs/ECOSYSTEM.th.md#forks) ของโปรเจกต์บุคคลที่สามอธิบายทีละรายการ และไม่นับรวมในตัวเลขผลงานของตนเองใดๆ ในโปรไฟล์นี้
+
+<a id="hackathon"></a>
+
+## 🛰️ แฮกกาธอน NASA Space Apps 2026
+
+![🛰️ แฮกกาธอน NASA Space Apps 2026](docs/img/hackathon.th.96abe078.svg)
+
+👉 **[เอกสารเชิงลึก](docs/HACKATHON.th.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [เว็บแอป](https://spherex-planet-x-tau.vercel.app/) · [คลังโค้ดของทีม](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 <a id="scope"></a>
 

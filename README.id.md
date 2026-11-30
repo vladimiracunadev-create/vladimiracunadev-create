@@ -145,14 +145,6 @@ Karya praktis profil ini ada di dokumen tersendiri: perangkat lunak yang diunduh
 
 👉 **[Lihat ekosistem lengkap](docs/ECOSYSTEM.id.md)** · [🍴 Fork proyek pihak ketiga](docs/ECOSYSTEM.id.md#forks)
 
-<a id="hackathon"></a>
-
-## 🛰️ Hackathon NASA Space Apps 2026
-
-![🛰️ Hackathon NASA Space Apps 2026](docs/img/hackathon.id.aee7debf.svg)
-
-👉 **[Dokumentasi mendalam](docs/HACKATHON.id.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Aplikasi web](https://spherex-planet-x-tau.vercel.app/) · [Repositori tim](https://github.com/mauriciovalenzuela742/SPHEREX)
-
 ## 🧠Standar yang saya terapkan di semua repositori
 
 - **DX pertama**- Jika tidak mudah untuk menjalankan, tidak berguna sebagai demo atau sebagai basis tim.
@@ -164,6 +156,14 @@ Karya praktis profil ini ada di dokumen tersendiri: perangkat lunak yang diunduh
 - **Lencana adalah sinyal, bukan bukti**- Setiap repo juga menyatakan**apa TIDAK DILAKUKAN**.
 - **Model keluar**- domain dirancang pertama; antarmuka adalah proyeksi.
 - **Pekerjaan eksternal dinyatakan sebagai eksternal** — [65 fork](docs/ECOSYSTEM.id.md#forks) proyek pihak ketiga dijelaskan satu per satu dan berada di luar semua angka karya sendiri di profil ini.
+
+<a id="hackathon"></a>
+
+## 🛰️ Hackathon NASA Space Apps 2026
+
+![🛰️ Hackathon NASA Space Apps 2026](docs/img/hackathon.id.aee7debf.svg)
+
+👉 **[Dokumentasi mendalam](docs/HACKATHON.id.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Aplikasi web](https://spherex-planet-x-tau.vercel.app/) · [Repositori tim](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 <a id="scope"></a>
 

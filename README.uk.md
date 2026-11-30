@@ -145,14 +145,6 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 👉 **[Переглянути всю екосистему](docs/ECOSYSTEM.uk.md)** · [🍴 Форки сторонніх проєктів](docs/ECOSYSTEM.uk.md#forks)
 
-<a id="hackathon"></a>
-
-## 🛰️ Хакатон NASA Space Apps 2026
-
-![🛰️ Хакатон NASA Space Apps 2026](docs/img/hackathon.uk.8d365de1.svg)
-
-👉 **[Докладна документація](docs/HACKATHON.uk.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Вебзастосунок](https://spherex-planet-x-tau.vercel.app/) · [Репозиторій команди](https://github.com/mauriciovalenzuela742/SPHEREX)
-
 ## 🧠Стандарти, які я застосовую в усіх репозиторіях
 
 - **DX перший**— якщо це не просто, не корисно як демо, так і як командна база.
@@ -164,6 +156,14 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 - **Значки сигнальні, не докази**— кожен репо також проголошує**що це не робить**.
 - **Модель поза**— домен розроблений першим; інтерфейс – проекція.
 - **Зовнішня робота продекларована як зовнішнім** — [65 форків](docs/ECOSYSTEM.uk.md#forks) сторонніх проєктів описано поодинці, і вони не входять до жодної цифри власних робіт цього профілю.
+
+<a id="hackathon"></a>
+
+## 🛰️ Хакатон NASA Space Apps 2026
+
+![🛰️ Хакатон NASA Space Apps 2026](docs/img/hackathon.uk.8d365de1.svg)
+
+👉 **[Докладна документація](docs/HACKATHON.uk.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Вебзастосунок](https://spherex-planet-x-tau.vercel.app/) · [Репозиторій команди](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 <a id="scope"></a>
 

@@ -145,14 +145,6 @@ The hands-on work of this profile lives in its own document: software you downlo
 
 👉 **[See the full ecosystem](docs/ECOSYSTEM.en.md)** · [🍴 Forks of third-party projects](docs/ECOSYSTEM.en.md#forks)
 
-<a id="hackathon"></a>
-
-## 🛰️ NASA Space Apps 2026 hackathon
-
-![🛰️ NASA Space Apps Hackathon 2026](docs/img/hackathon.en.0d908711.svg)
-
-👉 **[In-depth documentation](docs/HACKATHON.en.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Web application](https://spherex-planet-x-tau.vercel.app/) · [Team repository](https://github.com/mauriciovalenzuela742/SPHEREX)
-
 ## 🧠 Standards I Apply Across Repositories
 
 - **DX first** — if it is not easy to run, it is not useful as a demo or as a team base.
@@ -164,6 +156,14 @@ The hands-on work of this profile lives in its own document: software you downlo
 - **Badges are signals, not evidence** — each repo also declares **what it does NOT do**.
 - **Model outward** — the domain is designed first; the interface is a projection.
 - **External work is declared as external** — the [65 forks](docs/ECOSYSTEM.en.md#forks) of third-party projects are described one by one and stay out of every own-work figure in this profile.
+
+<a id="hackathon"></a>
+
+## 🛰️ NASA Space Apps 2026 hackathon
+
+![🛰️ NASA Space Apps Hackathon 2026](docs/img/hackathon.en.0d908711.svg)
+
+👉 **[In-depth documentation](docs/HACKATHON.en.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Web application](https://spherex-planet-x-tau.vercel.app/) · [Team repository](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 <a id="scope"></a>
 

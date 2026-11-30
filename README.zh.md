@@ -144,14 +144,6 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 👉 **[查看完整生态系统](docs/ECOSYSTEM.zh.md)** · [🍴 第三方项目的 fork](docs/ECOSYSTEM.zh.md#forks)
 
-<a id="hackathon"></a>
-
-## 🛰️ NASA Space Apps 2026 黑客松
-
-![🛰️ NASA Space Apps 2026 黑客松](docs/img/hackathon.zh.3abd4cf1.svg)
-
-👉 **[深入文档](docs/HACKATHON.zh.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [网页应用](https://spherex-planet-x-tau.vercel.app/) · [团队仓库](https://github.com/mauriciovalenzuela742/SPHEREX)
-
 ## 🧠 我在所有仓库中应用的标准
 
 - **DX first** — 如果不容易运行，就不能作为 demo 或团队基础。
@@ -163,6 +155,14 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 - **Badges are signals, not evidence** — 每个 repo 也声明**它不做什么**。
 - **Model outward** — 先设计 domain，interface 只是 projection。
 - **外部作品会明确标注** — 第三方项目的 [65 个 fork](docs/ECOSYSTEM.zh.md#forks) 逐一说明，并不计入本档案任何自有作品数字。
+
+<a id="hackathon"></a>
+
+## 🛰️ NASA Space Apps 2026 黑客松
+
+![🛰️ NASA Space Apps 2026 黑客松](docs/img/hackathon.zh.3abd4cf1.svg)
+
+👉 **[深入文档](docs/HACKATHON.zh.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [网页应用](https://spherex-planet-x-tau.vercel.app/) · [团队仓库](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 <a id="scope"></a>
 

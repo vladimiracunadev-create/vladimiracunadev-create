@@ -145,14 +145,6 @@ Profilin uygulamalı işleri ayrı bir belgede yer alır: indirilip kurulan yaz�
 
 👉 **[Ekosistemin tamamını gör](docs/ECOSYSTEM.tr.md)** · [🍴 Üçüncü taraf projelerin fork'ları](docs/ECOSYSTEM.tr.md#forks)
 
-<a id="hackathon"></a>
-
-## 🛰️ NASA Space Apps 2026 hackathon'u
-
-![🛰️ NASA Space Apps Hackathon 2026](docs/img/hackathon.tr.12671562.svg)
-
-👉 **[Ayrıntılı belgeler](docs/HACKATHON.tr.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Web uygulaması](https://spherex-planet-x-tau.vercel.app/) · [Ekip deposu](https://github.com/mauriciovalenzuela742/SPHEREX)
-
 ## 🧠Tüm depolarda uyguladığım standartlar
 
 - **DX ilk önce**- koşmak kolay değilse, bir demo veya takım üssü olarak yararlı değildir.
@@ -164,6 +156,14 @@ Profilin uygulamalı işleri ayrı bir belgede yer alır: indirilip kurulan yaz�
 - **İşaretler sinyalleridir, kanıt değil**Her bir repo da aynı zamanda ilan eder**Ne yapmaz**.
 - **Model outward** — the domain is designed first; the interface is a projection.
 - **Dış çalışma dışsal olarak ilan edilir** — üçüncü taraf projelerin [65 fork'u](docs/ECOSYSTEM.tr.md#forks) tek tek açıklanır ve bu profildeki tüm kendi eser rakamlarının dışında kalır.
+
+<a id="hackathon"></a>
+
+## 🛰️ NASA Space Apps 2026 hackathon'u
+
+![🛰️ NASA Space Apps Hackathon 2026](docs/img/hackathon.tr.12671562.svg)
+
+👉 **[Ayrıntılı belgeler](docs/HACKATHON.tr.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Web uygulaması](https://spherex-planet-x-tau.vercel.app/) · [Ekip deposu](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 <a id="scope"></a>
 

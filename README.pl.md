@@ -145,14 +145,6 @@ Praktyczna część profilu mieści się w osobnym dokumencie: oprogramowanie do
 
 👉 **[Zobacz pełny ekosystem](docs/ECOSYSTEM.pl.md)** · [🍴 Forki projektów osób trzecich](docs/ECOSYSTEM.pl.md#forks)
 
-<a id="hackathon"></a>
-
-## 🛰️ Hackathon NASA Space Apps 2026
-
-![🛰️ Hackathon NASA Space Apps 2026](docs/img/hackathon.pl.46653115.svg)
-
-👉 **[Pogłębiona dokumentacja](docs/HACKATHON.pl.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Aplikacja WWW](https://spherex-planet-x-tau.vercel.app/) · [Repozytorium zespołu](https://github.com/mauriciovalenzuela742/SPHEREX)
-
 ## 🧠Normy I stosowane w różnych repozytoriach
 
 - **DX pierwszy**- jeśli nie jest to łatwe do uruchomienia, nie jest to przydatne jako demo lub jako baza zespołowa.
@@ -164,6 +156,14 @@ Praktyczna część profilu mieści się w osobnym dokumencie: oprogramowanie do
 - **Odznaki to sygnały, nie dowody.**- każdy repo deklaruje również**co nie robi NIE robi**.
 - **Wzór na zewnątrz**- domenę zaprojektowano najpierw; interfejs jest projekcją.
 - **Praca zewnętrzna jest deklarowana jako zewnętrzna** — [65 forków](docs/ECOSYSTEM.pl.md#forks) projektów osób trzecich opisano pojedynczo i pozostają poza wszystkimi liczbami własnych prac w tym profilu.
+
+<a id="hackathon"></a>
+
+## 🛰️ Hackathon NASA Space Apps 2026
+
+![🛰️ Hackathon NASA Space Apps 2026](docs/img/hackathon.pl.46653115.svg)
+
+👉 **[Pogłębiona dokumentacja](docs/HACKATHON.pl.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Aplikacja WWW](https://spherex-planet-x-tau.vercel.app/) · [Repozytorium zespołu](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 <a id="scope"></a>
 

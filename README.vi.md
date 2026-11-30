@@ -145,14 +145,6 @@ Phần thực hành của hồ sơ nằm trong một tài liệu riêng: phần 
 
 👉 **[Xem toàn bộ hệ sinh thái](docs/ECOSYSTEM.vi.md)** · [🍴 Fork của dự án bên thứ ba](docs/ECOSYSTEM.vi.md#forks)
 
-<a id="hackathon"></a>
-
-## 🛰️ Hackathon NASA Space Apps 2026
-
-![🛰️ Hackathon NASA Space Apps 2026](docs/img/hackathon.vi.de033e30.svg)
-
-👉 **[Tài liệu chuyên sâu](docs/HACKATHON.vi.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Ứng dụng web](https://spherex-planet-x-tau.vercel.app/) · [Kho mã của đội](https://github.com/mauriciovalenzuela742/SPHEREX)
-
 ## 🧠Những tiêu chuẩn tôi áp dụng xuyên qua các kho
 
 - **DX trước**— nếu không dễ để chạy, thì nó không hữu ích như một bản mẫu hoặc một đội.
@@ -164,6 +156,14 @@ Phần thực hành của hồ sơ nằm trong một tài liệu riêng: phần 
 - **Huy hiệu là tín hiệu, không phải bằng chứng.**— mỗi người trả tiền cũng tuyên bố**những gì nó không làm**.
 - **Mô hình bên ngoài**— lĩnh vực được thiết kế trước; giao diện là một hình chiếu.
 - **Công việc bên ngoài được công bố là bên ngoài** — [65 fork](docs/ECOSYSTEM.vi.md#forks) của dự án bên thứ ba được mô tả từng cái một và nằm ngoài mọi con số sản phẩm tự thực hiện của hồ sơ này.
+
+<a id="hackathon"></a>
+
+## 🛰️ Hackathon NASA Space Apps 2026
+
+![🛰️ Hackathon NASA Space Apps 2026](docs/img/hackathon.vi.de033e30.svg)
+
+👉 **[Tài liệu chuyên sâu](docs/HACKATHON.vi.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Ứng dụng web](https://spherex-planet-x-tau.vercel.app/) · [Kho mã của đội](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 <a id="scope"></a>
 

@@ -145,14 +145,6 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 👉 **[पूरा पारिस्थितिकी तंत्र देखें](docs/ECOSYSTEM.hi.md)** · [🍴 तृतीय-पक्ष प्रोजेक्ट्स के fork](docs/ECOSYSTEM.hi.md#forks)
 
-<a id="hackathon"></a>
-
-## 🛰️ NASA Space Apps 2026 हैकाथॉन
-
-![🛰️ NASA Space Apps हैकाथॉन 2026](docs/img/hackathon.hi.2e1fcb79.svg)
-
-👉 **[विस्तृत दस्तावेज़](docs/HACKATHON.hi.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [वेब ऐप](https://spherex-planet-x-tau.vercel.app/) · [टीम रिपॉज़िटरी](https://github.com/mauriciovalenzuela742/SPHEREX)
-
 ## 🧠वे मानक जिन्हें मैं सभी रिपॉज़िटरी में लागू करता हूँ
 
 - **DX पहले**- अगर यह चलाने में आसान नहीं है, तो यह डेमो के रूप में या टीम बेस के रूप में उपयोगी नहीं है।
@@ -164,6 +156,14 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 - **बैज संकेत हैं, सबूत नहीं**प्रत्येक रेपो भी घोषणा करता है**क्या नहीं करना चाहिए**.
 - **मॉडल बाहरी**- डोमेन को पहले डिजाइन किया गया है; इंटरफ़ेस एक प्रक्षेपण है।
 - **बाह्य कार्य को बाह्य घोषित किया जाता है** — तृतीय-पक्ष प्रोजेक्ट्स के [65 fork](docs/ECOSYSTEM.hi.md#forks) एक-एक करके वर्णित हैं और इस प्रोफ़ाइल की स्वयं के कार्य की सभी संख्याओं से बाहर रहते हैं।
+
+<a id="hackathon"></a>
+
+## 🛰️ NASA Space Apps 2026 हैकाथॉन
+
+![🛰️ NASA Space Apps हैकाथॉन 2026](docs/img/hackathon.hi.2e1fcb79.svg)
+
+👉 **[विस्तृत दस्तावेज़](docs/HACKATHON.hi.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [वेब ऐप](https://spherex-planet-x-tau.vercel.app/) · [टीम रिपॉज़िटरी](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 <a id="scope"></a>
 

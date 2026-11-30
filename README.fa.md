@@ -145,14 +145,6 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 👉 **[مشاهدهٔ کل اکوسیستم](docs/ECOSYSTEM.fa.md)** · [🍴 forkهای پروژه‌های اشخاص ثالث](docs/ECOSYSTEM.fa.md#forks)
 
-<a id="hackathon"></a>
-
-## 🛰️ هکاتون NASA Space Apps 2026
-
-![🛰️ هکاتون NASA Space Apps 2026](docs/img/hackathon.fa.fcc83e88.svg)
-
-👉 **[مستندات ژرف](docs/HACKATHON.fa.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [برنامهٔ وب](https://spherex-planet-x-tau.vercel.app/) · [مخزن تیم](https://github.com/mauriciovalenzuela742/SPHEREX)
-
 ## 🧠استانداردهایی که در سراسر مخازن اعمال می کنم
 
 - **اولین DX**اگر اجرای آن آسان نباشد، به عنوان یک دموی یا به عنوان یک پایگاه تیمی مفید نیست.
@@ -164,6 +156,14 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 - **نشانه ها هستند، نه شواهد**هر بار که دوباره اعلام می کند**آنچه که انجام نمی دهد**.
 - **مدل خارجی**- دامنه ابتدا طراحی شده است؛ رابط یک پیش بینی است.
 - **کار خارجی به عنوان خارجی اعلام می شود** — [65 fork](docs/ECOSYSTEM.fa.md#forks) پروژه‌های اشخاص ثالث یکی‌یکی توصیف می‌شوند و از همهٔ ارقام کارهای شخصی این پروفایل بیرون می‌مانند.
+
+<a id="hackathon"></a>
+
+## 🛰️ هکاتون NASA Space Apps 2026
+
+![🛰️ هکاتون NASA Space Apps 2026](docs/img/hackathon.fa.fcc83e88.svg)
+
+👉 **[مستندات ژرف](docs/HACKATHON.fa.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [برنامهٔ وب](https://spherex-planet-x-tau.vercel.app/) · [مخزن تیم](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 <a id="scope"></a>
 

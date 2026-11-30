@@ -145,14 +145,6 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 👉 **[전체 생태계 보기](docs/ECOSYSTEM.ko.md)** · [🍴 제3자 프로젝트의 포크](docs/ECOSYSTEM.ko.md#forks)
 
-<a id="hackathon"></a>
-
-## 🛰️ NASA Space Apps 2026 해커톤
-
-![🛰️ NASA Space Apps 해커톤 2026](docs/img/hackathon.ko.b88301a9.svg)
-
-👉 **[심화 문서](docs/HACKATHON.ko.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [웹 앱](https://spherex-planet-x-tau.vercel.app/) · [팀 저장소](https://github.com/mauriciovalenzuela742/SPHEREX)
-
 ## 🧠모든 저장소에 적용하는 표준
 
 - **DX 첫 번째**— 실행이 쉽지 않은 경우, 데모 또는 팀 기지로 유용하지 않습니다.
@@ -164,6 +156,14 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 - **배지는 신호, 증거가 아닙니다**— 각 repo는 또한 선언합니다**그것은하지 않습니다**.
 - **모델 outward**— 도메인은 먼저 설계; 인터페이스는 투사입니다.
 - **외부 작업은 외부로 선언됩니다.** — 제3자 프로젝트의 [포크 65개](docs/ECOSYSTEM.ko.md#forks)는 하나씩 설명하며, 이 프로필의 자체 작업물 수치에서 제외됩니다.
+
+<a id="hackathon"></a>
+
+## 🛰️ NASA Space Apps 2026 해커톤
+
+![🛰️ NASA Space Apps 해커톤 2026](docs/img/hackathon.ko.b88301a9.svg)
+
+👉 **[심화 문서](docs/HACKATHON.ko.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [웹 앱](https://spherex-planet-x-tau.vercel.app/) · [팀 저장소](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 <a id="scope"></a>
 

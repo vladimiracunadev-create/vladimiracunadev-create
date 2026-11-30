@@ -145,14 +145,6 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 👉 **[查看完整生態系統](docs/ECOSYSTEM.zh-TW.md)** · [🍴 第三方專案的 fork](docs/ECOSYSTEM.zh-TW.md#forks)
 
-<a id="hackathon"></a>
-
-## 🛰️ NASA Space Apps 2026 駭客松
-
-![🛰️ NASA Space Apps 2026 駭客松](docs/img/hackathon.zh-TW.f7d1d574.svg)
-
-👉 **[深入文件](docs/HACKATHON.zh-TW.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [網頁應用](https://spherex-planet-x-tau.vercel.app/) · [團隊倉庫](https://github.com/mauriciovalenzuela742/SPHEREX)
-
 ## 🧠標準一應用到所有倉庫
 
 - **第一次DX遊戲**——如果執行不便,則作為演示或團隊基礎,並不有用.
@@ -164,6 +156,14 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 - **徽章是訊號,不是證據**——每筆還本付息也宣告**做它不做的東西**.
 - **型號向外**——域名設計為先;介面為投影.
 - **對外工作被宣佈為對外工作** — 第三方專案的 [65 個 fork](docs/ECOSYSTEM.zh-TW.md#forks) 逐一說明，且不計入本檔案任何自有作品數字。
+
+<a id="hackathon"></a>
+
+## 🛰️ NASA Space Apps 2026 駭客松
+
+![🛰️ NASA Space Apps 2026 駭客松](docs/img/hackathon.zh-TW.f7d1d574.svg)
+
+👉 **[深入文件](docs/HACKATHON.zh-TW.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [網頁應用](https://spherex-planet-x-tau.vercel.app/) · [團隊倉庫](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 <a id="scope"></a>
 
