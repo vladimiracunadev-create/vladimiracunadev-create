@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1038" width="1000" height="1038" role="img" aria-labelledby="t d" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Noto Sans','Noto Sans CJK SC','Noto Sans Arabic','Noto Sans Thai','Noto Sans Devanagari',Arial,sans-serif">
+<title id="t">🛰️ NASA Space Apps 2026 駭客松</title>
+<desc id="d">Planet X and SPHEREx：製作一個公開網頁工具，按時間展示 SPHEREx 望遠鏡拍攝的某片天區影象，以便看出發生了什麼變化。 · 資料訪問（D1 角色） · 可安裝應用 · 下載頁面 · 統一版本號 · 一致性審計 · 可核驗的交付 · 檢視器、設計和其餘後端是其他隊員的工作。安裝包未簽名，也未在真機上測試。我使用 AI（Claude Code）作為助手，並已在倉庫中宣告。</desc>
+<rect x="0.7" y="0.7" width="998.6" height="1037" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="16.0" y="16.0" width="968.0" height="60.0" rx="8" fill="#0b1f4d"/>
+<text x="32.0" y="43.0" font-size="16" fill="#ffffff" font-weight="bold">🛰️ NASA Space Apps 2026 駭客松</text>
+<text x="32.0" y="64.0" font-size="12" fill="#b6c8f0">AstroTrack · SPHEREx · Planet X and SPHEREx · Santiago</text>
+<text x="968.0" y="51.0" font-size="11" fill="#e6edf8" font-style="italic" text-anchor="end">我在 6 人團隊中的個人貢獻，並非駭客松成績</text>
+<rect x="16.0" y="86.0" width="236.0" height="67.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.4"/>
+<text x="134.0" y="115.0" font-size="24" fill="#0969da" font-weight="bold" text-anchor="middle">6</text>
+<text x="134.0" y="133.0" font-size="11" fill="#57606a" text-anchor="middle">名團隊成員</text>
+<rect x="260.0" y="86.0" width="236.0" height="67.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.4"/>
+<text x="378.0" y="115.0" font-size="24" fill="#0969da" font-weight="bold" text-anchor="middle">25 h</text>
+<text x="378.0" y="133.0" font-size="11" fill="#57606a" text-anchor="middle">小時駭客松</text>
+<rect x="504.0" y="86.0" width="236.0" height="67.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.4"/>
+<text x="622.0" y="115.0" font-size="24" fill="#0969da" font-weight="bold" text-anchor="middle">7</text>
+<text x="622.0" y="133.0" font-size="11" fill="#57606a" text-anchor="middle">個釋出版本</text>
+<rect x="748.0" y="86.0" width="236.0" height="67.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.4"/>
+<text x="866.0" y="115.0" font-size="24" fill="#0969da" font-weight="bold" text-anchor="middle">10</text>
+<text x="866.0" y="133.0" font-size="11" fill="#57606a" text-anchor="middle">項審計發現</text>
+<rect x="16.0" y="163.0" width="968.0" height="51.0" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.4"/>
+<text x="30.0" y="185.0" font-size="13" fill="#0a3069" font-weight="bold">🎯 賽題</text>
+<text x="30.0" y="205.0" font-size="11.5" fill="#1f2328">Planet X and SPHEREx：製作一個公開網頁工具，按時間展示 SPHEREx 望遠鏡拍攝的某片天區影象，以便看出發生了什麼變化。</text>
+<rect x="16.0" y="224.0" width="968.0" height="192.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.4"/>
+<text x="30.0" y="246.0" font-size="13" fill="#24292f" font-weight="bold">⚙️ AstroTrack · SPHEREx 的工作方式</text>
+<text x="970.0" y="246.0" font-size="11" fill="#bc4c00" font-weight="bold" text-anchor="end">★ 我的部分</text>
+<rect x="30.0" y="258.0" width="214.0" height="91.0" rx="8" fill="#ffffff" stroke="#8c959f" stroke-width="1.4"/>
+<text x="137.0" y="278.0" font-size="12.5" fill="#24292f" font-weight="bold" text-anchor="middle">1. 座標</text>
+<text x="137.0" y="298.0" font-size="11" fill="#57606a" text-anchor="middle">任何人都可輸入的赤經與赤緯</text>
+<line x1="245.0" y1="303.5" x2="262.0" y2="303.5" stroke="#57606a" stroke-width="2"/>
+<path d="M267.0 303.5 L260.0 298.5 L260.0 308.5 Z" fill="#57606a"/>
+<rect x="268.0" y="258.0" width="214.0" height="91.0" rx="8" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.4"/>
+<text x="375.0" y="278.0" font-size="12.5" fill="#5c2200" font-weight="bold" text-anchor="middle">2. NASA 資料</text>
+<text x="375.0" y="298.0" font-size="11" fill="#57606a" text-anchor="middle">透過 SIA2 訪問 NASA/IPAC IRSA，</text>
+<text x="375.0" y="313.0" font-size="11" fill="#57606a" text-anchor="middle">帶磁碟快取與重試</text>
+<text x="375.0" y="341.0" font-size="11" fill="#bc4c00" font-weight="bold" text-anchor="middle">★ 我的部分</text>
+<line x1="483.0" y1="303.5" x2="500.0" y2="303.5" stroke="#57606a" stroke-width="2"/>
+<path d="M505.0 303.5 L498.0 298.5 L498.0 308.5 Z" fill="#57606a"/>
+<rect x="506.0" y="258.0" width="214.0" height="91.0" rx="8" fill="#ffffff" stroke="#8c959f" stroke-width="1.4"/>
+<text x="613.0" y="278.0" font-size="12.5" fill="#24292f" font-weight="bold" text-anchor="middle">3. 處理</text>
+<text x="613.0" y="298.0" font-size="11" fill="#57606a" text-anchor="middle">FastAPI 按波段分組、扣除黃道光、</text>
+<text x="613.0" y="313.0" font-size="11" fill="#57606a" text-anchor="middle">對齊並歸一化</text>
+<line x1="721.0" y1="303.5" x2="738.0" y2="303.5" stroke="#57606a" stroke-width="2"/>
+<path d="M743.0 303.5 L736.0 298.5 L736.0 308.5 Z" fill="#57606a"/>
+<rect x="744.0" y="258.0" width="214.0" height="91.0" rx="8" fill="#ffffff" stroke="#8c959f" stroke-width="1.4"/>
+<text x="851.0" y="278.0" font-size="12.5" fill="#24292f" font-weight="bold" text-anchor="middle">4. 檢視器</text>
+<text x="851.0" y="298.0" font-size="11" fill="#57606a" text-anchor="middle">用 Aladin Lite 按時間順序展示影象</text>
+<rect x="30.0" y="357.0" width="940.0" height="28.0" rx="8" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.4"/>
+<text x="500.0" y="375.0" font-size="11.5" fill="#5c2200" font-weight="bold" text-anchor="middle">★ 產品的可安裝應用：PWA、Tauri 桌面版與 Capacitor 安卓版</text>
+<text x="30.0" y="405.0" font-size="11" fill="#57606a" font-style="italic">↺ 無後端備用通道：即使 API 故障，Aladin Lite 仍能顯示 SPHEREx 天空。</text>
+<rect x="16.0" y="426.0" width="968.0" height="246.0" rx="8" fill="#fff8f1" stroke="#bc4c00" stroke-width="1.4"/>
+<text x="30.0" y="449.0" font-size="13" fill="#5c2200" font-weight="bold">🙋 我的部分</text>
+<rect x="30.0" y="462.0" width="466.0" height="72.0" rx="8" fill="#ffffff" stroke="#f0c7a3" stroke-width="1.4"/>
+<text x="42.0" y="482.0" font-size="12" fill="#5c2200" font-weight="bold">資料訪問（D1 角色）</text>
+<text x="42.0" y="500.0" font-size="11" fill="#1f2328">帶磁碟快取的 IRSA 查詢、/api/epochs 介面、502 錯誤重試，以及 5 個演示天區的預</text>
+<text x="42.0" y="515.0" font-size="11" fill="#1f2328">計算。</text>
+<rect x="504.0" y="462.0" width="466.0" height="72.0" rx="8" fill="#ffffff" stroke="#f0c7a3" stroke-width="1.4"/>
+<text x="516.0" y="482.0" font-size="12" fill="#5c2200" font-weight="bold">可安裝應用</text>
+<text x="516.0" y="500.0" font-size="11" fill="#1f2328">移動端介面與 PWA；Tauri 桌面安裝包和 Capacitor 安卓 APK。</text>
+<rect x="30.0" y="542.0" width="466.0" height="57.0" rx="8" fill="#ffffff" stroke="#f0c7a3" stroke-width="1.4"/>
+<text x="42.0" y="562.0" font-size="12" fill="#5c2200" font-weight="bold">下載頁面</text>
+<text x="42.0" y="580.0" font-size="11" fill="#1f2328">按平臺提供按鈕、識別裝置，並在網頁上給出安裝說明。</text>
+<rect x="504.0" y="542.0" width="466.0" height="57.0" rx="8" fill="#ffffff" stroke="#f0c7a3" stroke-width="1.4"/>
+<text x="516.0" y="562.0" font-size="12" fill="#5c2200" font-weight="bold">統一版本號</text>
+<text x="516.0" y="580.0" font-size="11" fill="#1f2328">安裝包與 APK 的版本來自發布標籤；v0.4.2 是首個一致的版本。</text>
+<rect x="30.0" y="607.0" width="466.0" height="57.0" rx="8" fill="#ffffff" stroke="#f0c7a3" stroke-width="1.4"/>
+<text x="42.0" y="627.0" font-size="12" fill="#5c2200" font-weight="bold">一致性審計</text>
+<text x="42.0" y="645.0" font-size="11" fill="#1f2328">對照文件與程式碼：10 項發現登記為 issue，並執行了 46 項後端測試。</text>
+<rect x="504.0" y="607.0" width="466.0" height="57.0" rx="8" fill="#ffffff" stroke="#f0c7a3" stroke-width="1.4"/>
+<text x="516.0" y="627.0" font-size="12" fill="#5c2200" font-weight="bold">可核驗的交付</text>
+<text x="516.0" y="645.0" font-size="11" fill="#1f2328">公開倉庫儲存 7 個版本的副本、SHA-256 校驗值和下載頁面。</text>
+<rect x="16.0" y="682.0" width="968.0" height="187.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.4"/>
+<text x="30.0" y="704.0" font-size="13" fill="#24292f" font-weight="bold">🕰️ 整個週末（聖地亞哥時間）</text>
+<line x1="50.0" y1="764.0" x2="950.0" y2="764.0" stroke="#57606a" stroke-width="3"/>
+<line x1="554.0" y1="755.0" x2="554.0" y2="773.0" stroke="#8c959f" stroke-width="2"/>
+<line x1="474.8" y1="764.0" x2="474.8" y2="754.0" stroke="#8c959f" stroke-width="1"/>
+<circle cx="474.8" cy="764.0" r="5" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+<text x="474.8" y="750.0" font-size="11" fill="#1f2328" text-anchor="middle">v0.1.0 · 21:48</text>
+<line x1="489.9" y1="764.0" x2="489.9" y2="779.0" stroke="#8c959f" stroke-width="1"/>
+<circle cx="489.9" cy="764.0" r="5" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+<text x="489.9" y="790.0" font-size="11" fill="#1f2328" text-anchor="middle">v0.2.0 · 22:13</text>
+<line x1="546.1" y1="764.0" x2="546.1" y2="734.0" stroke="#8c959f" stroke-width="1"/>
+<circle cx="546.1" cy="764.0" r="5" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+<text x="546.1" y="730.0" font-size="11" fill="#1f2328" text-anchor="middle">v0.3.0 · 23:47</text>
+<line x1="568.4" y1="764.0" x2="568.4" y2="754.0" stroke="#8c959f" stroke-width="1"/>
+<circle cx="568.4" cy="764.0" r="5" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+<text x="568.4" y="750.0" font-size="11" fill="#1f2328" text-anchor="middle">v0.3.1 · 00:24</text>
+<line x1="804.9" y1="764.0" x2="804.9" y2="754.0" stroke="#8c959f" stroke-width="1"/>
+<circle cx="804.9" cy="764.0" r="5" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+<text x="804.9" y="750.0" font-size="11" fill="#1f2328" text-anchor="middle">v0.4.0 · 06:58</text>
+<line x1="908.6" y1="764.0" x2="908.6" y2="754.0" stroke="#8c959f" stroke-width="1"/>
+<circle cx="908.6" cy="764.0" r="5" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+<text x="908.6" y="750.0" font-size="11" fill="#1f2328" text-anchor="middle">v0.4.1 · 09:51</text>
+<line x1="940.3" y1="764.0" x2="933.4" y2="779.0" stroke="#8c959f" stroke-width="1"/>
+<circle cx="940.3" cy="764.0" r="5" fill="#bc4c00" stroke="#ffffff" stroke-width="1.5"/>
+<text x="933.4" y="790.0" font-size="11" fill="#1f2328" font-weight="bold" text-anchor="middle">v0.4.2 · 10:44</text>
+<circle cx="50.0" cy="764.0" r="7" fill="#1a7f37" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="950.0" cy="764.0" r="7" fill="#cf222e" stroke="#ffffff" stroke-width="1.5"/>
+<text x="30.0" y="834.0" font-size="11.5" fill="#1a7f37" font-weight="bold">● 開始 · 14 日週六 10:00</text>
+<text x="970.0" y="834.0" font-size="11.5" fill="#cf222e" font-weight="bold" text-anchor="end">提交截止 · 15 日週日 11:00 ●</text>
+<text x="500.0" y="854.0" font-size="11" fill="#57606a" font-style="italic" text-anchor="middle">每個圓點是團隊倉庫中釋出的一個版本。</text>
+<rect x="16.0" y="879.0" width="968.0" height="98.0" rx="8" fill="#fbefff" stroke="#8250df" stroke-width="1.4"/>
+<text x="30.0" y="901.0" font-size="13" fill="#3b1d73" font-weight="bold">🧰 產品技術</text>
+<rect x="30.0" y="913.0" width="82.9" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="71.5" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">Python 3.11</text>
+<rect x="119.9" y="913.0" width="63.0" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="151.4" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">FastAPI</text>
+<rect x="189.9" y="913.0" width="47.2" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="213.5" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">pyvo</text>
+<rect x="244.1" y="913.0" width="60.9" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="274.5" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">astropy</text>
+<rect x="311.9" y="913.0" width="56.6" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="340.2" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">numpy</text>
+<rect x="375.5" y="913.0" width="49.3" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="400.2" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">scipy</text>
+<rect x="431.8" y="913.0" width="52.5" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="458.1" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">React</text>
+<rect x="491.3" y="913.0" width="77.7" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="530.1" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">TypeScript</text>
+<rect x="575.9" y="913.0" width="40.9" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="596.4" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">Vite</text>
+<rect x="623.8" y="913.0" width="101.8" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="674.7" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">Aladin Lite 3.8.2</text>
+<rect x="732.6" y="913.0" width="47.2" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="756.2" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">PWA</text>
+<rect x="786.8" y="913.0" width="57.7" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="815.7" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">Tauri 2</text>
+<rect x="851.5" y="913.0" width="80.8" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="891.9" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">Capacitor 6</text>
+<rect x="30.0" y="942.0" width="54.6" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="57.3" y="957.0" font-size="11" fill="#1f2328" text-anchor="middle">Vercel</text>
+<rect x="91.6" y="942.0" width="98.7" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="140.9" y="957.0" font-size="11" fill="#1f2328" text-anchor="middle">GitHub Actions</text>
+<rect x="197.2" y="942.0" width="68.2" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="231.3" y="957.0" font-size="11" fill="#1f2328" text-anchor="middle">SHA-256</text>
+<rect x="16.0" y="987.0" width="968.0" height="35.0" rx="8" fill="#fff8c5" stroke="#9a6700" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="30.0" y="1010.0" font-size="11.5" fill="#4d2d00">⚠️ 檢視器、設計和其餘後端是其他隊員的工作。安裝包未簽名，也未在真機上測試。我使用 AI（Claude Code）作為助手，並已在倉庫中宣告。</text>
+</svg>

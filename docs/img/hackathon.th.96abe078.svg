@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1038" width="1000" height="1038" role="img" aria-labelledby="t d" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Noto Sans','Noto Sans CJK SC','Noto Sans Arabic','Noto Sans Thai','Noto Sans Devanagari',Arial,sans-serif">
+<title id="t">🛰️ แฮกกาธอน NASA Space Apps 2026</title>
+<desc id="d">Planet X and SPHEREx: สร้างเครื่องมือเว็บสาธารณะที่แสดงภาพจากกล้อง SPHEREx ของท้องฟ้าบริเวณหนึ่งตามเวลา เพื่อดูว่าอะไรเปลี่ยนไป · การเข้าถึงข้อมูล (บทบาท D1) · แอปติดตั้งได้ · หน้าดาวน์โหลด · เวอร์ชันเดียว · ตรวจความสอดคล้อง · ส่งมอบที่ตรวจสอบได้ · ตัวแสดงภาพ งานออกแบบ และแบ็กเอนด์ส่วนที่เหลือเป็นผลงานของสมาชิกคนอื่น ตัวติดตั้งไม่ได้ลงลายเซ็นและยังไม่ทดสอบบนเครื่องจริง ฉันใช้ AI (Claude Code) เป็นผู้ช่วยและระบุไว้ในคลังโค้ด</desc>
+<rect x="0.7" y="0.7" width="998.6" height="1037" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="16.0" y="16.0" width="968.0" height="60.0" rx="8" fill="#0b1f4d"/>
+<text x="32.0" y="43.0" font-size="16" fill="#ffffff" font-weight="bold">🛰️ แฮกกาธอน NASA Space Apps 2026</text>
+<text x="32.0" y="64.0" font-size="12" fill="#b6c8f0">AstroTrack · SPHEREx · Planet X and SPHEREx · Santiago</text>
+<text x="968.0" y="51.0" font-size="11" fill="#e6edf8" font-style="italic" text-anchor="end">ส่วนร่วมของฉันในทีม 6 คน ไม่ใช่ผลการแข่งขัน</text>
+<rect x="16.0" y="86.0" width="236.0" height="67.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.4"/>
+<text x="134.0" y="115.0" font-size="24" fill="#0969da" font-weight="bold" text-anchor="middle">6</text>
+<text x="134.0" y="133.0" font-size="11" fill="#57606a" text-anchor="middle">คนในทีม</text>
+<rect x="260.0" y="86.0" width="236.0" height="67.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.4"/>
+<text x="378.0" y="115.0" font-size="24" fill="#0969da" font-weight="bold" text-anchor="middle">25 h</text>
+<text x="378.0" y="133.0" font-size="11" fill="#57606a" text-anchor="middle">ชั่วโมงแฮกกาธอน</text>
+<rect x="504.0" y="86.0" width="236.0" height="67.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.4"/>
+<text x="622.0" y="115.0" font-size="24" fill="#0969da" font-weight="bold" text-anchor="middle">7</text>
+<text x="622.0" y="133.0" font-size="11" fill="#57606a" text-anchor="middle">รีลีสที่เผยแพร่</text>
+<rect x="748.0" y="86.0" width="236.0" height="67.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.4"/>
+<text x="866.0" y="115.0" font-size="24" fill="#0969da" font-weight="bold" text-anchor="middle">10</text>
+<text x="866.0" y="133.0" font-size="11" fill="#57606a" text-anchor="middle">ข้อค้นพบจากการตรวจ</text>
+<rect x="16.0" y="163.0" width="968.0" height="51.0" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.4"/>
+<text x="30.0" y="185.0" font-size="13" fill="#0a3069" font-weight="bold">🎯 โจทย์</text>
+<text x="30.0" y="205.0" font-size="11.5" fill="#1f2328">Planet X and SPHEREx: สร้างเครื่องมือเว็บสาธารณะที่แสดงภาพจากกล้อง SPHEREx ของท้องฟ้าบริเวณหนึ่งตามเวลา เพื่อดูว่าอะไรเปลี่ยนไป</text>
+<rect x="16.0" y="224.0" width="968.0" height="192.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.4"/>
+<text x="30.0" y="246.0" font-size="13" fill="#24292f" font-weight="bold">⚙️ AstroTrack · SPHEREx ทำงานอย่างไร</text>
+<text x="970.0" y="246.0" font-size="11" fill="#bc4c00" font-weight="bold" text-anchor="end">★ ส่วนของฉัน</text>
+<rect x="30.0" y="258.0" width="214.0" height="91.0" rx="8" fill="#ffffff" stroke="#8c959f" stroke-width="1.4"/>
+<text x="137.0" y="278.0" font-size="12.5" fill="#24292f" font-weight="bold" text-anchor="middle">1. พิกัด</text>
+<text x="137.0" y="298.0" font-size="11" fill="#57606a" text-anchor="middle">ไรต์แอสเซนชันและเดคลิเนชันที่ใครก็พิมพ์ได้</text>
+<line x1="245.0" y1="303.5" x2="262.0" y2="303.5" stroke="#57606a" stroke-width="2"/>
+<path d="M267.0 303.5 L260.0 298.5 L260.0 308.5 Z" fill="#57606a"/>
+<rect x="268.0" y="258.0" width="214.0" height="91.0" rx="8" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.4"/>
+<text x="375.0" y="278.0" font-size="12.5" fill="#5c2200" font-weight="bold" text-anchor="middle">2. ข้อมูลของ NASA</text>
+<text x="375.0" y="298.0" font-size="11" fill="#57606a" text-anchor="middle">NASA/IPAC IRSA ผ่าน SIA2</text>
+<text x="375.0" y="313.0" font-size="11" fill="#57606a" text-anchor="middle">มีแคชบนดิสก์และลองใหม่</text>
+<text x="375.0" y="341.0" font-size="11" fill="#bc4c00" font-weight="bold" text-anchor="middle">★ ส่วนของฉัน</text>
+<line x1="483.0" y1="303.5" x2="500.0" y2="303.5" stroke="#57606a" stroke-width="2"/>
+<path d="M505.0 303.5 L498.0 298.5 L498.0 308.5 Z" fill="#57606a"/>
+<rect x="506.0" y="258.0" width="214.0" height="91.0" rx="8" fill="#ffffff" stroke="#8c959f" stroke-width="1.4"/>
+<text x="613.0" y="278.0" font-size="12.5" fill="#24292f" font-weight="bold" text-anchor="middle">3. ประมวลผล</text>
+<text x="613.0" y="298.0" font-size="11" fill="#57606a" text-anchor="middle">FastAPI จัดกลุ่มตามแถบ ลบแสงจักรราศี</text>
+<text x="613.0" y="313.0" font-size="11" fill="#57606a" text-anchor="middle">จัดแนว และปรับมาตรฐาน</text>
+<line x1="721.0" y1="303.5" x2="738.0" y2="303.5" stroke="#57606a" stroke-width="2"/>
+<path d="M743.0 303.5 L736.0 298.5 L736.0 308.5 Z" fill="#57606a"/>
+<rect x="744.0" y="258.0" width="214.0" height="91.0" rx="8" fill="#ffffff" stroke="#8c959f" stroke-width="1.4"/>
+<text x="851.0" y="278.0" font-size="12.5" fill="#24292f" font-weight="bold" text-anchor="middle">4. ตัวแสดงภาพ</text>
+<text x="851.0" y="298.0" font-size="11" fill="#57606a" text-anchor="middle">ภาพเรียงตามเวลา ด้วย Aladin Lite</text>
+<rect x="30.0" y="357.0" width="940.0" height="28.0" rx="8" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.4"/>
+<text x="500.0" y="375.0" font-size="11.5" fill="#5c2200" font-weight="bold" text-anchor="middle">★ แอปติดตั้งได้ของผลิตภัณฑ์: PWA เดสก์ท็อปด้วย Tauri และ Android ด้วย Capacitor</text>
+<text x="30.0" y="405.0" font-size="11" fill="#57606a" font-style="italic">↺ เส้นทางสำรองไม่ใช้แบ็กเอนด์: Aladin Lite ยังแสดงท้องฟ้า SPHEREx แม้ API ล่ม</text>
+<rect x="16.0" y="426.0" width="968.0" height="246.0" rx="8" fill="#fff8f1" stroke="#bc4c00" stroke-width="1.4"/>
+<text x="30.0" y="449.0" font-size="13" fill="#5c2200" font-weight="bold">🙋 ส่วนของฉัน</text>
+<rect x="30.0" y="462.0" width="466.0" height="72.0" rx="8" fill="#ffffff" stroke="#f0c7a3" stroke-width="1.4"/>
+<text x="42.0" y="482.0" font-size="12" fill="#5c2200" font-weight="bold">การเข้าถึงข้อมูล (บทบาท D1)</text>
+<text x="42.0" y="500.0" font-size="11" fill="#1f2328">คิวรี IRSA พร้อมแคชบนดิสก์ เอนด์พอยต์ /api/epochs ลองใหม่เมื่อเจอ 502 และคำนวณล่วงหน้า 5</text>
+<text x="42.0" y="515.0" font-size="11" fill="#1f2328">บริเวณสำหรับสาธิต</text>
+<rect x="504.0" y="462.0" width="466.0" height="72.0" rx="8" fill="#ffffff" stroke="#f0c7a3" stroke-width="1.4"/>
+<text x="516.0" y="482.0" font-size="12" fill="#5c2200" font-weight="bold">แอปติดตั้งได้</text>
+<text x="516.0" y="500.0" font-size="11" fill="#1f2328">หน้าจอมือถือและ PWA ตัวติดตั้งเดสก์ท็อปด้วย Tauri และ APK Android ด้วย Capacitor</text>
+<rect x="30.0" y="542.0" width="466.0" height="57.0" rx="8" fill="#ffffff" stroke="#f0c7a3" stroke-width="1.4"/>
+<text x="42.0" y="562.0" font-size="12" fill="#5c2200" font-weight="bold">หน้าดาวน์โหลด</text>
+<text x="42.0" y="580.0" font-size="11" fill="#1f2328">ปุ่มแยกตามแพลตฟอร์ม ตรวจจับอุปกรณ์ และวิธีติดตั้งบนเว็บ</text>
+<rect x="504.0" y="542.0" width="466.0" height="57.0" rx="8" fill="#ffffff" stroke="#f0c7a3" stroke-width="1.4"/>
+<text x="516.0" y="562.0" font-size="12" fill="#5c2200" font-weight="bold">เวอร์ชันเดียว</text>
+<text x="516.0" y="580.0" font-size="11" fill="#1f2328">เวอร์ชันของตัวติดตั้งและ APK มาจากแท็กรีลีส v0.4.2 เป็นรุ่นแรกที่ตรงกันทั้งหมด</text>
+<rect x="30.0" y="607.0" width="466.0" height="57.0" rx="8" fill="#ffffff" stroke="#f0c7a3" stroke-width="1.4"/>
+<text x="42.0" y="627.0" font-size="12" fill="#5c2200" font-weight="bold">ตรวจความสอดคล้อง</text>
+<text x="42.0" y="645.0" font-size="11" fill="#1f2328">เอกสารเทียบกับโค้ด: บันทึก 10 ข้อเป็น issue และรันการทดสอบแบ็กเอนด์ 46 รายการ</text>
+<rect x="504.0" y="607.0" width="466.0" height="57.0" rx="8" fill="#ffffff" stroke="#f0c7a3" stroke-width="1.4"/>
+<text x="516.0" y="627.0" font-size="12" fill="#5c2200" font-weight="bold">ส่งมอบที่ตรวจสอบได้</text>
+<text x="516.0" y="645.0" font-size="11" fill="#1f2328">คลังสาธารณะเก็บสำเนา 7 รีลีส ค่า SHA-256 และหน้าดาวน์โหลด</text>
+<rect x="16.0" y="682.0" width="968.0" height="187.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.4"/>
+<text x="30.0" y="704.0" font-size="13" fill="#24292f" font-weight="bold">🕰️ สุดสัปดาห์ (เวลาซันติอาโก)</text>
+<line x1="50.0" y1="764.0" x2="950.0" y2="764.0" stroke="#57606a" stroke-width="3"/>
+<line x1="554.0" y1="755.0" x2="554.0" y2="773.0" stroke="#8c959f" stroke-width="2"/>
+<line x1="474.8" y1="764.0" x2="474.8" y2="754.0" stroke="#8c959f" stroke-width="1"/>
+<circle cx="474.8" cy="764.0" r="5" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+<text x="474.8" y="750.0" font-size="11" fill="#1f2328" text-anchor="middle">v0.1.0 · 21:48</text>
+<line x1="489.9" y1="764.0" x2="489.9" y2="779.0" stroke="#8c959f" stroke-width="1"/>
+<circle cx="489.9" cy="764.0" r="5" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+<text x="489.9" y="790.0" font-size="11" fill="#1f2328" text-anchor="middle">v0.2.0 · 22:13</text>
+<line x1="546.1" y1="764.0" x2="546.1" y2="734.0" stroke="#8c959f" stroke-width="1"/>
+<circle cx="546.1" cy="764.0" r="5" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+<text x="546.1" y="730.0" font-size="11" fill="#1f2328" text-anchor="middle">v0.3.0 · 23:47</text>
+<line x1="568.4" y1="764.0" x2="568.4" y2="754.0" stroke="#8c959f" stroke-width="1"/>
+<circle cx="568.4" cy="764.0" r="5" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+<text x="568.4" y="750.0" font-size="11" fill="#1f2328" text-anchor="middle">v0.3.1 · 00:24</text>
+<line x1="804.9" y1="764.0" x2="804.9" y2="754.0" stroke="#8c959f" stroke-width="1"/>
+<circle cx="804.9" cy="764.0" r="5" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+<text x="804.9" y="750.0" font-size="11" fill="#1f2328" text-anchor="middle">v0.4.0 · 06:58</text>
+<line x1="908.6" y1="764.0" x2="908.6" y2="754.0" stroke="#8c959f" stroke-width="1"/>
+<circle cx="908.6" cy="764.0" r="5" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+<text x="908.6" y="750.0" font-size="11" fill="#1f2328" text-anchor="middle">v0.4.1 · 09:51</text>
+<line x1="940.3" y1="764.0" x2="936.0" y2="779.0" stroke="#8c959f" stroke-width="1"/>
+<circle cx="940.3" cy="764.0" r="5" fill="#bc4c00" stroke="#ffffff" stroke-width="1.5"/>
+<text x="936.0" y="790.0" font-size="11" fill="#1f2328" font-weight="bold" text-anchor="middle">v0.4.2 · 10:44</text>
+<circle cx="50.0" cy="764.0" r="7" fill="#1a7f37" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="950.0" cy="764.0" r="7" fill="#cf222e" stroke="#ffffff" stroke-width="1.5"/>
+<text x="30.0" y="834.0" font-size="11.5" fill="#1a7f37" font-weight="bold">● เริ่ม · เสาร์ 14, 10:00</text>
+<text x="970.0" y="834.0" font-size="11.5" fill="#cf222e" font-weight="bold" text-anchor="end">ปิดรับงาน · อาทิตย์ 15, 11:00 ●</text>
+<text x="500.0" y="854.0" font-size="11" fill="#57606a" font-style="italic" text-anchor="middle">แต่ละจุดคือรีลีสที่เผยแพร่ในคลังของทีม</text>
+<rect x="16.0" y="879.0" width="968.0" height="98.0" rx="8" fill="#fbefff" stroke="#8250df" stroke-width="1.4"/>
+<text x="30.0" y="901.0" font-size="13" fill="#3b1d73" font-weight="bold">🧰 เทคโนโลยีของผลิตภัณฑ์</text>
+<rect x="30.0" y="913.0" width="82.9" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="71.5" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">Python 3.11</text>
+<rect x="119.9" y="913.0" width="63.0" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="151.4" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">FastAPI</text>
+<rect x="189.9" y="913.0" width="47.2" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="213.5" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">pyvo</text>
+<rect x="244.1" y="913.0" width="60.9" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="274.5" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">astropy</text>
+<rect x="311.9" y="913.0" width="56.6" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="340.2" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">numpy</text>
+<rect x="375.5" y="913.0" width="49.3" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="400.2" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">scipy</text>
+<rect x="431.8" y="913.0" width="52.5" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="458.1" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">React</text>
+<rect x="491.3" y="913.0" width="77.7" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="530.1" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">TypeScript</text>
+<rect x="575.9" y="913.0" width="40.9" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="596.4" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">Vite</text>
+<rect x="623.8" y="913.0" width="101.8" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="674.7" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">Aladin Lite 3.8.2</text>
+<rect x="732.6" y="913.0" width="47.2" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="756.2" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">PWA</text>
+<rect x="786.8" y="913.0" width="57.7" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="815.7" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">Tauri 2</text>
+<rect x="851.5" y="913.0" width="80.8" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="891.9" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">Capacitor 6</text>
+<rect x="30.0" y="942.0" width="54.6" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="57.3" y="957.0" font-size="11" fill="#1f2328" text-anchor="middle">Vercel</text>
+<rect x="91.6" y="942.0" width="98.7" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="140.9" y="957.0" font-size="11" fill="#1f2328" text-anchor="middle">GitHub Actions</text>
+<rect x="197.2" y="942.0" width="68.2" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="231.3" y="957.0" font-size="11" fill="#1f2328" text-anchor="middle">SHA-256</text>
+<rect x="16.0" y="987.0" width="968.0" height="35.0" rx="8" fill="#fff8c5" stroke="#9a6700" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="30.0" y="1010.0" font-size="11.5" fill="#4d2d00">⚠️ ตัวแสดงภาพ งานออกแบบ และแบ็กเอนด์ส่วนที่เหลือเป็นผลงานของสมาชิกคนอื่น ตัวติดตั้งไม่ได้ลงลายเซ็นและยังไม่ทดสอบบนเครื่องจริง ฉันใช้ AI (Claude Code) เป็นผู้ช่วยและระบุไว้ในคลังโค้ด</text>
+</svg>

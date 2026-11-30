@@ -141,15 +141,21 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 👉 **[पूरा पारिस्थितिकी तंत्र देखें](docs/ECOSYSTEM.hi.md)** · [🍴 तृतीय-पक्ष प्रोजेक्ट्स के fork](docs/ECOSYSTEM.hi.md#forks)
 
+<a id="education"></a>
+
+## 🎓 शैक्षिक दायरा
+
+![🎓 शैक्षिक दायरा](docs/img/education.hi.5e6503b3.svg)
+
+👉 **[विस्तृत दस्तावेज़](docs/EDUCATION.hi.md)** · [पाठ्यक्रम तालिका और दायरा](docs/ECOSYSTEM.hi.md#curricula)
+
 <a id="hackathon"></a>
 
 ## 🛰️ NASA Space Apps 2026 हैकाथॉन
 
-मैंने 6 लोगों की टीम में *Planet X and SPHEREx* चुनौती के लिए **NASA Space Apps Challenge 2026** (सैंटियागो, 14–15 नवंबर) में भाग लिया। उत्पाद है **AstroTrack · SPHEREx**: एक वेब व्यूअर जिसमें आकाश के निर्देशांक डालने पर वह क्षेत्र समय के साथ SPHEREx की छवियों के क्रम के रूप में दिखता है, NASA/IPAC IRSA डेटा के साथ।
+![🛰️ NASA Space Apps हैकाथॉन 2026](docs/img/hackathon.hi.2e1fcb79.svg)
 
-- **मेरा हिस्सा:** डेटा एक्सेस (कैश के साथ IRSA क्वेरी और डेमो क्षेत्रों की पूर्व-गणना), पैकेजिंग (PWA, Tauri से डेस्कटॉप इंस्टॉलर और Capacitor से Android APK), “डाउनलोड” दृश्य, और दस्तावेज़ों व कोड के बीच संगति की ऑडिट।
-- **सत्यापन-योग्य डिलीवरी:** [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) में SHA-256 चेकसम के साथ 7 रिलीज़ (v0.1.0 से v0.4.2) हैं · [वेब ऐप](https://spherex-planet-x-tau.vercel.app/) · [टीम रिपॉज़िटरी](https://github.com/mauriciovalenzuela742/SPHEREX)।
-- **घोषित सीमाएँ:** व्यूअर, डिज़ाइन और बाकी बैकएंड टीम के अन्य सदस्यों का काम है; इंस्टॉलर हस्ताक्षरित नहीं हैं और असली उपकरणों पर परखे नहीं गए; मैंने सहायक के रूप में AI (Claude Code) का उपयोग किया, जैसा रिपॉज़िटरी में घोषित है। यह मेरे योगदान का वर्णन है, हैकाथॉन का परिणाम नहीं।
+👉 **[विस्तृत दस्तावेज़](docs/HACKATHON.hi.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [वेब ऐप](https://spherex-planet-x-tau.vercel.app/) · [टीम रिपॉज़िटरी](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 ## 🧠वे मानक जिन्हें मैं सभी रिपॉज़िटरी में लागू करता हूँ
 

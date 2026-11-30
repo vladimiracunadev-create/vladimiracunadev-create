@@ -29,8 +29,8 @@ Chưa biết đi đâu? [Lifelong Learning Ecosystem](https://github.com/vladimi
 
 ## Điều nên biết
 
-- **Đo lường tâm lý:** dự kiến 40 bài, đã viết 5.
-- **So sánh framework:** dự kiến 149 bài, đã xây 70.
+- **Đo lường tâm lý:** 200 / 200 · Các bài đã viết xong; chưa qua bình duyệt đồng nghiệp.
+- **So sánh framework:** dự kiến 149 bài, đã xây 113.
 - **Machine Operator:** chưa có trình mô phỏng chạy được.
 - **Thiên văn học và hàng không vũ trụ:** chương trình hoàn chỉnh, nay đã tính vào số đếm; [Máy tính trình duyệt kỹ thuật toàn bộ](../ECOSYSTEM.vi.md#curricula).
 - Các chương trình là đào tạo độc lập; không cấp bằng hay chứng chỉ.
@@ -38,3 +38,5 @@ Chưa biết đi đâu? [Lifelong Learning Ecosystem](https://github.com/vladimi
 ## Bước tiếp theo
 
 Xem [Máy tính trình duyệt kỹ thuật toàn bộ](../ECOSYSTEM.vi.md#curricula), chọn một chương trình rồi clone hoặc mở trang web của nó.
+
+👉 [Phạm vi giáo dục](../EDUCATION.vi.md)

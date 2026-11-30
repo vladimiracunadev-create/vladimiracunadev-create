@@ -13,8 +13,8 @@
 | 🛠️ **技術主管、CTO 或同行** | 10 分鐘評估工程判斷力與品質 | [技術評估](guides/TECH_LEAD.zh-TW.md) |
 | 🏢 **商業、管理或公共部門** | 無需程式設計的職務與面向管理的產品 | [商業與管理](guides/BUSINESS.zh-TW.md) |
 | 🤝 **協作、開源或資安** | 貢獻、回報漏洞、授權 | [協作與資安](guides/COLLABORATOR.zh-TW.md) |
-| 🎓 **學習或教學** | 依目標在 22 個課程中選擇 | [學習或教學](guides/LEARNER.zh-TW.md) |
-| 🛰️ **駭客松與團隊協作** | 檢視最新的團隊專案：AstroTrack · SPHEREx（NASA Space Apps 2026） | [駭客松](../README.zh-TW.md#hackathon) |
+| 🎓 **學習或教學** | 依目標在 22 個課程中選擇 | [學習或教學](guides/LEARNER.zh-TW.md) · [教育覆蓋範圍](EDUCATION.zh-TW.md) |
+| 🛰️ **駭客松與團隊協作** | 檢視最新的團隊專案：AstroTrack · SPHEREx（NASA Space Apps 2026） | [駭客松](HACKATHON.zh-TW.md) |
 
 ## ⏱️ 如果你只有 60 秒
 

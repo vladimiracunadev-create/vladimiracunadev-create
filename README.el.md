@@ -141,15 +141,21 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 👉 **[Δείτε ολόκληρο το οικοσύστημα](docs/ECOSYSTEM.el.md)** · [🍴 Forks έργων τρίτων](docs/ECOSYSTEM.el.md#forks)
 
+<a id="education"></a>
+
+## 🎓 Εκπαιδευτικό εύρος
+
+![🎓 Εκπαιδευτικό εύρος](docs/img/education.el.0f4341a4.svg)
+
+👉 **[Αναλυτική τεκμηρίωση](docs/EDUCATION.el.md)** · [Πίνακας προγραμμάτων και εύρος](docs/ECOSYSTEM.el.md#curricula)
+
 <a id="hackathon"></a>
 
 ## 🛰️ Hackathon NASA Space Apps 2026
 
-Συμμετείχα στο **NASA Space Apps Challenge 2026** (Σαντιάγο, 14–15 Νοεμβρίου), στην πρόκληση *Planet X and SPHEREx*, σε ομάδα 6 ατόμων. Το προϊόν είναι το **AstroTrack · SPHEREx**: ένας web viewer όπου πληκτρολογείς συντεταγμένες του ουρανού και βλέπεις την περιοχή ως ακολουθία εικόνων του SPHEREx στον χρόνο, με δεδομένα NASA/IPAC IRSA.
+![🛰️ Hackathon NASA Space Apps 2026](docs/img/hackathon.el.0319b608.svg)
 
-- **Το μερίδιό μου:** πρόσβαση σε δεδομένα (ερωτήματα IRSA με cache και προϋπολογισμένα πεδία του demo), πακετάρισμα (PWA, desktop installers με Tauri και Android APK με Capacitor), η προβολή «Λήψεις» και έλεγχος συνέπειας μεταξύ τεκμηρίωσης και κώδικα.
-- **Επαληθεύσιμη παράδοση:** το [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) συγκεντρώνει 7 εκδόσεις (v0.1.0 έως v0.4.2) με αθροίσματα SHA-256 · [web εφαρμογή](https://spherex-planet-x-tau.vercel.app/) · [αποθετήριο της ομάδας](https://github.com/mauriciovalenzuela742/SPHEREX).
-- **Δηλωμένα όρια:** ο viewer, ο σχεδιασμός και το υπόλοιπο backend είναι δουλειά άλλων μελών της ομάδας· οι installers δεν είναι υπογεγραμμένοι και δεν δοκιμάστηκαν σε πραγματικές συσκευές· χρησιμοποίησα AI (Claude Code) ως βοηθό, όπως δηλώνεται στο αποθετήριο. Αυτό περιγράφει τη συνεισφορά μου, όχι αποτέλεσμα του hackathon.
+👉 **[Αναλυτική τεκμηρίωση](docs/HACKATHON.el.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Διαδικτυακή εφαρμογή](https://spherex-planet-x-tau.vercel.app/) · [Αποθετήριο ομάδας](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 ## 🧠Πρότυπα που εφαρμόζω σε όλα τα αποθετήρια
 

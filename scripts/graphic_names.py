@@ -27,7 +27,7 @@ import sys
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(RAIZ)
 
-FAMILIAS = ("ecosystem", "stack")
+FAMILIAS = ("ecosystem", "stack", "education", "hackathon")
 
 
 def readme_de(lg):

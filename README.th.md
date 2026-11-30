@@ -141,15 +141,21 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 👉 **[ดูระบบนิเวศทั้งหมด](docs/ECOSYSTEM.th.md)** · [🍴 Fork ของโปรเจกต์บุคคลที่สาม](docs/ECOSYSTEM.th.md#forks)
 
+<a id="education"></a>
+
+## 🎓 ขอบเขตด้านการศึกษา
+
+![🎓 ขอบเขตด้านการศึกษา](docs/img/education.th.2ba645e8.svg)
+
+👉 **[เอกสารเชิงลึก](docs/EDUCATION.th.md)** · [ตารางหลักสูตรและขอบเขต](docs/ECOSYSTEM.th.md#curricula)
+
 <a id="hackathon"></a>
 
 ## 🛰️ แฮกกาธอน NASA Space Apps 2026
 
-ฉันเข้าร่วม **NASA Space Apps Challenge 2026** (ซันติอาโก 14–15 พฤศจิกายน) ในโจทย์ *Planet X and SPHEREx* ในทีม 6 คน ผลงานคือ **AstroTrack · SPHEREx** ซึ่งเป็นตัวแสดงผลบนเว็บที่ให้ใส่พิกัดบนท้องฟ้าแล้วดูบริเวณนั้นเป็นลำดับภาพ SPHEREx ตามเวลา โดยใช้ข้อมูลจาก NASA/IPAC IRSA
+![🛰️ แฮกกาธอน NASA Space Apps 2026](docs/img/hackathon.th.96abe078.svg)
 
-- **ส่วนของฉัน:** การเข้าถึงข้อมูล (คิวรี IRSA พร้อมแคชและคำนวณพื้นที่เดโมล่วงหน้า) การแพ็กเกจ (PWA ตัวติดตั้งเดสก์ท็อปด้วย Tauri และ APK Android ด้วย Capacitor) หน้า “ดาวน์โหลด” และการตรวจสอบความสอดคล้องระหว่างเอกสารกับโค้ด
-- **ส่งมอบที่ตรวจสอบได้:** [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) รวม 7 รีลีส (v0.1.0 ถึง v0.4.2) พร้อมค่า SHA-256 · [เว็บแอป](https://spherex-planet-x-tau.vercel.app/) · [ที่เก็บของทีม](https://github.com/mauriciovalenzuela742/SPHEREX)
-- **ข้อจำกัดที่แจ้งไว้:** ตัวแสดงผล การออกแบบ และแบ็กเอนด์ส่วนที่เหลือเป็นผลงานของสมาชิกคนอื่นในทีม ตัวติดตั้งไม่ได้ลงนามและยังไม่ได้ทดสอบบนอุปกรณ์จริง ฉันใช้ AI (Claude Code) เป็นผู้ช่วยตามที่ระบุไว้ในที่เก็บ นี่คือการอธิบายส่วนที่ฉันทำ ไม่ใช่ผลการแข่งขัน
+👉 **[เอกสารเชิงลึก](docs/HACKATHON.th.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [เว็บแอป](https://spherex-planet-x-tau.vercel.app/) · [คลังโค้ดของทีม](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 ## 🧠มาตรฐานที่ผมใช้ในทุกคลัง
 

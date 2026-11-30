@@ -141,15 +141,21 @@ Phần thực hành của hồ sơ nằm trong một tài liệu riêng: phần 
 
 👉 **[Xem toàn bộ hệ sinh thái](docs/ECOSYSTEM.vi.md)** · [🍴 Fork của dự án bên thứ ba](docs/ECOSYSTEM.vi.md#forks)
 
+<a id="education"></a>
+
+## 🎓 Phạm vi giáo dục
+
+![🎓 Phạm vi giáo dục](docs/img/education.vi.decf61c2.svg)
+
+👉 **[Tài liệu chuyên sâu](docs/EDUCATION.vi.md)** · [Bảng giáo trình và phạm vi](docs/ECOSYSTEM.vi.md#curricula)
+
 <a id="hackathon"></a>
 
 ## 🛰️ Hackathon NASA Space Apps 2026
 
-Tôi đã tham gia **NASA Space Apps Challenge 2026** (Santiago, 14–15/11), ở thử thách *Planet X and SPHEREx*, trong một nhóm 6 người. Sản phẩm là **AstroTrack · SPHEREx**: một trình xem web nơi bạn nhập tọa độ bầu trời và thấy vùng đó dưới dạng chuỗi ảnh SPHEREx theo thời gian, dùng dữ liệu NASA/IPAC IRSA.
+![🛰️ Hackathon NASA Space Apps 2026](docs/img/hackathon.vi.de033e30.svg)
 
-- **Phần của tôi:** truy cập dữ liệu (truy vấn IRSA có bộ nhớ đệm và tính trước các vùng demo), đóng gói (PWA, trình cài đặt máy tính dùng Tauri và APK Android dùng Capacitor), màn hình “Tải xuống” và kiểm toán tính nhất quán giữa tài liệu và mã.
-- **Bàn giao có thể kiểm chứng:** [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) tập hợp 7 bản phát hành (v0.1.0 đến v0.4.2) kèm tổng kiểm SHA-256 · [ứng dụng web](https://spherex-planet-x-tau.vercel.app/) · [kho mã của nhóm](https://github.com/mauriciovalenzuela742/SPHEREX).
-- **Giới hạn đã nêu:** trình xem, thiết kế và phần backend còn lại là công sức của các thành viên khác; trình cài đặt chưa được ký và chưa thử trên thiết bị thật; tôi dùng AI (Claude Code) làm trợ lý, như đã khai báo trong kho mã. Đây mô tả đóng góp của tôi, không phải kết quả hackathon.
+👉 **[Tài liệu chuyên sâu](docs/HACKATHON.vi.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Ứng dụng web](https://spherex-planet-x-tau.vercel.app/) · [Kho mã của đội](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 ## 🧠Những tiêu chuẩn tôi áp dụng xuyên qua các kho
 

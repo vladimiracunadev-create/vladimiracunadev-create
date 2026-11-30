@@ -29,8 +29,8 @@
 
 ## Lo que conviene saber
 
-- **Psicometría:** 40 clases previstas, 5 redactadas.
-- **Frameworks comparados:** 149 clases previstas, 70 construidas.
+- **Psicometría:** 200 / 200 · Las clases están escritas; no han pasado revisión por pares.
+- **Frameworks comparados:** 149 clases previstas, 113 construidas.
 - **Machine Operator:** sin simulador ejecutable todavía.
 - **Astronomía y aeroespacial:** programa completo, ya incluido en el conteo; [ver detalle](../ECOSYSTEM.md#curricula).
 - Los programas son formación independiente; no otorgan títulos ni certificaciones.
@@ -38,3 +38,5 @@
 ## Siguiente paso
 
 Mira la [tabla completa de programas](../ECOSYSTEM.md#curricula), elige uno y clónalo o ábrelo en su sitio.
+
+👉 [Alcance educacional](../EDUCATION.md)

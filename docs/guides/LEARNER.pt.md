@@ -29,8 +29,8 @@ Não sabe por onde ir? O [Lifelong Learning Ecosystem](https://github.com/vladim
 
 ## Convém saber
 
-- **Psicometria:** 40 aulas previstas, 5 redigidas.
-- **Frameworks comparados:** 149 aulas previstas, 70 construídas.
+- **Psicometria:** 200 / 200 · As aulas estão escritas; não passaram por revisão por pares.
+- **Frameworks comparados:** 149 aulas previstas, 113 construídas.
 - **Machine Operator:** ainda sem simulador executável.
 - **Astronomia e aeroespacial:** programa completo, agora incluído na contagem; [Currículos Técnicos Completos](../ECOSYSTEM.pt.md#curricula).
 - Os programas são formação independente; não concedem títulos nem certificações.
@@ -38,3 +38,5 @@ Não sabe por onde ir? O [Lifelong Learning Ecosystem](https://github.com/vladim
 ## Próximo passo
 
 Veja os [Currículos Técnicos Completos](../ECOSYSTEM.pt.md#curricula), escolha um e clone-o ou abra o seu site.
+
+👉 [Alcance educacional](../EDUCATION.pt.md)

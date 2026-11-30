@@ -141,15 +141,21 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 👉 **[Смотреть всю экосистему](docs/ECOSYSTEM.ru.md)** · [🍴 Форки сторонних проектов](docs/ECOSYSTEM.ru.md#forks)
 
+<a id="education"></a>
+
+## 🎓 Образовательный охват
+
+![🎓 Образовательный охват](docs/img/education.ru.fc49fbf6.svg)
+
+👉 **[Подробная документация](docs/EDUCATION.ru.md)** · [Таблица учебных планов и их охват](docs/ECOSYSTEM.ru.md#curricula)
+
 <a id="hackathon"></a>
 
 ## 🛰️ Хакатон NASA Space Apps 2026
 
-Я участвовал в **NASA Space Apps Challenge 2026** (Сантьяго, 14–15 ноября) в задаче *Planet X and SPHEREx* в команде из 6 человек. Продукт — **AstroTrack · SPHEREx**: веб-просмотрщик, где вводятся координаты неба, а эта область показывается как последовательность снимков SPHEREx во времени, на данных NASA/IPAC IRSA.
+![🛰️ Хакатон NASA Space Apps 2026](docs/img/hackathon.ru.a5d829e5.svg)
 
-- **Моя часть:** доступ к данным (запросы к IRSA с кэшем и заранее рассчитанные поля демо), упаковка (PWA, настольные установщики на Tauri и APK для Android на Capacitor), раздел «Загрузки» и аудит согласованности документации и кода.
-- **Проверяемая поставка:** [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) собирает 7 релизов (от v0.1.0 до v0.4.2) с контрольными суммами SHA-256 · [веб-приложение](https://spherex-planet-x-tau.vercel.app/) · [репозиторий команды](https://github.com/mauriciovalenzuela742/SPHEREX).
-- **Заявленные ограничения:** просмотрщик, дизайн и остальной бэкенд — работа других участников команды; установщики не подписаны и не проверялись на реальных устройствах; я использовал ИИ (Claude Code) как помощника, что указано в репозитории. Это описывает мой вклад, а не результат хакатона.
+👉 **[Подробная документация](docs/HACKATHON.ru.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Веб-приложение](https://spherex-planet-x-tau.vercel.app/) · [Репозиторий команды](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 ## 🧠Стандарты, которые я применяю в репозиториях
 

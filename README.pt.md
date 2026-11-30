@@ -140,15 +140,21 @@ O trabalho prático do perfil vive em um documento próprio: software que se bai
 
 👉 **[Ver o ecossistema completo](docs/ECOSYSTEM.pt.md)** · [🍴 Forks de projetos de terceiros](docs/ECOSYSTEM.pt.md#forks)
 
+<a id="education"></a>
+
+## 🎓 Alcance educacional
+
+![🎓 Alcance educacional](docs/img/education.pt.d7d2d242.svg)
+
+👉 **[Documentação em profundidade](docs/EDUCATION.pt.md)** · [Tabela de currículos e seu alcance](docs/ECOSYSTEM.pt.md#curricula)
+
 <a id="hackathon"></a>
 
 ## 🛰️ Hackathon NASA Space Apps 2026
 
-Participei do **NASA Space Apps Challenge 2026** (Santiago, 14 e 15 de novembro), no desafio *Planet X and SPHEREx*, numa equipe de 6 pessoas. O produto é o **AstroTrack · SPHEREx**: um visualizador web em que se digitam coordenadas do céu e essa região aparece como uma sequência de imagens do SPHEREx ao longo do tempo, com dados da NASA/IPAC IRSA.
+![🛰️ Hackathon NASA Space Apps 2026](docs/img/hackathon.pt.80a03adc.svg)
 
-- **Minha parte:** acesso a dados (consultas ao IRSA com cache e pré-cálculo dos campos da demo), empacotamento (PWA, instaladores de desktop com Tauri e APK Android com Capacitor), a tela «Downloads» e uma auditoria de coerência entre documentação e código.
-- **Entrega verificável:** [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) reúne 7 releases (v0.1.0 a v0.4.2) com somas SHA-256 · [aplicação web](https://spherex-planet-x-tau.vercel.app/) · [repositório da equipe](https://github.com/mauriciovalenzuela742/SPHEREX).
-- **Limites declarados:** o visualizador, o design e o restante do backend são trabalho de outras pessoas da equipe; os instaladores não são assinados nem foram testados em equipamentos reais; usei IA (Claude Code) como assistente, o que está declarado no repositório. Isto descreve a minha contribuição, não um resultado do hackathon.
+👉 **[Documentação em profundidade](docs/HACKATHON.pt.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Aplicação web](https://spherex-planet-x-tau.vercel.app/) · [Repositório da equipe](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 ## 🧠 Padrões Que Aplico Em Todos Os Repositórios
 

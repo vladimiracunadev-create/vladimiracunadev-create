@@ -1,0 +1,156 @@
+@@ pt
+title|Hackathon NASA Space Apps 2026
+intro|Minha contribuição no NASA Space Apps Challenge 2026: o desafio, o produto, como funciona, o que fiz, a cronologia do fim de semana, as decisões técnicas, os aprendizados e os limites.
+g_note|minha contribuição numa equipe de 6 pessoas; não é um resultado do hackathon
+k_team|pessoas na equipe
+k_time|horas de hackathon
+k_rel|releases publicadas
+k_find|achados de auditoria
+chal_h|O desafio
+chal|Planet X and SPHEREx: criar uma ferramenta web pública que mostre imagens do telescópio SPHEREx de um pedaço do céu ao longo do tempo, para ver o que muda.
+flow_h|Como funciona o AstroTrack · SPHEREx
+mine|minha parte
+fl1_t|1. Coordenadas
+fl1_d|ascensão reta e declinação digitadas por qualquer pessoa
+fl2_t|2. Dados da NASA
+fl2_d|NASA/IPAC IRSA via SIA2, com cache em disco e novas tentativas
+fl3_t|3. Processamento
+fl3_d|FastAPI agrupa por banda, subtrai a luz zodiacal, alinha e normaliza
+fl4_t|4. Visualizador
+fl4_d|as imagens em sequência temporal, com Aladin Lite
+fl_apps|Apps instaláveis do produto: PWA, desktop com Tauri e Android com Capacitor
+fl5|Caminho de reserva sem backend: o Aladin Lite mostra o céu do SPHEREx mesmo que a API falhe.
+m_h|Minha parte
+m1_t|Acesso a dados (função D1)
+m1_d|Consultas ao IRSA com cache em disco, endpoint /api/epochs, novas tentativas em erros 502 e pré-cálculo dos 5 campos da demo.
+m2_t|Apps instaláveis
+m2_d|Interface móvel e PWA; instaladores de desktop com Tauri e APK Android com Capacitor.
+m3_t|Tela de Downloads
+m3_d|Botões por plataforma, detecção do dispositivo e instruções de instalação na web.
+m4_t|Versão única
+m4_d|A versão dos instaladores e do APK vem da etiqueta da release; a v0.4.2 é a primeira consistente.
+m5_t|Auditoria de coerência
+m5_d|Documentação frente ao código: 10 achados registrados como issues e 46 testes do backend executados.
+m6_t|Entrega verificável
+m6_d|Repositório público com cópia das 7 releases, somas SHA-256 e página de downloads.
+time_h|O fim de semana (hora de Santiago)
+t_start|início · sábado 14, 10:00
+t_end|prazo de entrega · domingo 15, 11:00
+t_note|Cada ponto é a publicação de uma release no repositório da equipe.
+tech_h|Tecnologias do produto
+limits|O visualizador, o design e o restante do backend são trabalho de outras pessoas da equipe. Os instaladores não são assinados nem foram testados em equipamentos reais. Usei IA (Claude Code) como assistente, e isso está declarado no repositório.
+b_app|Aplicação web
+b_dl|Downloads
+b_repo|Repositório da equipe
+th_field|Aspecto
+th_value|Detalhe
+f_event|Evento
+v_event|NASA Space Apps Challenge 2026, sede Santiago
+f_chal|Desafio
+v_chal|Planet X and SPHEREx, nível avançado
+f_dates|Datas
+v_dates|sábado 14 e domingo 15 de novembro de 2026
+f_pitch|Apresentação
+v_pitch|2 minutos de pitch e 2 perguntas
+f_ai|Uso de IA
+v_ai|permitido, com declaração obrigatória na entrega
+f_judge|Critérios do júri
+v_judge|impacto, criatividade, validade, relevância e apresentação
+d_h_what|O que é e o que não é
+w1|É um visualizador: quem detecta as mudanças é a pessoa.
+w2|Não é um detector automático nem um modelo de vídeo.
+w3|Foi pensado para qualquer pessoa, não só para astrônomos.
+w4|Em relação ao WiseView, a equipe somou à alternância entre datas o eixo espectral do SPHEREx, com 102 bandas.
+d_h_test|Os cinco objetos de teste
+test_intro|O enunciado do desafio nomeia cinco objetos, que serviram de critério de aceitação.
+th_obj|Objeto
+th_type|Tipo
+th_see|O que se espera ver
+ob1_t|anã marrom fria
+ob1_s|movimento; fraca em uma única exposição
+ob2_t|anã vermelha variável
+ob2_s|movimento; satura a imagem
+ob3_t|par de anãs marrons
+ob3_s|o movimento mais claro dos cinco
+ob4_t|estrela variável T Tauri
+ob4_s|mudança de brilho; satura a imagem
+ob5_t|variável Mira de período longo
+ob5_s|curva de luz
+d_h_arch|Arquitetura: dois caminhos
+arch_a|sem backend: o Aladin Lite carrega o cubo HiPS do SPHEREx publicado pelo IRSA, com controle de comprimento de onda e catálogos.
+arch_b|com backend: o FastAPI consulta o SIA2 por posição, traz as imagens, agrupa por banda, subtrai a luz zodiacal, alinha e devolve imagens ordenadas no tempo.
+th_dec|Decisão
+th_why|Motivo
+dc1|Os dados passam por um backend
+dc1w|O IRSA não responde com CORS: o navegador não pode pedir esses dados diretamente.
+dc2|Leitura por faixas HTTP
+dc2w|Cada imagem completa pesa cerca de 4 MB; por faixas pedem-se só os pixels necessários.
+dc3|Resposta parcial
+dc3w|Uma sequência completa ao vivo demora demais: entrega-se o que está pronto e pede-se o resto.
+dc4|Cache e cinco campos pré-calculados
+dc4w|A demo não depende do IRSA nem da rede da sala.
+d_h_team|A equipe
+team_intro|Seis pessoas com funções separadas desde a primeira hora, em torno de um contrato de API.
+th_code|Função
+th_does|Responsabilidade
+ro1|Acesso a dados (minha função)
+ro2|Quadros e espectro
+ro3|Interface do visualizador
+ro4|Céu e descoberta
+ro5|Coordenação e implantação
+ro6|Textos e conteúdo
+d_h_mine|Minha parte, em detalhe
+th_what|O que inclui
+th_pr|Referência
+d_h_time|Cronologia de versões
+time_intro|As sete releases foram publicadas no repositório da equipe durante o hackathon; os links apontam para a cópia pública.
+th_ver|Versão
+th_when|Hora de Santiago
+day_sat|sáb 14
+day_sun|dom 15
+rv1|Só a PWA; o visualizador já estava publicado na web.
+rv2|Primeiros binários nativos: Windows, macOS, Linux e Android.
+rv3|Estado dos catálogos com nova tentativa, candidatos em movimento, campos pré-calculados e subtração entre datas.
+rv4|Espectro SPHEREx e tipo provável no modo descoberta.
+rv5|Vista simples e modo ciência, tutorial em dois idiomas e comentários do público.
+rv6|Análise Doppler e de movimento próprio; reserva quando o IRSA não responde.
+rv7|Nome AstroTrack, tela de Downloads, nova capa e versão única.
+d_h_tech|Tecnologias por camada
+th_layer|Camada
+ly_back|Dados e backend
+ly_view|Visualizador
+ly_apps|Apps instaláveis
+ly_deploy|Implantação e entrega
+ly_sources|Fontes de dados
+d_h_deliv|Entrega e apresentação
+dv1|Roteiro de dois minutos com uma demo que roda sozinha e é narrada com legendas.
+dv2|A entrega pedia nome e resumo, link da demo, fontes de dados e declaração de uso de IA.
+dv3|Atribuição literal da missão SPHEREx na ferramenta e no README.
+d_h_learn|O que repetir e o que melhorar
+learn_intro|Aprendizados registrados na documentação do projeto.
+keep|Repetir
+improve|Melhorar
+k1|Fixar o contrato da API na primeira hora para trabalhar em paralelo.
+k2|Medir antes de decidir: o estudo dos dados mudou a arquitetura.
+k3|Ter um plano B visível: campos pré-calculados e um vídeo.
+i1|Manter o contrato atualizado com o código: a auditoria encontrou dez diferenças.
+i2|Verificar a implantação completa antes do prazo: o backend ficou na versão 0.0.1.
+i3|Testar com pessoas de fora do tema e em dispositivos reais.
+i4|Atrelar desde o início a versão dos instaladores à etiqueta.
+d_h_ai|Uso de IA
+ai_text|Usei o Claude Code como assistente de programação para escrever e revisar código das peças de entrega, executar testes, redigir a análise de coerência e publicar as releases; revisei e publiquei esse trabalho.
+d_h_limits|Limites declarados
+l1|O visualizador, o design e o restante do backend são trabalho de outras pessoas da equipe.
+l2|Os instaladores não são assinados e não foram testados em equipamentos reais.
+l3|Os espectros mostrados pela ferramenta são indicativos, sem qualidade científica.
+l4|Isto descreve minha contribuição, não um resultado do hackathon.
+d_h_more|Documentação em profundidade
+more_intro|O estudo completo do projeto está no repositório de downloads, em espanhol.
+doc1|O projeto
+doc2|Arquitetura
+doc3|API
+doc4|Dados do SPHEREx
+doc5|Backend
+doc6|Apps instaláveis e releases
+doc7|Riscos e auditoria
+doc8|Pitch e entrega

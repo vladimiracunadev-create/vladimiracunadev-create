@@ -141,15 +141,21 @@ The hands-on work of this profile lives in its own document: software you downlo
 
 👉 **[See the full ecosystem](docs/ECOSYSTEM.en.md)** · [🍴 Forks of third-party projects](docs/ECOSYSTEM.en.md#forks)
 
+<a id="education"></a>
+
+## 🎓 Educational scope
+
+![🎓 Educational scope](docs/img/education.en.9829f13c.svg)
+
+👉 **[In-depth documentation](docs/EDUCATION.en.md)** · [Curriculum table and its scope](docs/ECOSYSTEM.en.md#curricula)
+
 <a id="hackathon"></a>
 
 ## 🛰️ NASA Space Apps 2026 hackathon
 
-I took part in the **NASA Space Apps Challenge 2026** (Santiago, November 14–15), on the *Planet X and SPHEREx* challenge, in a team of 6. The product is **AstroTrack · SPHEREx**: a web viewer where you type sky coordinates and see that region as a sequence of SPHEREx images over time, using NASA/IPAC IRSA data.
+![🛰️ NASA Space Apps Hackathon 2026](docs/img/hackathon.en.0d908711.svg)
 
-- **My part:** data access (IRSA queries with caching and precomputed demo fields), packaging (PWA, Tauri desktop installers and a Capacitor Android APK), the “Downloads” view, and a consistency audit between documentation and code.
-- **Verifiable delivery:** [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) gathers 7 releases (v0.1.0 to v0.4.2) with SHA-256 checksums · [web app](https://spherex-planet-x-tau.vercel.app/) · [team repository](https://github.com/mauriciovalenzuela742/SPHEREX).
-- **Declared limits:** the viewer, the design and the rest of the backend are the work of other team members; the installers are unsigned and were not tested on real devices; I used AI (Claude Code) as an assistant, as declared in the repository. This describes my contribution, not a hackathon result.
+👉 **[In-depth documentation](docs/HACKATHON.en.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Web application](https://spherex-planet-x-tau.vercel.app/) · [Team repository](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 ## 🧠 Standards I Apply Across Repositories
 

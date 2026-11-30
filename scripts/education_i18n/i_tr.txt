@@ -1,0 +1,165 @@
+@@ tr
+title|Eğitim kapsamı
+intro|Eğitim kapsamı tek yerde: ne öğrenilebilir veya öğretilebilir, kimin için, hangi biçimde, hangi dayanakla ve hangi sınırlarla. Açık depolarda yayımlanan kendi materyalimdir; bir kurum değildir ve diploma vermez.
+g_note|durumu ve sınırları belirtilmiş, yayımlanmış öğrenme materyali
+k_prog|sıralı program
+k_class|müfredat dersi
+k_areas|öğrenme alanı
+k_apps|10 yaş+ uygulama
+k_hours|beyan edilen saat
+a_school|Okul yolu
+a_school_who|1.–12. sınıf öğrencileri, gençler ve yetişkinler ile ders hazırlayanlar
+a_school_use|Dersleri öğrenme kazanımına göre web portalından veya Markdown'dan hazırlamak ve çalışmak.
+a_teach|Öğretme ve ölçme
+a_teach_who|Öğretmenler, eğitmenler, öğretim tasarımcıları ve ölçme uygulayanlar
+a_teach_use|Kanıtı belirtilmiş ders ve etkinlik tasarlamak, bir ölçme aracının nasıl geliştirilip doğrulandığını anlamak.
+a_soft|Yazılım ve veri
+a_soft_who|Programlamaya yeni başlayanlardan geliştirme ekiplerine
+a_soft_use|Temelleri öğrenmek; dilleri, çatıları ve veritabanlarını çalışan kodla karşılaştırmak.
+a_ai|YZ, bulut, güvenlik ve oyun
+a_ai_who|Uzmanlaşan teknik profiller
+a_ai_use|Not defterleri ve laboratuvarlarla çalışmak: modeller, bulut, siber güvenlik, blokzincir ve video oyunları.
+a_biz|İşletme ve yönetim
+a_biz_who|Girişimciler, yöneticiler, satış ve finans ekipleri
+a_biz_use|Vaka ve şablonlarla şirket kurup işletmek, finansı anlamak, satmak ve ekip yönetmek.
+a_sci|Bilim, tasarım ve meslekler
+a_sci_who|Astronomi, mimarlık ve makine operatörlüğünde bağımsız çalışma
+a_sci_use|İzlenebilir kaynaklarla çalışmak; bir mesleği icra etme yetkisi vermez.
+g_school1|↳ Genel eğitim, 12 sınıf: 8.841 · 4.152 öğrenme kazanımı
+g_school2|↳ Akademik seçmeliler 1.560 · Mesleki-teknik 2.745 (35 dal)
+g_school3|↳ Genç ve yetişkinler (EPJA) 1.680 · insan incelemesi bekliyor
+g_compass|Pusula: Lifelong Learning Ecosystem, 6 alanda 30 yol (program saymaz)
+g_limits|Bağımsız öğrenim: diploma veya sertifika vermez. Bu, öğrenme materyali tasarımı ve üretimini gösterir; resmi öğretmenlik ve öğrenme sonuçları ayrı kanıt gerektirir.
+h_map|Alanlara göre harita
+h_key|Tablolar nasıl okunur
+key_state|Her programın beyan ettiği durum:
+h_formats|Nasıl öğrenilir
+h_proof|Dayanağı nedir
+h_apps|10 yaşından itibaren öğrenme
+h_school|Okul yolunun içinde
+h_teach|Öğretenleri yetiştirmek
+h_data|Öğrenme materyalinden YZ verisine
+h_roles|Eğitim görevleri ve açıklar
+h_limits|Sınırlar
+h_next|Devam
+f_w|Web sitesi
+f_n|Not defterleri
+f_l|Çalıştırılabilir laboratuvar
+f_a|Çevrimdışı uygulama
+f_p|PDF kılavuz
+f_g|Sözlük
+f_m|LMS'e aktarılabilir
+p1|Bir iş akışı dersleri her hafta gerçek yapıdan veya beyan edilen kaynaktan sayar; rakam elle yazılmaz.
+p2|Birçok program gösterimlerini, sözleşmelerini veya testlerini CI'da çalıştırır: bir iddia doğru olmaktan çıkarsa başarısız olur.
+p3|Her program editoryal durumunu ve sınırlarını beyan eder; yayımlamak insan incelemesi demek değildir.
+p4|YZ için türetilen veriler kaynağını, lisansını ve değerlendirme bölümünü korur.
+app_violin|Keman Maceram
+app_guitar|Gitar Maceram
+app_cueca|Pañuelo al Viento (cueca)
+app_violin_d|Kromatik akort aleti, ses saatine bağlı metronom ve gerçek kemanla şarkılar · 6 dünya · 10 yaş+ · Tauri 2 + React
+app_guitar_d|6 tel akort aleti, kaymayan metronom ve gerçek gitardan 11 kayıtlı nota · 6 dünya · 10 yaş+
+app_cueca_d|8 seviye, 72 etkinlik ve altı vuruş laboratuvarı (3+3 ve 2+2+2) · 10 yaş+ · Flutter
+u_lessons|ders
+u_levels|sınıf düzeyi
+u_oa|öğrenme kazanımı
+u_guides|ders kılavuzu
+u_parts|bölüm
+u_activities|sınıf etkinliği
+u_diagrams|diyagram
+u_routes|öğrenme yolu
+u_instruments|çalıştırılabilir ölçme aracı
+u_items|madde
+u_sheets|araç tanıtım kartı
+u_stages|aşama
+u_impl|uygulama örneği
+u_langs|dil
+u_built|tamamlanan ders
+u_sources|kaynak
+u_engines|veritabanı motoru
+u_tests|test
+u_lessons_app|uygulama içi ders
+u_demos|gösterim
+u_notebooks|not defteri
+u_terms|sözlük terimi
+u_modules|modül
+u_papers|temel makale
+u_labs|laboratuvar
+u_certs|eşlenen sertifika
+u_practices|uygulama
+u_checks|denetim
+u_pages|kılavuz sayfası
+u_cases|vaka
+u_metrics|metrik
+u_templates|şablon
+u_areas|alan
+u_blocks|blok
+u_sims|simülatör
+u_workshops|görev atölyesi
+u_sessions|bütünleştirme oturumu
+u_machines|makine
+u_subjects|ders alanı
+u_specialties|dal
+u_records|kayıt
+s_ci|CI'da doğrulandı
+s_ci_d|Programın gösterimleri, sözleşmeleri veya testleri sürekli entegrasyonda çalışır.
+s_evid|Kanıt beyan edildi
+s_evid_d|Her ders kanıt durumunu ve sınırlarını belirtir.
+s_human|İnsan incelemesi bekliyor
+s_human_d|İç geliştirme tamam; uzman incelemesi eksik.
+s_peer|Hakem incelemesi yok
+s_peer_d|Dersler yazıldı; akran incelemesinden geçmedi.
+s_e0|E0 · incelenecek
+s_e0_d|Metin yazıldı, alan incelemesi ve yazar onayı bekliyor.
+s_building|Yapım aşamasında
+s_building_d|149 dersin 113'ü tamamlandı; kalanı iskelet halinde.
+s_nosim|Simülatör yok
+s_nosim_d|Öğrenme içeriği mevcut; çalıştırılabilir simülatör henüz yok.
+s_repo|Depoya bakın
+s_repo_d|Editoryal durum ve sınırlar deponun kendisinde belirtilir.
+th_area|Alan
+th_who|Kimin için
+th_progs|Program
+th_class|Ders
+total|Toplam
+th_use|Neyi sağlar
+th_prog|Program
+th_struct|Yapı · saat
+th_format|Biçim
+th_evid|Beyan edilen kanıt
+th_state|Durum
+th_block|Blok
+th_detail|Ayrıntı
+th_app|Uygulama
+th_role|Görev
+th_fit|Sınıflama
+th_gap|Açık
+sc_gen|Genel eğitim, 1.–12. sınıf
+sc_hc|Akademik seçmeliler (son iki yıl)
+sc_tp|Mesleki ve teknik eğitim (son iki yıl)
+sc_epja|Genç ve yetişkin eğitimi (EPJA)
+sc_integr|Bütünleştirilmiş disiplinler arası deneyimler
+sc_note|İlk dört satırın toplamı programın dersleridir; disiplinler arası deneyimler ayrı sayılır ve bağımsız ders değildir. Bağımsız eğitim projesi: Şili Eğitim Bakanlığı'nı temsil etmez.
+t1|25 bölüm ve 750 saat: öğrenme ve insan gelişiminden kapsayıcılığa, müfredata, didaktiğe, ölçmeye, okul iklimine, eğitimde YZ'ye, okul liderliğine ve araştırmaya.
+t2|Kademe kapsamı: okul öncesi, ilköğretim, ortaöğretim, mesleki-teknik ve yetişkin eğitimi.
+t3|Altı ailede 60 sınıf etkinliği; yaşa, derse, biçime ve bağlama göre süzülebilir.
+t4|1.097 terimlik sözlük, 325 diyagram, role göre 14 kariyer yolu ve LMS'e aktarılabilir paket.
+data_text|Program materyali, kaynak ve lisans korunarak model değerlendirme veya ince ayar verisine dönüştürülebilir. İlk paket Şili 1. sınıfını kapsar; YZ yardımıyla hazırlandı ve profesyonel insan incelemesi yoktur.
+hours_note|Beyan edilen saat: {p} programda {h}. Diğerleri için burada rakam yayımlanmaz ve tahmin edilmez.
+roles_intro|Sınıflama görev matrisinden alınmıştır: CT, aktarılabilir yetkinlik; PP, başvuru olasılığı. Belgelenmiş öğretmenlik deneyimi anlamına gelmez.
+r_trainer|Teknoloji eğitmeni / Technical Trainer
+r_design|Öğretim tasarımcısı / Instructional Designer
+r_facil|Eğitim kolaylaştırıcısı
+r_coord|Akademik koordinatör
+r_teacher|Mesleki veya yükseköğretim öğretim elemanı
+r_trainer_gap|Ders saati, değerlendirmeler ve referanslar; yetişkin eğitimi.
+r_design_gap|Dış pedagojik doğrulama ve öğrenme ölçümü.
+r_facil_gap|Canlı oturum kanıtı ve katılımcı sonuçları.
+r_coord_gap|Öğretmen ve öğrenci yönetimi, eğitim mevzuatı ve akademik sonuçlar.
+r_teacher_gap|Kurumun istediği öğretmenlik diploması veya yetkisi, resmi ders saati ve öğrenci sonuçları.
+l_roles|Tüm görev matrisini gör
+l_curricula|Müfredat tablosu ve kapsamı
+l_learner|Öğrenme veya öğretme rehberi
+x1|Diploma, derece veya sertifika vermez.
+x2|Bu profil öğrenme sonucu ölçümü yayımlamaz.
+x3|Okul yolu ve astronomide (E0) uzman insan incelemesi bekliyor.
+x4|Resmi öğretmenliği belgelemez: o deneyim ayrıca belgelenir.

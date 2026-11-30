@@ -1,0 +1,165 @@
+@@ fr
+title|Portée éducative
+intro|La portée éducative en un seul endroit : ce qu'on peut apprendre ou enseigner, pour qui, sous quel format, avec quelles garanties et quelles limites. Il s'agit de mon propre matériel publié dans des dépôts ouverts ; ce n'est pas un établissement et il ne délivre aucun diplôme.
+g_note|matériel pédagogique publié, avec état et limites déclarés
+k_prog|programmes séquentiels
+k_class|leçons de cursus
+k_areas|domaines d'apprentissage
+k_apps|applis dès 10 ans
+k_hours|heures déclarées
+a_school|Parcours scolaire
+a_school_who|Élèves du CP à la terminale, jeunes et adultes, et personnes qui préparent des cours
+a_school_use|Préparer et étudier des leçons par objectif d'apprentissage, sur le portail web ou en Markdown.
+a_teach|Enseigner et évaluer
+a_teach_who|Enseignants, formateurs, concepteurs pédagogiques et personnes qui font passer des évaluations
+a_teach_use|Concevoir des leçons et activités avec des preuves déclarées, et comprendre comment un instrument est construit et validé.
+a_soft|Logiciel et données
+a_soft_who|Des débutants en programmation aux équipes de développement
+a_soft_use|Apprendre les fondamentaux et comparer langages, frameworks et bases de données avec du code qui s'exécute.
+a_ai|IA, cloud, sécurité et jeux
+a_ai_who|Profils techniques en spécialisation
+a_ai_use|S'exercer avec des notebooks et des labos : modèles, cloud, cybersécurité, blockchain et jeux vidéo.
+a_biz|Entreprise et gestion
+a_biz_who|Créateurs d'entreprise, responsables et équipes commerciales et financières
+a_biz_use|Créer et gérer une entreprise, comprendre la finance, vendre et diriger des équipes avec des cas et des modèles.
+a_sci|Sciences, conception et métiers
+a_sci_who|Étude autonome de l'astronomie, de l'architecture et de la conduite de machines
+a_sci_use|Étudier avec des sources traçables ; cela n'habilite à exercer ni une profession ni un métier.
+g_school1|↳ Enseignement général, 12 niveaux : 8 841 · 4 152 objectifs d'apprentissage
+g_school2|↳ Options générales 1 560 · Technique et professionnel 2 745 (35 spécialités)
+g_school3|↳ Jeunes et adultes (EPJA) 1 680 · relecture humaine en attente
+g_compass|Boussole : Lifelong Learning Ecosystem, 30 parcours dans 6 domaines (n'ajoute aucun programme)
+g_limits|Formation indépendante : elle ne délivre ni diplôme ni certification. Ceci atteste la conception et la production de matériel pédagogique ; l'enseignement formel et les résultats d'apprentissage exigent des preuves distinctes.
+h_map|Carte par domaine
+h_key|Comment lire les tableaux
+key_state|État déclaré par chaque programme :
+h_formats|Comment on apprend
+h_proof|Ce qui le garantit
+h_apps|Apprendre dès 10 ans
+h_school|Au sein du parcours scolaire
+h_teach|Former ceux qui enseignent
+h_data|Du matériel pédagogique aux données pour l'IA
+h_roles|Métiers éducatifs et écarts
+h_limits|Limites
+h_next|Poursuivre
+f_w|Site web
+f_n|Notebooks
+f_l|Labos exécutables
+f_a|Appli hors ligne
+f_p|Manuel PDF
+f_g|Glossaire
+f_m|Exportable vers un LMS
+p1|Un workflow compte les leçons chaque semaine à partir de la structure réelle ou d'une source déclarée ; le chiffre n'est pas saisi à la main.
+p2|Plusieurs programmes exécutent en CI leurs démonstrations, contrats ou tests : une affirmation échoue si elle cesse d'être vraie.
+p3|Chaque programme déclare son état éditorial et ses limites ; publier n'équivaut pas à une relecture humaine.
+p4|Les données dérivées pour l'IA conservent provenance, licence et jeu d'évaluation.
+app_violin|Mon aventure au violon
+app_guitar|Mon aventure à la guitare
+app_cueca|Pañuelo al Viento (cueca)
+app_violin_d|Accordeur chromatique, métronome calé sur l'horloge audio et morceaux avec un vrai violon · 6 mondes · dès 10 ans · Tauri 2 + React
+app_guitar_d|Accordeur 6 cordes, métronome sans dérive et 11 notes enregistrées sur une vraie guitare · 6 mondes · dès 10 ans
+app_cueca_d|8 niveaux, 72 activités et labo des six temps (3+3 et 2+2+2) · dès 10 ans · Flutter
+u_lessons|leçons
+u_levels|niveaux scolaires
+u_oa|objectifs d'apprentissage
+u_guides|guides par matière
+u_parts|parties
+u_activities|activités de classe
+u_diagrams|diagrammes
+u_routes|parcours
+u_instruments|instruments exécutables
+u_items|items
+u_sheets|fiches d'instruments
+u_stages|étapes
+u_impl|implémentations
+u_langs|langages
+u_built|leçons construites
+u_sources|sources
+u_engines|moteurs
+u_tests|tests
+u_lessons_app|leçons dans l'appli
+u_demos|démonstrations
+u_notebooks|notebooks
+u_terms|termes de glossaire
+u_modules|modules
+u_papers|articles fondateurs
+u_labs|labos
+u_certs|certifications cartographiées
+u_practices|travaux pratiques
+u_checks|vérifications
+u_pages|pages de manuel
+u_cases|cas
+u_metrics|indicateurs
+u_templates|modèles
+u_areas|domaines
+u_blocks|blocs
+u_sims|simulateurs
+u_workshops|ateliers de mission
+u_sessions|séances d'intégration
+u_machines|machines
+u_subjects|matières
+u_specialties|spécialités
+u_records|enregistrements
+s_ci|Vérifié en CI
+s_ci_d|Les démonstrations, contrats ou tests du programme s'exécutent en intégration continue.
+s_evid|Preuves déclarées
+s_evid_d|Chaque leçon déclare son niveau de preuve et ses limites.
+s_human|Relecture humaine en attente
+s_human_d|Le développement interne est complet ; la relecture par des spécialistes manque.
+s_peer|Sans relecture par les pairs
+s_peer_d|Les leçons sont rédigées ; elles n'ont pas été relues par des pairs.
+s_e0|E0 · à relire
+s_e0_d|Texte rédigé, en attente de relecture disciplinaire et de l'approbation de l'auteur.
+s_building|En construction
+s_building_d|113 leçons sur 149 sont construites ; les autres sont à l'état de squelette.
+s_nosim|Sans simulateur
+s_nosim_d|Contenu de formation disponible ; aucun simulateur exécutable pour l'instant.
+s_repo|Voir le dépôt
+s_repo_d|L'état éditorial et les limites sont déclarés dans le dépôt lui-même.
+th_area|Domaine
+th_who|Pour qui
+th_progs|Programmes
+th_class|Leçons
+total|Total
+th_use|Ce que cela permet
+th_prog|Programme
+th_struct|Structure · heures
+th_format|Formats
+th_evid|Preuves déclarées
+th_state|État
+th_block|Bloc
+th_detail|Détail
+th_app|Application
+th_role|Poste
+th_fit|Classement
+th_gap|Écart
+sc_gen|Enseignement général, 12 niveaux
+sc_hc|Options générales (deux dernières années)
+sc_tp|Enseignement technique et professionnel (deux dernières années)
+sc_epja|Éducation des jeunes et des adultes (EPJA)
+sc_integr|Expériences transversales intégrées
+sc_note|Les quatre premières lignes totalisent les leçons du programme ; les expériences transversales sont comptées à part et ne sont pas des leçons indépendantes. Projet éducatif indépendant : il ne représente pas le ministère chilien de l'Éducation.
+t1|25 parties et 750 heures : de l'apprentissage et du développement humain à l'inclusion, au curriculum, à la didactique, à l'évaluation, au climat scolaire, à l'IA éducative, à la direction d'établissement et à la recherche.
+t2|Couverture par cycle : maternelle, primaire, secondaire, technique et professionnel, et adultes.
+t3|60 activités de classe en six familles, filtrables par âge, matière, modalité et contexte.
+t4|Glossaire de 1 097 termes, 325 diagrammes, 14 parcours de carrière par rôle et un paquet exportable vers un LMS.
+data_text|Le matériel des programmes peut devenir des données pour évaluer ou affiner des modèles, en conservant provenance et licence. Le premier lot couvre la première année primaire chilienne ; il a été produit avec l'aide de l'IA et n'a pas de relecture humaine professionnelle.
+hours_note|Heures déclarées : {h} sur {p} programmes. Pour les autres, aucun chiffre n'est publié ici ni estimé.
+roles_intro|Classement issu de la matrice des postes : CT, compétence transférable ; PP, candidature possible. Cela n'équivaut pas à une expérience d'enseignement attestée.
+r_trainer|Formateur technique / Technical Trainer
+r_design|Concepteur pédagogique / Instructional Designer
+r_facil|Animateur de formation
+r_coord|Coordinateur pédagogique
+r_teacher|Enseignant du technique ou du supérieur
+r_trainer_gap|Heures d'enseignement, évaluations et témoignages ; animation auprès d'adultes.
+r_design_gap|Validation pédagogique externe et mesure des apprentissages.
+r_facil_gap|Preuves de sessions en direct et résultats des participants.
+r_coord_gap|Gestion d'enseignants et d'étudiants, réglementation éducative et résultats académiques.
+r_teacher_gap|Diplôme ou habilitation exigés par l'établissement, heures d'enseignement formel et résultats des étudiants.
+l_roles|Voir la matrice complète des postes
+l_curricula|Tableau des cursus et leur portée
+l_learner|Guide pour apprendre ou enseigner
+x1|Ne délivre ni diplômes, ni grades, ni certifications.
+x2|Ce profil ne publie aucune mesure des résultats d'apprentissage.
+x3|Relecture humaine spécialisée en attente pour le parcours scolaire et l'astronomie (E0).
+x4|N'atteste pas d'enseignement formel : cette expérience est documentée séparément.

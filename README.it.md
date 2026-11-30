@@ -140,15 +140,21 @@ Il lavoro pratico del profilo vive in un documento a parte: software da scaricar
 
 👉 **[Vedi l'ecosistema completo](docs/ECOSYSTEM.it.md)** · [🍴 Fork di progetti di terzi](docs/ECOSYSTEM.it.md#forks)
 
+<a id="education"></a>
+
+## 🎓 Ambito educativo
+
+![🎓 Ambito educativo](docs/img/education.it.bc071aaf.svg)
+
+👉 **[Documentazione approfondita](docs/EDUCATION.it.md)** · [Tabella dei curricoli e loro ambito](docs/ECOSYSTEM.it.md#curricula)
+
 <a id="hackathon"></a>
 
 ## 🛰️ Hackathon NASA Space Apps 2026
 
-Ho partecipato al **NASA Space Apps Challenge 2026** (Santiago, 14 e 15 novembre), nella sfida *Planet X and SPHEREx*, in un team di 6 persone. Il prodotto è **AstroTrack · SPHEREx**: un visualizzatore web in cui si inseriscono coordinate del cielo e si vede quella zona come sequenza di immagini di SPHEREx nel tempo, con dati NASA/IPAC IRSA.
+![🛰️ Hackathon NASA Space Apps 2026](docs/img/hackathon.it.c14586ca.svg)
 
-- **La mia parte:** accesso ai dati (query a IRSA con cache e precalcolo dei campi della demo), packaging (PWA, installer desktop con Tauri e APK Android con Capacitor), la vista «Download» e un audit di coerenza tra documentazione e codice.
-- **Consegna verificabile:** [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) raccoglie 7 release (da v0.1.0 a v0.4.2) con checksum SHA-256 · [applicazione web](https://spherex-planet-x-tau.vercel.app/) · [repository del team](https://github.com/mauriciovalenzuela742/SPHEREX).
-- **Limiti dichiarati:** il visualizzatore, il design e il resto del backend sono opera di altre persone del team; gli installer non sono firmati e non sono stati provati su dispositivi reali; ho usato l'IA (Claude Code) come assistente, come dichiarato nel repository. Questo descrive il mio contributo, non un risultato dell'hackathon.
+👉 **[Documentazione approfondita](docs/HACKATHON.it.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Applicazione web](https://spherex-planet-x-tau.vercel.app/) · [Repository del team](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 ## 🧠 Standard Che Applico In Tutti I Repository
 

@@ -13,8 +13,8 @@ Wählen Sie Ihren Fall und gehen Sie direkt zum Wesentlichen. Jeder Leitfaden is
 | 🛠️ **Technische Leitung, CTO oder Peer** | Ingenieursurteil und Qualität in 10 Minuten beurteilen | [Technische Bewertung](guides/TECH_LEAD.de.md) |
 | 🏢 **Business, Management oder öffentlicher Sektor** | Rollen ohne Programmierung und managementorientierte Produkte | [Business und Management](guides/BUSINESS.de.md) |
 | 🤝 **Zusammenarbeit, Open Source oder Sicherheit** | Beitragen, eine Schwachstelle melden, Lizenzen | [Zusammenarbeit und Sicherheit](guides/COLLABORATOR.de.md) |
-| 🎓 **Lernen oder lehren** | Unter den 22 Programmen nach Ziel wählen | [Lernen oder lehren](guides/LEARNER.de.md) |
-| 🛰️ **Hackathon und Teamarbeit** | Das jüngste Teamprojekt ansehen: AstroTrack · SPHEREx (NASA Space Apps 2026) | [Hackathon](../README.de.md#hackathon) |
+| 🎓 **Lernen oder lehren** | Unter den 22 Programmen nach Ziel wählen | [Lernen oder lehren](guides/LEARNER.de.md) · [Bildungsangebot](EDUCATION.de.md) |
+| 🛰️ **Hackathon und Teamarbeit** | Das jüngste Teamprojekt ansehen: AstroTrack · SPHEREx (NASA Space Apps 2026) | [Hackathon](HACKATHON.de.md) |
 
 ## ⏱️ Wenn Sie nur 60 Sekunden haben
 

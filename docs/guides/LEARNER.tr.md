@@ -29,8 +29,8 @@ Nereye gideceğinizden emin değil misiniz? [Lifelong Learning Ecosystem](https:
 
 ## Bilmekte fayda var
 
-- **Psikometri:** 40 ders planlı, 5'i yazılmış.
-- **Karşılaştırmalı framework'ler:** 149 ders planlı, 70'i inşa edilmiş.
+- **Psikometri:** 200 / 200 · Dersler yazıldı; akran incelemesinden geçmedi.
+- **Karşılaştırmalı framework'ler:** 149 ders planlı, 113'i inşa edilmiş.
 - **Machine Operator:** henüz çalıştırılabilir simülatör yok.
 - **Astronomi ve havacılık-uzay:** tamamlanmış program, artık sayıma dâhil; [Eksiksiz teknik müfredatlar](../ECOSYSTEM.tr.md#curricula).
 - Programlar bağımsız eğitimdir; diploma veya sertifika vermez.
@@ -38,3 +38,5 @@ Nereye gideceğinizden emin değil misiniz? [Lifelong Learning Ecosystem](https:
 ## Sonraki adım
 
 [Eksiksiz teknik müfredatlar](../ECOSYSTEM.tr.md#curricula) sayfasına bakın, birini seçin ve klonlayın ya da sitesini açın.
+
+👉 [Eğitim kapsamı](../EDUCATION.tr.md)

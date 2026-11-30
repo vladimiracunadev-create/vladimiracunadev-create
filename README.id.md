@@ -141,15 +141,21 @@ Karya praktis profil ini ada di dokumen tersendiri: perangkat lunak yang diunduh
 
 👉 **[Lihat ekosistem lengkap](docs/ECOSYSTEM.id.md)** · [🍴 Fork proyek pihak ketiga](docs/ECOSYSTEM.id.md#forks)
 
+<a id="education"></a>
+
+## 🎓 Cakupan pendidikan
+
+![🎓 Cakupan pendidikan](docs/img/education.id.b4dbcd96.svg)
+
+👉 **[Dokumentasi mendalam](docs/EDUCATION.id.md)** · [Tabel kurikulum dan cakupannya](docs/ECOSYSTEM.id.md#curricula)
+
 <a id="hackathon"></a>
 
 ## 🛰️ Hackathon NASA Space Apps 2026
 
-Saya berpartisipasi dalam **NASA Space Apps Challenge 2026** (Santiago, 14–15 November), pada tantangan *Planet X and SPHEREx*, dalam tim beranggotakan 6 orang. Produknya adalah **AstroTrack · SPHEREx**: penampil web tempat kita memasukkan koordinat langit dan melihat wilayah itu sebagai rangkaian citra SPHEREx dari waktu ke waktu, dengan data NASA/IPAC IRSA.
+![🛰️ Hackathon NASA Space Apps 2026](docs/img/hackathon.id.aee7debf.svg)
 
-- **Bagian saya:** akses data (kueri IRSA dengan cache dan prakomputasi bidang demo), pengemasan (PWA, installer desktop dengan Tauri, dan APK Android dengan Capacitor), tampilan “Unduhan”, serta audit konsistensi antara dokumentasi dan kode.
-- **Penyerahan yang dapat diverifikasi:** [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) menghimpun 7 rilis (v0.1.0 hingga v0.4.2) dengan checksum SHA-256 · [aplikasi web](https://spherex-planet-x-tau.vercel.app/) · [repositori tim](https://github.com/mauriciovalenzuela742/SPHEREX).
-- **Batasan yang dinyatakan:** penampil, desain, dan sisa backend adalah hasil kerja anggota tim lain; installer tidak ditandatangani dan belum diuji pada perangkat nyata; saya memakai AI (Claude Code) sebagai asisten, sebagaimana dinyatakan di repositori. Ini menjelaskan kontribusi saya, bukan hasil hackathon.
+👉 **[Dokumentasi mendalam](docs/HACKATHON.id.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Aplikasi web](https://spherex-planet-x-tau.vercel.app/) · [Repositori tim](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 ## 🧠Standar yang saya terapkan di semua repositori
 

@@ -29,8 +29,8 @@ Unsicher, wohin? Das [Lifelong Learning Ecosystem](https://github.com/vladimirac
 
 ## Gut zu wissen
 
-- **Psychometrie:** 40 Lektionen geplant, 5 verfasst.
-- **Frameworks im Vergleich:** 149 Lektionen geplant, 70 gebaut.
+- **Psychometrie:** 200 / 200 · Die Lektionen sind geschrieben; ein Peer-Review fand nicht statt.
+- **Frameworks im Vergleich:** 149 Lektionen geplant, 113 gebaut.
 - **Machine Operator:** noch kein ausführbarer Simulator.
 - **Astronomie und Raumfahrt:** ein vollständiges Programm, jetzt mitgezählt; [Komplette technische Lehrpläne](../ECOSYSTEM.de.md#curricula).
 - Die Programme sind unabhängige Weiterbildung; sie vergeben keine Abschlüsse oder Zertifikate.
@@ -38,3 +38,5 @@ Unsicher, wohin? Das [Lifelong Learning Ecosystem](https://github.com/vladimirac
 ## Nächster Schritt
 
 Sehen Sie sich die [Komplette technische Lehrpläne](../ECOSYSTEM.de.md#curricula) an, wählen Sie eines aus und klonen Sie es oder öffnen Sie seine Website.
+
+👉 [Bildungsangebot](../EDUCATION.de.md)

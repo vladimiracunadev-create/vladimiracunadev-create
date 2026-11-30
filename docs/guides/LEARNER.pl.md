@@ -29,8 +29,8 @@ Nie wiesz, od czego zacząć? [Lifelong Learning Ecosystem](https://github.com/v
 
 ## Warto wiedzieć
 
-- **Psychometria:** zaplanowano 40 zajęć, napisano 5.
-- **Porównanie frameworków:** zaplanowano 149 zajęć, zbudowano 70.
+- **Psychometria:** 200 / 200 · Lekcje są napisane; nie przeszły recenzji koleżeńskiej.
+- **Porównanie frameworków:** zaplanowano 149 zajęć, zbudowano 113.
 - **Machine Operator:** jeszcze bez działającego symulatora.
 - **Astronomia i lotnictwo-kosmonautyka:** kompletny program, teraz wliczony do zliczania; [Kompletne programy nauczania technicznego](../ECOSYSTEM.pl.md#curricula).
 - Programy to niezależne kształcenie; nie nadają tytułów ani certyfikatów.
@@ -38,3 +38,5 @@ Nie wiesz, od czego zacząć? [Lifelong Learning Ecosystem](https://github.com/v
 ## Następny krok
 
 Zobacz [Kompletne programy nauczania technicznego](../ECOSYSTEM.pl.md#curricula), wybierz jeden i sklonuj go lub otwórz jego stronę.
+
+👉 [Zakres edukacyjny](../EDUCATION.pl.md)

@@ -141,15 +141,21 @@ Profilin uygulamalı işleri ayrı bir belgede yer alır: indirilip kurulan yaz�
 
 👉 **[Ekosistemin tamamını gör](docs/ECOSYSTEM.tr.md)** · [🍴 Üçüncü taraf projelerin fork'ları](docs/ECOSYSTEM.tr.md#forks)
 
+<a id="education"></a>
+
+## 🎓 Eğitim kapsamı
+
+![🎓 Eğitim kapsamı](docs/img/education.tr.f9107341.svg)
+
+👉 **[Ayrıntılı belgeler](docs/EDUCATION.tr.md)** · [Müfredat tablosu ve kapsamı](docs/ECOSYSTEM.tr.md#curricula)
+
 <a id="hackathon"></a>
 
 ## 🛰️ NASA Space Apps 2026 hackathon'u
 
-6 kişilik bir ekiple, *Planet X and SPHEREx* görevinde **NASA Space Apps Challenge 2026**'ya (Santiago, 14–15 Kasım) katıldım. Ürün **AstroTrack · SPHEREx**: gökyüzü koordinatlarının yazıldığı ve o bölgenin SPHEREx görüntülerinin zaman içindeki dizisi olarak görüldüğü, NASA/IPAC IRSA verilerini kullanan bir web görüntüleyici.
+![🛰️ NASA Space Apps Hackathon 2026](docs/img/hackathon.tr.12671562.svg)
 
-- **Benim payım:** veri erişimi (önbellekli IRSA sorguları ve demo alanlarının önceden hesaplanması), paketleme (PWA, Tauri ile masaüstü yükleyicileri ve Capacitor ile Android APK), “İndirmeler” görünümü ve belgeler ile kod arasında tutarlılık denetimi.
-- **Doğrulanabilir teslimat:** [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) SHA-256 toplamlarıyla 7 sürümü (v0.1.0–v0.4.2) bir araya getirir · [web uygulaması](https://spherex-planet-x-tau.vercel.app/) · [ekip deposu](https://github.com/mauriciovalenzuela742/SPHEREX).
-- **Beyan edilen sınırlar:** görüntüleyici, tasarım ve arka uç geri kalanı ekibin diğer üyelerinin işidir; yükleyiciler imzasız olup gerçek cihazlarda denenmemiştir; depoda beyan edildiği gibi yardımcı olarak yapay zekâ (Claude Code) kullandım. Bu, benim katkımı anlatır; hackathon sonucu değildir.
+👉 **[Ayrıntılı belgeler](docs/HACKATHON.tr.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Web uygulaması](https://spherex-planet-x-tau.vercel.app/) · [Ekip deposu](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 ## 🧠Tüm depolarda uyguladığım standartlar
 

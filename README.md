@@ -141,15 +141,21 @@ La obra práctica del perfil vive en un documento propio: software que se descar
 
 👉 **[Ver el ecosistema completo](docs/ECOSYSTEM.md)** · [🍴 Forks de proyectos de terceros](docs/ECOSYSTEM.md#forks)
 
+<a id="education"></a>
+
+## 🎓 Alcance educacional
+
+![🎓 Alcance educacional](docs/img/education.es.9a26eced.svg)
+
+👉 **[Documentación en profundidad](docs/EDUCATION.md)** · [Tabla de currículos y su alcance](docs/ECOSYSTEM.md#curricula)
+
 <a id="hackathon"></a>
 
 ## 🛰️ Hackatón NASA Space Apps 2026
 
-Participé en el **NASA Space Apps Challenge 2026** (Santiago, 14 y 15 de noviembre), en el desafío *Planet X and SPHEREx*, dentro de un equipo de 6 personas. El producto es **AstroTrack · SPHEREx**: un visor web donde se escriben unas coordenadas del cielo y se ve esa zona como una secuencia de imágenes de SPHEREx a lo largo del tiempo, con datos de NASA/IPAC IRSA.
+![🛰️ Hackatón NASA Space Apps 2026](docs/img/hackathon.es.e158b646.svg)
 
-- **Mi parte:** acceso a datos (consultas a IRSA con caché y precálculo de los campos de la demo), empaquetado (PWA, instaladores de escritorio con Tauri y APK de Android con Capacitor), la vista «Descargas» y una auditoría de coherencia entre documentación y código.
-- **Entrega verificable:** [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) reúne 7 releases (v0.1.0 a v0.4.2) con sumas SHA-256 · [aplicación web](https://spherex-planet-x-tau.vercel.app/) · [repositorio del equipo](https://github.com/mauriciovalenzuela742/SPHEREX).
-- **Límites declarados:** el visor, el diseño y el resto del backend son trabajo de otras personas del equipo; los instaladores no están firmados ni se probaron en equipos reales; usé IA (Claude Code) como asistente y está declarado en el repositorio. Esto describe mi contribución, no un resultado del hackatón.
+👉 **[Documentación en profundidad](docs/HACKATHON.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Aplicación web](https://spherex-planet-x-tau.vercel.app/) · [Repositorio del equipo](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 ## 🧠 Estándares que aplico en todos los repos
 

@@ -1,0 +1,156 @@
+@@ nl
+title|NASA Space Apps Hackathon 2026
+intro|Mijn bijdrage aan de NASA Space Apps Challenge 2026: de uitdaging, het product, de werking, wat ik deed, de tijdlijn van het weekend, de technische keuzes, de lessen en de grenzen.
+g_note|mijn bijdrage in een team van 6 personen; geen resultaat van de hackathon
+k_team|mensen in het team
+k_time|uren hackathon
+k_rel|gepubliceerde releases
+k_find|auditbevindingen
+chal_h|De uitdaging
+chal|Planet X and SPHEREx: bouw een openbare webtool die beelden van de SPHEREx-telescoop van een stukje hemel door de tijd toont, om te zien wat verandert.
+flow_h|Zo werkt AstroTrack · SPHEREx
+mine|mijn deel
+fl1_t|1. Coördinaten
+fl1_d|rechte klimming en declinatie, door wie dan ook ingevoerd
+fl2_t|2. NASA-data
+fl2_d|NASA/IPAC IRSA via SIA2, met schijfcache en herhaalpogingen
+fl3_t|3. Verwerking
+fl3_d|FastAPI groepeert per band, trekt zodiakaal licht af, lijnt uit en normaliseert
+fl4_t|4. Viewer
+fl4_d|de beelden als tijdreeks, met Aladin Lite
+fl_apps|Installeerbare apps van het product: PWA, desktop met Tauri en Android met Capacitor
+fl5|Reserveroute zonder backend: Aladin Lite toont de SPHEREx-hemel ook als de API uitvalt.
+m_h|Mijn deel
+m1_t|Datatoegang (rol D1)
+m1_d|IRSA-bevragingen met schijfcache, endpoint /api/epochs, herhaalpogingen bij 502-fouten en voorberekening van de 5 demovelden.
+m2_t|Installeerbare apps
+m2_d|Mobiele interface en PWA; desktopinstallers met Tauri en Android-APK met Capacitor.
+m3_t|Downloadweergave
+m3_d|Knoppen per platform, apparaatdetectie en installatie-uitleg op het web.
+m4_t|Eén versie
+m4_d|De versie van installers en APK komt uit de releasetag; v0.4.2 is de eerste consistente.
+m5_t|Coherentie-audit
+m5_d|Documentatie tegenover code: 10 bevindingen als issues vastgelegd en 46 backendtests uitgevoerd.
+m6_t|Controleerbare oplevering
+m6_d|Openbare repository met een kopie van de 7 releases, SHA-256-controlesommen en een downloadpagina.
+time_h|Het weekend (tijd in Santiago)
+t_start|start · zaterdag 14, 10:00
+t_end|inleverdeadline · zondag 15, 11:00
+t_note|Elke stip is een release die in de teamrepository is gepubliceerd.
+tech_h|Technologieën van het product
+limits|Viewer, ontwerp en de rest van de backend zijn werk van andere teamleden. De installers zijn niet ondertekend en niet op echte apparaten getest. Ik gebruikte AI (Claude Code) als assistent; dat staat vermeld in de repository.
+b_app|Webapplicatie
+b_dl|Downloads
+b_repo|Teamrepository
+th_field|Aspect
+th_value|Detail
+f_event|Evenement
+v_event|NASA Space Apps Challenge 2026, locatie Santiago
+f_chal|Uitdaging
+v_chal|Planet X and SPHEREx, gevorderd niveau
+f_dates|Data
+v_dates|zaterdag 14 en zondag 15 november 2026
+f_pitch|Presentatie
+v_pitch|pitch van 2 minuten en 2 vragen
+f_ai|Gebruik van AI
+v_ai|toegestaan, met verplichte verklaring bij de inzending
+f_judge|Jurycriteria
+v_judge|impact, creativiteit, validiteit, relevantie en presentatie
+d_h_what|Wat het is en niet is
+w1|Het is een viewer: de mens ontdekt de veranderingen.
+w2|Het is geen automatische detector of videomodel.
+w3|Het is voor iedereen bedoeld, niet alleen voor astronomen.
+w4|Vergeleken met WiseView voegde het team aan het knipperen tussen data de spectrale as van SPHEREx toe, met 102 banden.
+d_h_test|De vijf testobjecten
+test_intro|De opdracht noemt vijf objecten, die als acceptatiecriterium dienden.
+th_obj|Object
+th_type|Type
+th_see|Wat je moet zien
+ob1_t|koude bruine dwerg
+ob1_s|beweging; zwak in één opname
+ob2_t|veranderlijke rode dwerg
+ob2_s|beweging; verzadigt het beeld
+ob3_t|paar bruine dwergen
+ob3_s|de duidelijkste beweging van de vijf
+ob4_t|veranderlijke T Tauri-ster
+ob4_s|helderheidsverandering; verzadigt het beeld
+ob5_t|Mira-veranderlijke met lange periode
+ob5_s|lichtkromme
+d_h_arch|Architectuur: twee routes
+arch_a|zonder backend: Aladin Lite laadt de door IRSA gepubliceerde SPHEREx-HiPS-kubus, met golflengteschuif en catalogi.
+arch_b|met backend: FastAPI bevraagt SIA2 op positie, haalt de beelden op, groepeert ze per band, trekt zodiakaal licht af, lijnt ze uit en levert op tijd geordende beelden.
+th_dec|Keuze
+th_why|Reden
+dc1|Data loopt via een backend
+dc1w|IRSA antwoordt niet met CORS: de browser kan die data niet rechtstreeks opvragen.
+dc2|Lezen met HTTP-bereiken
+dc2w|Elk volledig beeld weegt ongeveer 4 MB; met bereiken worden alleen de nodige pixels opgehaald.
+dc3|Gedeeltelijk antwoord
+dc3w|Een volledige live reeks duurt te lang: wat klaar is wordt geleverd en de rest opgevraagd.
+dc4|Cache en vijf voorberekende velden
+dc4w|De demo hangt niet af van IRSA of het netwerk in de zaal.
+d_h_team|Het team
+team_intro|Zes mensen met vanaf het eerste uur gescheiden rollen, rond een API-contract.
+th_code|Rol
+th_does|Verantwoordelijkheid
+ro1|Datatoegang (mijn rol)
+ro2|Frames en spectrum
+ro3|Interface van de viewer
+ro4|Hemel en ontdekking
+ro5|Coördinatie en uitrol
+ro6|Teksten en inhoud
+d_h_mine|Mijn deel in detail
+th_what|Wat erbij hoort
+th_pr|Verwijzing
+d_h_time|Versietijdlijn
+time_intro|De zeven releases zijn tijdens de hackathon in de teamrepository gepubliceerd; de links verwijzen naar de openbare kopie.
+th_ver|Versie
+th_when|Tijd in Santiago
+day_sat|za 14
+day_sun|zo 15
+rv1|Alleen de PWA; de viewer stond al op het web.
+rv2|Eerste native binaries: Windows, macOS, Linux en Android.
+rv3|Catalogusstatus met opnieuw proberen, bewegende kandidaten, voorberekende velden en verschil tussen data.
+rv4|SPHEREx-spectrum en waarschijnlijk type in ontdekmodus.
+rv5|Eenvoudige weergave en wetenschapsmodus, handleiding in twee talen en publieksreacties.
+rv6|Analyse van Doppler en eigenbeweging; terugval als IRSA niet antwoordt.
+rv7|Naam AstroTrack, downloadweergave, nieuw startscherm en één versie.
+d_h_tech|Technologieën per laag
+th_layer|Laag
+ly_back|Data en backend
+ly_view|Viewer
+ly_apps|Installeerbare apps
+ly_deploy|Uitrol en oplevering
+ly_sources|Databronnen
+d_h_deliv|Inzending en presentatie
+dv1|Script van twee minuten met een demo die zelf draait en met ondertitels wordt verteld.
+dv2|De inzending vroeg naam en samenvatting, demolink, databronnen en een verklaring over AI-gebruik.
+dv3|Letterlijke vermelding van de SPHEREx-missie in de tool en in de README.
+d_h_learn|Wat herhalen en wat verbeteren
+learn_intro|Lessen die in de projectdocumentatie zijn vastgelegd.
+keep|Herhalen
+improve|Verbeteren
+k1|Het API-contract in het eerste uur vastleggen om parallel te werken.
+k2|Meten vóór beslissen: de datastudie veranderde de architectuur.
+k3|Een zichtbaar plan B hebben: voorberekende velden en een video.
+i1|Het contract gelijk houden met de code: de audit vond tien verschillen.
+i2|De volledige uitrol vóór de deadline controleren: de backend bleef op versie 0.0.1.
+i3|Testen met buitenstaanders en op echte apparaten.
+i4|De installerversie vanaf het begin aan de tag koppelen.
+d_h_ai|Gebruik van AI
+ai_text|Ik gebruikte Claude Code als programmeerassistent om code voor de opleveringsonderdelen te schrijven en te controleren, tests uit te voeren, de coherentieanalyse op te stellen en de releases te publiceren; dat werk heb ik gecontroleerd en gepubliceerd.
+d_h_limits|Vermelde grenzen
+l1|Viewer, ontwerp en de rest van de backend zijn werk van andere teamleden.
+l2|De installers zijn niet ondertekend en niet op echte apparaten getest.
+l3|De getoonde spectra zijn indicatief, niet van wetenschappelijke kwaliteit.
+l4|Dit beschrijft mijn bijdrage, geen resultaat van de hackathon.
+d_h_more|Verdiepende documentatie
+more_intro|De volledige projectstudie staat in de downloadrepository, in het Spaans.
+doc1|Het project
+doc2|Architectuur
+doc3|API
+doc4|SPHEREx-data
+doc5|Backend
+doc6|Installeerbare apps en releases
+doc7|Risico's en audit
+doc8|Pitch en inzending

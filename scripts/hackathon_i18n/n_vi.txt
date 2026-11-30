@@ -1,0 +1,156 @@
+@@ vi
+title|Hackathon NASA Space Apps 2026
+intro|Đóng góp của tôi tại NASA Space Apps Challenge 2026: thử thách, sản phẩm, cách hoạt động, phần tôi làm, dòng thời gian cuối tuần, quyết định kỹ thuật, bài học và giới hạn.
+g_note|đóng góp của tôi trong đội 6 người; không phải kết quả hackathon
+k_team|người trong đội
+k_time|giờ hackathon
+k_rel|bản phát hành
+k_find|phát hiện kiểm tra
+chal_h|Thử thách
+chal|Planet X and SPHEREx: xây công cụ web công khai hiển thị ảnh một vùng trời từ kính thiên văn SPHEREx theo thời gian, để thấy điều gì thay đổi.
+flow_h|AstroTrack · SPHEREx hoạt động thế nào
+mine|phần của tôi
+fl1_t|1. Tọa độ
+fl1_d|xích kinh và xích vĩ do bất kỳ ai nhập
+fl2_t|2. Dữ liệu NASA
+fl2_d|NASA/IPAC IRSA qua SIA2, có bộ đệm đĩa và thử lại
+fl3_t|3. Xử lý
+fl3_d|FastAPI gom theo dải, trừ ánh sáng hoàng đạo, căn chỉnh và chuẩn hóa
+fl4_t|4. Trình xem
+fl4_d|ảnh theo chuỗi thời gian, với Aladin Lite
+fl_apps|Ứng dụng cài đặt được của sản phẩm: PWA, máy tính với Tauri và Android với Capacitor
+fl5|Đường dự phòng không cần backend: Aladin Lite vẫn hiện bầu trời SPHEREx khi API lỗi.
+m_h|Phần của tôi
+m1_t|Truy cập dữ liệu (vai trò D1)
+m1_d|Truy vấn IRSA có bộ đệm đĩa, endpoint /api/epochs, thử lại khi lỗi 502 và tính sẵn 5 vùng dùng để trình diễn.
+m2_t|Ứng dụng cài đặt được
+m2_d|Giao diện di động và PWA; bộ cài máy tính với Tauri và APK Android với Capacitor.
+m3_t|Trang Tải xuống
+m3_d|Nút theo nền tảng, nhận diện thiết bị và hướng dẫn cài đặt trên web.
+m4_t|Một phiên bản
+m4_d|Phiên bản bộ cài và APK lấy từ thẻ phát hành; v0.4.2 là bản nhất quán đầu tiên.
+m5_t|Kiểm tra tính nhất quán
+m5_d|Tài liệu đối chiếu với mã: 10 phát hiện ghi thành issue và 46 kiểm thử backend đã chạy.
+m6_t|Bàn giao kiểm chứng được
+m6_d|Kho công khai chứa bản sao 7 bản phát hành, mã SHA-256 và trang tải xuống.
+time_h|Cuối tuần (giờ Santiago)
+t_start|bắt đầu · thứ Bảy 14, 10:00
+t_end|hạn nộp · Chủ nhật 15, 11:00
+t_note|Mỗi điểm là một bản phát hành trong kho của đội.
+tech_h|Công nghệ của sản phẩm
+limits|Trình xem, thiết kế và phần backend còn lại là công sức của thành viên khác. Bộ cài chưa ký số và chưa thử trên thiết bị thật. Tôi dùng AI (Claude Code) làm trợ lý và điều đó được khai báo trong kho mã.
+b_app|Ứng dụng web
+b_dl|Tải xuống
+b_repo|Kho mã của đội
+th_field|Hạng mục
+th_value|Chi tiết
+f_event|Sự kiện
+v_event|NASA Space Apps Challenge 2026, điểm Santiago
+f_chal|Thử thách
+v_chal|Planet X and SPHEREx, mức nâng cao
+f_dates|Ngày
+v_dates|thứ Bảy 14 và Chủ nhật 15 tháng 11 năm 2026
+f_pitch|Trình bày
+v_pitch|2 phút thuyết trình và 2 câu hỏi
+f_ai|Dùng AI
+v_ai|được phép, bắt buộc khai báo khi nộp
+f_judge|Tiêu chí chấm
+v_judge|tác động, sáng tạo, tính đúng đắn, mức liên quan và trình bày
+d_h_what|Là gì và không là gì
+w1|Đây là trình xem: con người là người phát hiện thay đổi.
+w2|Không phải bộ phát hiện tự động hay mô hình video.
+w3|Dành cho bất kỳ ai, không riêng nhà thiên văn.
+w4|So với WiseView, đội thêm trục phổ 102 dải của SPHEREx vào việc nhấp nháy giữa các ngày.
+d_h_test|Năm đối tượng kiểm thử
+test_intro|Đề bài nêu tên năm đối tượng, dùng làm tiêu chí nghiệm thu.
+th_obj|Đối tượng
+th_type|Loại
+th_see|Cần thấy gì
+ob1_t|sao lùn nâu lạnh
+ob1_s|chuyển động; mờ trong một lần chụp
+ob2_t|sao lùn đỏ biến quang
+ob2_s|chuyển động; làm bão hòa ảnh
+ob3_t|cặp sao lùn nâu
+ob3_s|chuyển động rõ nhất trong năm
+ob4_t|sao biến quang T Tauri
+ob4_s|đổi độ sáng; làm bão hòa ảnh
+ob5_t|sao biến quang Mira chu kỳ dài
+ob5_s|đường cong ánh sáng
+d_h_arch|Kiến trúc: hai đường
+arch_a|không backend: Aladin Lite tải khối HiPS của SPHEREx do IRSA công bố, có thanh trượt bước sóng và danh mục.
+arch_b|có backend: FastAPI hỏi SIA2 theo vị trí, lấy ảnh, gom theo dải, trừ ánh sáng hoàng đạo, căn chỉnh và trả ảnh theo thứ tự thời gian.
+th_dec|Quyết định
+th_why|Lý do
+dc1|Dữ liệu đi qua backend
+dc1w|IRSA không trả lời kèm CORS: trình duyệt không thể xin dữ liệu trực tiếp.
+dc2|Đọc theo khoảng HTTP
+dc2w|Mỗi ảnh đầy đủ khoảng 4 MB; đọc theo khoảng chỉ lấy pixel cần dùng.
+dc3|Phản hồi từng phần
+dc3w|Chuỗi đầy đủ chạy trực tiếp quá lâu: giao phần đã xong rồi xin phần còn lại.
+dc4|Bộ đệm và năm vùng tính sẵn
+dc4w|Bản demo không phụ thuộc IRSA hay mạng của hội trường.
+d_h_team|Đội
+team_intro|Sáu người với vai trò tách bạch ngay giờ đầu, xoay quanh một hợp đồng API.
+th_code|Vai trò
+th_does|Trách nhiệm
+ro1|Truy cập dữ liệu (vai trò của tôi)
+ro2|Khung ảnh và phổ
+ro3|Giao diện trình xem
+ro4|Bầu trời và khám phá
+ro5|Điều phối và triển khai
+ro6|Văn bản và nội dung
+d_h_mine|Chi tiết phần của tôi
+th_what|Gồm những gì
+th_pr|Tham chiếu
+d_h_time|Dòng thời gian phiên bản
+time_intro|Bảy bản phát hành được đăng trong kho của đội trong thời gian hackathon; liên kết trỏ đến bản sao công khai.
+th_ver|Phiên bản
+th_when|Giờ Santiago
+day_sat|T7 14
+day_sun|CN 15
+rv1|Chỉ PWA; trình xem đã có trên web.
+rv2|Các tệp chạy gốc đầu tiên: Windows, macOS, Linux và Android.
+rv3|Trạng thái danh mục có thử lại, ứng viên chuyển động, vùng tính sẵn và phép trừ giữa các ngày.
+rv4|Phổ SPHEREx và loại khả dĩ trong chế độ khám phá.
+rv5|Chế độ đơn giản và khoa học, hướng dẫn hai ngôn ngữ và bình luận của khán giả.
+rv6|Phân tích Doppler và chuyển động riêng; dự phòng khi IRSA không phản hồi.
+rv7|Tên AstroTrack, trang Tải xuống, màn hình mở đầu mới và một phiên bản.
+d_h_tech|Công nghệ theo lớp
+th_layer|Lớp
+ly_back|Dữ liệu và backend
+ly_view|Trình xem
+ly_apps|Ứng dụng cài đặt được
+ly_deploy|Triển khai và bàn giao
+ly_sources|Nguồn dữ liệu
+d_h_deliv|Nộp bài và trình bày
+dv1|Kịch bản hai phút với bản demo tự chạy và thuyết minh bằng phụ đề.
+dv2|Bài nộp yêu cầu tên và tóm tắt, liên kết demo, nguồn dữ liệu và khai báo dùng AI.
+dv3|Ghi công nguyên văn sứ mệnh SPHEREx trong công cụ và README.
+d_h_learn|Nên lặp lại và nên cải thiện
+learn_intro|Bài học ghi trong tài liệu dự án.
+keep|Lặp lại
+improve|Cải thiện
+k1|Chốt hợp đồng API ngay giờ đầu để làm song song.
+k2|Đo trước khi quyết: khảo sát dữ liệu đã đổi kiến trúc.
+k3|Có phương án B rõ ràng: vùng tính sẵn và video.
+i1|Giữ hợp đồng khớp với mã: kiểm tra phát hiện mười khác biệt.
+i2|Kiểm toàn bộ triển khai trước hạn: backend còn ở phiên bản 0.0.1.
+i3|Thử với người ngoài chủ đề và trên thiết bị thật.
+i4|Gắn phiên bản bộ cài vào thẻ ngay từ đầu.
+d_h_ai|Dùng AI
+ai_text|Tôi dùng Claude Code làm trợ lý lập trình để viết và rà mã các phần bàn giao, chạy kiểm thử, soạn phân tích nhất quán và đăng bản phát hành; tôi đã rà soát và công bố phần việc đó.
+d_h_limits|Giới hạn đã khai báo
+l1|Trình xem, thiết kế và phần backend còn lại là công sức của thành viên khác.
+l2|Bộ cài chưa ký số và chưa thử trên thiết bị thật.
+l3|Phổ do công cụ hiển thị chỉ mang tính tham khảo, chưa đạt chuẩn khoa học.
+l4|Nội dung này mô tả đóng góp của tôi, không phải kết quả hackathon.
+d_h_more|Tài liệu chuyên sâu
+more_intro|Nghiên cứu đầy đủ về dự án nằm trong kho tải xuống, bằng tiếng Tây Ban Nha.
+doc1|Dự án
+doc2|Kiến trúc
+doc3|API
+doc4|Dữ liệu SPHEREx
+doc5|Backend
+doc6|Ứng dụng và bản phát hành
+doc7|Rủi ro và kiểm tra
+doc8|Thuyết trình và nộp bài

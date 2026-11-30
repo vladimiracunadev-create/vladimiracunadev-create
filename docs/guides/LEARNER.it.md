@@ -29,8 +29,8 @@ Non sai da dove cominciare? Il [Lifelong Learning Ecosystem](https://github.com/
 
 ## Da sapere
 
-- **Psicometria:** 40 lezioni previste, 5 scritte.
-- **Framework a confronto:** 149 lezioni previste, 70 costruite.
+- **Psicometria:** 200 / 200 · Le lezioni sono scritte; non hanno avuto revisione tra pari.
+- **Framework a confronto:** 149 lezioni previste, 113 costruite.
 - **Machine Operator:** ancora nessun simulatore eseguibile.
 - **Astronomia e aerospaziale:** programma completo, ora incluso nel conteggio; [Curricula Tecnici Completi](../ECOSYSTEM.it.md#curricula).
 - I programmi sono formazione indipendente; non rilasciano titoli né certificazioni.
@@ -38,3 +38,5 @@ Non sai da dove cominciare? Il [Lifelong Learning Ecosystem](https://github.com/
 ## Passo successivo
 
 Consulta i [Curricula Tecnici Completi](../ECOSYSTEM.it.md#curricula), scegline uno e clonalo o aprine il sito.
+
+👉 [Ambito educativo](../EDUCATION.it.md)

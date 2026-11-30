@@ -141,15 +141,21 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 👉 **[عرض المنظومة كاملة](docs/ECOSYSTEM.ar.md)** · [🍴 forks لمشاريع أطراف ثالثة](docs/ECOSYSTEM.ar.md#forks)
 
+<a id="education"></a>
+
+## 🎓 النطاق التعليمي
+
+![🎓 النطاق التعليمي](docs/img/education.ar.b2902f78.svg)
+
+👉 **[توثيق معمّق](docs/EDUCATION.ar.md)** · [جدول المناهج ونطاقها](docs/ECOSYSTEM.ar.md#curricula)
+
 <a id="hackathon"></a>
 
 ## 🛰️ هاكاثون NASA Space Apps 2026
 
-شاركتُ في **NASA Space Apps Challenge 2026** (سانتياغو، 14 و15 نوفمبر)، في تحدي *Planet X and SPHEREx*، ضمن فريق من 6 أشخاص. المنتج هو **AstroTrack · SPHEREx**: عارض ويب تُكتب فيه إحداثيات من السماء فتظهر تلك المنطقة كتسلسل من صور SPHEREx عبر الزمن، بالاعتماد على بيانات NASA/IPAC IRSA.
+![🛰️ هاكاثون NASA Space Apps 2026](docs/img/hackathon.ar.477bc0a4.svg)
 
-- **دوري:** الوصول إلى البيانات (استعلامات IRSA مع ذاكرة تخزين مؤقت وحساب مسبق لحقول العرض التجريبي)، والتغليف (PWA ومثبّتات سطح المكتب بـ Tauri وملف APK لأندرويد بـ Capacitor)، وواجهة «التنزيلات»، وتدقيق الاتساق بين التوثيق والشيفرة.
-- **تسليم يمكن التحقق منه:** يجمع [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) 7 إصدارات (من v0.1.0 إلى v0.4.2) مع مجاميع SHA-256 · [تطبيق الويب](https://spherex-planet-x-tau.vercel.app/) · [مستودع الفريق](https://github.com/mauriciovalenzuela742/SPHEREX).
-- **حدود معلنة:** العارض والتصميم وبقية الواجهة الخلفية من عمل أعضاء آخرين في الفريق؛ المثبّتات غير موقّعة ولم تُختبر على أجهزة حقيقية؛ استخدمتُ الذكاء الاصطناعي (Claude Code) مساعدًا كما هو معلن في المستودع. هذا يصف مساهمتي لا نتيجة الهاكاثون.
+👉 **[توثيق معمّق](docs/HACKATHON.ar.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [تطبيق الويب](https://spherex-planet-x-tau.vercel.app/) · [مستودع الفريق](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 ## 🧠المعايير التي أطبقها في جميع أنحاء المخازن
 

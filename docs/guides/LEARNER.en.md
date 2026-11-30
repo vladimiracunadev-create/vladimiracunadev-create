@@ -29,8 +29,8 @@ Not sure where to go? The [Lifelong Learning Ecosystem](https://github.com/vladi
 
 ## Good to know
 
-- **Psychometrics:** 40 classes planned, 5 written.
-- **Compared frameworks:** 149 classes planned, 70 built.
+- **Psychometrics:** 200 / 200 · The lessons are written; they have not been peer reviewed.
+- **Compared frameworks:** 149 classes planned, 113 built.
 - **Machine Operator:** no runnable simulator yet.
 - **Astronomy and aerospace:** a complete program, now included in the count; [see details](../ECOSYSTEM.en.md#curricula).
 - The programs are independent training; they grant no degrees or certifications.
@@ -38,3 +38,5 @@ Not sure where to go? The [Lifelong Learning Ecosystem](https://github.com/vladi
 ## Next step
 
 See the [full table of programs](../ECOSYSTEM.en.md#curricula), pick one, and clone it or open its site.
+
+👉 [Educational scope](../EDUCATION.en.md)

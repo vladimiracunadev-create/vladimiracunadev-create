@@ -141,15 +141,21 @@ Praktyczna część profilu mieści się w osobnym dokumencie: oprogramowanie do
 
 👉 **[Zobacz pełny ekosystem](docs/ECOSYSTEM.pl.md)** · [🍴 Forki projektów osób trzecich](docs/ECOSYSTEM.pl.md#forks)
 
+<a id="education"></a>
+
+## 🎓 Zakres edukacyjny
+
+![🎓 Zakres edukacyjny](docs/img/education.pl.24aac632.svg)
+
+👉 **[Pogłębiona dokumentacja](docs/EDUCATION.pl.md)** · [Tabela programów i ich zakres](docs/ECOSYSTEM.pl.md#curricula)
+
 <a id="hackathon"></a>
 
 ## 🛰️ Hackathon NASA Space Apps 2026
 
-Wziąłem udział w **NASA Space Apps Challenge 2026** (Santiago, 14–15 listopada), w wyzwaniu *Planet X and SPHEREx*, w 6-osobowym zespole. Produkt to **AstroTrack · SPHEREx**: przeglądarkowy podgląd, w którym wpisuje się współrzędne nieba i widzi ten obszar jako sekwencję obrazów SPHEREx w czasie, na danych NASA/IPAC IRSA.
+![🛰️ Hackathon NASA Space Apps 2026](docs/img/hackathon.pl.46653115.svg)
 
-- **Moja część:** dostęp do danych (zapytania do IRSA z pamięcią podręczną i wstępnie obliczone pola dema), pakowanie (PWA, instalatory desktopowe w Tauri i APK Androida w Capacitor), widok „Pobieranie” oraz audyt spójności dokumentacji z kodem.
-- **Weryfikowalne dostarczenie:** [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) zbiera 7 wydań (od v0.1.0 do v0.4.2) z sumami SHA-256 · [aplikacja web](https://spherex-planet-x-tau.vercel.app/) · [repozytorium zespołu](https://github.com/mauriciovalenzuela742/SPHEREX).
-- **Deklarowane ograniczenia:** podgląd, projekt i reszta backendu to praca innych osób z zespołu; instalatory nie są podpisane i nie testowano ich na prawdziwych urządzeniach; używałem AI (Claude Code) jako asystenta, co jest zadeklarowane w repozytorium. To opisuje mój wkład, a nie wynik hackathonu.
+👉 **[Pogłębiona dokumentacja](docs/HACKATHON.pl.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Aplikacja WWW](https://spherex-planet-x-tau.vercel.app/) · [Repozytorium zespołu](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 ## 🧠Normy I stosowane w różnych repozytoriach
 

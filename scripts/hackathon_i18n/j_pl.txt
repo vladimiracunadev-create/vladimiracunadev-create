@@ -1,0 +1,156 @@
+@@ pl
+title|Hackathon NASA Space Apps 2026
+intro|Mój wkład w NASA Space Apps Challenge 2026: wyzwanie, produkt, jego działanie, co zrobiłem, przebieg weekendu, decyzje techniczne, wnioski i ograniczenia.
+g_note|mój wkład w 6-osobowym zespole; to nie jest wynik hackathonu
+k_team|osób w zespole
+k_time|godzin hackathonu
+k_rel|opublikowanych wydań
+k_find|ustaleń audytu
+chal_h|Wyzwanie
+chal|Planet X and SPHEREx: stworzyć publiczne narzędzie WWW pokazujące obrazy fragmentu nieba z teleskopu SPHEREx w czasie, aby zobaczyć, co się zmienia.
+flow_h|Jak działa AstroTrack · SPHEREx
+mine|moja część
+fl1_t|1. Współrzędne
+fl1_d|rektascensja i deklinacja wpisane przez dowolną osobę
+fl2_t|2. Dane NASA
+fl2_d|NASA/IPAC IRSA przez SIA2, z pamięcią podręczną na dysku i ponawianiem
+fl3_t|3. Przetwarzanie
+fl3_d|FastAPI grupuje według pasm, odejmuje światło zodiakalne, wyrównuje i normalizuje
+fl4_t|4. Przeglądarka
+fl4_d|obrazy jako sekwencja w czasie, z Aladin Lite
+fl_apps|Instalowalne aplikacje produktu: PWA, desktop w Tauri i Android w Capacitor
+fl5|Ścieżka zapasowa bez backendu: Aladin Lite pokazuje niebo SPHEREx, nawet gdy API zawiedzie.
+m_h|Moja część
+m1_t|Dostęp do danych (rola D1)
+m1_d|Zapytania do IRSA z pamięcią na dysku, endpoint /api/epochs, ponawianie przy błędach 502 i wstępne obliczenie 5 pól demonstracyjnych.
+m2_t|Instalowalne aplikacje
+m2_d|Interfejs mobilny i PWA; instalatory desktopowe w Tauri i APK dla Androida w Capacitor.
+m3_t|Widok pobierania
+m3_d|Przyciski dla platform, wykrywanie urządzenia i instrukcje instalacji w sieci.
+m4_t|Jedna wersja
+m4_d|Wersja instalatorów i APK pochodzi z tagu wydania; v0.4.2 to pierwsza spójna.
+m5_t|Audyt spójności
+m5_d|Dokumentacja wobec kodu: 10 ustaleń zgłoszonych jako issue i 46 uruchomionych testów backendu.
+m6_t|Weryfikowalne dostarczenie
+m6_d|Publiczne repozytorium z kopią 7 wydań, sumami SHA-256 i stroną pobierania.
+time_h|Weekend (czas Santiago)
+t_start|start · sobota 14, 10:00
+t_end|termin oddania · niedziela 15, 11:00
+t_note|Każdy punkt to wydanie opublikowane w repozytorium zespołu.
+tech_h|Technologie produktu
+limits|Przeglądarka, projekt i reszta backendu to praca innych członków zespołu. Instalatory nie są podpisane ani testowane na prawdziwym sprzęcie. Korzystałem z AI (Claude Code) jako asystenta i jest to zadeklarowane w repozytorium.
+b_app|Aplikacja WWW
+b_dl|Pobieranie
+b_repo|Repozytorium zespołu
+th_field|Aspekt
+th_value|Szczegóły
+f_event|Wydarzenie
+v_event|NASA Space Apps Challenge 2026, Santiago
+f_chal|Wyzwanie
+v_chal|Planet X and SPHEREx, poziom zaawansowany
+f_dates|Daty
+v_dates|sobota 14 i niedziela 15 listopada 2026
+f_pitch|Prezentacja
+v_pitch|2 minuty prezentacji i 2 pytania
+f_ai|Użycie AI
+v_ai|dozwolone, z obowiązkową deklaracją przy oddaniu
+f_judge|Kryteria jury
+v_judge|wpływ, kreatywność, poprawność, trafność i prezentacja
+d_h_what|Czym jest, a czym nie
+w1|To przeglądarka: zmiany wykrywa człowiek.
+w2|Nie jest automatycznym detektorem ani modelem wideo.
+w3|Powstała dla każdego, nie tylko dla astronomów.
+w4|Względem WiseView zespół dodał do migania między datami oś widmową SPHEREx ze 102 pasmami.
+d_h_test|Pięć obiektów testowych
+test_intro|Treść wyzwania wymienia pięć obiektów, które posłużyły za kryterium akceptacji.
+th_obj|Obiekt
+th_type|Typ
+th_see|Co powinno być widać
+ob1_t|chłodny brązowy karzeł
+ob1_s|ruch; słaby na pojedynczej ekspozycji
+ob2_t|zmienny czerwony karzeł
+ob2_s|ruch; przesyca obraz
+ob3_t|para brązowych karłów
+ob3_s|najwyraźniejszy ruch z całej piątki
+ob4_t|gwiazda zmienna T Tauri
+ob4_s|zmiana jasności; przesyca obraz
+ob5_t|długookresowa mirydy
+ob5_s|krzywa blasku
+d_h_arch|Architektura: dwie ścieżki
+arch_a|bez backendu: Aladin Lite wczytuje kostkę HiPS SPHEREx z IRSA, z suwakiem długości fali i katalogami.
+arch_b|z backendem: FastAPI odpytuje SIA2 według pozycji, pobiera obrazy, grupuje je według pasm, odejmuje światło zodiakalne, wyrównuje i zwraca obrazy uporządkowane w czasie.
+th_dec|Decyzja
+th_why|Powód
+dc1|Dane idą przez backend
+dc1w|IRSA nie odpowiada z CORS: przeglądarka nie może pobrać tych danych bezpośrednio.
+dc2|Odczyt zakresami HTTP
+dc2w|Pełny obraz waży około 4 MB; zakresami pobiera się tylko potrzebne piksele.
+dc3|Odpowiedź częściowa
+dc3w|Pełna sekwencja na żywo trwa za długo: oddaje się to, co gotowe, i dopytuje o resztę.
+dc4|Pamięć podręczna i pięć gotowych pól
+dc4w|Demo nie zależy ani od IRSA, ani od sieci na sali.
+d_h_team|Zespół
+team_intro|Sześć osób z rolami rozdzielonymi od pierwszej godziny, wokół kontraktu API.
+th_code|Rola
+th_does|Odpowiedzialność
+ro1|Dostęp do danych (moja rola)
+ro2|Klatki i widmo
+ro3|Interfejs przeglądarki
+ro4|Niebo i odkrywanie
+ro5|Koordynacja i wdrożenie
+ro6|Teksty i treści
+d_h_mine|Moja część szczegółowo
+th_what|Co obejmuje
+th_pr|Odniesienie
+d_h_time|Oś czasu wersji
+time_intro|Siedem wydań opublikowano w repozytorium zespołu podczas hackathonu; linki prowadzą do publicznej kopii.
+th_ver|Wersja
+th_when|Czas Santiago
+day_sat|sob. 14
+day_sun|niedz. 15
+rv1|Tylko PWA; przeglądarka była już opublikowana w sieci.
+rv2|Pierwsze natywne pliki: Windows, macOS, Linux i Android.
+rv3|Stan katalogów z ponawianiem, ruchomi kandydaci, gotowe pola i różnica między datami.
+rv4|Widmo SPHEREx i prawdopodobny typ w trybie odkrywania.
+rv5|Widok prosty i tryb naukowy, samouczek w dwóch językach i komentarze publiczności.
+rv6|Analiza Dopplera i ruchu własnego; zapas, gdy IRSA nie odpowiada.
+rv7|Nazwa AstroTrack, widok pobierania, nowy ekran startowy i jedna wersja.
+d_h_tech|Technologie według warstw
+th_layer|Warstwa
+ly_back|Dane i backend
+ly_view|Przeglądarka
+ly_apps|Instalowalne aplikacje
+ly_deploy|Wdrożenie i dostarczenie
+ly_sources|Źródła danych
+d_h_deliv|Oddanie i prezentacja
+dv1|Dwuminutowy scenariusz z demem działającym samodzielnie i opisanym napisami.
+dv2|Wymagano nazwy i streszczenia, linku do dema, źródeł danych i deklaracji użycia AI.
+dv3|Dosłowne przypisanie misji SPHEREx w narzędziu i w README.
+d_h_learn|Co powtórzyć, co poprawić
+learn_intro|Wnioski zapisane w dokumentacji projektu.
+keep|Powtórzyć
+improve|Poprawić
+k1|Ustalić kontrakt API w pierwszej godzinie, aby pracować równolegle.
+k2|Mierzyć przed decyzją: badanie danych zmieniło architekturę.
+k3|Mieć widoczny plan B: gotowe pola i film.
+i1|Utrzymywać kontrakt zgodny z kodem: audyt znalazł dziesięć różnic.
+i2|Sprawdzić całe wdrożenie przed terminem: backend został w wersji 0.0.1.
+i3|Testować z osobami spoza tematu i na prawdziwych urządzeniach.
+i4|Od początku powiązać wersję instalatorów z tagiem.
+d_h_ai|Użycie AI
+ai_text|Korzystałem z Claude Code jako asystenta programowania: do pisania i przeglądu kodu części dostawczych, uruchamiania testów, opracowania analizy spójności i publikacji wydań; tę pracę sam sprawdziłem i opublikowałem.
+d_h_limits|Zadeklarowane ograniczenia
+l1|Przeglądarka, projekt i reszta backendu to praca innych członków zespołu.
+l2|Instalatory nie są podpisane ani testowane na prawdziwym sprzęcie.
+l3|Widma pokazywane przez narzędzie są orientacyjne, nie naukowej jakości.
+l4|To opis mojego wkładu, a nie wynik hackathonu.
+d_h_more|Pogłębiona dokumentacja
+more_intro|Pełne opracowanie projektu znajduje się w repozytorium pobrań, po hiszpańsku.
+doc1|Projekt
+doc2|Architektura
+doc3|API
+doc4|Dane SPHEREx
+doc5|Backend
+doc6|Aplikacje i wydania
+doc7|Ryzyka i audyt
+doc8|Prezentacja i oddanie

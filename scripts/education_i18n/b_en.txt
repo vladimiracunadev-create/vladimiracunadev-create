@@ -1,0 +1,165 @@
+@@ en
+title|Educational scope
+intro|The educational scope in one place: what can be learned or taught, for whom, in which format, with what backing and with what limits. It is my own material published in open repositories; it is not an institution and awards no degrees.
+g_note|published learning material, with declared status and limits
+k_prog|sequential programs
+k_class|curriculum lessons
+k_areas|learning areas
+k_apps|apps from age 10
+k_hours|declared hours
+a_school|School path
+a_school_who|Students from grade 1 to grade 12, young people and adults, and anyone preparing lessons
+a_school_use|Prepare and study lessons by learning objective, from the web portal or in Markdown.
+a_teach|Teaching and assessment
+a_teach_who|Teachers, trainers, instructional designers and people who apply assessments
+a_teach_use|Design lessons and activities with declared evidence, and understand how an instrument is built and validated.
+a_soft|Software and data
+a_soft_who|From first-time programmers to development teams
+a_soft_use|Learn the fundamentals and compare languages, frameworks and databases with code that runs.
+a_ai|AI, cloud, security and games
+a_ai_who|Technical profiles who are specialising
+a_ai_use|Practise with notebooks and labs: models, cloud, cybersecurity, blockchain and video games.
+a_biz|Business and management
+a_biz_who|Founders, managers, and sales and finance teams
+a_biz_use|Start and run a company, understand finance, sell and lead teams with cases and templates.
+a_sci|Science, design and trades
+a_sci_who|Independent study of astronomy, architecture and machine operation
+a_sci_use|Study with traceable sources; it does not license anyone to practise a profession or trade.
+g_school1|↳ General education, 12 grades: 8,841 · 4,152 learning objectives
+g_school2|↳ Academic electives 1,560 · Vocational-technical 2,745 (35 specialities)
+g_school3|↳ Young people and adults (EPJA) 1,680 · human review pending
+g_compass|Compass: Lifelong Learning Ecosystem, 30 journeys in 6 areas (adds no programs)
+g_limits|Independent learning: it awards no degrees or certifications. This evidences the design and production of learning material; formal teaching and learning outcomes require separate evidence.
+h_map|Map by area
+h_key|How to read the tables
+key_state|Status declared by each program:
+h_formats|How you learn
+h_proof|What backs it
+h_apps|Learning from age 10
+h_school|Inside the school path
+h_teach|Training those who teach
+h_data|From learning material to AI data
+h_roles|Education roles and gaps
+h_limits|Limits
+h_next|Continue
+f_w|Website
+f_n|Notebooks
+f_l|Runnable labs
+f_a|Offline app
+f_p|PDF manual
+f_g|Glossary
+f_m|LMS export
+p1|A workflow counts the lessons every week from real structure or a declared source; the figure is not typed by hand.
+p2|Several programs run their demonstrations, contracts or tests in CI: a claim fails if it stops being true.
+p3|Each program declares its editorial status and limits; publishing is not the same as human review.
+p4|Data derived for AI keeps its provenance, licence and evaluation split.
+app_violin|My Violin Adventure
+app_guitar|My Guitar Adventure
+app_cueca|Pañuelo al Viento (cueca)
+app_violin_d|Chromatic tuner, metronome driven by the audio clock and songs with real violin · 6 worlds · from age 10 · Tauri 2 + React
+app_guitar_d|6-string tuner, drift-free metronome and 11 recorded real guitar notes · 6 worlds · from age 10
+app_cueca_d|8 levels, 72 activities and a six-pulse lab (3+3 and 2+2+2) · from age 10 · Flutter
+u_lessons|lessons
+u_levels|grades
+u_oa|learning objectives
+u_guides|subject guides
+u_parts|parts
+u_activities|classroom activities
+u_diagrams|diagrams
+u_routes|learning routes
+u_instruments|runnable instruments
+u_items|items
+u_sheets|instrument sheets
+u_stages|stages
+u_impl|implementations
+u_langs|languages
+u_built|lessons built
+u_sources|sources
+u_engines|engines
+u_tests|tests
+u_lessons_app|lessons inside the app
+u_demos|demonstrations
+u_notebooks|notebooks
+u_terms|glossary terms
+u_modules|modules
+u_papers|foundational papers
+u_labs|labs
+u_certs|mapped certifications
+u_practices|practices
+u_checks|checks
+u_pages|manual pages
+u_cases|cases
+u_metrics|metrics
+u_templates|templates
+u_areas|areas
+u_blocks|blocks
+u_sims|simulators
+u_workshops|mission workshops
+u_sessions|integrating sessions
+u_machines|machines
+u_subjects|subjects
+u_specialties|specialities
+u_records|records
+s_ci|Verified in CI
+s_ci_d|The program's demonstrations, contracts or tests run in continuous integration.
+s_evid|Declared evidence
+s_evid_d|Each lesson declares its evidence status and limits.
+s_human|Human review pending
+s_human_d|Internal development is complete; review by specialists is missing.
+s_peer|Not peer reviewed
+s_peer_d|The lessons are written; they have not been peer reviewed.
+s_e0|E0 · to be reviewed
+s_e0_d|Text written, pending subject review and the author's approval.
+s_building|Under construction
+s_building_d|113 of 149 lessons are built; the rest are skeletons.
+s_nosim|No simulator
+s_nosim_d|Learning content is available; there is no runnable simulator yet.
+s_repo|See repository
+s_repo_d|Editorial status and limits are declared in the repository itself.
+th_area|Area
+th_who|For whom
+th_progs|Programs
+th_class|Lessons
+total|Total
+th_use|What it enables
+th_prog|Program
+th_struct|Structure · hours
+th_format|Formats
+th_evid|Declared evidence
+th_state|Status
+th_block|Block
+th_detail|Detail
+th_app|App
+th_role|Role
+th_fit|Classification
+th_gap|Gap
+sc_gen|General education, grades 1 to 12
+sc_hc|Academic electives (grades 11 and 12)
+sc_tp|Vocational-technical education (grades 11 and 12)
+sc_epja|Education for young people and adults (EPJA)
+sc_integr|Integrated cross-curricular experiences
+sc_note|The first four rows add up to the program's lessons; cross-curricular experiences are counted separately and are not independent lessons. Independent education project: it does not represent Chile's Ministry of Education.
+t1|25 parts and 750 hours: from learning and human development to inclusion, curriculum, didactics, assessment, school climate, educational AI, school leadership and research.
+t2|Coverage by cycle: early childhood, primary, secondary, vocational-technical and adult education.
+t3|60 classroom activities in six families, filterable by age, subject, mode and context.
+t4|Glossary of 1,097 terms, 325 diagrams, 14 role-based career routes and a package exportable to an LMS.
+data_text|Program material can be turned into data to evaluate or fine-tune models, keeping provenance and licence. The first pack covers Chilean grade 1; it was produced with AI assistance and has no professional human review.
+hours_note|Declared hours: {h} across {p} programs. No figure is published here for the others, and none is estimated.
+roles_intro|Classification taken from the role matrix: CT, transferable competence; PP, possible application. It does not mean accredited teaching experience.
+r_trainer|Technical Trainer
+r_design|Instructional Designer
+r_facil|Course facilitator
+r_coord|Academic coordinator
+r_teacher|Lecturer in technical or higher education
+r_trainer_gap|Teaching hours, assessments and testimonials; adult facilitation.
+r_design_gap|External pedagogical validation and measurement of learning.
+r_facil_gap|Evidence of live sessions and participant results.
+r_coord_gap|Management of teachers and students, education regulations and academic results.
+r_teacher_gap|Teaching degree or accreditation required by the institution, formal teaching hours and student results.
+l_roles|See the full role matrix
+l_curricula|Curriculum table and its scope
+l_learner|Guide to learning or teaching
+x1|It awards no degrees, diplomas or certifications.
+x2|This profile publishes no measurements of learning outcomes.
+x3|Specialist human review is pending in the school path and in astronomy (E0).
+x4|It does not accredit formal teaching: that experience is documented separately.

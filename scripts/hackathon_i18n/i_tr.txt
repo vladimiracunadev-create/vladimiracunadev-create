@@ -1,0 +1,156 @@
+@@ tr
+title|NASA Space Apps Hackathon 2026
+intro|NASA Space Apps Challenge 2026'daki katkım: görev, ürün, nasıl çalıştığı, ne yaptığım, hafta sonunun zaman çizelgesi, teknik kararlar, dersler ve sınırlar.
+g_note|6 kişilik ekipteki katkım; bir hackathon sonucu değil
+k_team|ekipteki kişi
+k_time|hackathon saati
+k_rel|yayımlanan sürüm
+k_find|denetim bulgusu
+chal_h|Görev
+chal|Planet X and SPHEREx: SPHEREx teleskobunun bir gökyüzü parçasına ait görüntülerini zaman içinde gösteren, neyin değiştiğini görmeye yarayan herkese açık bir web aracı yapmak.
+flow_h|AstroTrack · SPHEREx nasıl çalışır
+mine|benim payım
+fl1_t|1. Koordinatlar
+fl1_d|herhangi birinin yazdığı sağ açıklık ve dik açıklık
+fl2_t|2. NASA verisi
+fl2_d|SIA2 ile NASA/IPAC IRSA, disk önbelleği ve yeniden deneme
+fl3_t|3. İşleme
+fl3_d|FastAPI banda göre gruplar, zodyak ışığını çıkarır, hizalar ve normalleştirir
+fl4_t|4. Görüntüleyici
+fl4_d|Aladin Lite ile zaman sıralı görüntüler
+fl_apps|Ürünün kurulabilir uygulamaları: PWA, Tauri ile masaüstü ve Capacitor ile Android
+fl5|Arka uçsuz yedek yol: API çökse de Aladin Lite SPHEREx gökyüzünü gösterir.
+m_h|Benim payım
+m1_t|Veri erişimi (D1 rolü)
+m1_d|Disk önbellekli IRSA sorguları, /api/epochs uç noktası, 502 hatalarında yeniden deneme ve demodaki 5 alanın önceden hesaplanması.
+m2_t|Kurulabilir uygulamalar
+m2_d|Mobil arayüz ve PWA; Tauri ile masaüstü kurulumları ve Capacitor ile Android APK.
+m3_t|İndirmeler görünümü
+m3_d|Platforma göre düğmeler, cihaz algılama ve web'de kurulum yönergeleri.
+m4_t|Tek sürüm
+m4_d|Kurulum ve APK sürümü yayın etiketinden gelir; v0.4.2 ilk tutarlı olandır.
+m5_t|Tutarlılık denetimi
+m5_d|Koda karşı belgeler: 10 bulgu issue olarak kaydedildi ve 46 arka uç testi çalıştırıldı.
+m6_t|Doğrulanabilir teslim
+m6_d|7 sürümün kopyası, SHA-256 özetleri ve indirme sayfası içeren herkese açık depo.
+time_h|Hafta sonu (Santiago saati)
+t_start|başlangıç · 14 Cumartesi, 10:00
+t_end|teslim sonu · 15 Pazar, 11:00
+t_note|Her nokta ekip deposunda yayımlanan bir sürümdür.
+tech_h|Ürün teknolojileri
+limits|Görüntüleyici, tasarım ve arka ucun geri kalanı diğer ekip üyelerinin işidir. Kurulum dosyaları imzasızdır ve gerçek cihazlarda denenmemiştir. Yardımcı olarak YZ (Claude Code) kullandım ve bu depoda beyan edilmiştir.
+b_app|Web uygulaması
+b_dl|İndirmeler
+b_repo|Ekip deposu
+th_field|Konu
+th_value|Ayrıntı
+f_event|Etkinlik
+v_event|NASA Space Apps Challenge 2026, Santiago
+f_chal|Görev
+v_chal|Planet X and SPHEREx, ileri düzey
+f_dates|Tarihler
+v_dates|14 Cumartesi ve 15 Pazar, Kasım 2026
+f_pitch|Sunum
+v_pitch|2 dakikalık sunum ve 2 soru
+f_ai|YZ kullanımı
+v_ai|izinli; teslimde beyan zorunlu
+f_judge|Jüri ölçütleri
+v_judge|etki, yaratıcılık, geçerlilik, ilgililik ve sunum
+d_h_what|Nedir, ne değildir
+w1|Bir görüntüleyicidir: değişimi fark eden insandır.
+w2|Otomatik bir algılayıcı veya video modeli değildir.
+w3|Yalnız gökbilimciler için değil, herkes için tasarlandı.
+w4|WiseView'e göre ekip, tarihler arası yanıp sönmeye SPHEREx'in 102 bantlı tayf eksenini ekledi.
+d_h_test|Beş sınama nesnesi
+test_intro|Görev metni, kabul ölçütü olarak kullanılan beş nesne sayar.
+th_obj|Nesne
+th_type|Tür
+th_see|Görülmesi beklenen
+ob1_t|soğuk kahverengi cüce
+ob1_s|hareket; tek pozda soluk
+ob2_t|değişen kırmızı cüce
+ob2_s|hareket; görüntüyü doyurur
+ob3_t|kahverengi cüce çifti
+ob3_s|beşinin en belirgin hareketi
+ob4_t|T Tauri değişen yıldızı
+ob4_s|parlaklık değişimi; görüntüyü doyurur
+ob5_t|uzun dönemli Mira değişeni
+ob5_s|ışık eğrisi
+d_h_arch|Mimari: iki yol
+arch_a|arka uçsuz: Aladin Lite, IRSA'nın yayımladığı SPHEREx HiPS küpünü dalga boyu kaydırıcısı ve kataloglarla yükler.
+arch_b|arka uçlu: FastAPI konuma göre SIA2'yi sorgular, görüntüleri alır, banda göre gruplar, zodyak ışığını çıkarır, hizalar ve zamana göre sıralı görüntü döndürür.
+th_dec|Karar
+th_why|Gerekçe
+dc1|Veri arka uçtan geçer
+dc1w|IRSA CORS ile yanıt vermez: tarayıcı bu veriyi doğrudan isteyemez.
+dc2|HTTP aralık okuması
+dc2w|Her tam görüntü yaklaşık 4 MB; aralıklarla yalnız gereken pikseller istenir.
+dc3|Kısmi yanıt
+dc3w|Canlı tam dizi çok uzun sürer: hazır olan verilir, kalanı istenir.
+dc4|Önbellek ve beş hazır alan
+dc4w|Demo ne IRSA'ya ne salon ağına bağlıdır.
+d_h_team|Ekip
+team_intro|İlk saatten itibaren rolleri ayrılmış altı kişi, bir API sözleşmesi etrafında.
+th_code|Rol
+th_does|Sorumluluk
+ro1|Veri erişimi (benim rolüm)
+ro2|Kareler ve tayf
+ro3|Görüntüleyici arayüzü
+ro4|Gökyüzü ve keşif
+ro5|Koordinasyon ve dağıtım
+ro6|Metin ve içerik
+d_h_mine|Payımın ayrıntısı
+th_what|Neleri kapsar
+th_pr|Başvuru
+d_h_time|Sürüm çizelgesi
+time_intro|Yedi sürüm hackathon sırasında ekip deposunda yayımlandı; bağlantılar herkese açık kopyaya gider.
+th_ver|Sürüm
+th_when|Santiago saati
+day_sat|Cmt 14
+day_sun|Paz 15
+rv1|Yalnız PWA; görüntüleyici zaten web'de yayındaydı.
+rv2|İlk yerel ikililer: Windows, macOS, Linux ve Android.
+rv3|Yeniden denemeli katalog durumu, hareketli adaylar, hazır alanlar ve tarihler arası fark.
+rv4|Keşif modunda SPHEREx tayfı ve olası tür.
+rv5|Basit görünüm ve bilim modu, iki dilde eğitim ve izleyici yorumları.
+rv6|Doppler ve öz hareket çözümlemesi; IRSA yanıt vermezse yedek.
+rv7|AstroTrack adı, İndirmeler görünümü, yeni açılış ekranı ve tek sürüm.
+d_h_tech|Katmanlara göre teknolojiler
+th_layer|Katman
+ly_back|Veri ve arka uç
+ly_view|Görüntüleyici
+ly_apps|Kurulabilir uygulamalar
+ly_deploy|Dağıtım ve teslim
+ly_sources|Veri kaynakları
+d_h_deliv|Teslim ve sunum
+dv1|Kendi kendine çalışan ve altyazıyla anlatılan demolu iki dakikalık metin.
+dv2|Teslimde ad ve özet, demo bağlantısı, veri kaynakları ve YZ kullanım beyanı istendi.
+dv3|Araçta ve README'de SPHEREx görevine birebir atıf.
+d_h_learn|Neyi tekrarlamalı, neyi iyileştirmeli
+learn_intro|Proje belgelerinde kayıtlı dersler.
+keep|Tekrarla
+improve|İyileştir
+k1|Paralel çalışmak için API sözleşmesini ilk saatte sabitlemek.
+k2|Karardan önce ölçmek: veri incelemesi mimariyi değiştirdi.
+k3|Görünür bir B planı bulundurmak: hazır alanlar ve video.
+i1|Sözleşmeyi kodla güncel tutmak: denetim on fark buldu.
+i2|Teslimden önce tüm dağıtımı denetlemek: arka uç 0.0.1 sürümünde kaldı.
+i3|Konu dışındaki kişilerle ve gerçek cihazlarda denemek.
+i4|Kurulum sürümünü baştan etikete bağlamak.
+d_h_ai|YZ kullanımı
+ai_text|Teslim parçalarının kodunu yazıp gözden geçirmek, test çalıştırmak, tutarlılık çözümlemesini yazmak ve sürümleri yayımlamak için Claude Code'u programlama yardımcısı olarak kullandım; bu işi ben inceleyip yayımladım.
+d_h_limits|Beyan edilen sınırlar
+l1|Görüntüleyici, tasarım ve arka ucun geri kalanı diğer ekip üyelerinin işidir.
+l2|Kurulum dosyaları imzasızdır ve gerçek cihazlarda denenmemiştir.
+l3|Aracın gösterdiği tayflar fikir vericidir, bilimsel nitelikte değildir.
+l4|Bu, bir hackathon sonucunu değil, katkımı anlatır.
+d_h_more|Ayrıntılı belgeler
+more_intro|Projenin tam incelemesi indirme deposundadır, İspanyolca.
+doc1|Proje
+doc2|Mimari
+doc3|API
+doc4|SPHEREx verisi
+doc5|Arka uç
+doc6|Uygulamalar ve sürümler
+doc7|Riskler ve denetim
+doc8|Sunum ve teslim

@@ -29,8 +29,8 @@ Bingung harus ke mana? [Lifelong Learning Ecosystem](https://github.com/vladimir
 
 ## Perlu diketahui
 
-- **Psikometri:** 40 kelas direncanakan, 5 ditulis.
-- **Framework yang dibandingkan:** 149 kelas direncanakan, 70 dibangun.
+- **Psikometri:** 200 / 200 · Pelajaran sudah ditulis; belum melalui tinjauan sejawat.
+- **Framework yang dibandingkan:** 149 kelas direncanakan, 113 dibangun.
 - **Machine Operator:** belum ada simulator yang dapat dijalankan.
 - **Astronomi dan dirgantara:** program lengkap, kini termasuk dalam hitungan; [Curricula Teknis Lengkap](../ECOSYSTEM.id.md#curricula).
 - Program adalah pelatihan mandiri; tidak memberikan gelar atau sertifikasi.
@@ -38,3 +38,5 @@ Bingung harus ke mana? [Lifelong Learning Ecosystem](https://github.com/vladimir
 ## Langkah berikutnya
 
 Lihat [Curricula Teknis Lengkap](../ECOSYSTEM.id.md#curricula), pilih satu, lalu clone atau buka situsnya.
+
+👉 [Cakupan pendidikan](../EDUCATION.id.md)

@@ -1,0 +1,156 @@
+@@ id
+title|Hackathon NASA Space Apps 2026
+intro|Kontribusi saya di NASA Space Apps Challenge 2026: tantangannya, produknya, cara kerjanya, apa yang saya kerjakan, linimasa akhir pekan, keputusan teknis, pelajaran, dan batasan.
+g_note|kontribusi saya dalam tim 6 orang; bukan hasil hackathon
+k_team|orang dalam tim
+k_time|jam hackathon
+k_rel|rilis diterbitkan
+k_find|temuan audit
+chal_h|Tantangan
+chal|Planet X and SPHEREx: membuat alat web publik yang menampilkan citra teleskop SPHEREx atas sepetak langit dari waktu ke waktu, untuk melihat apa yang berubah.
+flow_h|Cara kerja AstroTrack · SPHEREx
+mine|bagian saya
+fl1_t|1. Koordinat
+fl1_d|asensio rekta dan deklinasi yang diketik siapa saja
+fl2_t|2. Data NASA
+fl2_d|NASA/IPAC IRSA lewat SIA2, dengan cache disk dan percobaan ulang
+fl3_t|3. Pemrosesan
+fl3_d|FastAPI mengelompokkan per pita, mengurangi cahaya zodiak, menyejajarkan, dan menormalkan
+fl4_t|4. Penampil
+fl4_d|citra sebagai urutan waktu, dengan Aladin Lite
+fl_apps|Aplikasi produk yang bisa dipasang: PWA, desktop dengan Tauri, dan Android dengan Capacitor
+fl5|Jalur cadangan tanpa backend: Aladin Lite menampilkan langit SPHEREx walau API gagal.
+m_h|Bagian saya
+m1_t|Akses data (peran D1)
+m1_d|Kueri ke IRSA dengan cache disk, endpoint /api/epochs, percobaan ulang pada galat 502, dan prahitung 5 bidang demo.
+m2_t|Aplikasi yang bisa dipasang
+m2_d|Antarmuka seluler dan PWA; penginstal desktop dengan Tauri dan APK Android dengan Capacitor.
+m3_t|Tampilan Unduhan
+m3_d|Tombol per platform, deteksi perangkat, dan petunjuk pemasangan di web.
+m4_t|Satu versi
+m4_d|Versi penginstal dan APK diambil dari tag rilis; v0.4.2 adalah yang pertama konsisten.
+m5_t|Audit koherensi
+m5_d|Dokumentasi terhadap kode: 10 temuan dicatat sebagai issue dan 46 tes backend dijalankan.
+m6_t|Serahan terverifikasi
+m6_d|Repositori publik berisi salinan 7 rilis, checksum SHA-256, dan halaman unduhan.
+time_h|Akhir pekan (waktu Santiago)
+t_start|mulai · Sabtu 14, 10:00
+t_end|tenggat pengumpulan · Minggu 15, 11:00
+t_note|Tiap titik adalah rilis yang diterbitkan di repositori tim.
+tech_h|Teknologi produk
+limits|Penampil, desain, dan sisa backend adalah karya anggota tim lain. Penginstal tidak ditandatangani dan tidak diuji pada perangkat nyata. Saya memakai AI (Claude Code) sebagai asisten dan hal itu dinyatakan di repositori.
+b_app|Aplikasi web
+b_dl|Unduhan
+b_repo|Repositori tim
+th_field|Aspek
+th_value|Rincian
+f_event|Acara
+v_event|NASA Space Apps Challenge 2026, lokasi Santiago
+f_chal|Tantangan
+v_chal|Planet X and SPHEREx, tingkat lanjut
+f_dates|Tanggal
+v_dates|Sabtu 14 dan Minggu 15 November 2026
+f_pitch|Presentasi
+v_pitch|pitch 2 menit dan 2 pertanyaan
+f_ai|Penggunaan AI
+v_ai|diizinkan, dengan pernyataan wajib saat pengumpulan
+f_judge|Kriteria juri
+v_judge|dampak, kreativitas, validitas, relevansi, dan presentasi
+d_h_what|Apa ini dan apa bukan
+w1|Ini penampil: manusialah yang mendeteksi perubahan.
+w2|Bukan pendeteksi otomatis atau model video.
+w3|Dirancang untuk siapa saja, bukan hanya astronom.
+w4|Dibanding WiseView, tim menambahkan sumbu spektral SPHEREx, dengan 102 pita, pada kedipan antartanggal.
+d_h_test|Lima objek uji
+test_intro|Pernyataan tantangan menyebut lima objek yang dipakai sebagai kriteria penerimaan.
+th_obj|Objek
+th_type|Jenis
+th_see|Yang diharapkan terlihat
+ob1_t|katai cokelat dingin
+ob1_s|gerak; redup dalam satu eksposur
+ob2_t|katai merah variabel
+ob2_s|gerak; menjenuhkan citra
+ob3_t|pasangan katai cokelat
+ob3_s|gerak paling jelas di antara kelimanya
+ob4_t|bintang variabel T Tauri
+ob4_s|perubahan kecerahan; menjenuhkan citra
+ob5_t|variabel Mira berperiode panjang
+ob5_s|kurva cahaya
+d_h_arch|Arsitektur: dua jalur
+arch_a|tanpa backend: Aladin Lite memuat kubus HiPS SPHEREx terbitan IRSA, dengan penggeser panjang gelombang dan katalog.
+arch_b|dengan backend: FastAPI menanyai SIA2 berdasarkan posisi, mengambil citra, mengelompokkannya per pita, mengurangi cahaya zodiak, menyejajarkannya, dan mengembalikan citra berurut waktu.
+th_dec|Keputusan
+th_why|Alasan
+dc1|Data melewati backend
+dc1w|IRSA tidak menjawab dengan CORS: peramban tidak bisa meminta data itu langsung.
+dc2|Pembacaan rentang HTTP
+dc2w|Tiap citra penuh sekitar 4 MB; dengan rentang hanya piksel yang perlu diminta.
+dc3|Respons sebagian
+dc3w|Urutan langsung yang lengkap terlalu lama: yang siap dikirim, sisanya diminta lagi.
+dc4|Cache dan lima bidang prahitung
+dc4w|Demo tidak bergantung pada IRSA atau jaringan ruangan.
+d_h_team|Tim
+team_intro|Enam orang dengan peran terpisah sejak jam pertama, berpusat pada kontrak API.
+th_code|Peran
+th_does|Tanggung jawab
+ro1|Akses data (peran saya)
+ro2|Bingkai dan spektrum
+ro3|Antarmuka penampil
+ro4|Langit dan penemuan
+ro5|Koordinasi dan penerapan
+ro6|Teks dan konten
+d_h_mine|Bagian saya secara rinci
+th_what|Cakupannya
+th_pr|Rujukan
+d_h_time|Linimasa versi
+time_intro|Ketujuh rilis diterbitkan di repositori tim selama hackathon; tautan menuju salinan publik.
+th_ver|Versi
+th_when|Waktu Santiago
+day_sat|Sab 14
+day_sun|Min 15
+rv1|Hanya PWA; penampil sudah terbit di web.
+rv2|Biner native pertama: Windows, macOS, Linux, dan Android.
+rv3|Status katalog dengan coba lagi, kandidat bergerak, bidang prahitung, dan pengurangan antartanggal.
+rv4|Spektrum SPHEREx dan jenis yang mungkin dalam mode penemuan.
+rv5|Tampilan sederhana dan mode sains, tutorial dua bahasa, dan komentar publik.
+rv6|Analisis Doppler dan gerak diri; cadangan bila IRSA tidak menjawab.
+rv7|Nama AstroTrack, tampilan Unduhan, halaman depan baru, dan satu versi.
+d_h_tech|Teknologi per lapisan
+th_layer|Lapisan
+ly_back|Data dan backend
+ly_view|Penampil
+ly_apps|Aplikasi yang bisa dipasang
+ly_deploy|Penerapan dan serahan
+ly_sources|Sumber data
+d_h_deliv|Pengumpulan dan presentasi
+dv1|Naskah dua menit dengan demo yang berjalan sendiri dan dinarasikan lewat teks.
+dv2|Pengumpulan meminta nama dan ringkasan, tautan demo, sumber data, dan pernyataan penggunaan AI.
+dv3|Atribusi harfiah misi SPHEREx di alat dan di README.
+d_h_learn|Yang diulang dan yang diperbaiki
+learn_intro|Pelajaran yang dicatat dalam dokumentasi proyek.
+keep|Ulangi
+improve|Perbaiki
+k1|Tetapkan kontrak API pada jam pertama agar bisa bekerja paralel.
+k2|Ukur sebelum memutuskan: studi data mengubah arsitektur.
+k3|Miliki rencana B yang terlihat: bidang prahitung dan video.
+i1|Jaga kontrak selaras dengan kode: audit menemukan sepuluh perbedaan.
+i2|Periksa seluruh penerapan sebelum tenggat: backend tertinggal di versi 0.0.1.
+i3|Uji dengan orang di luar topik dan pada perangkat nyata.
+i4|Ikat versi penginstal ke tag sejak awal.
+d_h_ai|Penggunaan AI
+ai_text|Saya memakai Claude Code sebagai asisten pemrograman untuk menulis dan meninjau kode bagian serahan, menjalankan tes, menyusun analisis koherensi, dan menerbitkan rilis; pekerjaan itu saya tinjau dan terbitkan.
+d_h_limits|Batasan yang dinyatakan
+l1|Penampil, desain, dan sisa backend adalah karya anggota tim lain.
+l2|Penginstal tidak ditandatangani dan tidak diuji pada perangkat nyata.
+l3|Spektrum yang ditampilkan alat bersifat indikatif, bukan mutu ilmiah.
+l4|Ini menjelaskan kontribusi saya, bukan hasil hackathon.
+d_h_more|Dokumentasi mendalam
+more_intro|Studi lengkap proyek ada di repositori unduhan, dalam bahasa Spanyol.
+doc1|Proyek
+doc2|Arsitektur
+doc3|API
+doc4|Data SPHEREx
+doc5|Backend
+doc6|Aplikasi dan rilis
+doc7|Risiko dan audit
+doc8|Pitch dan pengumpulan

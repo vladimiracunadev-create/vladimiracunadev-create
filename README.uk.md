@@ -141,15 +141,21 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 👉 **[Переглянути всю екосистему](docs/ECOSYSTEM.uk.md)** · [🍴 Форки сторонніх проєктів](docs/ECOSYSTEM.uk.md#forks)
 
+<a id="education"></a>
+
+## 🎓 Освітнє охоплення
+
+![🎓 Освітнє охоплення](docs/img/education.uk.5e40bf7d.svg)
+
+👉 **[Докладна документація](docs/EDUCATION.uk.md)** · [Таблиця навчальних планів та їх охоплення](docs/ECOSYSTEM.uk.md#curricula)
+
 <a id="hackathon"></a>
 
 ## 🛰️ Хакатон NASA Space Apps 2026
 
-Я брав участь у **NASA Space Apps Challenge 2026** (Сантьяго, 14–15 листопада) у завданні *Planet X and SPHEREx* у команді з 6 осіб. Продукт — **AstroTrack · SPHEREx**: вебпереглядач, де вводяться координати неба, а ця ділянка показується як послідовність знімків SPHEREx у часі, на даних NASA/IPAC IRSA.
+![🛰️ Хакатон NASA Space Apps 2026](docs/img/hackathon.uk.8d365de1.svg)
 
-- **Моя частина:** доступ до даних (запити до IRSA з кешем і наперед обчислені поля демо), пакування (PWA, настільні інсталятори на Tauri та APK для Android на Capacitor), розділ «Завантаження» та аудит узгодженості документації й коду.
-- **Перевірювана поставка:** [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) збирає 7 релізів (від v0.1.0 до v0.4.2) із контрольними сумами SHA-256 · [вебзастосунок](https://spherex-planet-x-tau.vercel.app/) · [репозиторій команди](https://github.com/mauriciovalenzuela742/SPHEREX).
-- **Заявлені обмеження:** переглядач, дизайн і решта бекенду — робота інших учасників команди; інсталятори не підписані й не перевірялися на реальних пристроях; я використовував ШІ (Claude Code) як помічника, що зазначено в репозиторії. Це описує мій внесок, а не результат хакатону.
+👉 **[Докладна документація](docs/HACKATHON.uk.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Вебзастосунок](https://spherex-planet-x-tau.vercel.app/) · [Репозиторій команди](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 ## 🧠Стандарти, які я застосовую в усіх репозиторіях
 

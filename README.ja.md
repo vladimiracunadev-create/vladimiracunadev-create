@@ -141,15 +141,21 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 👉 **[エコシステム全体を見る](docs/ECOSYSTEM.ja.md)** · [🍴 サードパーティプロジェクトのフォーク](docs/ECOSYSTEM.ja.md#forks)
 
+<a id="education"></a>
+
+## 🎓 教育分野の取り組み範囲
+
+![🎓 教育分野の取り組み範囲](docs/img/education.ja.9ac15a74.svg)
+
+👉 **[詳細ドキュメント](docs/EDUCATION.ja.md)** · [カリキュラム表と範囲](docs/ECOSYSTEM.ja.md#curricula)
+
 <a id="hackathon"></a>
 
 ## 🛰️ NASA Space Apps 2026 ハッカソン
 
-**NASA Space Apps Challenge 2026**（サンティアゴ、11月14〜15日）に、課題 *Planet X and SPHEREx* で6人のチームとして参加しました。成果物は **AstroTrack · SPHEREx**：空の座標を入力すると、その領域を SPHEREx の画像の時間変化として表示するウェブビューアで、NASA/IPAC IRSA のデータを使っています。
+![🛰️ NASA Space Apps ハッカソン 2026](docs/img/hackathon.ja.3d187ef2.svg)
 
-- **私の担当：**データアクセス（キャッシュ付きの IRSA クエリとデモ領域の事前計算）、パッケージング（PWA、Tauri のデスクトップインストーラー、Capacitor の Android APK）、「ダウンロード」画面、ドキュメントとコードの整合性監査。
-- **検証可能な成果物：**[spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) に SHA-256 チェックサム付きの7つのリリース（v0.1.0〜v0.4.2）をまとめています · [ウェブアプリ](https://spherex-planet-x-tau.vercel.app/) · [チームのリポジトリ](https://github.com/mauriciovalenzuela742/SPHEREX)。
-- **明示する限界：**ビューア、デザイン、残りのバックエンドはチームの他のメンバーの成果です。インストーラーは未署名で、実機では試していません。AI（Claude Code）をアシスタントとして使い、リポジトリに明記しています。これは私の貢献を述べたもので、ハッカソンの結果ではありません。
+👉 **[詳細ドキュメント](docs/HACKATHON.ja.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Web アプリ](https://spherex-planet-x-tau.vercel.app/) · [チームのリポジトリ](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 ## 🧠リポジトリ全体で適用する標準
 

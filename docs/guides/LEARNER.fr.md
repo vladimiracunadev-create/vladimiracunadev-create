@@ -29,8 +29,8 @@ Pas sûr de la direction ? Le [Lifelong Learning Ecosystem](https://github.com/v
 
 ## Bon à savoir
 
-- **Psychométrie :** 40 classes prévues, 5 rédigées.
-- **Frameworks comparés :** 149 classes prévues, 70 construites.
+- **Psychométrie :** 200 / 200 · Les leçons sont rédigées ; elles n'ont pas été relues par des pairs.
+- **Frameworks comparés :** 149 classes prévues, 113 construites.
 - **Machine Operator :** pas encore de simulateur exécutable.
 - **Astronomie et aérospatial :** programme complet, désormais inclus dans le décompte ; [Cursus Techniques Complets](../ECOSYSTEM.fr.md#curricula).
 - Les programmes sont des formations indépendantes ; ils ne délivrent ni diplômes ni certifications.
@@ -38,3 +38,5 @@ Pas sûr de la direction ? Le [Lifelong Learning Ecosystem](https://github.com/v
 ## Prochaine étape
 
 Consultez les [Cursus Techniques Complets](../ECOSYSTEM.fr.md#curricula), choisissez-en un et clonez-le ou ouvrez son site.
+
+👉 [Portée éducative](../EDUCATION.fr.md)

@@ -1,0 +1,165 @@
+@@ pt
+title|Alcance educacional
+intro|O alcance educacional num só lugar: o que se pode aprender ou ensinar, para quem, em que formato, com que respaldo e com que limites. É material próprio publicado em repositórios abertos; não é uma instituição nem concede diplomas.
+g_note|material educativo publicado, com estado e limites declarados
+k_prog|programas sequenciais
+k_class|aulas de currículo
+k_areas|áreas de aprendizagem
+k_apps|apps a partir dos 10 anos
+k_hours|horas declaradas
+a_school|Trajetória escolar
+a_school_who|Estudantes do 1º ano ao ensino médio, jovens e adultos, e quem prepara aulas
+a_school_use|Preparar e estudar aulas por objetivo de aprendizagem, no portal web ou em Markdown.
+a_teach|Ensinar e avaliar
+a_teach_who|Professores, formadores, designers instrucionais e quem aplica avaliações
+a_teach_use|Desenhar aulas e atividades com evidência declarada e entender como um instrumento é construído e validado.
+a_soft|Software e dados
+a_soft_who|De quem começa a programar a equipes de desenvolvimento
+a_soft_use|Aprender fundamentos e comparar linguagens, frameworks e bancos de dados com código que executa.
+a_ai|IA, nuvem, segurança e jogos
+a_ai_who|Perfis técnicos em especialização
+a_ai_use|Praticar com notebooks e laboratórios: modelos, nuvem, cibersegurança, blockchain e jogos.
+a_biz|Negócios e gestão
+a_biz_who|Empreendedores, chefias e equipes comerciais e financeiras
+a_biz_use|Criar e operar uma empresa, entender finanças, vender e liderar equipes com casos e modelos.
+a_sci|Ciência, design e ofícios
+a_sci_who|Estudo independente de astronomia, arquitetura e operação de máquinas
+a_sci_use|Estudar com fontes rastreáveis; não habilita a exercer uma profissão ou ofício.
+g_school1|↳ Formação geral, 12 anos: 8.841 · 4.152 objetivos de aprendizagem
+g_school2|↳ Eletivas acadêmicas 1.560 · Técnico-profissional 2.745 (35 especialidades)
+g_school3|↳ Jovens e adultos (EPJA) 1.680 · revisão humana pendente
+g_compass|Bússola: Lifelong Learning Ecosystem, 30 percursos em 6 áreas (não soma programas)
+g_limits|Formação independente: não concede diplomas nem certificações. Isto comprova o desenho e a produção de material educativo; a docência formal e os resultados de aprendizagem exigem evidência à parte.
+h_map|Mapa por área
+h_key|Como ler as tabelas
+key_state|Estado declarado por cada programa:
+h_formats|Como se aprende
+h_proof|O que respalda
+h_apps|Aprender a partir dos 10 anos
+h_school|Dentro da trajetória escolar
+h_teach|Formar quem ensina
+h_data|Do material educativo a dados para IA
+h_roles|Cargos educacionais e lacunas
+h_limits|Limites
+h_next|Continuar
+f_w|Site
+f_n|Notebooks
+f_l|Laboratórios executáveis
+f_a|App sem conexão
+f_p|Manual PDF
+f_g|Glossário
+f_m|Exportável para LMS
+p1|Um workflow conta as aulas toda semana sobre estrutura real ou fonte declarada; o número não é escrito à mão.
+p2|Vários programas executam em CI suas demonstrações, contratos ou testes: uma afirmação falha se deixar de ser verdadeira.
+p3|Cada programa declara seu estado editorial e seus limites; publicar não equivale a revisão humana.
+p4|Os dados derivados para IA conservam procedência, licença e divisão de avaliação.
+app_violin|Minha Aventura com o Violino
+app_guitar|Minha Aventura com o Violão
+app_cueca|Pañuelo al Viento (cueca)
+app_violin_d|Afinador cromático, metrônomo sobre o relógio de áudio e músicas com violino real · 6 mundos · a partir dos 10 anos · Tauri 2 + React
+app_guitar_d|Afinador das 6 cordas, metrônomo sem deriva e 11 notas gravadas de violão real · 6 mundos · a partir dos 10 anos
+app_cueca_d|8 níveis, 72 atividades e laboratório de seis pulsos (3+3 e 2+2+2) · a partir dos 10 anos · Flutter
+u_lessons|lições
+u_levels|anos escolares
+u_oa|objetivos de aprendizagem
+u_guides|guias de disciplina
+u_parts|partes
+u_activities|atividades de sala de aula
+u_diagrams|diagramas
+u_routes|trilhas
+u_instruments|instrumentos executáveis
+u_items|itens
+u_sheets|fichas de instrumentos
+u_stages|etapas
+u_impl|implementações
+u_langs|linguagens
+u_built|aulas construídas
+u_sources|fontes
+u_engines|motores
+u_tests|testes
+u_lessons_app|aulas no app
+u_demos|demonstrações
+u_notebooks|notebooks
+u_terms|termos de glossário
+u_modules|módulos
+u_papers|artigos fundacionais
+u_labs|laboratórios
+u_certs|certificações mapeadas
+u_practices|práticas
+u_checks|verificações
+u_pages|páginas de manual
+u_cases|casos
+u_metrics|métricas
+u_templates|modelos
+u_areas|áreas
+u_blocks|blocos
+u_sims|simuladores
+u_workshops|oficinas de missão
+u_sessions|sessões integradoras
+u_machines|máquinas
+u_subjects|disciplinas
+u_specialties|especialidades
+u_records|registros
+s_ci|Verificado em CI
+s_ci_d|Demonstrações, contratos ou testes do programa são executados em integração contínua.
+s_evid|Evidência declarada
+s_evid_d|Cada aula declara seu estado de evidência e seus limites.
+s_human|Revisão humana pendente
+s_human_d|O desenvolvimento interno está completo; falta a revisão de especialistas.
+s_peer|Sem revisão por pares
+s_peer_d|As aulas estão escritas; não passaram por revisão por pares.
+s_e0|E0 · a revisar
+s_e0_d|Texto redigido, pendente de revisão disciplinar e de aprovação do autor.
+s_building|Em construção
+s_building_d|113 de 149 aulas estão construídas; as demais estão em esqueleto.
+s_nosim|Sem simulador
+s_nosim_d|Conteúdo formativo disponível; ainda não há simulador executável.
+s_repo|Ver repositório
+s_repo_d|O estado editorial e os limites são declarados no próprio repositório.
+th_area|Área
+th_who|Para quem
+th_progs|Programas
+th_class|Aulas
+total|Total
+th_use|O que permite
+th_prog|Programa
+th_struct|Estrutura · horas
+th_format|Formatos
+th_evid|Evidência declarada
+th_state|Estado
+th_block|Bloco
+th_detail|Detalhe
+th_app|Aplicativo
+th_role|Cargo
+th_fit|Classificação
+th_gap|Lacuna
+sc_gen|Formação geral, do 1º ano ao ensino médio
+sc_hc|Eletivas acadêmicas (dois últimos anos)
+sc_tp|Formação técnico-profissional (dois últimos anos)
+sc_epja|Educação de Jovens e Adultos (EPJA)
+sc_integr|Experiências transversais integradas
+sc_note|As quatro primeiras linhas somam as aulas do programa; as experiências transversais são contadas à parte e não são aulas independentes. Projeto educativo independente: não representa o Ministério da Educação do Chile.
+t1|25 partes e 750 horas: da aprendizagem e do desenvolvimento humano à inclusão, currículo, didática, avaliação, convivência, IA educacional, liderança escolar e pesquisa.
+t2|Cobertura por ciclo: educação infantil, fundamental, médio, técnico-profissional e adultos.
+t3|60 atividades de sala de aula em seis famílias, filtráveis por idade, disciplina, modalidade e contexto.
+t4|Glossário de 1.097 termos, 325 diagramas, 14 trilhas de carreira por função e pacote exportável para um LMS.
+data_text|O material dos programas pode ser convertido em dados para avaliar ou ajustar modelos, conservando procedência e licença. O primeiro pacote cobre o 1º ano chileno; foi elaborado com assistência de IA e não tem revisão humana profissional.
+hours_note|Horas declaradas: {h} em {p} programas. Para os demais não se publica aqui um número nem se estima.
+roles_intro|Classificação tirada da matriz de cargos: CT, competência transferível; PP, possibilidade de candidatura. Não equivale a experiência docente comprovada.
+r_trainer|Instrutor de tecnologia / Technical Trainer
+r_design|Designer instrucional / Instructional Designer
+r_facil|Facilitador de cursos
+r_coord|Coordenador acadêmico
+r_teacher|Professor de ensino técnico ou superior
+r_trainer_gap|Horas de docência, avaliações e depoimentos; facilitação com adultos.
+r_design_gap|Validação pedagógica externa e medição de aprendizagem.
+r_facil_gap|Evidência de sessões ao vivo e resultados dos participantes.
+r_coord_gap|Gestão de docentes e estudantes, normas educacionais e resultados acadêmicos.
+r_teacher_gap|Título ou habilitação docente exigidos pela instituição, horas de docência formal e resultados de estudantes.
+l_roles|Ver a matriz completa de cargos
+l_curricula|Tabela de currículos e seu alcance
+l_learner|Guia para aprender ou ensinar
+x1|Não concede diplomas, graus nem certificações.
+x2|Este perfil não publica medições de resultados de aprendizagem.
+x3|Revisão humana especializada pendente na trajetória escolar e em astronomia (E0).
+x4|Não comprova docência formal: essa experiência é documentada à parte.

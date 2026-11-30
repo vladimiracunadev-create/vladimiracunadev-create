@@ -140,15 +140,21 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 👉 **[查看完整生态系统](docs/ECOSYSTEM.zh.md)** · [🍴 第三方项目的 fork](docs/ECOSYSTEM.zh.md#forks)
 
+<a id="education"></a>
+
+## 🎓 教育覆盖范围
+
+![🎓 教育覆盖范围](docs/img/education.zh.ee94a6ac.svg)
+
+👉 **[深入文档](docs/EDUCATION.zh.md)** · [课程表及其范围](docs/ECOSYSTEM.zh.md#curricula)
+
 <a id="hackathon"></a>
 
 ## 🛰️ NASA Space Apps 2026 黑客松
 
-我参加了 **NASA Space Apps Challenge 2026**（圣地亚哥，11 月 14 日至 15 日），挑战主题为 *Planet X and SPHEREx*，团队共 6 人。产品是 **AstroTrack · SPHEREx**：一个网页查看器，输入天空坐标后，该区域会以 SPHEREx 图像随时间变化的序列呈现，数据来自 NASA/IPAC IRSA。
+![🛰️ NASA Space Apps 2026 黑客松](docs/img/hackathon.zh.3abd4cf1.svg)
 
-- **我的部分：**数据访问（带缓存的 IRSA 查询和预先计算的演示区域）、打包（PWA、基于 Tauri 的桌面安装包和基于 Capacitor 的 Android APK）、“下载”页面，以及文档与代码之间的一致性审计。
-- **可验证的交付：**[spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) 汇集了 7 个发布版本（v0.1.0 至 v0.4.2），附 SHA-256 校验和 · [网页应用](https://spherex-planet-x-tau.vercel.app/) · [团队仓库](https://github.com/mauriciovalenzuela742/SPHEREX)。
-- **声明的局限：**查看器、设计和其余后端由团队其他成员完成；安装包未签名，也未在真实设备上测试；我使用 AI（Claude Code）作为助手，并已在仓库中声明。这描述的是我的贡献，而不是黑客松的成绩。
+👉 **[深入文档](docs/HACKATHON.zh.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [网页应用](https://spherex-planet-x-tau.vercel.app/) · [团队仓库](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 ## 🧠 我在所有仓库中应用的标准
 

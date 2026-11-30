@@ -141,15 +141,21 @@ Het praktische werk van dit profiel staat in een eigen document: software die je
 
 👉 **[Bekijk het volledige ecosysteem](docs/ECOSYSTEM.nl.md)** · [🍴 Forks van projecten van derden](docs/ECOSYSTEM.nl.md#forks)
 
+<a id="education"></a>
+
+## 🎓 Educatief bereik
+
+![🎓 Educatief bereik](docs/img/education.nl.b68855ef.svg)
+
+👉 **[Verdiepende documentatie](docs/EDUCATION.nl.md)** · [Curriculumtabel en bereik](docs/ECOSYSTEM.nl.md#curricula)
+
 <a id="hackathon"></a>
 
 ## 🛰️ NASA Space Apps-hackathon 2026
 
-Ik deed mee aan de **NASA Space Apps Challenge 2026** (Santiago, 14 en 15 november), bij de uitdaging *Planet X and SPHEREx*, in een team van 6 personen. Het product is **AstroTrack · SPHEREx**: een webviewer waarin je hemelcoördinaten invoert en dat gebied als reeks SPHEREx-beelden door de tijd ziet, met data van NASA/IPAC IRSA.
+![🛰️ NASA Space Apps Hackathon 2026](docs/img/hackathon.nl.917f8885.svg)
 
-- **Mijn deel:** gegevenstoegang (IRSA-query's met cache en vooraf berekende demovelden), verpakking (PWA, desktopinstallers met Tauri en een Android-APK met Capacitor), de weergave “Downloads” en een consistentie-audit tussen documentatie en code.
-- **Verifieerbare oplevering:** [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) bundelt 7 releases (v0.1.0 t/m v0.4.2) met SHA-256-checksums · [webapp](https://spherex-planet-x-tau.vercel.app/) · [teamrepository](https://github.com/mauriciovalenzuela742/SPHEREX).
-- **Verklaarde grenzen:** de viewer, het ontwerp en de rest van de backend zijn werk van andere teamleden; de installers zijn niet ondertekend en niet op echte apparaten getest; ik gebruikte AI (Claude Code) als assistent, zoals in de repository vermeld. Dit beschrijft mijn bijdrage, geen hackathonresultaat.
+👉 **[Verdiepende documentatie](docs/HACKATHON.nl.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Webapplicatie](https://spherex-planet-x-tau.vercel.app/) · [Teamrepository](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 ## 🧠Standaarden die ik toepaste in alle repositories
 

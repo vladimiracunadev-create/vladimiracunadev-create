@@ -13,8 +13,8 @@ Choisissez votre cas et allez droit à l'essentiel. Chaque guide se lit en 1 à 
 | 🛠️ **Direction technique, CTO ou pair** | Évaluer le jugement et la qualité d'ingénierie en 10 minutes | [Évaluation technique](guides/TECH_LEAD.fr.md) |
 | 🏢 **Business, gestion ou secteur public** | Postes sans programmation et produits orientés gestion | [Business et gestion](guides/BUSINESS.fr.md) |
 | 🤝 **Collaboration, open source ou sécurité** | Contribuer, signaler une vulnérabilité, licences | [Collaboration et sécurité](guides/COLLABORATOR.fr.md) |
-| 🎓 **Apprendre ou enseigner** | Choisir parmi les 22 programmes selon l'objectif | [Apprendre ou enseigner](guides/LEARNER.fr.md) |
-| 🛰️ **Hackathon et travail en équipe** | Voir le dernier projet d'équipe : AstroTrack · SPHEREx (NASA Space Apps 2026) | [Hackathon](../README.fr.md#hackathon) |
+| 🎓 **Apprendre ou enseigner** | Choisir parmi les 22 programmes selon l'objectif | [Apprendre ou enseigner](guides/LEARNER.fr.md) · [Portée éducative](EDUCATION.fr.md) |
+| 🛰️ **Hackathon et travail en équipe** | Voir le dernier projet d'équipe : AstroTrack · SPHEREx (NASA Space Apps 2026) | [Hackathon](HACKATHON.fr.md) |
 
 ## ⏱️ Si vous n'avez que 60 secondes
 

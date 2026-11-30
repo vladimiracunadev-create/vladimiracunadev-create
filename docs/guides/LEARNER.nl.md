@@ -29,8 +29,8 @@ Weet je niet waar te beginnen? Het [Lifelong Learning Ecosystem](https://github.
 
 ## Goed om te weten
 
-- **Psychometrie:** 40 lessen gepland, 5 geschreven.
-- **Vergeleken frameworks:** 149 lessen gepland, 70 gebouwd.
+- **Psychometrie:** 200 / 200 · De lessen zijn geschreven; ze zijn niet door vakgenoten beoordeeld.
+- **Vergeleken frameworks:** 149 lessen gepland, 113 gebouwd.
 - **Machine Operator:** nog geen uitvoerbare simulator.
 - **Sterrenkunde en ruimtevaart:** een compleet programma, nu meegeteld; [Complete technische Curricula](../ECOSYSTEM.nl.md#curricula).
 - De programma's zijn onafhankelijke opleidingen; ze verlenen geen diploma's of certificeringen.
@@ -38,3 +38,5 @@ Weet je niet waar te beginnen? Het [Lifelong Learning Ecosystem](https://github.
 ## Volgende stap
 
 Bekijk de [Complete technische Curricula](../ECOSYSTEM.nl.md#curricula), kies er een en kloon het of open de site.
+
+👉 [Educatief bereik](../EDUCATION.nl.md)

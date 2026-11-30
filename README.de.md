@@ -141,15 +141,21 @@ Die praktische Arbeit des Profils steht in einem eigenen Dokument: Software zum 
 
 👉 **[Das vollständige Ökosystem ansehen](docs/ECOSYSTEM.de.md)** · [🍴 Forks von Drittprojekten](docs/ECOSYSTEM.de.md#forks)
 
+<a id="education"></a>
+
+## 🎓 Bildungsangebot
+
+![🎓 Bildungsangebot](docs/img/education.de.cf892c8e.svg)
+
+👉 **[Ausführliche Dokumentation](docs/EDUCATION.de.md)** · [Curriculumtabelle mit Umfang](docs/ECOSYSTEM.de.md#curricula)
+
 <a id="hackathon"></a>
 
 ## 🛰️ NASA-Space-Apps-Hackathon 2026
 
-Ich habe an der **NASA Space Apps Challenge 2026** (Santiago, 14. und 15. November) teilgenommen, in der Aufgabe *Planet X and SPHEREx*, in einem Team von 6 Personen. Das Produkt ist **AstroTrack · SPHEREx**: ein Web-Viewer, in dem man Himmelskoordinaten eingibt und diese Region als Bildfolge von SPHEREx über die Zeit sieht, mit Daten von NASA/IPAC IRSA.
+![🛰️ NASA Space Apps Hackathon 2026](docs/img/hackathon.de.9474e3f3.svg)
 
-- **Mein Anteil:** Datenzugriff (IRSA-Abfragen mit Cache und vorberechneten Demo-Feldern), Paketierung (PWA, Desktop-Installer mit Tauri und Android-APK mit Capacitor), die Ansicht „Downloads“ und ein Konsistenz-Audit zwischen Dokumentation und Code.
-- **Überprüfbare Lieferung:** [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) bündelt 7 Releases (v0.1.0 bis v0.4.2) mit SHA-256-Prüfsummen · [Web-App](https://spherex-planet-x-tau.vercel.app/) · [Team-Repository](https://github.com/mauriciovalenzuela742/SPHEREX).
-- **Erklärte Grenzen:** Viewer, Design und der übrige Backend-Teil stammen von anderen Teammitgliedern; die Installer sind nicht signiert und wurden nicht auf echten Geräten getestet; ich habe KI (Claude Code) als Assistenten genutzt, wie im Repository erklärt. Das beschreibt meinen Beitrag, kein Hackathon-Ergebnis.
+👉 **[Ausführliche Dokumentation](docs/HACKATHON.de.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [Webanwendung](https://spherex-planet-x-tau.vercel.app/) · [Team-Repository](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 ## 🧠Standards, die ich in allen Repositories anwende
 

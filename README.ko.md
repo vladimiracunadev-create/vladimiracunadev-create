@@ -141,15 +141,21 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 👉 **[전체 생태계 보기](docs/ECOSYSTEM.ko.md)** · [🍴 제3자 프로젝트의 포크](docs/ECOSYSTEM.ko.md#forks)
 
+<a id="education"></a>
+
+## 🎓 교육 범위
+
+![🎓 교육 범위](docs/img/education.ko.32971a6d.svg)
+
+👉 **[심화 문서](docs/EDUCATION.ko.md)** · [교육과정 표와 범위](docs/ECOSYSTEM.ko.md#curricula)
+
 <a id="hackathon"></a>
 
 ## 🛰️ NASA Space Apps 2026 해커톤
 
-**NASA Space Apps Challenge 2026**(산티아고, 11월 14~15일)에 *Planet X and SPHEREx* 과제로 6명 팀의 일원으로 참가했습니다. 결과물은 **AstroTrack · SPHEREx**입니다. 하늘 좌표를 입력하면 해당 영역을 시간에 따른 SPHEREx 이미지 시퀀스로 보여 주는 웹 뷰어이며, NASA/IPAC IRSA 데이터를 사용합니다.
+![🛰️ NASA Space Apps 해커톤 2026](docs/img/hackathon.ko.b88301a9.svg)
 
-- **제가 맡은 부분:** 데이터 접근(캐시를 둔 IRSA 쿼리와 데모 영역 사전 계산), 패키징(PWA, Tauri 데스크톱 설치 프로그램, Capacitor 기반 Android APK), '다운로드' 화면, 문서와 코드 간 일관성 감사.
-- **검증 가능한 산출물:** [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases)에 SHA-256 체크섬이 포함된 7개 릴리스(v0.1.0~v0.4.2)가 모여 있습니다 · [웹 앱](https://spherex-planet-x-tau.vercel.app/) · [팀 저장소](https://github.com/mauriciovalenzuela742/SPHEREX).
-- **밝혀 둔 한계:** 뷰어, 디자인, 나머지 백엔드는 팀의 다른 구성원이 만들었습니다. 설치 프로그램은 서명되지 않았고 실제 기기에서 테스트하지 않았습니다. AI(Claude Code)를 보조 도구로 사용했으며 저장소에 명시했습니다. 이는 제 기여를 설명하는 것이며 해커톤 결과가 아닙니다.
+👉 **[심화 문서](docs/HACKATHON.ko.md)** · [spherex-releases](https://github.com/vladimiracunadev-create/spherex-releases) · [웹 앱](https://spherex-planet-x-tau.vercel.app/) · [팀 저장소](https://github.com/mauriciovalenzuela742/SPHEREX)
 
 ## 🧠모든 저장소에 적용하는 표준
 

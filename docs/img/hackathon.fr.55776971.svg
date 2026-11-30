@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1100" width="1000" height="1100" role="img" aria-labelledby="t d" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Noto Sans','Noto Sans CJK SC','Noto Sans Arabic','Noto Sans Thai','Noto Sans Devanagari',Arial,sans-serif">
+<title id="t">🛰️ Hackathon NASA Space Apps 2026</title>
+<desc id="d">Planet X and SPHEREx : créer un outil web public montrant les images du télescope SPHEREx d'une portion de ciel au fil du temps, pour voir ce qui change. · Accès aux données (rôle D1) · Applications installables · Vue Téléchargements · Version unique · Audit de cohérence · Livraison vérifiable · La visionneuse, le design et le reste du backend sont le travail d'autres membres de l'équipe. Les installateurs ne sont pas signés et n'ont pas été testés sur du matériel réel. J'ai utilisé l'IA (Claude Code) comme assistant, et c'est déclaré dans le dépôt.</desc>
+<rect x="0.7" y="0.7" width="998.6" height="1099" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="16.0" y="16.0" width="968.0" height="60.0" rx="8" fill="#0b1f4d"/>
+<text x="32.0" y="43.0" font-size="16" fill="#ffffff" font-weight="bold">🛰️ Hackathon NASA Space Apps 2026</text>
+<text x="32.0" y="64.0" font-size="12" fill="#b6c8f0">AstroTrack · SPHEREx · Planet X and SPHEREx · Santiago</text>
+<text x="968.0" y="43.0" font-size="11" fill="#e6edf8" font-style="italic" text-anchor="end">ma contribution dans une équipe de 6 personnes ; ce n'est</text>
+<text x="968.0" y="59.0" font-size="11" fill="#e6edf8" font-style="italic" text-anchor="end">pas un résultat du hackathon</text>
+<rect x="16.0" y="86.0" width="236.0" height="67.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.4"/>
+<text x="134.0" y="115.0" font-size="24" fill="#0969da" font-weight="bold" text-anchor="middle">6</text>
+<text x="134.0" y="133.0" font-size="11" fill="#57606a" text-anchor="middle">personnes dans l'équipe</text>
+<rect x="260.0" y="86.0" width="236.0" height="67.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.4"/>
+<text x="378.0" y="115.0" font-size="24" fill="#0969da" font-weight="bold" text-anchor="middle">25 h</text>
+<text x="378.0" y="133.0" font-size="11" fill="#57606a" text-anchor="middle">heures de hackathon</text>
+<rect x="504.0" y="86.0" width="236.0" height="67.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.4"/>
+<text x="622.0" y="115.0" font-size="24" fill="#0969da" font-weight="bold" text-anchor="middle">7</text>
+<text x="622.0" y="133.0" font-size="11" fill="#57606a" text-anchor="middle">releases publiées</text>
+<rect x="748.0" y="86.0" width="236.0" height="67.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.4"/>
+<text x="866.0" y="115.0" font-size="24" fill="#0969da" font-weight="bold" text-anchor="middle">10</text>
+<text x="866.0" y="133.0" font-size="11" fill="#57606a" text-anchor="middle">constats d'audit</text>
+<rect x="16.0" y="163.0" width="968.0" height="51.0" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.4"/>
+<text x="30.0" y="185.0" font-size="13" fill="#0a3069" font-weight="bold">🎯 Le défi</text>
+<text x="30.0" y="205.0" font-size="11.5" fill="#1f2328">Planet X and SPHEREx : créer un outil web public montrant les images du télescope SPHEREx d'une portion de ciel au fil du temps, pour voir ce qui change.</text>
+<rect x="16.0" y="224.0" width="968.0" height="207.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.4"/>
+<text x="30.0" y="246.0" font-size="13" fill="#24292f" font-weight="bold">⚙️ Comment fonctionne AstroTrack · SPHEREx</text>
+<text x="970.0" y="246.0" font-size="11" fill="#bc4c00" font-weight="bold" text-anchor="end">★ ma part</text>
+<rect x="30.0" y="258.0" width="214.0" height="106.0" rx="8" fill="#ffffff" stroke="#8c959f" stroke-width="1.4"/>
+<text x="137.0" y="278.0" font-size="12.5" fill="#24292f" font-weight="bold" text-anchor="middle">1. Coordonnées</text>
+<text x="137.0" y="298.0" font-size="11" fill="#57606a" text-anchor="middle">ascension droite et déclinaison</text>
+<text x="137.0" y="313.0" font-size="11" fill="#57606a" text-anchor="middle">saisies par n'importe qui</text>
+<line x1="245.0" y1="311.0" x2="262.0" y2="311.0" stroke="#57606a" stroke-width="2"/>
+<path d="M267.0 311.0 L260.0 306.0 L260.0 316.0 Z" fill="#57606a"/>
+<rect x="268.0" y="258.0" width="214.0" height="106.0" rx="8" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.4"/>
+<text x="375.0" y="278.0" font-size="12.5" fill="#5c2200" font-weight="bold" text-anchor="middle">2. Données de la NASA</text>
+<text x="375.0" y="298.0" font-size="11" fill="#57606a" text-anchor="middle">NASA/IPAC IRSA via SIA2, avec</text>
+<text x="375.0" y="313.0" font-size="11" fill="#57606a" text-anchor="middle">cache disque et nouvelles tentatives</text>
+<text x="375.0" y="356.0" font-size="11" fill="#bc4c00" font-weight="bold" text-anchor="middle">★ ma part</text>
+<line x1="483.0" y1="311.0" x2="500.0" y2="311.0" stroke="#57606a" stroke-width="2"/>
+<path d="M505.0 311.0 L498.0 306.0 L498.0 316.0 Z" fill="#57606a"/>
+<rect x="506.0" y="258.0" width="214.0" height="106.0" rx="8" fill="#ffffff" stroke="#8c959f" stroke-width="1.4"/>
+<text x="613.0" y="278.0" font-size="12.5" fill="#24292f" font-weight="bold" text-anchor="middle">3. Traitement</text>
+<text x="613.0" y="298.0" font-size="11" fill="#57606a" text-anchor="middle">FastAPI groupe par bande, soustrait</text>
+<text x="613.0" y="313.0" font-size="11" fill="#57606a" text-anchor="middle">la lumière zodiacale, aligne et</text>
+<text x="613.0" y="328.0" font-size="11" fill="#57606a" text-anchor="middle">normalise</text>
+<line x1="721.0" y1="311.0" x2="738.0" y2="311.0" stroke="#57606a" stroke-width="2"/>
+<path d="M743.0 311.0 L736.0 306.0 L736.0 316.0 Z" fill="#57606a"/>
+<rect x="744.0" y="258.0" width="214.0" height="106.0" rx="8" fill="#ffffff" stroke="#8c959f" stroke-width="1.4"/>
+<text x="851.0" y="278.0" font-size="12.5" fill="#24292f" font-weight="bold" text-anchor="middle">4. Visionneuse</text>
+<text x="851.0" y="298.0" font-size="11" fill="#57606a" text-anchor="middle">les images en séquence temporelle,</text>
+<text x="851.0" y="313.0" font-size="11" fill="#57606a" text-anchor="middle">avec Aladin Lite</text>
+<rect x="30.0" y="372.0" width="940.0" height="28.0" rx="8" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.4"/>
+<text x="500.0" y="390.0" font-size="11.5" fill="#5c2200" font-weight="bold" text-anchor="middle">★ Applications installables du produit : PWA, bureau avec Tauri et Android avec Capacitor</text>
+<text x="30.0" y="420.0" font-size="11" fill="#57606a" font-style="italic">↺ Voie de secours sans backend : Aladin Lite montre le ciel de SPHEREx même si l'API tombe.</text>
+<rect x="16.0" y="441.0" width="968.0" height="276.0" rx="8" fill="#fff8f1" stroke="#bc4c00" stroke-width="1.4"/>
+<text x="30.0" y="464.0" font-size="13" fill="#5c2200" font-weight="bold">🙋 Ma part</text>
+<rect x="30.0" y="477.0" width="466.0" height="72.0" rx="8" fill="#ffffff" stroke="#f0c7a3" stroke-width="1.4"/>
+<text x="42.0" y="497.0" font-size="12" fill="#5c2200" font-weight="bold">Accès aux données (rôle D1)</text>
+<text x="42.0" y="515.0" font-size="11" fill="#1f2328">Requêtes vers IRSA avec cache disque, endpoint /api/epochs, nouvelles tentatives sur</text>
+<text x="42.0" y="530.0" font-size="11" fill="#1f2328">erreurs 502 et précalcul des 5 champs de la démo.</text>
+<rect x="504.0" y="477.0" width="466.0" height="72.0" rx="8" fill="#ffffff" stroke="#f0c7a3" stroke-width="1.4"/>
+<text x="516.0" y="497.0" font-size="12" fill="#5c2200" font-weight="bold">Applications installables</text>
+<text x="516.0" y="515.0" font-size="11" fill="#1f2328">Interface mobile et PWA ; installateurs de bureau avec Tauri et APK Android avec</text>
+<text x="516.0" y="530.0" font-size="11" fill="#1f2328">Capacitor.</text>
+<rect x="30.0" y="557.0" width="466.0" height="72.0" rx="8" fill="#ffffff" stroke="#f0c7a3" stroke-width="1.4"/>
+<text x="42.0" y="577.0" font-size="12" fill="#5c2200" font-weight="bold">Vue Téléchargements</text>
+<text x="42.0" y="595.0" font-size="11" fill="#1f2328">Boutons par plateforme, détection de l'appareil et instructions d'installation sur le web.</text>
+<rect x="504.0" y="557.0" width="466.0" height="72.0" rx="8" fill="#ffffff" stroke="#f0c7a3" stroke-width="1.4"/>
+<text x="516.0" y="577.0" font-size="12" fill="#5c2200" font-weight="bold">Version unique</text>
+<text x="516.0" y="595.0" font-size="11" fill="#1f2328">La version des installateurs et de l'APK provient du tag de la release ; la v0.4.2 est la</text>
+<text x="516.0" y="610.0" font-size="11" fill="#1f2328">première cohérente.</text>
+<rect x="30.0" y="637.0" width="466.0" height="72.0" rx="8" fill="#ffffff" stroke="#f0c7a3" stroke-width="1.4"/>
+<text x="42.0" y="657.0" font-size="12" fill="#5c2200" font-weight="bold">Audit de cohérence</text>
+<text x="42.0" y="675.0" font-size="11" fill="#1f2328">Documentation face au code : 10 constats ouverts en issues et 46 tests du backend</text>
+<text x="42.0" y="690.0" font-size="11" fill="#1f2328">exécutés.</text>
+<rect x="504.0" y="637.0" width="466.0" height="72.0" rx="8" fill="#ffffff" stroke="#f0c7a3" stroke-width="1.4"/>
+<text x="516.0" y="657.0" font-size="12" fill="#5c2200" font-weight="bold">Livraison vérifiable</text>
+<text x="516.0" y="675.0" font-size="11" fill="#1f2328">Dépôt public avec la copie des 7 releases, sommes SHA-256 et page de</text>
+<text x="516.0" y="690.0" font-size="11" fill="#1f2328">téléchargement.</text>
+<rect x="16.0" y="727.0" width="968.0" height="187.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.4"/>
+<text x="30.0" y="749.0" font-size="13" fill="#24292f" font-weight="bold">🕰️ Le week-end (heure de Santiago)</text>
+<line x1="50.0" y1="809.0" x2="950.0" y2="809.0" stroke="#57606a" stroke-width="3"/>
+<line x1="554.0" y1="800.0" x2="554.0" y2="818.0" stroke="#8c959f" stroke-width="2"/>
+<line x1="474.8" y1="809.0" x2="474.8" y2="799.0" stroke="#8c959f" stroke-width="1"/>
+<circle cx="474.8" cy="809.0" r="5" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+<text x="474.8" y="795.0" font-size="11" fill="#1f2328" text-anchor="middle">v0.1.0 · 21:48</text>
+<line x1="489.9" y1="809.0" x2="489.9" y2="824.0" stroke="#8c959f" stroke-width="1"/>
+<circle cx="489.9" cy="809.0" r="5" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+<text x="489.9" y="835.0" font-size="11" fill="#1f2328" text-anchor="middle">v0.2.0 · 22:13</text>
+<line x1="546.1" y1="809.0" x2="546.1" y2="779.0" stroke="#8c959f" stroke-width="1"/>
+<circle cx="546.1" cy="809.0" r="5" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+<text x="546.1" y="775.0" font-size="11" fill="#1f2328" text-anchor="middle">v0.3.0 · 23:47</text>
+<line x1="568.4" y1="809.0" x2="568.4" y2="799.0" stroke="#8c959f" stroke-width="1"/>
+<circle cx="568.4" cy="809.0" r="5" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+<text x="568.4" y="795.0" font-size="11" fill="#1f2328" text-anchor="middle">v0.3.1 · 00:24</text>
+<line x1="804.9" y1="809.0" x2="804.9" y2="799.0" stroke="#8c959f" stroke-width="1"/>
+<circle cx="804.9" cy="809.0" r="5" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+<text x="804.9" y="795.0" font-size="11" fill="#1f2328" text-anchor="middle">v0.4.0 · 06:58</text>
+<line x1="908.6" y1="809.0" x2="908.6" y2="799.0" stroke="#8c959f" stroke-width="1"/>
+<circle cx="908.6" cy="809.0" r="5" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+<text x="908.6" y="795.0" font-size="11" fill="#1f2328" text-anchor="middle">v0.4.1 · 09:51</text>
+<line x1="940.3" y1="809.0" x2="932.8" y2="824.0" stroke="#8c959f" stroke-width="1"/>
+<circle cx="940.3" cy="809.0" r="5" fill="#bc4c00" stroke="#ffffff" stroke-width="1.5"/>
+<text x="932.8" y="835.0" font-size="11" fill="#1f2328" font-weight="bold" text-anchor="middle">v0.4.2 · 10:44</text>
+<circle cx="50.0" cy="809.0" r="7" fill="#1a7f37" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="950.0" cy="809.0" r="7" fill="#cf222e" stroke="#ffffff" stroke-width="1.5"/>
+<text x="30.0" y="879.0" font-size="11.5" fill="#1a7f37" font-weight="bold">● début · samedi 14, 10:00</text>
+<text x="970.0" y="879.0" font-size="11.5" fill="#cf222e" font-weight="bold" text-anchor="end">clôture des rendus · dimanche 15, 11:00 ●</text>
+<text x="500.0" y="899.0" font-size="11" fill="#57606a" font-style="italic" text-anchor="middle">Chaque point est la publication d'une release dans le dépôt de l'équipe.</text>
+<rect x="16.0" y="924.0" width="968.0" height="98.0" rx="8" fill="#fbefff" stroke="#8250df" stroke-width="1.4"/>
+<text x="30.0" y="946.0" font-size="13" fill="#3b1d73" font-weight="bold">🧰 Technologies du produit</text>
+<rect x="30.0" y="958.0" width="82.9" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="71.5" y="973.0" font-size="11" fill="#1f2328" text-anchor="middle">Python 3.11</text>
+<rect x="119.9" y="958.0" width="63.0" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="151.4" y="973.0" font-size="11" fill="#1f2328" text-anchor="middle">FastAPI</text>
+<rect x="189.9" y="958.0" width="47.2" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="213.5" y="973.0" font-size="11" fill="#1f2328" text-anchor="middle">pyvo</text>
+<rect x="244.1" y="958.0" width="60.9" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="274.5" y="973.0" font-size="11" fill="#1f2328" text-anchor="middle">astropy</text>
+<rect x="311.9" y="958.0" width="56.6" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="340.2" y="973.0" font-size="11" fill="#1f2328" text-anchor="middle">numpy</text>
+<rect x="375.5" y="958.0" width="49.3" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="400.2" y="973.0" font-size="11" fill="#1f2328" text-anchor="middle">scipy</text>
+<rect x="431.8" y="958.0" width="52.5" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="458.1" y="973.0" font-size="11" fill="#1f2328" text-anchor="middle">React</text>
+<rect x="491.3" y="958.0" width="77.7" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="530.1" y="973.0" font-size="11" fill="#1f2328" text-anchor="middle">TypeScript</text>
+<rect x="575.9" y="958.0" width="40.9" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="596.4" y="973.0" font-size="11" fill="#1f2328" text-anchor="middle">Vite</text>
+<rect x="623.8" y="958.0" width="101.8" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="674.7" y="973.0" font-size="11" fill="#1f2328" text-anchor="middle">Aladin Lite 3.8.2</text>
+<rect x="732.6" y="958.0" width="47.2" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="756.2" y="973.0" font-size="11" fill="#1f2328" text-anchor="middle">PWA</text>
+<rect x="786.8" y="958.0" width="57.7" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="815.7" y="973.0" font-size="11" fill="#1f2328" text-anchor="middle">Tauri 2</text>
+<rect x="851.5" y="958.0" width="80.8" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="891.9" y="973.0" font-size="11" fill="#1f2328" text-anchor="middle">Capacitor 6</text>
+<rect x="30.0" y="987.0" width="54.6" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="57.3" y="1002.0" font-size="11" fill="#1f2328" text-anchor="middle">Vercel</text>
+<rect x="91.6" y="987.0" width="98.7" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="140.9" y="1002.0" font-size="11" fill="#1f2328" text-anchor="middle">GitHub Actions</text>
+<rect x="197.2" y="987.0" width="68.2" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="231.3" y="1002.0" font-size="11" fill="#1f2328" text-anchor="middle">SHA-256</text>
+<rect x="16.0" y="1032.0" width="968.0" height="52.0" rx="8" fill="#fff8c5" stroke="#9a6700" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="30.0" y="1055.0" font-size="11.5" fill="#4d2d00">⚠️ La visionneuse, le design et le reste du backend sont le travail d'autres membres de l'équipe. Les installateurs ne sont pas signés et n'ont pas été testés sur du</text>
+<text x="30.0" y="1072.0" font-size="11.5" fill="#4d2d00">matériel réel. J'ai utilisé l'IA (Claude Code) comme assistant, et c'est déclaré dans le dépôt.</text>
+</svg>

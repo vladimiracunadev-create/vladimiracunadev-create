@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1055" width="1000" height="1055" role="img" aria-labelledby="t d" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Noto Sans','Noto Sans CJK SC','Noto Sans Arabic','Noto Sans Thai','Noto Sans Devanagari',Arial,sans-serif">
+<title id="t">🛰️ هاكاثون NASA Space Apps 2026</title>
+<desc id="d">Planet X and SPHEREx: بناء أداة ويب عامة تعرض صور تلسكوب SPHEREx لرقعة من السماء عبر الزمن لرؤية ما يتغير. · الوصول إلى البيانات (الدور D1) · تطبيقات قابلة للتثبيت · صفحة التنزيلات · إصدار موحّد · تدقيق الاتساق · تسليم قابل للتحقق · العارض والتصميم وبقية الخادم من عمل أعضاء آخرين في الفريق. المثبّتات غير موقّعة ولم تُختبر على أجهزة حقيقية. استخدمت الذكاء الاصطناعي (Claude Code) مساعداً وهو معلن في المستودع.</desc>
+<rect x="0.7" y="0.7" width="998.6" height="1054" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="16.0" y="16.0" width="968.0" height="60.0" rx="8" fill="#0b1f4d"/>
+<text x="968.0" y="43.0" font-size="16" fill="#ffffff" font-weight="bold" direction="rtl">‏🛰️ هاكاثون NASA Space Apps 2026</text>
+<text x="968.0" y="64.0" font-size="12" fill="#b6c8f0" direction="rtl">‏AstroTrack · SPHEREx · Planet X and SPHEREx · Santiago</text>
+<text x="32.0" y="51.0" font-size="11" fill="#e6edf8" font-style="italic" text-anchor="end" direction="rtl">‏مساهمتي ضمن فريق من 6 أشخاص؛ وليست نتيجة للهاكاثون</text>
+<rect x="748.0" y="86.0" width="236.0" height="67.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.4"/>
+<text x="866.0" y="115.0" font-size="24" fill="#0969da" font-weight="bold" text-anchor="middle">6</text>
+<text x="866.0" y="133.0" font-size="11" fill="#57606a" text-anchor="middle" direction="rtl">‏أشخاص في الفريق</text>
+<rect x="504.0" y="86.0" width="236.0" height="67.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.4"/>
+<text x="622.0" y="115.0" font-size="24" fill="#0969da" font-weight="bold" text-anchor="middle">25 h</text>
+<text x="622.0" y="133.0" font-size="11" fill="#57606a" text-anchor="middle" direction="rtl">‏ساعة هاكاثون</text>
+<rect x="260.0" y="86.0" width="236.0" height="67.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.4"/>
+<text x="378.0" y="115.0" font-size="24" fill="#0969da" font-weight="bold" text-anchor="middle">7</text>
+<text x="378.0" y="133.0" font-size="11" fill="#57606a" text-anchor="middle" direction="rtl">‏إصدارات منشورة</text>
+<rect x="16.0" y="86.0" width="236.0" height="67.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.4"/>
+<text x="134.0" y="115.0" font-size="24" fill="#0969da" font-weight="bold" text-anchor="middle">10</text>
+<text x="134.0" y="133.0" font-size="11" fill="#57606a" text-anchor="middle" direction="rtl">‏ملاحظات تدقيق</text>
+<rect x="16.0" y="163.0" width="968.0" height="51.0" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.4"/>
+<text x="970.0" y="185.0" font-size="13" fill="#0a3069" font-weight="bold" direction="rtl">‏🎯 التحدي</text>
+<text x="970.0" y="205.0" font-size="11.5" fill="#1f2328" direction="rtl">‏Planet X and SPHEREx: بناء أداة ويب عامة تعرض صور تلسكوب SPHEREx لرقعة من السماء عبر الزمن لرؤية ما يتغير.</text>
+<rect x="16.0" y="224.0" width="968.0" height="192.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.4"/>
+<text x="970.0" y="246.0" font-size="13" fill="#24292f" font-weight="bold" direction="rtl">‏⚙️ كيف يعمل AstroTrack · SPHEREx</text>
+<text x="30.0" y="246.0" font-size="11" fill="#bc4c00" font-weight="bold" text-anchor="end" direction="rtl">‏★ الجزء الذي أنجزته</text>
+<rect x="756.0" y="258.0" width="214.0" height="91.0" rx="8" fill="#ffffff" stroke="#8c959f" stroke-width="1.4"/>
+<text x="863.0" y="278.0" font-size="12.5" fill="#24292f" font-weight="bold" text-anchor="middle" direction="rtl">‏1. الإحداثيات</text>
+<text x="863.0" y="298.0" font-size="11" fill="#57606a" text-anchor="middle" direction="rtl">‏المطلع المستقيم والميل يكتبهما أي</text>
+<text x="863.0" y="313.0" font-size="11" fill="#57606a" text-anchor="middle" direction="rtl">‏شخص</text>
+<line x1="755.0" y1="303.5" x2="738.0" y2="303.5" stroke="#57606a" stroke-width="2"/>
+<path d="M733.0 303.5 L740.0 298.5 L740.0 308.5 Z" fill="#57606a"/>
+<rect x="518.0" y="258.0" width="214.0" height="91.0" rx="8" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.4"/>
+<text x="625.0" y="278.0" font-size="12.5" fill="#5c2200" font-weight="bold" text-anchor="middle" direction="rtl">‏2. بيانات NASA</text>
+<text x="625.0" y="298.0" font-size="11" fill="#57606a" text-anchor="middle" direction="rtl">‏NASA/IPAC IRSA عبر SIA2 مع تخزين</text>
+<text x="625.0" y="313.0" font-size="11" fill="#57606a" text-anchor="middle" direction="rtl">‏مؤقت على القرص وإعادة المحاولة</text>
+<text x="625.0" y="341.0" font-size="11" fill="#bc4c00" font-weight="bold" text-anchor="middle" direction="rtl">‏★ الجزء الذي أنجزته</text>
+<line x1="517.0" y1="303.5" x2="500.0" y2="303.5" stroke="#57606a" stroke-width="2"/>
+<path d="M495.0 303.5 L502.0 298.5 L502.0 308.5 Z" fill="#57606a"/>
+<rect x="280.0" y="258.0" width="214.0" height="91.0" rx="8" fill="#ffffff" stroke="#8c959f" stroke-width="1.4"/>
+<text x="387.0" y="278.0" font-size="12.5" fill="#24292f" font-weight="bold" text-anchor="middle" direction="rtl">‏3. المعالجة</text>
+<text x="387.0" y="298.0" font-size="11" fill="#57606a" text-anchor="middle" direction="rtl">‏يجمّع FastAPI حسب النطاق ويطرح</text>
+<text x="387.0" y="313.0" font-size="11" fill="#57606a" text-anchor="middle" direction="rtl">‏الضوء البروجي ويحاذي ويوحّد</text>
+<line x1="279.0" y1="303.5" x2="262.0" y2="303.5" stroke="#57606a" stroke-width="2"/>
+<path d="M257.0 303.5 L264.0 298.5 L264.0 308.5 Z" fill="#57606a"/>
+<rect x="42.0" y="258.0" width="214.0" height="91.0" rx="8" fill="#ffffff" stroke="#8c959f" stroke-width="1.4"/>
+<text x="149.0" y="278.0" font-size="12.5" fill="#24292f" font-weight="bold" text-anchor="middle" direction="rtl">‏4. العارض</text>
+<text x="149.0" y="298.0" font-size="11" fill="#57606a" text-anchor="middle" direction="rtl">‏الصور في تسلسل زمني باستخدام</text>
+<text x="149.0" y="313.0" font-size="11" fill="#57606a" text-anchor="middle">Aladin Lite</text>
+<rect x="30.0" y="357.0" width="940.0" height="28.0" rx="8" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.4"/>
+<text x="500.0" y="375.0" font-size="11.5" fill="#5c2200" font-weight="bold" text-anchor="middle" direction="rtl">‏★ تطبيقات المنتج القابلة للتثبيت: PWA وسطح مكتب عبر Tauri وأندرويد عبر Capacitor</text>
+<text x="970.0" y="405.0" font-size="11" fill="#57606a" font-style="italic" direction="rtl">‏↺ مسار احتياطي دون خادم: يعرض Aladin Lite سماء SPHEREx حتى لو تعطلت الواجهة البرمجية.</text>
+<rect x="16.0" y="426.0" width="968.0" height="246.0" rx="8" fill="#fff8f1" stroke="#bc4c00" stroke-width="1.4"/>
+<text x="970.0" y="449.0" font-size="13" fill="#5c2200" font-weight="bold" direction="rtl">‏🙋 الجزء الذي أنجزته</text>
+<rect x="504.0" y="462.0" width="466.0" height="72.0" rx="8" fill="#ffffff" stroke="#f0c7a3" stroke-width="1.4"/>
+<text x="958.0" y="482.0" font-size="12" fill="#5c2200" font-weight="bold" direction="rtl">‏الوصول إلى البيانات (الدور D1)</text>
+<text x="958.0" y="500.0" font-size="11" fill="#1f2328" direction="rtl">‏استعلامات IRSA بتخزين مؤقت، ونقطة ‎/api/epochs، وإعادة المحاولة عند أخطاء 502، وحساب</text>
+<text x="958.0" y="515.0" font-size="11" fill="#1f2328" direction="rtl">‏مسبق لخمسة حقول للعرض.</text>
+<rect x="30.0" y="462.0" width="466.0" height="72.0" rx="8" fill="#ffffff" stroke="#f0c7a3" stroke-width="1.4"/>
+<text x="484.0" y="482.0" font-size="12" fill="#5c2200" font-weight="bold" direction="rtl">‏تطبيقات قابلة للتثبيت</text>
+<text x="484.0" y="500.0" font-size="11" fill="#1f2328" direction="rtl">‏واجهة للهاتف وPWA؛ ومثبّتات سطح المكتب عبر Tauri وملف APK عبر Capacitor.</text>
+<rect x="504.0" y="542.0" width="466.0" height="57.0" rx="8" fill="#ffffff" stroke="#f0c7a3" stroke-width="1.4"/>
+<text x="958.0" y="562.0" font-size="12" fill="#5c2200" font-weight="bold" direction="rtl">‏صفحة التنزيلات</text>
+<text x="958.0" y="580.0" font-size="11" fill="#1f2328" direction="rtl">‏أزرار لكل منصة واكتشاف الجهاز وتعليمات التثبيت على الويب.</text>
+<rect x="30.0" y="542.0" width="466.0" height="57.0" rx="8" fill="#ffffff" stroke="#f0c7a3" stroke-width="1.4"/>
+<text x="484.0" y="562.0" font-size="12" fill="#5c2200" font-weight="bold" direction="rtl">‏إصدار موحّد</text>
+<text x="484.0" y="580.0" font-size="11" fill="#1f2328" direction="rtl">‏رقم إصدار المثبّتات وAPK يأتي من وسم الإصدار؛ وv0.4.2 أول إصدار متسق.</text>
+<rect x="504.0" y="607.0" width="466.0" height="57.0" rx="8" fill="#ffffff" stroke="#f0c7a3" stroke-width="1.4"/>
+<text x="958.0" y="627.0" font-size="12" fill="#5c2200" font-weight="bold" direction="rtl">‏تدقيق الاتساق</text>
+<text x="958.0" y="645.0" font-size="11" fill="#1f2328" direction="rtl">‏مقارنة التوثيق بالشيفرة: 10 ملاحظات مسجلة كقضايا وتشغيل 46 اختباراً للخادم.</text>
+<rect x="30.0" y="607.0" width="466.0" height="57.0" rx="8" fill="#ffffff" stroke="#f0c7a3" stroke-width="1.4"/>
+<text x="484.0" y="627.0" font-size="12" fill="#5c2200" font-weight="bold" direction="rtl">‏تسليم قابل للتحقق</text>
+<text x="484.0" y="645.0" font-size="11" fill="#1f2328" direction="rtl">‏مستودع عام بنسخة من الإصدارات السبعة ومجاميع SHA-256 وصفحة تنزيل.</text>
+<rect x="16.0" y="682.0" width="968.0" height="187.0" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.4"/>
+<text x="970.0" y="704.0" font-size="13" fill="#24292f" font-weight="bold" direction="rtl">‏🕰️ عطلة نهاية الأسبوع (بتوقيت سانتياغو)</text>
+<line x1="950.0" y1="764.0" x2="50.0" y2="764.0" stroke="#57606a" stroke-width="3"/>
+<line x1="446.0" y1="755.0" x2="446.0" y2="773.0" stroke="#8c959f" stroke-width="2"/>
+<line x1="525.2" y1="764.0" x2="525.2" y2="754.0" stroke="#8c959f" stroke-width="1"/>
+<circle cx="525.2" cy="764.0" r="5" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+<text x="525.2" y="750.0" font-size="11" fill="#1f2328" text-anchor="middle">v0.1.0 · 21:48</text>
+<line x1="510.1" y1="764.0" x2="510.1" y2="779.0" stroke="#8c959f" stroke-width="1"/>
+<circle cx="510.1" cy="764.0" r="5" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+<text x="510.1" y="790.0" font-size="11" fill="#1f2328" text-anchor="middle">v0.2.0 · 22:13</text>
+<line x1="453.9" y1="764.0" x2="453.9" y2="734.0" stroke="#8c959f" stroke-width="1"/>
+<circle cx="453.9" cy="764.0" r="5" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+<text x="453.9" y="730.0" font-size="11" fill="#1f2328" text-anchor="middle">v0.3.0 · 23:47</text>
+<line x1="431.6" y1="764.0" x2="431.6" y2="754.0" stroke="#8c959f" stroke-width="1"/>
+<circle cx="431.6" cy="764.0" r="5" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+<text x="431.6" y="750.0" font-size="11" fill="#1f2328" text-anchor="middle">v0.3.1 · 00:24</text>
+<line x1="195.1" y1="764.0" x2="195.1" y2="754.0" stroke="#8c959f" stroke-width="1"/>
+<circle cx="195.1" cy="764.0" r="5" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+<text x="195.1" y="750.0" font-size="11" fill="#1f2328" text-anchor="middle">v0.4.0 · 06:58</text>
+<line x1="91.4" y1="764.0" x2="91.4" y2="754.0" stroke="#8c959f" stroke-width="1"/>
+<circle cx="91.4" cy="764.0" r="5" fill="#0969da" stroke="#ffffff" stroke-width="1.5"/>
+<text x="91.4" y="750.0" font-size="11" fill="#1f2328" text-anchor="middle">v0.4.1 · 09:51</text>
+<line x1="59.7" y1="764.0" x2="67.2" y2="779.0" stroke="#8c959f" stroke-width="1"/>
+<circle cx="59.7" cy="764.0" r="5" fill="#bc4c00" stroke="#ffffff" stroke-width="1.5"/>
+<text x="67.2" y="790.0" font-size="11" fill="#1f2328" font-weight="bold" text-anchor="middle">v0.4.2 · 10:44</text>
+<circle cx="950.0" cy="764.0" r="7" fill="#1a7f37" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="50.0" cy="764.0" r="7" fill="#cf222e" stroke="#ffffff" stroke-width="1.5"/>
+<text x="970.0" y="834.0" font-size="11.5" fill="#1a7f37" font-weight="bold" direction="rtl">‏● البداية · السبت 14، 10:00</text>
+<text x="30.0" y="834.0" font-size="11.5" fill="#cf222e" font-weight="bold" text-anchor="end" direction="rtl">‏إغلاق التسليم · الأحد 15، 11:00 ●</text>
+<text x="500.0" y="854.0" font-size="11" fill="#57606a" font-style="italic" text-anchor="middle" direction="rtl">‏كل نقطة هي إصدار نُشر في مستودع الفريق.</text>
+<rect x="16.0" y="879.0" width="968.0" height="98.0" rx="8" fill="#fbefff" stroke="#8250df" stroke-width="1.4"/>
+<text x="970.0" y="901.0" font-size="13" fill="#3b1d73" font-weight="bold" direction="rtl">‏🧰 تقنيات المنتج</text>
+<rect x="887.1" y="913.0" width="82.9" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="928.5" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">Python 3.11</text>
+<rect x="817.1" y="913.0" width="63.0" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="848.6" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">FastAPI</text>
+<rect x="762.9" y="913.0" width="47.2" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="786.5" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">pyvo</text>
+<rect x="695.1" y="913.0" width="60.9" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="725.5" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">astropy</text>
+<rect x="631.5" y="913.0" width="56.6" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="659.8" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">numpy</text>
+<rect x="575.2" y="913.0" width="49.3" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="599.8" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">scipy</text>
+<rect x="515.7" y="913.0" width="52.5" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="541.9" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">React</text>
+<rect x="431.1" y="913.0" width="77.7" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="469.9" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">TypeScript</text>
+<rect x="383.2" y="913.0" width="40.9" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="403.6" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">Vite</text>
+<rect x="274.4" y="913.0" width="101.8" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="325.3" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">Aladin Lite 3.8.2</text>
+<rect x="220.2" y="913.0" width="47.2" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="243.8" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">PWA</text>
+<rect x="155.5" y="913.0" width="57.7" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="184.3" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">Tauri 2</text>
+<rect x="67.7" y="913.0" width="80.8" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="108.1" y="928.0" font-size="11" fill="#1f2328" text-anchor="middle">Capacitor 6</text>
+<rect x="915.5" y="942.0" width="54.6" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="942.7" y="957.0" font-size="11" fill="#1f2328" text-anchor="middle">Vercel</text>
+<rect x="809.8" y="942.0" width="98.7" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="859.1" y="957.0" font-size="11" fill="#1f2328" text-anchor="middle">GitHub Actions</text>
+<rect x="734.6" y="942.0" width="68.2" height="22.0" rx="11" fill="#ffffff" stroke="#c8a8f0" stroke-width="1.4"/>
+<text x="768.7" y="957.0" font-size="11" fill="#1f2328" text-anchor="middle">SHA-256</text>
+<rect x="16.0" y="987.0" width="968.0" height="52.0" rx="8" fill="#fff8c5" stroke="#9a6700" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="970.0" y="1010.0" font-size="11.5" fill="#4d2d00" direction="rtl">‏⚠️ العارض والتصميم وبقية الخادم من عمل أعضاء آخرين في الفريق. المثبّتات غير موقّعة ولم تُختبر على أجهزة حقيقية. استخدمت الذكاء الاصطناعي (Claude Code) مساعداً وهو معلن</text>
+<text x="970.0" y="1027.0" font-size="11.5" fill="#4d2d00" direction="rtl">‏في المستودع.</text>
+</svg>
