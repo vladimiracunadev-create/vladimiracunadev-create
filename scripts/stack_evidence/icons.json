@@ -59,6 +59,7 @@
  "PyTorch": "pytorch",
  "Python": "py",
  "Qt / PySide6": "qt",
+ "R": "r",
  "RabbitMQ": "rabbitmq",
  "Rails": "rails",
  "React": "react",

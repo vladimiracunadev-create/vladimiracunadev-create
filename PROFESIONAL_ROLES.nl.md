@@ -26,7 +26,7 @@ Deze matrix verbreedt het professionele veld zonder opleiding, persoonlijke proj
 ## Herbruikbaar bewijs
 
 - **E1 — technische staat van dienst:** Solution Architect, modernisering van legacysystemen, Senior Full-Stack / Tech Lead en AI-automatisering; het profiel vermeldt 16+ jaar.
-- **E2 — oplevering en operatie:** 68 eigen openbare repositories, 166 releases, CI/CD, observeerbaarheid, runbooks, supply-chainbeveiliging en installeerbare artefacten.
+- **E2 — oplevering en operatie:** 69 eigen openbare repositories, 178 releases, CI/CD, observeerbaarheid, runbooks, supply-chainbeveiliging en installeerbare artefacten.
 - **E3 — bedrijf en operatie:** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile), [Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system), [bedrijfsoprichting](https://github.com/vladimiracunadev-create/modern-business-creation-program), [marketing en verkoop](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) en [executive leadership](https://github.com/vladimiracunadev-create/executive-leadership-founder-program). Het zijn verifieerbare producten en inhoud; ze vervangen geen managementervaring.
 - **E4 — projecten, processen en kwaliteit:** roadmaps, issues, specificaties, tests, gates, metrieken en documentatie per doelgroep, verspreid over het ecosysteem.
 - **E5 — beveiliging en continuïteit:** de RootCause-familie, beheersmaatregelen, SBOM, risicoanalyse, veerkracht, incidenten en reproduceerbaar bewijs.

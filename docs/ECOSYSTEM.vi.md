@@ -56,6 +56,7 @@ Phần mềm được tải về, cài đặt và sử dụng — không chỉ l
 | [💳 **Universal Payments Engineering Lab**](https://github.com/vladimiracunadev-create/universal-payments-engineering-lab) | **28 Gia đình thanh toán**trong bản yêu cầu tự giải thích địa phương: các bang, sổ cái, hòa giải, an ninh và các hướng dẫn thực hiện· [landing](https://vladimiracunadev-create.github.io/universal-payments-engineering-lab/) |
 | [🕹️ **Decentraland Social Arcade**](https://github.com/vladimiracunadev-create/decentraland-social-arcade) | Kinh nghiệm xã hội 3D thuộc địa: một phương pháp MVP và một kiến trúc đa trò chơi với SDK7, ECS và TypeS·Tài liệu hướng dẫn tiếng Tây Ban Nha·không thanh toán hay đo lường |
 | [☁️ **AWS Projects**](https://github.com/vladimiracunadev-create/proyectos-aws) | Những vụ án mà mỗi vụ thêm một dịch vụ AWS**và**Một khả năng hành động của GitHub mới·SaA-C03·DVA-C02·Trình tin SOA-C02 · được bổ sung trên GitLab bởi [proyectos-aws-gitlab](https://gitlab.com/vladimir.acuna.dev-group/proyectos-aws-gitlab): 16 tình huống A–P với GitLab CI → AWS |
+| [📊 **Applied Data Analysis Lab**](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab) | **v0.11.0** · dữ liệu công khai thật được giải từng bước: **17 tình huống**, **14 sổ tay** và **20 bài toán** với Pandas, Polars, R, SQL và Excel · **772 kiểm thử** đối chiếu kết quả số và nêu rõ những gì dữ liệu **không** cho phép kết luận · [sổ tay](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab/blob/main/docs/cuadernos.md) |
 
 <a id="ai"></a>
 
@@ -114,7 +115,7 @@ Sequential programs in Spanish, with status and scope declared by each repositor
 
 <a id="forks"></a>
 
-## 🍴 Fork của dự án bên thứ ba (60)
+## 🍴 Fork của dự án bên thứ ba (65)
 
 Đây là các fork của dự án người khác được lưu trong tài khoản này. **Không phải sản phẩm của riêng tôi**: công lao thuộc về tác giả gốc, không nằm trong bất kỳ con số nào của hồ sơ này, và mỗi mô tả chỉ tóm tắt những gì dự án gốc tuyên bố, không hàm ý hỗ trợ, kiểm toán hay kinh nghiệm vận hành thực tế của tôi. Mô tả theo dự án gốc · 2026-11-09.
 
@@ -142,7 +143,7 @@ Sequential programs in Spanish, with status and scope declared by each repositor
 | [**treg**](https://github.com/vladimiracunadev-create/treg) | [superdesigndev/treg](https://github.com/superdesigndev/treg) | Python | «OpenRouter cho công cụ của agent» |
 | [**nod**](https://github.com/vladimiracunadev-create/nod) | [n8n-io/nod](https://github.com/n8n-io/nod) | TypeScript | Tác tử cá nhân mã nguồn mở có máy tính riêng: theo dõi hóa đơn, chuẩn bị cuộc gọi và hủy dùng thử trên các trang web thật, và hỏi trước khi hành động |
 
-### 🧩 Skill, plugin và quy trình cho agent (12)
+### 🧩 Skill, plugin và quy trình cho agent (14)
 
 | Fork | Dự án gốc | Ngôn ngữ | Đó là gì |
 |---|---|---|---|
@@ -158,8 +159,10 @@ Sequential programs in Spanish, with status and scope declared by each repositor
 | [**OpenExecutive**](https://github.com/vladimiracunadev-create/OpenExecutive) | [SenteLabsAI/OpenExecutive](https://github.com/SenteLabsAI/OpenExecutive) | Python | Đội điều hành ảo: một nhân vật điều hành được 8 agent Claude chuyên biệt hỗ trợ |
 | [**n8n-mcp**](https://github.com/vladimiracunadev-create/n8n-mcp) | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | TypeScript | Máy chủ MCP để Claude, Cursor hoặc Windsurf dựng quy trình n8n |
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | Nền tảng tự động hóa quy trình với AI tích hợp: xây dựng trực quan hoặc bằng mã riêng, hơn 400 tích hợp |
+| [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | Đo hiệu năng ứng dụng Python, Node hoặc Ruby, chuyển các hàm chậm bằng tác nhân lập trình và chứng minh hành vi không đổi |
+| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | Công cụ cơ sở dữ liệu đa năng và trình khách SQL mã nguồn mở |
 
-### 🛡️ Bảo mật và phân tích phần mềm (11)
+### 🛡️ Bảo mật và phân tích phần mềm (13)
 
 | Fork | Dự án gốc | Ngôn ngữ | Đó là gì |
 |---|---|---|---|
@@ -174,8 +177,10 @@ Sequential programs in Spanish, with status and scope declared by each repositor
 | [**ARTEX**](https://github.com/vladimiracunadev-create/ARTEX) | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | Hệ thống kiểm thử xâm nhập tự động bằng AI (bản dịch tiếng Anh; gốc: Autumn-27/ARTEX, AGPL-3.0) |
 | [**ghidra**](https://github.com/vladimiracunadev-create/ghidra) | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | Java | Framework dịch ngược phần mềm (SRE) |
 | [**ScopeSentry**](https://github.com/vladimiracunadev-create/ScopeSentry) | [Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry) | Go | Lập bản đồ không gian mạng: liệt kê tên miền phụ, quét cổng, phát hiện thông tin nhạy cảm, quét lỗ hổng và các nút phân tán |
+| [**open-code-review**](https://github.com/vladimiracunadev-create/open-code-review) | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | Rà soát mã lai (Alibaba): quy trình tất định kết hợp tác nhân LLM, nhận xét chính xác theo dòng |
+| [**jmeter**](https://github.com/vladimiracunadev-create/jmeter) | [apache/jmeter](https://github.com/apache/jmeter) | Java | Apache JMeter: kiểm thử tải và đo hiệu năng dịch vụ |
 
-### 🧠 Mô hình AI và hạ tầng (6)
+### 🧠 Mô hình AI và hạ tầng (7)
 
 | Fork | Dự án gốc | Ngôn ngữ | Đó là gì |
 |---|---|---|---|
@@ -185,6 +190,7 @@ Sequential programs in Spanish, with status and scope declared by each repositor
 | [**DeepInfer**](https://github.com/vladimiracunadev-create/DeepInfer) | [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | Python | Framework suy luận hiệu năng cao quy mô lớn cho các mô hình DeepSeek |
 | [**heretic**](https://github.com/vladimiracunadev-create/heretic) | [p-e-w/heretic](https://github.com/p-e-w/heretic) | Python | Sửa đổi mô hình ngôn ngữ không cần huấn luyện lại (kiểm duyệt, xu nịnh, v.v.) |
 | [**freellmapi**](https://github.com/vladimiracunadev-create/freellmapi) | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | TypeScript | Một endpoint /v1 tương thích OpenAI duy nhất, định tuyến thông minh giữa hàng chục nhà cung cấp LLM miễn phí |
+| [**PixelRAG**](https://github.com/vladimiracunadev-create/PixelRAG) | [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | Python | Tìm kiếm trực tiếp trên điểm ảnh thay cho phân tích HTML của web |
 
 ### 🏢 Quản trị doanh nghiệp và nền tảng (6)
 

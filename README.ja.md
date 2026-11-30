@@ -81,18 +81,18 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 | 🧪 **試験カバレッジ** | ガビーSQL**850 件のテスト**+ 上でのしゃべり**503.8M のクエリ**(0 パンク)·Empresa Operativa チリ**230 件のテスト** ·オートマチック**150 ピテスト** ·マルチOS CI |
 | 🤖 **生産等級の代理店** | LangGraph リアルワールド**25/25 操作バックエンド**(ケース 01–25、100% のカバレッジ)·運用AIエージェント**23 代理店**とりあえず**69 の決定的な楕円** |
 | 🔗 **Polyglotの統合** | **20件**sender→n8n→receiver — の**19 業務**, 個別にドッカーで監査· **18 + DBエンジン** · **20以上のコンテナ** ·11パターン |
-| 📦 **流通販売** | **166 リリース**生態系全体**68 所有の公共リポジトリ** ·インストーラーとアーティファクト`.exe` · `.msi` · `.dmg` · `.apk`チェックサムと証拠をビルドする; 商業/ストアのシグネチャは、該当する進行中の |
+| 📦 **流通販売** | **178 リリース**生態系全体**69 所有の公共リポジトリ** ·インストーラーとアーティファクト`.exe` · `.msi` · `.dmg` · `.apk`チェックサムと証拠をビルドする; 商業/ストアのシグネチャは、該当する進行中の |
 | 🛡️ **サプライチェーン** | コードQL·セルムレプ·バンドイト·トリビー·グリペ·ジトルク·トラッフルホッグ·CycloneDX SBOM(サイクロンDX SBOM)·スコアカード |
 | 📚 **カリキュラム** | **22,915 クラス**22プログラム全体で検証可能、カウント[a workflow](.github/workflows/stats.yml)リポジトリ構造やリポジトリで宣言された検証可能なソースから、手書きではなく、·すべてのプログラムが編集者の状態と制限を宣言します |
 | 🌐 **ポートフォリオ** | インストール可能なPWA· **22 の言語** · **PDF154枚**パイプラインによって生成される·CVデータAPI·コンデンサーのアンドロイド·灯台 100 |
 | 🔒 **テレメトリー** | フォレンジック製品とエンドレスバ・オペラティバ・チリのゼロテレメトリー — あらゆるビルドで検証 (Android なし)`INTERNET`許可) |
-| 🌐 **公開サイト** | **57 GitHub ページサイト**—56 のランディング、製品、プログラム、またはエコシステム・ナビゲーター、およびポートフォリオごとに1つ、それぞれが独自のリポジトリから展開·全て 57 検証済み HTTP で検証済み`200` |
+| 🌐 **公開サイト** | **58 GitHub ページサイト**—57 のランディング、製品、プログラム、またはエコシステム・ナビゲーター、およびポートフォリオごとに1つ、それぞれが独自のリポジトリから展開·全て 58 検証済み HTTP で検証済み`200` |
 
 ## 🛠️ 技術スタック
 
 公開リポジトリで検出された技術（マニフェスト、依存関係、コンテナ、コード）を領域別に整理しています。リポジトリに登場することは（ラボやカリキュラムを含め）使用の証拠であり、長年の本番経験を主張するものではありません。
 
-![🛠️ 技術スタック](docs/img/stack.ja.449fcb7a.svg)
+![🛠️ 技術スタック](docs/img/stack.ja.42ae2635.svg)
 
 👉 **[技術スタックの出典](docs/STACK_SOURCES.ja.md)**
 
@@ -102,7 +102,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 **データ分析とBI**
 
-<sub>Power BI (.pbix ×3) · DAX · Star schema → [social-bot-scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler)</sub>
+<sub>Power BI (.pbix ×3) · DAX · Star schema → [social-bot-scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler) · Excel · R · Pandas · Polars → [applied-data-analysis-and-assessment-lab](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab)</sub>
 
 **AWS：利用サービス（GitLab CI のケース）**
 
@@ -126,18 +126,18 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 ## 🗺️地球の環境システム
 
-![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.ja.1a7f17f0.svg)
+![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.ja.41705df8.svg)
 
 ## 🗂️ エコシステム：プロダクト、ラボ、応用AI、カリキュラム、科学計算
 
 このプロフィールの実践的な成果は独立したドキュメントにまとめています。ダウンロードしてインストールできるソフトウェア、エンジニアリングラボ、応用AI、完全な技術カリキュラム、科学計算に加え、アカウント内にあるサードパーティプロジェクトの各フォークの説明も含みます。
 
 - 📦 [**実質の配分を用いるプロダクト**](docs/ECOSYSTEM.ja.md#products) (24)
-- 🧪 [**エンジニアリング研究所**](docs/ECOSYSTEM.ja.md#labs) (11)
+- 🧪 [**エンジニアリング研究所**](docs/ECOSYSTEM.ja.md#labs) (12)
 - 🤖 [**応用AI**](docs/ECOSYSTEM.ja.md#ai) (7)
 - 📚 [**完全な技術的なカリキュラム**](docs/ECOSYSTEM.ja.md#curricula) (22)
 - 🔬 [**科学コンピューティング**](docs/ECOSYSTEM.ja.md#science) (1)
-- 🍴 [**サードパーティプロジェクトのフォーク**](docs/ECOSYSTEM.ja.md#forks) (60)
+- 🍴 [**サードパーティプロジェクトのフォーク**](docs/ECOSYSTEM.ja.md#forks) (65)
 
 👉 **[エコシステム全体を見る](docs/ECOSYSTEM.ja.md)** · [🍴 サードパーティプロジェクトのフォーク](docs/ECOSYSTEM.ja.md#forks)
 
@@ -161,7 +161,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 - **ステータスに関する正直**— 1つのリポジトリの名前を変更しました()`Multisimulador` → `machine-operator-program`) 未だに存在しない有望なソフトウェアを避けるため。
 - **バッジは、証拠ではなく、信号です**— 各リポジトリも宣言します**何をしない**.
 - **型式 出力**— ドメインは最初に設計され、インターフェイスは投影です。
-- **外部の作業は外部の作業として宣言されます** — サードパーティプロジェクトの[60件のフォーク](docs/ECOSYSTEM.ja.md#forks)は一つずつ説明し、このプロフィールの自作に関する数値には含めません。
+- **外部の作業は外部の作業として宣言されます** — サードパーティプロジェクトの[65件のフォーク](docs/ECOSYSTEM.ja.md#forks)は一つずつ説明し、このプロフィールの自作に関する数値には含めません。
 
 ## ✅プロフェッショナルスコープ
 

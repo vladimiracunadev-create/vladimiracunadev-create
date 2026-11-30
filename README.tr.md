@@ -81,18 +81,18 @@ Bu “bir repo” değil: paylaşılan standartlarla bir ekosistemdir.
 | 🧪 **Test kapsamı** | GabySQL**850 test testleri**+ söndürücü**503.8M sorguları**(0 Panik)·Empresa Operativa Chile**230 Test testleri** ·Automa**150 pytest** ·multi-OS CI |
 | 🤖 **Production-grade agents** | LangGraph RealWorld **25/25 operational backends** (cases 01–25, 100% coverage) · Operational AI Agents **23 agents** with **69 deterministic evals** |
 | 🔗 **Polyglot integration** | **20 cases** sender→n8n→receiver —**19 operational**, individually audited with Docker— · **18+ DB engines** · **20+ containers** · 11 patterns |
-| 📦 **Distribution** | **166 releases** across an ecosystem of **68 owned public repositories** · installers and artifacts `.exe` · `.msi` · `.dmg` · `.apk` with checksums and build evidence; commercial/store signatures in progress where applicable |
+| 📦 **Distribution** | **178 releases** across an ecosystem of **69 owned public repositories** · installers and artifacts `.exe` · `.msi` · `.dmg` · `.apk` with checksums and build evidence; commercial/store signatures in progress where applicable |
 | 🛡️ **Tedarik zinciri** | KodQL·Semgrep·Bandit·Trivy·Grype·Gitleaks·TruffleHog·CycloneDX SBOM·Scorecard |
 | 📚 **Curricula** | **22,915 classes** verifiable across 22 programs, counted by [a workflow](.github/workflows/stats.yml) from real repository structure or a verifiable source declared in the repository —not written by hand— · every program declares its editorial status and limitations |
 | 🌐 **Portföy Portföyü** | Yükleme edilebilir PWA· **22 dil dili** · **154 PDFs**Boru hattı tarafından üretilen·CV Data API·Capacitor Android·Lighthouse 100 |
 | 🔒 **Telemetri** | Adli ürünler ve Empresa Operativa Chile'de Sıfır telemetri - her binada doğrulandı (no Android`INTERNET`İzin) |
-| 🌐 **Yayınlanmış siteleri** | **57 GitHub Pages siteleri**-56 iniş, bir ürün, program veya ekosistem navigator, artı portföy - her biri kendi depolarından dağıtıldı·57 kişi HTTP ile doğrulandı`200` |
+| 🌐 **Yayınlanmış siteleri** | **58 GitHub Pages siteleri**-57 iniş, bir ürün, program veya ekosistem navigator, artı portföy - her biri kendi depolarından dağıtıldı·58 kişi HTTP ile doğrulandı`200` |
 
 ## 🛠️ Teknoloji yığını
 
 Herkese açık depolarda tespit edilen teknolojiler (manifestolar, bağımlılıklar, konteynerler ve kod), alanlara göre gruplanmıştır. Bir depoda yer almak —laboratuvarlar ve müfredatlar dahil— kullanım kanıtıdır, yıllarca üretim deneyimi iddiası değildir.
 
-![🛠️ Teknoloji yığını](docs/img/stack.tr.39249e6f.svg)
+![🛠️ Teknoloji yığını](docs/img/stack.tr.3e69b179.svg)
 
 👉 **[Teknoloji Stack'i nereden geliyor](docs/STACK_SOURCES.tr.md)**
 
@@ -102,7 +102,7 @@ Herkese açık depolarda tespit edilen teknolojiler (manifestolar, bağımlılı
 
 **Veri analitiği ve BI**
 
-<sub>Power BI (.pbix ×3) · DAX · Star schema → [social-bot-scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler)</sub>
+<sub>Power BI (.pbix ×3) · DAX · Star schema → [social-bot-scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler) · Excel · R · Pandas · Polars → [applied-data-analysis-and-assessment-lab](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab)</sub>
 
 **AWS: kullanılan hizmetler (GitLab CI vakaları)**
 
@@ -126,18 +126,18 @@ Herkese açık depolarda tespit edilen teknolojiler (manifestolar, bağımlılı
 
 ## 🗺️Bir bakışta ekosistem
 
-![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.tr.db2e60c1.svg)
+![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.tr.34fd7f7c.svg)
 
 ## 🗂️ Ekosistem: ürünler, laboratuvarlar, uygulamalı yapay zekâ, müfredatlar ve bilimsel hesaplama
 
 Profilin uygulamalı işleri ayrı bir belgede yer alır: indirilip kurulan yazılımlar, mühendislik laboratuvarları, uygulamalı yapay zekâ, eksiksiz teknik müfredatlar ve bilimsel hesaplama ile hesaptaki üçüncü taraf projelerin her bir fork'unun açıklaması.
 
 - 📦 [**Gerçek Dağıtım ile Ürünler**](docs/ECOSYSTEM.tr.md#products) (24)
-- 🧪 [**Mühendislik Laboratuvarları**](docs/ECOSYSTEM.tr.md#labs) (11)
+- 🧪 [**Mühendislik Laboratuvarları**](docs/ECOSYSTEM.tr.md#labs) (12)
 - 🤖 [**Uygulamalı yapay zekâ**](docs/ECOSYSTEM.tr.md#ai) (7)
 - 📚 [**Eksiksiz teknik müfredatlar**](docs/ECOSYSTEM.tr.md#curricula) (22)
 - 🔬 [**Bilimsel Bilgi**](docs/ECOSYSTEM.tr.md#science) (1)
-- 🍴 [**Üçüncü taraf projelerin fork'ları**](docs/ECOSYSTEM.tr.md#forks) (60)
+- 🍴 [**Üçüncü taraf projelerin fork'ları**](docs/ECOSYSTEM.tr.md#forks) (65)
 
 👉 **[Ekosistemin tamamını gör](docs/ECOSYSTEM.tr.md)** · [🍴 Üçüncü taraf projelerin fork'ları](docs/ECOSYSTEM.tr.md#forks)
 
@@ -161,7 +161,7 @@ Profilin uygulamalı işleri ayrı bir belgede yer alır: indirilip kurulan yaz�
 - **Dürüst statü hakkında**– bir repo yeniden adlandırılmıştı (`Multisimulador` → `machine-operator-program`Henüz mevcut olmayan umut verici yazılımlardan kaçınmak.
 - **İşaretler sinyalleridir, kanıt değil**Her bir repo da aynı zamanda ilan eder**Ne yapmaz**.
 - **Model outward** — the domain is designed first; the interface is a projection.
-- **Dış çalışma dışsal olarak ilan edilir** — üçüncü taraf projelerin [60 fork'u](docs/ECOSYSTEM.tr.md#forks) tek tek açıklanır ve bu profildeki tüm kendi eser rakamlarının dışında kalır.
+- **Dış çalışma dışsal olarak ilan edilir** — üçüncü taraf projelerin [65 fork'u](docs/ECOSYSTEM.tr.md#forks) tek tek açıklanır ve bu profildeki tüm kendi eser rakamlarının dışında kalır.
 
 ## ✅Profesyonel Kapsam
 

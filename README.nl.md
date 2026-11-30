@@ -81,18 +81,18 @@ Dit is geen repo: het is een ecosysteem met gedeelde standaarden.
 | 🧪 **Testdekking** | GabySQL**850 tests**+ fuzzing over**503.8M queries**(0 paniek)·Empresa Operativa Chili**230 tests** ·Automatisch**150 pytest** ·multi-OS CI |
 | 🤖 **Productie-kwaliteitsagenten** | LangGraph RealWorld**25/25 operationele backends**(gevallen 01·Operationele AI-agenten**23 agentia**met**69 deterministische evaluaties** |
 | 🔗 **Integratie van polygloten** | **20 zaken**afzender→n8n→ ontvanger **19 operationeel**, individueel gecontroleerd met Docker· **18+ DB motoren** · **20+ containers** ·11 patronen |
-| 📦 **Distributie** | **166 releases**over een ecosysteem van**68 openbare registers in eigendom** ·installateurs en artefacten`.exe` · `.msi` · `.dmg` · `.apk`met controlesom en bouwbewijs; commerciële/store-handtekeningen, indien van toepassing |
+| 📦 **Distributie** | **178 releases**over een ecosysteem van**69 openbare registers in eigendom** ·installateurs en artefacten`.exe` · `.msi` · `.dmg` · `.apk`met controlesom en bouwbewijs; commerciële/store-handtekeningen, indien van toepassing |
 | 🛡️ **Leveringsketen** | CodeQL·Semgrep·Bandiet·Trivy·GrypeCity in New Jersey USA·Gitleaks·Truffelhog·CycloneDX SBOM·Scorecard |
 | 📚 **Curricula** | **22,915 klassen**controleerbare in 22 programma's, geteld door[a workflow](.github/workflows/stats.yml)van een echte repositorystructuur of een verifieerbare bron die in het repository is opgegeven .·elk programma verklaart zijn redactionele status en beperkingen |
 | 🌐 **Portefeuille** | Installeerbare PWA· **22 talen** · **154 PDF's**door pijpleiding gegenereerd·CV Data API·Android-condensator·Vuurtoren 100 |
 | 🔒 **Telemetrie** | Zero telemetrie in forensische producten en Empresa Operativa Chili `INTERNET`toestemming) |
-| 🌐 **Gepubliceerde sites** | **57 GitHub Pagina's sites**·alle 57 geverifieerd met HTTP`200` |
+| 🌐 **Gepubliceerde sites** | **58 GitHub Pagina's sites**·alle 58 geverifieerd met HTTP`200` |
 
 ## 🛠️ Technologiestack
 
 Technologieën die in de openbare repositories zijn aangetroffen (manifesten, afhankelijkheden, containers en code), gegroepeerd per gebied. Voorkomen in een repository —inclusief labs en curricula— is bewijs van gebruik, geen claim van jarenlange productie-ervaring.
 
-![🛠️ Technologiestack](docs/img/stack.nl.13e20743.svg)
+![🛠️ Technologiestack](docs/img/stack.nl.4b2ebfaf.svg)
 
 👉 **[Waar de Technologiestack vandaan komt](docs/STACK_SOURCES.nl.md)**
 
@@ -102,7 +102,7 @@ Technologieën die in de openbare repositories zijn aangetroffen (manifesten, af
 
 **Data-analyse en BI**
 
-<sub>Power BI (.pbix ×3) · DAX · Star schema → [social-bot-scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler)</sub>
+<sub>Power BI (.pbix ×3) · DAX · Star schema → [social-bot-scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler) · Excel · R · Pandas · Polars → [applied-data-analysis-and-assessment-lab](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab)</sub>
 
 **AWS: gebruikte diensten (cases op GitLab CI)**
 
@@ -126,18 +126,18 @@ Technologieën die in de openbare repositories zijn aangetroffen (manifesten, af
 
 ## 🗺️Ecosysteem bij een glance
 
-![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.nl.b8dbc88b.svg)
+![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.nl.f985cc23.svg)
 
 ## 🗂️ Ecosysteem: producten, laboratoria, toegepaste AI, curricula en wetenschappelijk rekenen
 
 Het praktische werk van dit profiel staat in een eigen document: software die je downloadt en installeert, engineeringlabs, toegepaste AI, complete technische curricula en wetenschappelijk rekenen, plus een beschrijving van elke fork van projecten van derden in het account.
 
 - 📦 [**Producten met echte distributie**](docs/ECOSYSTEM.nl.md#products) (24)
-- 🧪 [**Technische laboratoria**](docs/ECOSYSTEM.nl.md#labs) (11)
+- 🧪 [**Technische laboratoria**](docs/ECOSYSTEM.nl.md#labs) (12)
 - 🤖 [**Toegepaste AI**](docs/ECOSYSTEM.nl.md#ai) (7)
 - 📚 [**Complete technische Curricula**](docs/ECOSYSTEM.nl.md#curricula) (22)
 - 🔬 [**Wetenschappelijke berekeningen**](docs/ECOSYSTEM.nl.md#science) (1)
-- 🍴 [**Forks van projecten van derden**](docs/ECOSYSTEM.nl.md#forks) (60)
+- 🍴 [**Forks van projecten van derden**](docs/ECOSYSTEM.nl.md#forks) (65)
 
 👉 **[Bekijk het volledige ecosysteem](docs/ECOSYSTEM.nl.md)** · [🍴 Forks van projecten van derden](docs/ECOSYSTEM.nl.md#forks)
 
@@ -161,7 +161,7 @@ Ik deed mee aan de **NASA Space Apps Challenge 2026** (Santiago, 14 en 15 novemb
 - **Eerlijkheid over status**`Multisimulador` → `machine-operator-program`) om veelbelovende software die nog niet bestaat te vermijden.
 - **Badges zijn signalen, geen bewijs.****wat het NIET doet**.
 - **Model naar buiten**. . het domein is eerst ontworpen; de interface is een projectie.
-- **Extern werk wordt als extern aangegeven** — de [60 forks](docs/ECOSYSTEM.nl.md#forks) van projecten van derden worden één voor één beschreven en vallen buiten alle cijfers van eigen werk in dit profiel.
+- **Extern werk wordt als extern aangegeven** — de [65 forks](docs/ECOSYSTEM.nl.md#forks) van projecten van derden worden één voor één beschreven en vallen buiten alle cijfers van eigen werk in dit profiel.
 
 ## ✅Beroepsterrein
 

@@ -81,18 +81,18 @@ Nie jest to "jeden repo": jest to ekosystem o wspólnych standardach.
 | 🧪 **Zakres badania** | GabySQL**850 badań**+ rozmycie**503,8M zapytania**(0 paniki)·Empresa Operativa Chile**230 badań** ·Automa**150 pikseli** ·wieloOS CI |
 | 🤖 **Czynniki klasy produkcyjnej** | LangGraph RealWorld**25 / 25 operacyjnych oparć**(sprawy 01- 25, 100%)·Operacyjne środki do zwalczania ptasiej grypy**23**z**69 determinalistycznych wymienników** |
 | 🔗 **Integracja poliglotów** | **20 spraw**nadawca → n8n → odbiornik -**19 operacyjne**, indywidualnie skontrolowane z Docker -· **Silniki o mocy 18 + DB** · **20 + pojemniki** ·11 wzorów |
-| 📦 **Dystrybucja** | **166 wydaleń**w całym ekosystemie**68 będące własnością repozytoriów publicznych** ·instalatorzy i artefakty`.exe` · `.msi` · `.dmg` · `.apk`z sumami kontrolnymi i dowodami na budowę; w stosownych przypadkach w toku podpisów handlowych / sklepowych |
+| 📦 **Dystrybucja** | **178 wydaleń**w całym ekosystemie**69 będące własnością repozytoriów publicznych** ·instalatorzy i artefakty`.exe` · `.msi` · `.dmg` · `.apk`z sumami kontrolnymi i dowodami na budowę; w stosownych przypadkach w toku podpisów handlowych / sklepowych |
 | 🛡️ **Łańcuch dostaw** | CodeQL·Semgrep·Bandyta·Trivy·Typ·Gitleaks·TruffleHog Przewodniczący·CycloneDX SBOM·Wyniki |
 | 📚 **Programy nauczania** | **22 915 klas**weryfikowalne w 22 programach, policzone przez[a workflow](.github/workflows/stats.yml)ze struktury repozytorium rzeczywistego lub źródła weryfikowalnego zadeklarowanego w repozytorium - nie napisane ręcznie -·Każdy program deklaruje swój status redakcyjny i ograniczenia |
 | 🌐 **Portfolio** | Instalowalne PWA· **22 języków** · **154 PDF**generowane przez rurociąg·API danych CV·Capacitor Android·Latarnia morska 100 |
 | 🔒 **Telemetria** | Zero telemetrii w wyrobach kryminalistycznych i Empresa Operativa Chile - zweryfikowane w każdej budowie (nie Android`INTERNET`(pozwolenie) |
-| 🌐 **Published sites** | **57 GitHub Pages sites** —56 landings, one per product, program, or ecosystem navigator, plus the portfolio— each deployed from its own repository · all 57 verified with HTTP `200` |
+| 🌐 **Published sites** | **58 GitHub Pages sites** —57 landings, one per product, program, or ecosystem navigator, plus the portfolio— each deployed from its own repository · all 58 verified with HTTP `200` |
 
 ## 🛠️ Stos technologiczny
 
 Technologie wykryte w publicznych repozytoriach (manifesty, zależności, kontenery i kod), pogrupowane według obszarów. Obecność w repozytorium —także w laboratoriach i programach nauczania— jest dowodem użycia, a nie deklaracją lat doświadczenia produkcyjnego.
 
-![🛠️ Stos technologiczny](docs/img/stack.pl.5c689e3a.svg)
+![🛠️ Stos technologiczny](docs/img/stack.pl.741c4f97.svg)
 
 👉 **[Skąd bierze się stos technologiczny](docs/STACK_SOURCES.pl.md)**
 
@@ -102,7 +102,7 @@ Technologie wykryte w publicznych repozytoriach (manifesty, zależności, konten
 
 **Analityka danych i BI**
 
-<sub>Power BI (.pbix ×3) · DAX · Star schema → [social-bot-scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler)</sub>
+<sub>Power BI (.pbix ×3) · DAX · Star schema → [social-bot-scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler) · Excel · R · Pandas · Polars → [applied-data-analysis-and-assessment-lab](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab)</sub>
 
 **AWS: używane usługi (przypadki w GitLab CI)**
 
@@ -126,18 +126,18 @@ Technologie wykryte w publicznych repozytoriach (manifesty, zależności, konten
 
 ## 🗺️Ekosystem w odblasku
 
-![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.pl.31804970.svg)
+![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.pl.f9bdced0.svg)
 
 ## 🗂️ Ekosystem: produkty, laboratoria, stosowana AI, programy nauczania i obliczenia naukowe
 
 Praktyczna część profilu mieści się w osobnym dokumencie: oprogramowanie do pobrania i instalacji, laboratoria inżynierskie, stosowana AI, kompletne programy nauczania techniczne i obliczenia naukowe oraz opis każdego forka projektów osób trzecich znajdującego się na koncie.
 
 - 📦 [**Produkty z dystrybucją rzeczywistą**](docs/ECOSYSTEM.pl.md#products) (24)
-- 🧪 [**Laboratoria inżynieryjne**](docs/ECOSYSTEM.pl.md#labs) (11)
+- 🧪 [**Laboratoria inżynieryjne**](docs/ECOSYSTEM.pl.md#labs) (12)
 - 🤖 [**Stosowana AI**](docs/ECOSYSTEM.pl.md#ai) (7)
 - 📚 [**Kompletne programy nauczania technicznego**](docs/ECOSYSTEM.pl.md#curricula) (22)
 - 🔬 [**Konstrukcja naukowa**](docs/ECOSYSTEM.pl.md#science) (1)
-- 🍴 [**Forki projektów osób trzecich**](docs/ECOSYSTEM.pl.md#forks) (60)
+- 🍴 [**Forki projektów osób trzecich**](docs/ECOSYSTEM.pl.md#forks) (65)
 
 👉 **[Zobacz pełny ekosystem](docs/ECOSYSTEM.pl.md)** · [🍴 Forki projektów osób trzecich](docs/ECOSYSTEM.pl.md#forks)
 
@@ -161,7 +161,7 @@ Wziąłem udział w **NASA Space Apps Challenge 2026** (Santiago, 14–15 listop
 - **Szczerość o statusie**- zmieniono nazwę jednego repo (`Multisimulador` → `machine-operator-program`) aby uniknąć obiecującego oprogramowania, które jeszcze nie istnieje.
 - **Odznaki to sygnały, nie dowody.**- każdy repo deklaruje również**co nie robi NIE robi**.
 - **Wzór na zewnątrz**- domenę zaprojektowano najpierw; interfejs jest projekcją.
-- **Praca zewnętrzna jest deklarowana jako zewnętrzna** — [60 forków](docs/ECOSYSTEM.pl.md#forks) projektów osób trzecich opisano pojedynczo i pozostają poza wszystkimi liczbami własnych prac w tym profilu.
+- **Praca zewnętrzna jest deklarowana jako zewnętrzna** — [65 forków](docs/ECOSYSTEM.pl.md#forks) projektów osób trzecich opisano pojedynczo i pozostają poza wszystkimi liczbami własnych prac w tym profilu.
 
 ## ✅Zakres działalności
 

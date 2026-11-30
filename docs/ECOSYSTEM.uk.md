@@ -56,6 +56,7 @@
 | [💳 **Universal Payments Engineering Lab**](https://github.com/vladimiracunadev-create/universal-payments-engineering-lab) | **28 сімей з виплатами**в локальній самовиправній демо: стани, під керівництвом, розвідувальні роботи, безпека та здійснення інструкцій· [landing](https://vladimiracunadev-create.github.io/universal-payments-engineering-lab/) |
 | [🕹️ **Decentraland Social Arcade**](https://github.com/vladimiracunadev-create/decentraland-social-arcade) | Відносний досвід децентраліта і соціального 3D: один MVP і багатогранна архітектура з SDK7, ECS і TypeScript·Іспанська документація·без платежів або телеметрії |
 | [☁️ **AWS Projects**](https://github.com/vladimiracunadev-create/proyectos-aws) | Прогресивні випадки, коли кожен додає один сервіс AWS**і**новий GitHub Дія·САА-К03·ДВА-К02·SOA-C02 покриття · доповнений на GitLab проєктом [proyectos-aws-gitlab](https://gitlab.com/vladimir.acuna.dev-group/proyectos-aws-gitlab): 16 кейсів A–P з GitLab CI → AWS |
+| [📊 **Applied Data Analysis Lab**](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab) | **v0.11.0** · реальні відкриті дані з покроковим розв’язанням: **17 кейсів**, **14 ноутбуків** і **20 задач** на Pandas, Polars, R, SQL та Excel · **772 тести**, які перехресно перевіряють числові результати й указують, чого дані **не** дають змоги виснувати · [ноутбуки](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab/blob/main/docs/cuadernos.md) |
 
 <a id="ai"></a>
 
@@ -114,7 +115,7 @@
 
 <a id="forks"></a>
 
-## 🍴 Форки сторонніх проєктів (60)
+## 🍴 Форки сторонніх проєктів (65)
 
 Це форки чужих проєктів, що зберігаються в цьому акаунті. **Це не моя власна робота**: заслуга належить їхнім першоавторам, вони не входять до жодної цифри цього профілю, а кожен опис переказує те, що заявляє вихідний проєкт, і не передбачає підтримки, аудиту чи власного виробничого досвіду. Описи за вихідним проєктом · 2026-11-09.
 
@@ -142,7 +143,7 @@
 | [**treg**](https://github.com/vladimiracunadev-create/treg) | [superdesigndev/treg](https://github.com/superdesigndev/treg) | Python | «OpenRouter для інструментів агентів» |
 | [**nod**](https://github.com/vladimiracunadev-create/nod) | [n8n-io/nod](https://github.com/n8n-io/nod) | TypeScript | Персональний агент із відкритим кодом і власним комп'ютером: нагадує про рахунки, готує дзвінки та скасовує пробні підписки на реальних сайтах, а перед дією питає |
 
-### 🧩 Навички (skills), плагіни та сценарії для агентів (12)
+### 🧩 Навички (skills), плагіни та сценарії для агентів (14)
 
 | Форк | Вихідний проєкт | Мова | Що це |
 |---|---|---|---|
@@ -158,8 +159,10 @@
 | [**OpenExecutive**](https://github.com/vladimiracunadev-create/OpenExecutive) | [SenteLabsAI/OpenExecutive](https://github.com/SenteLabsAI/OpenExecutive) | Python | Віртуальна команда керівників: одна керівна персона на основі 8 спеціалізованих агентів Claude |
 | [**n8n-mcp**](https://github.com/vladimiracunadev-create/n8n-mcp) | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | TypeScript | MCP-сервер, щоб Claude, Cursor або Windsurf будували процеси n8n |
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | Платформа автоматизації робочих процесів із вбудованим ШІ: візуальне створення або власний код, понад 400 інтеграцій |
+| [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | Профілює застосунки на Python, Node чи Ruby, переносить повільні функції за допомогою кодового агента й доводить, що поведінка не змінилася |
+| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | Вільний універсальний інструмент для баз даних і SQL-клієнт |
 
-### 🛡️ Безпека та аналіз ПЗ (11)
+### 🛡️ Безпека та аналіз ПЗ (13)
 
 | Форк | Вихідний проєкт | Мова | Що це |
 |---|---|---|---|
@@ -174,8 +177,10 @@
 | [**ARTEX**](https://github.com/vladimiracunadev-create/ARTEX) | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | Автономна система тестування на проникнення на основі ШІ (переклад англійською; першоджерело: Autumn-27/ARTEX, AGPL-3.0) |
 | [**ghidra**](https://github.com/vladimiracunadev-create/ghidra) | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | Java | Фреймворк зворотної розробки ПЗ (SRE) |
 | [**ScopeSentry**](https://github.com/vladimiracunadev-create/ScopeSentry) | [Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry) | Go | Картографування кіберпростору: перебір піддоменів, сканування портів, пошук чутливої інформації, сканування вразливостей і розподілені вузли |
+| [**open-code-review**](https://github.com/vladimiracunadev-create/open-code-review) | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | Гібридне рев’ю коду (Alibaba): детерміновані конвеєри та LLM-агент, з точними порядковими коментарями |
+| [**jmeter**](https://github.com/vladimiracunadev-create/jmeter) | [apache/jmeter](https://github.com/apache/jmeter) | Java | Apache JMeter: навантажувальне тестування та вимірювання продуктивності сервісів |
 
-### 🧠 Моделі ШІ та інфраструктура (6)
+### 🧠 Моделі ШІ та інфраструктура (7)
 
 | Форк | Вихідний проєкт | Мова | Що це |
 |---|---|---|---|
@@ -185,6 +190,7 @@
 | [**DeepInfer**](https://github.com/vladimiracunadev-create/DeepInfer) | [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | Python | Високопродуктивний фреймворк масштабного інференсу для моделей DeepSeek |
 | [**heretic**](https://github.com/vladimiracunadev-create/heretic) | [p-e-w/heretic](https://github.com/p-e-w/heretic) | Python | Модифікація мовних моделей без донавчання (цензура, догідливість тощо) |
 | [**freellmapi**](https://github.com/vladimiracunadev-create/freellmapi) | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | TypeScript | Єдина OpenAI-сумісна точка /v1 з розумною маршрутизацією між десятками безкоштовних провайдерів LLM |
+| [**PixelRAG**](https://github.com/vladimiracunadev-create/PixelRAG) | [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | Python | Пошук за пікселями як альтернатива розбору HTML вебсторінок |
 
 ### 🏢 Управління бізнесом та платформи (6)
 

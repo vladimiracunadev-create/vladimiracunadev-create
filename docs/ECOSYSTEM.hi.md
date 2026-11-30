@@ -56,6 +56,7 @@
 | [💳 **Universal Payments Engineering Lab**](https://github.com/vladimiracunadev-create/universal-payments-engineering-lab) | **28 भुगतान परिवारों**एक स्थानीय स्व-विस्तार डेमो में: राज्यों, लेजर, पारस्परिकता, सुरक्षा और कार्यान्वयन गाइड· [landing](https://vladimiracunadev-create.github.io/universal-payments-engineering-lab/) |
 | [🕹️ **Decentraland Social Arcade**](https://github.com/vladimiracunadev-create/decentraland-social-arcade) | Native Decentraland social 3D अनुभव: एक MVP और SDK7, ECS, and टाइपस्क्रिप्ट के साथ एक बहु-खेल वास्तुकला·स्पेनिश दस्तावेज़ीकरण·कोई भुगतान या टेलीमेट्री |
 | [☁️ **AWS Projects**](https://github.com/vladimiracunadev-create/proyectos-aws) | प्रगतिशील मामले जहां प्रत्येक व्यक्ति एक एडब्ल्यूएस सेवा जोड़ता है**और**एक नई GitHub कार्य क्षमता·SAA-C03·DVA-C02·SOA-C02 कवरेज · GitLab पर [proyectos-aws-gitlab](https://gitlab.com/vladimir.acuna.dev-group/proyectos-aws-gitlab) से पूरक: GitLab CI → AWS के 16 केस (A–P) |
+| [📊 **Applied Data Analysis Lab**](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab) | **v0.11.0** · असली सार्वजनिक डेटा का चरण-दर-चरण समाधान: Pandas, Polars, R, SQL और Excel के साथ **17 मामले**, **14 नोटबुक** और **20 समस्याएँ** · **772 परीक्षण** जो संख्यात्मक परिणामों का मिलान करते हैं और बताते हैं कि डेटा से क्या निष्कर्ष **नहीं** निकाला जा सकता · [नोटबुक](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab/blob/main/docs/cuadernos.md) |
 
 <a id="ai"></a>
 
@@ -114,7 +115,7 @@
 
 <a id="forks"></a>
 
-## 🍴 तृतीय-पक्ष प्रोजेक्ट्स के fork (60)
+## 🍴 तृतीय-पक्ष प्रोजेक्ट्स के fork (65)
 
 ये दूसरों के प्रोजेक्ट्स के fork हैं जो इस खाते में रखे गए हैं। **ये मेरा अपना कार्य नहीं हैं**: श्रेय उनके मूल लेखकों का है, ये इस प्रोफ़ाइल की किसी भी संख्या में नहीं गिने जाते, और हर विवरण केवल वही सारांशित करता है जो मूल प्रोजेक्ट स्वयं घोषित करता है; इसका अर्थ मेरी ओर से सपोर्ट, ऑडिट या प्रोडक्शन अनुभव नहीं है। विवरण मूल प्रोजेक्ट के अनुसार · 2026-11-09।
 
@@ -142,7 +143,7 @@
 | [**treg**](https://github.com/vladimiracunadev-create/treg) | [superdesigndev/treg](https://github.com/superdesigndev/treg) | Python | "एजेंट टूल्स के लिए OpenRouter" |
 | [**nod**](https://github.com/vladimiracunadev-create/nod) | [n8n-io/nod](https://github.com/n8n-io/nod) | TypeScript | अपने कंप्यूटर वाला ओपन-सोर्स व्यक्तिगत एजेंट: बिल पर नज़र रखता है, कॉल की तैयारी करता है और असली वेबसाइटों पर ट्रायल रद्द करता है, और कार्रवाई से पहले पूछता है |
 
-### 🧩 एजेंटों के लिए स्किल, प्लगइन और वर्कफ़्लो (12)
+### 🧩 एजेंटों के लिए स्किल, प्लगइन और वर्कफ़्लो (14)
 
 | Fork | मूल प्रोजेक्ट | भाषा | यह क्या है |
 |---|---|---|---|
@@ -158,8 +159,10 @@
 | [**OpenExecutive**](https://github.com/vladimiracunadev-create/OpenExecutive) | [SenteLabsAI/OpenExecutive](https://github.com/SenteLabsAI/OpenExecutive) | Python | वर्चुअल कार्यकारी टीम: 8 विशेषज्ञ Claude एजेंटों द्वारा समर्थित एक कार्यकारी व्यक्तित्व |
 | [**n8n-mcp**](https://github.com/vladimiracunadev-create/n8n-mcp) | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | TypeScript | ऐसा MCP सर्वर जिससे Claude, Cursor या Windsurf n8n वर्कफ़्लो बना सकें |
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | नेटिव AI वाला वर्कफ़्लो ऑटोमेशन प्लेटफ़ॉर्म: विज़ुअल निर्माण या अपना कोड, 400 से अधिक इंटीग्रेशन |
+| [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | Python, Node या Ruby ऐप्स की प्रोफ़ाइलिंग करता है, धीमे फ़ंक्शन कोडिंग एजेंट से पोर्ट करता है और सिद्ध करता है कि व्यवहार वही है |
+| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | ओपन-सोर्स सार्वभौमिक डेटाबेस टूल और SQL क्लाइंट |
 
-### 🛡️ सुरक्षा और सॉफ़्टवेयर विश्लेषण (11)
+### 🛡️ सुरक्षा और सॉफ़्टवेयर विश्लेषण (13)
 
 | Fork | मूल प्रोजेक्ट | भाषा | यह क्या है |
 |---|---|---|---|
@@ -174,8 +177,10 @@
 | [**ARTEX**](https://github.com/vladimiracunadev-create/ARTEX) | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | AI-आधारित स्वायत्त पेनिट्रेशन-टेस्टिंग प्रणाली (अंग्रेज़ी अनुवाद; मूल: Autumn-27/ARTEX, AGPL-3.0) |
 | [**ghidra**](https://github.com/vladimiracunadev-create/ghidra) | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | Java | सॉफ़्टवेयर रिवर्स इंजीनियरिंग (SRE) फ़्रेमवर्क |
 | [**ScopeSentry**](https://github.com/vladimiracunadev-create/ScopeSentry) | [Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry) | Go | साइबरस्पेस मैपिंग: सबडोमेन गणना, पोर्ट स्कैनिंग, संवेदनशील जानकारी की खोज, भेद्यता स्कैनिंग और वितरित नोड |
+| [**open-code-review**](https://github.com/vladimiracunadev-create/open-code-review) | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | हाइब्रिड कोड रिव्यू (Alibaba): नियतात्मक पाइपलाइन और LLM एजेंट, पंक्ति-स्तर की सटीक टिप्पणियों के साथ |
+| [**jmeter**](https://github.com/vladimiracunadev-create/jmeter) | [apache/jmeter](https://github.com/apache/jmeter) | Java | Apache JMeter: सेवाओं का लोड परीक्षण और प्रदर्शन मापन |
 
-### 🧠 AI मॉडल और इन्फ्रास्ट्रक्चर (6)
+### 🧠 AI मॉडल और इन्फ्रास्ट्रक्चर (7)
 
 | Fork | मूल प्रोजेक्ट | भाषा | यह क्या है |
 |---|---|---|---|
@@ -185,6 +190,7 @@
 | [**DeepInfer**](https://github.com/vladimiracunadev-create/DeepInfer) | [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | Python | DeepSeek मॉडलों के लिए उच्च-प्रदर्शन, बड़े पैमाने का इन्फ़रेंस फ़्रेमवर्क |
 | [**heretic**](https://github.com/vladimiracunadev-create/heretic) | [p-e-w/heretic](https://github.com/p-e-w/heretic) | Python | बिना पुनः प्रशिक्षण के भाषा मॉडल में बदलाव (सेंसरशिप, चापलूसी आदि) |
 | [**freellmapi**](https://github.com/vladimiracunadev-create/freellmapi) | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | TypeScript | एक ही OpenAI-संगत /v1 एंडपॉइंट, दर्जनों मुफ़्त LLM प्रदाताओं के बीच स्मार्ट रूटिंग के साथ |
+| [**PixelRAG**](https://github.com/vladimiracunadev-create/PixelRAG) | [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | Python | वेब HTML पार्स करने के विकल्प के रूप में पिक्सेल-आधारित खोज |
 
 ### 🏢 व्यवसाय प्रबंधन और प्लेटफ़ॉर्म (6)
 

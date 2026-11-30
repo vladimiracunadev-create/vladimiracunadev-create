@@ -56,6 +56,7 @@
 | [💳 **Universal Payments Engineering Lab**](https://github.com/vladimiracunadev-create/universal-payments-engineering-lab) | **28 ครอบครัวที่จ่ายเงิน**ในตัวอย่างการอธิบายตัวเองในท้องถิ่น: รัฐ, บัญชี, ประนีประนอม, ความ ปลอดภัย, และคู่มือการทํางาน· [landing](https://vladimiracunadev-create.github.io/universal-payments-engineering-lab/) |
 | [🕹️ **Decentraland Social Arcade**](https://github.com/vladimiracunadev-create/decentraland-social-arcade) | สืบค้นเมื่อ 3 มิติ จากประเทศไทย สถาปัตยกรรมของชาติไทยและชาติไทย โดยมี SDK7, ESC และประเภท Script·เอกสารภาษาสเปน·ไม่มีการชําระเงินหรือค่าโทรศัพท์ |
 | [☁️ **AWS Projects**](https://github.com/vladimiracunadev-create/proyectos-aws) | เหตุการณ์ที่คืบหน้า ซึ่งแต่ละรายเพิ่มบริการ AWS**และ**ความสามารถในการประมวลผลกลุ่มผู้ใช้แบบ GitHub ใหม่·SAA- C03·DVA- C02·SOA-C02 ออกอากาศ · เสริมบน GitLab ด้วย [proyectos-aws-gitlab](https://gitlab.com/vladimir.acuna.dev-group/proyectos-aws-gitlab): 16 กรณี A–P ด้วย GitLab CI → AWS |
+| [📊 **Applied Data Analysis Lab**](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab) | **v0.11.0** · ข้อมูลสาธารณะจริงที่แก้ทีละขั้น: **17 กรณี**, **14 โน้ตบุ๊ก** และ **20 โจทย์** ด้วย Pandas, Polars, R, SQL และ Excel · **772 การทดสอบ** ที่ตรวจทานผลตัวเลขข้ามกันและระบุสิ่งที่ข้อมูล**ไม่**อนุญาตให้สรุป · [โน้ตบุ๊ก](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab/blob/main/docs/cuadernos.md) |
 
 <a id="ai"></a>
 
@@ -114,7 +115,7 @@
 
 <a id="forks"></a>
 
-## 🍴 Fork ของโปรเจกต์บุคคลที่สาม (60)
+## 🍴 Fork ของโปรเจกต์บุคคลที่สาม (65)
 
 นี่คือ fork ของโปรเจกต์ของผู้อื่นที่เก็บไว้ในบัญชีนี้ **ไม่ใช่ผลงานของผมเอง**: เครดิตเป็นของผู้เขียนต้นฉบับ ไม่นับรวมในตัวเลขใดของโปรไฟล์นี้ และแต่ละคำอธิบายสรุปสิ่งที่โปรเจกต์ต้นฉบับระบุไว้เอง โดยไม่ได้หมายถึงการสนับสนุน การตรวจสอบ หรือประสบการณ์การใช้งานจริงของผม คำอธิบายอ้างอิงโปรเจกต์ต้นฉบับ · 2026-11-09
 
@@ -142,7 +143,7 @@
 | [**treg**](https://github.com/vladimiracunadev-create/treg) | [superdesigndev/treg](https://github.com/superdesigndev/treg) | Python | "OpenRouter สำหรับเครื่องมือเอเจนต์" |
 | [**nod**](https://github.com/vladimiracunadev-create/nod) | [n8n-io/nod](https://github.com/n8n-io/nod) | TypeScript | เอเจนต์ส่วนตัวโอเพนซอร์สที่มีคอมพิวเตอร์ของตัวเอง: ตามเรื่องใบแจ้งหนี้ เตรียมสายสนทนา และยกเลิกการทดลองใช้บนเว็บไซต์จริง และถามก่อนลงมือ |
 
-### 🧩 สกิล ปลั๊กอิน และเวิร์กโฟลว์สำหรับเอเจนต์ (12)
+### 🧩 สกิล ปลั๊กอิน และเวิร์กโฟลว์สำหรับเอเจนต์ (14)
 
 | Fork | โปรเจกต์ต้นฉบับ | ภาษา | คืออะไร |
 |---|---|---|---|
@@ -158,8 +159,10 @@
 | [**OpenExecutive**](https://github.com/vladimiracunadev-create/OpenExecutive) | [SenteLabsAI/OpenExecutive](https://github.com/SenteLabsAI/OpenExecutive) | Python | ทีมผู้บริหารเสมือน: บุคลิกผู้บริหารหนึ่งเดียวที่หนุนหลังด้วยเอเจนต์ Claude เฉพาะทาง 8 ตัว |
 | [**n8n-mcp**](https://github.com/vladimiracunadev-create/n8n-mcp) | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | TypeScript | เซิร์ฟเวอร์ MCP ให้ Claude, Cursor หรือ Windsurf สร้างเวิร์กโฟลว์ n8n |
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | แพลตฟอร์มอัตโนมัติเวิร์กโฟลว์ที่มี AI ในตัว: สร้างด้วยภาพหรือเขียนโค้ดเอง มีการเชื่อมต่อมากกว่า 400 รายการ |
+| [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | วิเคราะห์ประสิทธิภาพแอป Python, Node หรือ Ruby ย้ายฟังก์ชันที่ช้าด้วยเอเจนต์เขียนโค้ด และพิสูจน์ว่าทำงานเหมือนเดิม |
+| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | เครื่องมือฐานข้อมูลอเนกประสงค์และไคลเอนต์ SQL แบบโอเพนซอร์ส |
 
-### 🛡️ ความปลอดภัยและการวิเคราะห์ซอฟต์แวร์ (11)
+### 🛡️ ความปลอดภัยและการวิเคราะห์ซอฟต์แวร์ (13)
 
 | Fork | โปรเจกต์ต้นฉบับ | ภาษา | คืออะไร |
 |---|---|---|---|
@@ -174,8 +177,10 @@
 | [**ARTEX**](https://github.com/vladimiracunadev-create/ARTEX) | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | ระบบทดสอบเจาะระบบอัตโนมัติด้วย AI (ฉบับแปลภาษาอังกฤษ ต้นฉบับ: Autumn-27/ARTEX, AGPL-3.0) |
 | [**ghidra**](https://github.com/vladimiracunadev-create/ghidra) | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | Java | เฟรมเวิร์กวิศวกรรมย้อนกลับซอฟต์แวร์ (SRE) |
 | [**ScopeSentry**](https://github.com/vladimiracunadev-create/ScopeSentry) | [Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry) | Go | การทำแผนที่ไซเบอร์สเปซ: การไล่หาซับโดเมน การสแกนพอร์ต การค้นหาข้อมูลอ่อนไหว การสแกนช่องโหว่ และโหนดแบบกระจาย |
+| [**open-code-review**](https://github.com/vladimiracunadev-create/open-code-review) | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | รีวิวโค้ดแบบผสม (Alibaba): ไปป์ไลน์แบบกำหนดแน่นอนร่วมกับเอเจนต์ LLM พร้อมความเห็นแม่นยำระดับบรรทัด |
+| [**jmeter**](https://github.com/vladimiracunadev-create/jmeter) | [apache/jmeter](https://github.com/apache/jmeter) | Java | Apache JMeter: ทดสอบภาระและวัดประสิทธิภาพของบริการ |
 
-### 🧠 โมเดล AI และโครงสร้างพื้นฐาน (6)
+### 🧠 โมเดล AI และโครงสร้างพื้นฐาน (7)
 
 | Fork | โปรเจกต์ต้นฉบับ | ภาษา | คืออะไร |
 |---|---|---|---|
@@ -185,6 +190,7 @@
 | [**DeepInfer**](https://github.com/vladimiracunadev-create/DeepInfer) | [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | Python | เฟรมเวิร์กอนุมานประสิทธิภาพสูงระดับใหญ่สำหรับโมเดล DeepSeek |
 | [**heretic**](https://github.com/vladimiracunadev-create/heretic) | [p-e-w/heretic](https://github.com/p-e-w/heretic) | Python | ปรับแต่งโมเดลภาษาโดยไม่ต้องฝึกใหม่ (การเซ็นเซอร์ การประจบ ฯลฯ) |
 | [**freellmapi**](https://github.com/vladimiracunadev-create/freellmapi) | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | TypeScript | endpoint /v1 เดียวที่เข้ากันได้กับ OpenAI พร้อมการกำหนดเส้นทางอัจฉริยะข้ามผู้ให้บริการ LLM ฟรีหลายสิบราย |
+| [**PixelRAG**](https://github.com/vladimiracunadev-create/PixelRAG) | [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | Python | การค้นหาบนพิกเซลโดยตรง แทนการแยกวิเคราะห์ HTML ของเว็บ |
 
 ### 🏢 การบริหารธุรกิจและแพลตฟอร์ม (6)
 

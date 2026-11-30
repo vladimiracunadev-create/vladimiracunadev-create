@@ -56,6 +56,7 @@ Profilin uygulamalı işleri ayrı bir belgede yer alır: indirilip kurulan yaz�
 | [💳 **Universal Payments Engineering Lab**](https://github.com/vladimiracunadev-create/universal-payments-engineering-lab) | **28 ödeme ailesi**Yerel bir kendini açık bir demoda: devletler, liderlik, uzlaşma, güvenlik ve uygulama rehberleri· [landing](https://vladimiracunadev-create.github.io/universal-payments-engineering-lab/) |
 | [🕹️ **Decentraland Social Arcade**](https://github.com/vladimiracunadev-create/decentraland-social-arcade) | Yerli Demerkezve sosyal 3D deneyimi: bir MVP ve SDK7, ECS ve TypeScript ile çok oyun mimarisi·İspanyolca belgeleri·Ödemeler veya telemetri yok |
 | [☁️ **AWS Projects**](https://github.com/vladimiracunadev-create/proyectos-aws) | Her birinin bir AWS hizmeti verdiği progresif vakalar**ve**Yeni bir GitHub Actions yeteneği·SAA-C03·DVA-C02·SOA-C02 kapsamı · GitLab'da [proyectos-aws-gitlab](https://gitlab.com/vladimir.acuna.dev-group/proyectos-aws-gitlab) ile tamamlanır: GitLab CI → AWS ile 16 vaka (A–P) |
+| [📊 **Applied Data Analysis Lab**](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab) | **v0.11.0** · adım adım çözülen gerçek açık veriler: Pandas, Polars, R, SQL ve Excel ile **17 vaka**, **14 not defteri** ve **20 problem** · sayısal sonuçları çapraz doğrulayan ve verilerin neyi sonuç çıkarmaya **izin vermediğini** belirten **772 test** · [not defterleri](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab/blob/main/docs/cuadernos.md) |
 
 <a id="ai"></a>
 
@@ -114,7 +115,7 @@ Sequential programs in Spanish, with status and scope declared by each repositor
 
 <a id="forks"></a>
 
-## 🍴 Üçüncü taraf projelerin fork'ları (60)
+## 🍴 Üçüncü taraf projelerin fork'ları (65)
 
 Bunlar bu hesapta tutulan başkalarının projelerinin fork'larıdır. **Kendi eserim değildir**: emek asıl yazarlarına aittir, bu profildeki hiçbir rakama dahil edilmez ve her açıklama özgün projenin kendi beyan ettiğini özetler; destek, denetim veya kendi üretim deneyimim anlamına gelmez. Açıklamalar özgün projeye göredir · 2026-11-09.
 
@@ -142,7 +143,7 @@ Bunlar bu hesapta tutulan başkalarının projelerinin fork'larıdır. **Kendi e
 | [**treg**](https://github.com/vladimiracunadev-create/treg) | [superdesigndev/treg](https://github.com/superdesigndev/treg) | Python | "Ajan araçları için OpenRouter" |
 | [**nod**](https://github.com/vladimiracunadev-create/nod) | [n8n-io/nod](https://github.com/n8n-io/nod) | TypeScript | Kendi bilgisayarı olan açık kaynaklı kişisel ajan: faturaları takip eder, görüşmelere hazırlanır ve gerçek sitelerdeki denemeleri iptal eder; harekete geçmeden önce sorar |
 
-### 🧩 Ajanlar için skill'ler, eklentiler ve iş akışları (12)
+### 🧩 Ajanlar için skill'ler, eklentiler ve iş akışları (14)
 
 | Fork | Özgün proje | Dil | Nedir |
 |---|---|---|---|
@@ -158,8 +159,10 @@ Bunlar bu hesapta tutulan başkalarının projelerinin fork'larıdır. **Kendi e
 | [**OpenExecutive**](https://github.com/vladimiracunadev-create/OpenExecutive) | [SenteLabsAI/OpenExecutive](https://github.com/SenteLabsAI/OpenExecutive) | Python | Sanal yönetici ekibi: 8 uzman Claude ajanının desteklediği tek bir yönetici kişiliği |
 | [**n8n-mcp**](https://github.com/vladimiracunadev-create/n8n-mcp) | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | TypeScript | Claude, Cursor veya Windsurf'ün n8n iş akışları kurması için MCP sunucusu |
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | Yerel yapay zekâlı iş akışı otomasyon platformu: görsel veya özel kodla geliştirme, 400'den fazla entegrasyon |
+| [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | Python, Node veya Ruby uygulamalarının profilini çıkarır, yavaş işlevleri bir kod ajanıyla taşır ve aynı davrandıklarını kanıtlar |
+| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | Açık kaynaklı evrensel veritabanı aracı ve SQL istemcisi |
 
-### 🛡️ Güvenlik ve yazılım analizi (11)
+### 🛡️ Güvenlik ve yazılım analizi (13)
 
 | Fork | Özgün proje | Dil | Nedir |
 |---|---|---|---|
@@ -174,8 +177,10 @@ Bunlar bu hesapta tutulan başkalarının projelerinin fork'larıdır. **Kendi e
 | [**ARTEX**](https://github.com/vladimiracunadev-create/ARTEX) | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | Yapay zekâ ile otonom sızma testi sistemi (İngilizce çeviri; kaynak: Autumn-27/ARTEX, AGPL-3.0) |
 | [**ghidra**](https://github.com/vladimiracunadev-create/ghidra) | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | Java | Yazılım tersine mühendislik (SRE) çerçevesi |
 | [**ScopeSentry**](https://github.com/vladimiracunadev-create/ScopeSentry) | [Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry) | Go | Siber uzay haritalama: alt alan adı keşfi, port taraması, hassas bilgi keşfi, güvenlik açığı taraması ve dağıtık düğümler |
+| [**open-code-review**](https://github.com/vladimiracunadev-create/open-code-review) | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | Hibrit kod incelemesi (Alibaba): belirlenimci işlem hatları ve bir LLM ajanı, satır düzeyinde kesin yorumlarla |
+| [**jmeter**](https://github.com/vladimiracunadev-create/jmeter) | [apache/jmeter](https://github.com/apache/jmeter) | Java | Apache JMeter: yük testi ve hizmet performansı ölçümü |
 
-### 🧠 Yapay zekâ modelleri ve altyapı (6)
+### 🧠 Yapay zekâ modelleri ve altyapı (7)
 
 | Fork | Özgün proje | Dil | Nedir |
 |---|---|---|---|
@@ -185,6 +190,7 @@ Bunlar bu hesapta tutulan başkalarının projelerinin fork'larıdır. **Kendi e
 | [**DeepInfer**](https://github.com/vladimiracunadev-create/DeepInfer) | [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | Python | DeepSeek modelleri için yüksek performanslı, büyük ölçekli çıkarım çerçevesi |
 | [**heretic**](https://github.com/vladimiracunadev-create/heretic) | [p-e-w/heretic](https://github.com/p-e-w/heretic) | Python | Yeniden eğitim olmadan dil modeli değişikliği (sansür, dalkavukluk vb.) |
 | [**freellmapi**](https://github.com/vladimiracunadev-create/freellmapi) | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | TypeScript | Onlarca ücretsiz LLM sağlayıcısı arasında akıllı yönlendirme yapan, OpenAI uyumlu tek bir /v1 uç noktası |
+| [**PixelRAG**](https://github.com/vladimiracunadev-create/PixelRAG) | [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | Python | Web HTML'ini ayrıştırmaya alternatif olarak piksel tabanlı arama |
 
 ### 🏢 İşletme yönetimi ve platformlar (6)
 

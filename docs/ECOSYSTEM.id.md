@@ -56,6 +56,7 @@ Perangkat lunak yang diunduh, terpasang, dan dipakai - tidak hanya dikloning.
 | [💳 **Universal Payments Engineering Lab**](https://github.com/vladimiracunadev-create/universal-payments-engineering-lab) | **28 keluarga pembayaran**dalam demo penjelasan-lokal: Kondisi, buku besar, rekonsiliasi, keamanan, dan panduan implementasi· [landing](https://vladimiracunadev-create.github.io/universal-payments-engineering-lab/) |
 | [🕹️ **Decentraland Social Arcade**](https://github.com/vladimiracunadev-create/decentraland-social-arcade) | Native Decentraland sosial 3D pengalaman: satu MVP dan multi- game arsitektur dengan SDK7, ECS, dan TypeScript·Dokumentasi Spanyol·tidak ada pembayaran atau telemetri |
 | [☁️ **AWS Projects**](https://github.com/vladimiracunadev-create/proyectos-aws) | Kasus progresif di mana masing-masing menambahkan satu layanan AWS**dan**kemampuan baru dari GitHub Actions·SAA- C03·DVA- C02·C02 SOA- cakupan · dilengkapi di GitLab oleh [proyectos-aws-gitlab](https://gitlab.com/vladimir.acuna.dev-group/proyectos-aws-gitlab): 16 kasus A–P dengan GitLab CI → AWS |
+| [📊 **Applied Data Analysis Lab**](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab) | **v0.11.0** · data publik nyata yang diselesaikan langkah demi langkah: **17 kasus**, **14 notebook**, dan **20 masalah** dengan Pandas, Polars, R, SQL, dan Excel · **772 tes** yang memeriksa silang hasil numerik dan menyatakan apa yang **tidak** dapat disimpulkan dari data · [notebook](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab/blob/main/docs/cuadernos.md) |
 
 <a id="ai"></a>
 
@@ -114,7 +115,7 @@ Program Sequential dalam bahasa Spanyol, dengan status dan lingkup dideklarasika
 
 <a id="forks"></a>
 
-## 🍴 Fork proyek pihak ketiga (60)
+## 🍴 Fork proyek pihak ketiga (65)
 
 Ini adalah fork proyek milik orang lain yang disimpan di akun ini. **Bukan karya sendiri**: penghargaan milik penulis aslinya, tidak masuk ke angka mana pun di profil ini, dan setiap deskripsi merangkum apa yang dinyatakan proyek aslinya, tanpa menyiratkan dukungan, audit, atau pengalaman produksi saya sendiri. Deskripsi mengikuti proyek asli · 2026-11-09.
 
@@ -142,7 +143,7 @@ Ini adalah fork proyek milik orang lain yang disimpan di akun ini. **Bukan karya
 | [**treg**](https://github.com/vladimiracunadev-create/treg) | [superdesigndev/treg](https://github.com/superdesigndev/treg) | Python | «OpenRouter untuk alat agen» |
 | [**nod**](https://github.com/vladimiracunadev-create/nod) | [n8n-io/nod](https://github.com/n8n-io/nod) | TypeScript | Agen pribadi sumber terbuka dengan komputernya sendiri: menagih faktur, menyiapkan panggilan, dan membatalkan uji coba di situs nyata, serta bertanya sebelum bertindak |
 
-### 🧩 Skill, plugin, dan alur kerja untuk agen (12)
+### 🧩 Skill, plugin, dan alur kerja untuk agen (14)
 
 | Fork | Proyek asli | Bahasa | Apa itu |
 |---|---|---|---|
@@ -158,8 +159,10 @@ Ini adalah fork proyek milik orang lain yang disimpan di akun ini. **Bukan karya
 | [**OpenExecutive**](https://github.com/vladimiracunadev-create/OpenExecutive) | [SenteLabsAI/OpenExecutive](https://github.com/SenteLabsAI/OpenExecutive) | Python | Tim eksekutif virtual: satu sosok eksekutif yang didukung 8 agen Claude spesialis |
 | [**n8n-mcp**](https://github.com/vladimiracunadev-create/n8n-mcp) | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | TypeScript | Server MCP agar Claude, Cursor, atau Windsurf membangun alur kerja n8n |
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | Platform otomasi alur kerja dengan AI bawaan: pembuatan visual atau kode sendiri, lebih dari 400 integrasi |
+| [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | Memprofilkan aplikasi Python, Node, atau Ruby, memindahkan fungsi yang lambat dengan agen kode, dan membuktikan perilakunya sama |
+| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | Alat basis data universal dan klien SQL bersumber terbuka |
 
-### 🛡️ Keamanan dan analisis perangkat lunak (11)
+### 🛡️ Keamanan dan analisis perangkat lunak (13)
 
 | Fork | Proyek asli | Bahasa | Apa itu |
 |---|---|---|---|
@@ -174,8 +177,10 @@ Ini adalah fork proyek milik orang lain yang disimpan di akun ini. **Bukan karya
 | [**ARTEX**](https://github.com/vladimiracunadev-create/ARTEX) | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | Sistem uji penetrasi otonom berbasis AI (terjemahan bahasa Inggris; sumber: Autumn-27/ARTEX, AGPL-3.0) |
 | [**ghidra**](https://github.com/vladimiracunadev-create/ghidra) | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | Java | Framework rekayasa balik perangkat lunak (SRE) |
 | [**ScopeSentry**](https://github.com/vladimiracunadev-create/ScopeSentry) | [Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry) | Go | Pemetaan dunia maya: enumerasi subdomain, pemindaian port, penemuan informasi sensitif, pemindaian kerentanan, dan node terdistribusi |
+| [**open-code-review**](https://github.com/vladimiracunadev-create/open-code-review) | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | Tinjauan kode hibrida (Alibaba): alur deterministik ditambah agen LLM, dengan komentar presisi per baris |
+| [**jmeter**](https://github.com/vladimiracunadev-create/jmeter) | [apache/jmeter](https://github.com/apache/jmeter) | Java | Apache JMeter: uji beban dan pengukuran kinerja layanan |
 
-### 🧠 Model AI dan infrastruktur (6)
+### 🧠 Model AI dan infrastruktur (7)
 
 | Fork | Proyek asli | Bahasa | Apa itu |
 |---|---|---|---|
@@ -185,6 +190,7 @@ Ini adalah fork proyek milik orang lain yang disimpan di akun ini. **Bukan karya
 | [**DeepInfer**](https://github.com/vladimiracunadev-create/DeepInfer) | [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | Python | Framework inferensi berkinerja tinggi berskala besar untuk model DeepSeek |
 | [**heretic**](https://github.com/vladimiracunadev-create/heretic) | [p-e-w/heretic](https://github.com/p-e-w/heretic) | Python | Modifikasi model bahasa tanpa pelatihan ulang (sensor, sikap menjilat, dll.) |
 | [**freellmapi**](https://github.com/vladimiracunadev-create/freellmapi) | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | TypeScript | Satu endpoint /v1 yang kompatibel dengan OpenAI dengan perutean cerdas di puluhan penyedia LLM gratis |
+| [**PixelRAG**](https://github.com/vladimiracunadev-create/PixelRAG) | [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | Python | Pencarian berbasis piksel sebagai alternatif dari mengurai HTML web |
 
 ### 🏢 Manajemen bisnis dan platform (6)
 

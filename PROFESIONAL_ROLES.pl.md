@@ -26,7 +26,7 @@ Ta macierz poszerza pole zawodowe, nie przekształcając wykształcenia, projekt
 ## Dowody do ponownego wykorzystania
 
 - **E1 — historia techniczna:** Solution Architect, modernizacja systemów dziedziczonych, Senior Full-Stack / Tech Lead i automatyzacja z użyciem AI; w profilu zadeklarowano ponad 16 lat.
-- **E2 — dostarczanie i operacje:** 68 własnych publicznych repozytoriów, 166 wydań, CI/CD, obserwowalność, runbooki, bezpieczeństwo łańcucha dostaw i instalowalne artefakty.
+- **E2 — dostarczanie i operacje:** 69 własnych publicznych repozytoriów, 178 wydań, CI/CD, obserwowalność, runbooki, bezpieczeństwo łańcucha dostaw i instalowalne artefakty.
 - **E3 — biznes i operacje:** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile), [Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system), [zakładanie firmy](https://github.com/vladimiracunadev-create/modern-business-creation-program), [marketing i sprzedaż](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) oraz [przywództwo kadry zarządzającej](https://github.com/vladimiracunadev-create/executive-leadership-founder-program). To weryfikowalne produkty i treści; nie zastępują doświadczenia zarządczego.
 - **E4 — projekty, procesy i jakość:** mapy drogowe, issues, specyfikacje, testy, bramki, metryki oraz dokumentacja dla różnych odbiorców rozproszona w całym ekosystemie.
 - **E5 — bezpieczeństwo i ciągłość:** rodzina RootCause, kontrole, SBOM, analiza ryzyka, odporność, incydenty i odtwarzalne dowody.

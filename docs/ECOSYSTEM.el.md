@@ -56,6 +56,7 @@
 | [💳 **Universal Payments Engineering Lab**](https://github.com/vladimiracunadev-create/universal-payments-engineering-lab) | **28 οικογένειες πληρωμών**σε μια τοπική αυτο-εξηγητική επίδειξη: κράτη, βιβλίο, συμφιλίωση, ασφάλεια, και οδηγούς υλοποίησης· [landing](https://vladimiracunadev-create.github.io/universal-payments-engineering-lab/) |
 | [🕹️ **Decentraland Social Arcade**](https://github.com/vladimiracunadev-create/decentraland-social-arcade) | Ιθαγενής αποκεντρωμένη και κοινωνική 3D εμπειρία: ένα MVP και μια αρχιτεκτονική πολλαπλών παιχνιδιών με SDK7, ECS, και TypeScript·Ισπανική τεκμηρίωση·δεν έχει πληρωμές ή τηλεμετρία |
 | [☁️ **AWS Projects**](https://github.com/vladimiracunadev-create/proyectos-aws) | Προοδευτικές περιπτώσεις όπου ο καθένας προσθέτει μια υπηρεσία AWS**και**μια νέα ικανότητα ενεργειών GitHub·SAA-C03·DVA-C02·Κάλυψη SOA-C02 · συμπληρώνεται στο GitLab από το [proyectos-aws-gitlab](https://gitlab.com/vladimir.acuna.dev-group/proyectos-aws-gitlab): 16 περιπτώσεις A–P με GitLab CI → AWS |
+| [📊 **Applied Data Analysis Lab**](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab) | **v0.11.0** · πραγματικά ανοιχτά δεδομένα λυμένα βήμα προς βήμα: **17 περιπτώσεις**, **14 σημειωματάρια** και **20 προβλήματα** με Pandas, Polars, R, SQL και Excel · **772 δοκιμές** που διασταυρώνουν τα αριθμητικά αποτελέσματα και δηλώνουν τι τα δεδομένα **δεν** επιτρέπουν να συμπεράνετε · [σημειωματάρια](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab/blob/main/docs/cuadernos.md) |
 
 <a id="ai"></a>
 
@@ -114,7 +115,7 @@
 
 <a id="forks"></a>
 
-## 🍴 Forks έργων τρίτων (60)
+## 🍴 Forks έργων τρίτων (65)
 
 Πρόκειται για forks έργων άλλων που φυλάσσονται σε αυτόν τον λογαριασμό. **Δεν είναι δικό μου έργο**: τα εύσημα ανήκουν στους αρχικούς δημιουργούς, δεν μετρούν σε κανένα νούμερο αυτού του προφίλ και κάθε περιγραφή συνοψίζει όσα δηλώνει το ίδιο το αρχικό έργο, χωρίς να υπονοεί υποστήριξη, έλεγχο ή δική μου εμπειρία παραγωγής. Περιγραφές σύμφωνα με το αρχικό έργο · 2026-11-09.
 
@@ -142,7 +143,7 @@
 | [**treg**](https://github.com/vladimiracunadev-create/treg) | [superdesigndev/treg](https://github.com/superdesigndev/treg) | Python | «OpenRouter για εργαλεία πρακτόρων» |
 | [**nod**](https://github.com/vladimiracunadev-create/nod) | [n8n-io/nod](https://github.com/n8n-io/nod) | TypeScript | Προσωπικός πράκτορας ανοιχτού κώδικα με δικό του υπολογιστή: κυνηγά τιμολόγια, προετοιμάζει κλήσεις και ακυρώνει δοκιμαστικές συνδρομές σε πραγματικούς ιστότοπους, και ρωτά πριν ενεργήσει |
 
-### 🧩 Skills, πρόσθετα και ροές εργασίας για πράκτορες (12)
+### 🧩 Skills, πρόσθετα και ροές εργασίας για πράκτορες (14)
 
 | Fork | Αρχικό έργο | Γλώσσα | Τι είναι |
 |---|---|---|---|
@@ -158,8 +159,10 @@
 | [**OpenExecutive**](https://github.com/vladimiracunadev-create/OpenExecutive) | [SenteLabsAI/OpenExecutive](https://github.com/SenteLabsAI/OpenExecutive) | Python | Εικονική εκτελεστική ομάδα: μία διευθυντική περσόνα με υποστήριξη 8 εξειδικευμένων πρακτόρων Claude |
 | [**n8n-mcp**](https://github.com/vladimiracunadev-create/n8n-mcp) | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | TypeScript | Διακομιστής MCP ώστε το Claude, το Cursor ή το Windsurf να δημιουργούν ροές n8n |
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | Πλατφόρμα αυτοματοποίησης ροών εργασίας με ενσωματωμένη AI: οπτική δόμηση ή δικός σας κώδικας, πάνω από 400 ενσωματώσεις |
+| [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | Κάνει profiling σε εφαρμογές Python, Node ή Ruby, μεταφέρει τις αργές συναρτήσεις με πράκτορα κώδικα και αποδεικνύει ότι συμπεριφέρονται το ίδιο |
+| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | Ελεύθερο καθολικό εργαλείο βάσεων δεδομένων και πελάτης SQL |
 
-### 🛡️ Ασφάλεια και ανάλυση λογισμικού (11)
+### 🛡️ Ασφάλεια και ανάλυση λογισμικού (13)
 
 | Fork | Αρχικό έργο | Γλώσσα | Τι είναι |
 |---|---|---|---|
@@ -174,8 +177,10 @@
 | [**ARTEX**](https://github.com/vladimiracunadev-create/ARTEX) | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | Αυτόνομο σύστημα δοκιμών διείσδυσης με AI (αγγλική μετάφραση· πηγή: Autumn-27/ARTEX, AGPL-3.0) |
 | [**ghidra**](https://github.com/vladimiracunadev-create/ghidra) | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | Java | Framework αντίστροφης μηχανικής λογισμικού (SRE) |
 | [**ScopeSentry**](https://github.com/vladimiracunadev-create/ScopeSentry) | [Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry) | Go | Χαρτογράφηση του κυβερνοχώρου: καταγραφή υποτομέων, σάρωση θυρών, εντοπισμός ευαίσθητων πληροφοριών, σάρωση ευπαθειών και κατανεμημένοι κόμβοι |
+| [**open-code-review**](https://github.com/vladimiracunadev-create/open-code-review) | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | Υβριδική επιθεώρηση κώδικα (Alibaba): ντετερμινιστικές ροές και πράκτορας LLM, με ακριβή σχόλια ανά γραμμή |
+| [**jmeter**](https://github.com/vladimiracunadev-create/jmeter) | [apache/jmeter](https://github.com/apache/jmeter) | Java | Apache JMeter: δοκιμές φόρτου και μέτρηση απόδοσης υπηρεσιών |
 
-### 🧠 Μοντέλα ΤΝ και υποδομή (6)
+### 🧠 Μοντέλα ΤΝ και υποδομή (7)
 
 | Fork | Αρχικό έργο | Γλώσσα | Τι είναι |
 |---|---|---|---|
@@ -185,6 +190,7 @@
 | [**DeepInfer**](https://github.com/vladimiracunadev-create/DeepInfer) | [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | Python | Πλαίσιο συμπερασμού υψηλής απόδοσης και μεγάλης κλίμακας για μοντέλα DeepSeek |
 | [**heretic**](https://github.com/vladimiracunadev-create/heretic) | [p-e-w/heretic](https://github.com/p-e-w/heretic) | Python | Τροποποίηση γλωσσικών μοντέλων χωρίς επανεκπαίδευση (λογοκρισία, κολακεία κ.ά.) |
 | [**freellmapi**](https://github.com/vladimiracunadev-create/freellmapi) | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | TypeScript | Ένα ενιαίο OpenAI-συμβατό endpoint /v1 με έξυπνη δρομολόγηση μεταξύ δεκάδων δωρεάν παρόχων LLM |
+| [**PixelRAG**](https://github.com/vladimiracunadev-create/PixelRAG) | [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | Python | Αναζήτηση απευθείας σε pixel ως εναλλακτική στην ανάλυση HTML του ιστού |
 
 ### 🏢 Διοίκηση επιχειρήσεων και πλατφόρμες (6)
 

@@ -81,18 +81,18 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 | 🧪 **التغطية بالاختبارات** | GabySQL**850 اختبارا**"و تذمر"**503.8M queries**(0 ذعر)·Empresa Operativa Chile**230 اختبارا** ·Automa**150 باوند** ·منظمة العفو الدولية المتعددة الأطراف |
 | 🤖 **Production-grade agents** | LangGraph RealWorld **25/25 operational backends** (cases 01–25, 100% coverage) · Operational AI Agents **23 agents** with **69 deterministic evals** |
 | 🔗 **الاندماج في المجتمع المحلي** | **20 حالة**مرسل**19 تشغيلية**"مراجعة بشكل فردي مع "دوكر· **18+ محركات ثنائي الفينيل متعدد البروم** · **20+ حاويات** ·11 نمطا |
-| 📦 **التوزيع** | **166 بلاغا**عبر نظام إيكولوجي**68 مستودعاً عمومياً** ·المثبتات والقطع الأثرية`.exe` · `.msi` · `.dmg` · `.apk`مع إجراء فحصات وإثباتات؛ وتوقيعات تجارية/موقعة جارية حيثما ينطبق ذلك |
+| 📦 **التوزيع** | **178 بلاغا**عبر نظام إيكولوجي**69 مستودعاً عمومياً** ·المثبتات والقطع الأثرية`.exe` · `.msi` · `.dmg` · `.apk`مع إجراء فحصات وإثباتات؛ وتوقيعات تجارية/موقعة جارية حيثما ينطبق ذلك |
 | 🛡️ **سلسلة الإمداد** | CodeQL·Semgrep·Bandit·Trivy·Grype·Gitleaks·TruffleHog·CycloneDX SBOM·بطاقة الإسكوار |
 | 📚 **المناهج** | **22,915 فصلا**يمكن التحقق منها عبر 22 برنامجاً، حسب ما يُحسب[a workflow](.github/workflows/stats.yml)من هيكل المستودع الحقيقي أو مصدر قابل للتحقق معلن في المستودع - غير مكتوب باليد -·كل برنامج يعلن عن مركزه التحريري ومحدوديةه |
 | 🌐 **Portfolio** | PWA غير القابلة للتركيب· **22 لغات** · **154 PDFs**منشأ خط أنابيب·CV Data API·Capacitor Android·Lighthouse 100 |
 | 🔒 **التلف** | عدم إجراء أي قياس عن بعد في منتجات الطب الشرعي والإمبريسا أوبيراتيفا شيلي - تحقق من كل بناء (لا أندرويد)`INTERNET`إذن) |
-| 🌐 **المواقع المنشورة** | **57 موقعاً لصفحة جيب**- 56 هبوطاً، واحد لكل منتج أو برنامج أو ملاح للنظم الإيكولوجية، بالإضافة إلى حافظة كل منها من مستودعها الخاص·جميع الـ 57 تم التحقق منها`200` |
+| 🌐 **المواقع المنشورة** | **58 موقعاً لصفحة جيب**- 57 هبوطاً، واحد لكل منتج أو برنامج أو ملاح للنظم الإيكولوجية، بالإضافة إلى حافظة كل منها من مستودعها الخاص·جميع الـ 58 تم التحقق منها`200` |
 
 ## 🛠️ المكدس التقني
 
 تقنيات رُصدت في المستودعات العامة (ملفات التعريف والاعتماديات والحاويات والشيفرة) ومجمّعة حسب المجال. الظهور في مستودع —بما في ذلك المختبرات والمناهج— دليل على الاستخدام وليس ادعاءً بسنوات من الخبرة الإنتاجية.
 
-![🛠️ المكدس التقني](docs/img/stack.ar.c007e9ea.svg)
+![🛠️ المكدس التقني](docs/img/stack.ar.8f154058.svg)
 
 👉 **[من أين تأتي حزمة التقنيات](docs/STACK_SOURCES.ar.md)**
 
@@ -102,7 +102,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 **تحليل البيانات وذكاء الأعمال (BI)**
 
-<sub>Power BI (.pbix ×3) · DAX · Star schema → [social-bot-scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler)</sub>
+<sub>Power BI (.pbix ×3) · DAX · Star schema → [social-bot-scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler) · Excel · R · Pandas · Polars → [applied-data-analysis-and-assessment-lab](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab)</sub>
 
 **AWS: الخدمات المستخدمة (حالات على GitLab CI)**
 
@@ -126,18 +126,18 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 ## 🗺️النظام الإيكولوجي في غلاف
 
-![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.ar.1a572652.svg)
+![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.ar.f7ca8bc8.svg)
 
 ## 🗂️ المنظومة: المنتجات والمختبرات والذكاء الاصطناعي التطبيقي والمناهج والحوسبة العلمية
 
 العمل التطبيقي لهذا الملف الشخصي موجود في وثيقة مستقلة: برمجيات تُنزَّل وتُثبَّت، ومختبرات هندسية، وذكاء اصطناعي تطبيقي، ومناهج تقنية كاملة، وحوسبة علمية، إضافةً إلى وصف كل fork لمشاريع الأطراف الثالثة الموجودة في الحساب.
 
 - 📦 [**المنتجات ذات التوزيع الحقيقي**](docs/ECOSYSTEM.ar.md#products) (24)
-- 🧪 [**المختبرات الهندسية**](docs/ECOSYSTEM.ar.md#labs) (11)
+- 🧪 [**المختبرات الهندسية**](docs/ECOSYSTEM.ar.md#labs) (12)
 - 🤖 [**الذكاء الاصطناعي التطبيقي**](docs/ECOSYSTEM.ar.md#ai) (7)
 - 📚 [**المناهج التقنية الكاملة**](docs/ECOSYSTEM.ar.md#curricula) (22)
 - 🔬 [**الحوسبة العلمية**](docs/ECOSYSTEM.ar.md#science) (1)
-- 🍴 [**forks لمشاريع أطراف ثالثة**](docs/ECOSYSTEM.ar.md#forks) (60)
+- 🍴 [**forks لمشاريع أطراف ثالثة**](docs/ECOSYSTEM.ar.md#forks) (65)
 
 👉 **[عرض المنظومة كاملة](docs/ECOSYSTEM.ar.md)** · [🍴 forks لمشاريع أطراف ثالثة](docs/ECOSYSTEM.ar.md#forks)
 
@@ -161,7 +161,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 - **الصدق بشأن المركز**- أعيد تسمية إعادة واحدة )أ(`Multisimulador` → `machine-operator-program`() تجنب البرمجيات الواعدة التي لا توجد بعد.
 - **(بادجز) هي إشارات، وليس دليلاً**- كل مذكرة أيضا تعلن**ما لا يفعله**.
 - **النموذج الخارجي**- تم تصميم المجال أولا؛ والواجهة هي إسقاط.
-- **يُعلن عن العمل الخارجي كعمل خارجي** — توصف [60 fork](docs/ECOSYSTEM.ar.md#forks) لمشاريع الأطراف الثالثة واحداً واحداً وتبقى خارج جميع أرقام الأعمال الخاصة في هذا الملف.
+- **يُعلن عن العمل الخارجي كعمل خارجي** — توصف [65 fork](docs/ECOSYSTEM.ar.md#forks) لمشاريع الأطراف الثالثة واحداً واحداً وتبقى خارج جميع أرقام الأعمال الخاصة في هذا الملف.
 
 ## ✅النطاق المهني
 

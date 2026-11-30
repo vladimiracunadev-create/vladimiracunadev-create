@@ -2,6 +2,7 @@
  "items": [
   [
    "Python",
+   "R",
    "JavaScript",
    "TypeScript",
    "Rust",
@@ -57,6 +58,7 @@
    "Polars",
    "pandas",
    "NumPy",
+   "Matplotlib",
    "Optuna",
    "SHAP",
    "Transformers",
@@ -122,7 +124,8 @@
   [
    "Power BI (.pbix ×3)",
    "DAX",
-   "Star schema"
+   "Star schema",
+   "Excel"
   ],
   [
    "AWS",

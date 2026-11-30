@@ -56,6 +56,7 @@
 | [💳 **Universal Payments Engineering Lab**](https://github.com/vladimiracunadev-create/universal-payments-engineering-lab) | **28 支払家族**ローカルの自己表現のデモ: 状態、レジャー、調整、セキュリティ、および実装ガイド· [landing](https://vladimiracunadev-create.github.io/universal-payments-engineering-lab/) |
 | [🕹️ **Decentraland Social Arcade**](https://github.com/vladimiracunadev-create/decentraland-social-arcade) | ネイティブ・デカルトランド・ソーシャル3D体験: 1つのMVPとSDK7、ECS、TypeScriptのマルチゲームアーキテクチャ·スペイン語のドキュメント·支払いやテレメトリーなし |
 | [☁️ **AWS Projects**](https://github.com/vladimiracunadev-create/proyectos-aws) | Progressive cases where each one adds one AWS service **and** a new GitHub Actions capability · SAA-C03 · DVA-C02 · SOA-C02 coverage · GitLab 側の [proyectos-aws-gitlab](https://gitlab.com/vladimir.acuna.dev-group/proyectos-aws-gitlab) が補完：GitLab CI → AWS の16ケース（A–P） |
+| [📊 **Applied Data Analysis Lab**](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab) | **v0.11.0** · 実在の公開データを段階的に解く：Pandas・Polars・R・SQL・Excel による **17 事例**、**14 ノートブック**、**20 問題** · 数値結果を相互検証し、データから**結論できない**ことを明示する **772 テスト** · [ノートブック](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab/blob/main/docs/cuadernos.md) |
 
 <a id="ai"></a>
 
@@ -114,7 +115,7 @@
 
 <a id="forks"></a>
 
-## 🍴 サードパーティプロジェクトのフォーク (60)
+## 🍴 サードパーティプロジェクトのフォーク (65)
 
 このアカウントに保管している他者のプロジェクトのフォークです。**自作ではありません**。功績は元の作者にあり、このプロフィールのどの数値にも含めません。各説明は元プロジェクトが自ら宣言している内容の要約であり、サポート、監査、自身の本番運用経験を意味するものではありません。説明は元プロジェクトに基づく · 2026-11-09。
 
@@ -142,7 +143,7 @@
 | [**treg**](https://github.com/vladimiracunadev-create/treg) | [superdesigndev/treg](https://github.com/superdesigndev/treg) | Python | 「エージェントツール版OpenRouter」 |
 | [**nod**](https://github.com/vladimiracunadev-create/nod) | [n8n-io/nod](https://github.com/n8n-io/nod) | TypeScript | 専用のコンピューターを持つオープンソースの個人エージェント：請求書の督促、通話の準備、実在サイトでの試用解約を行い、実行前に確認を取る |
 
-### 🧩 エージェント向けスキル・プラグイン・ワークフロー (12)
+### 🧩 エージェント向けスキル・プラグイン・ワークフロー (14)
 
 | フォーク | 元プロジェクト | 言語 | 概要 |
 |---|---|---|---|
@@ -158,8 +159,10 @@
 | [**OpenExecutive**](https://github.com/vladimiracunadev-create/OpenExecutive) | [SenteLabsAI/OpenExecutive](https://github.com/SenteLabsAI/OpenExecutive) | Python | 仮想の経営チーム：8つの専門Claudeエージェントが支える一人の経営者像 |
 | [**n8n-mcp**](https://github.com/vladimiracunadev-create/n8n-mcp) | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | TypeScript | Claude・Cursor・Windsurfにn8nワークフローを構築させるMCPサーバー |
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | AI をネイティブに備えたワークフロー自動化プラットフォーム：ビジュアル構築または独自コード、400 以上の連携 |
+| [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | Python・Node・Ruby アプリをプロファイルし、遅い関数をコーディングエージェントで移植して、挙動が同じことを証明 |
+| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | オープンソースの汎用データベースツール兼 SQL クライアント |
 
-### 🛡️ セキュリティとソフトウェア解析 (11)
+### 🛡️ セキュリティとソフトウェア解析 (13)
 
 | フォーク | 元プロジェクト | 言語 | 概要 |
 |---|---|---|---|
@@ -174,8 +177,10 @@
 | [**ARTEX**](https://github.com/vladimiracunadev-create/ARTEX) | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | AI による自律型ペネトレーションテストシステム（英訳版。元：Autumn-27/ARTEX、AGPL-3.0） |
 | [**ghidra**](https://github.com/vladimiracunadev-create/ghidra) | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | Java | ソフトウェアリバースエンジニアリング（SRE）フレームワーク |
 | [**ScopeSentry**](https://github.com/vladimiracunadev-create/ScopeSentry) | [Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry) | Go | サイバー空間のマッピング：サブドメイン列挙、ポートスキャン、機密情報の発見、脆弱性スキャン、分散ノード |
+| [**open-code-review**](https://github.com/vladimiracunadev-create/open-code-review) | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | ハイブリッド型コードレビュー（Alibaba）：決定的パイプラインと LLM エージェントによる行単位の的確なコメント |
+| [**jmeter**](https://github.com/vladimiracunadev-create/jmeter) | [apache/jmeter](https://github.com/apache/jmeter) | Java | Apache JMeter：サービスの負荷テストと性能測定 |
 
-### 🧠 AIモデルとインフラ (6)
+### 🧠 AIモデルとインフラ (7)
 
 | フォーク | 元プロジェクト | 言語 | 概要 |
 |---|---|---|---|
@@ -185,6 +190,7 @@
 | [**DeepInfer**](https://github.com/vladimiracunadev-create/DeepInfer) | [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | Python | DeepSeekモデル向けの高性能・大規模推論フレームワーク |
 | [**heretic**](https://github.com/vladimiracunadev-create/heretic) | [p-e-w/heretic](https://github.com/p-e-w/heretic) | Python | 再学習なしで言語モデルを改変（検閲、迎合など） |
 | [**freellmapi**](https://github.com/vladimiracunadev-create/freellmapi) | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | TypeScript | OpenAI 互換の単一 /v1 エンドポイントで、数十の無料 LLM プロバイダーをスマートにルーティング |
+| [**PixelRAG**](https://github.com/vladimiracunadev-create/PixelRAG) | [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | Python | Web の HTML 解析に代わる、ピクセルネイティブな検索 |
 
 ### 🏢 企業経営とプラットフォーム (6)
 

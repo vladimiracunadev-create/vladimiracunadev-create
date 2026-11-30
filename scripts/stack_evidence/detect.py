@@ -36,7 +36,7 @@ def rule(name, **k): R[name] = k
 # --- lenguajes ---
 for n, l in {"Python": ["Python"], "JavaScript": ["JavaScript"], "TypeScript": ["TypeScript"], "Rust": ["Rust"], "Go": ["Go"], "Java": ["Java"], "PHP": ["PHP"], "C#": ["C#"], "Dart": ["Dart"],
              "Kotlin": ["Kotlin"], "Swift": ["Swift"], "Ruby": ["Ruby"], "Elixir": ["Elixir"], "Zig": ["Zig"], "Clojure": ["Clojure"], "C": ["C"], "Solidity": ["Solidity"], "Bash": ["Shell"],
-             "PowerShell": ["PowerShell"], "HTML": ["HTML"], "CSS": ["CSS"], "Erlang": ["Erlang"], "F#": ["F#"], "Crystal": ["Crystal"], "GDScript": ["GDScript"], "HCL": ["HCL"]}.items():
+             "PowerShell": ["PowerShell"], "HTML": ["HTML"], "CSS": ["CSS"], "Erlang": ["Erlang"], "F#": ["F#"], "Crystal": ["Crystal"], "GDScript": ["GDScript"], "HCL": ["HCL"], "R": ["R"]}.items():
     rule(n, lang=l)
 rule("WebAssembly", path=r"\.wasm$|(^|/)pkg/.*\.wasm", dep=dw("wasm-bindgen", "wasm-pack", "wasm32"))
 rule("SQL", lang=["PLpgSQL", "TSQL", "PLSQL", "SQL"], path=r"\.sql$")
@@ -44,7 +44,7 @@ rule("SQL", lang=["PLpgSQL", "TSQL", "PLSQL", "SQL"], path=r"\.sql$")
 rule("Node.js", file=r"(^|/)package\.json$")
 for n, d in {"Express": ["express"], "React": ["react"], "Vue": ["vue", "@vue/[\\w\\-]+", "nuxt"], "Svelte": ["svelte", "@sveltejs/[\\w\\-]+"], "Astro": ["astro"], "Vite": ["vite"], "Vitest": ["vitest"],
              "FastAPI": ["fastapi"], "Flask": ["flask"], "Django": ["django"], "Tauri": ["tauri", "@tauri-apps/[\\w\\-]+"], "Electron": ["electron"], "Capacitor": ["@capacitor/[\\w\\-]+"],
-             "PyTorch": ["torch"], "scikit-learn": ["scikit-learn", "sklearn"], "Polars": ["polars"], "pandas": ["pandas"], "NumPy": ["numpy"], "Optuna": ["optuna"], "SHAP": ["shap"],
+             "PyTorch": ["torch"], "scikit-learn": ["scikit-learn", "sklearn"], "Polars": ["polars"], "pandas": ["pandas"], "NumPy": ["numpy"], "Matplotlib": ["matplotlib"], "Optuna": ["optuna"], "SHAP": ["shap"],
              "Transformers": ["transformers"], "PEFT / LoRA": ["peft"], "Playwright": ["playwright", "@playwright/test"], "pytest": ["pytest"], "Streamlit": ["streamlit"], "Pydantic": ["pydantic"],
              "Tokio": ["tokio"], "Axum": ["axum"], "SQLx": ["sqlx"], "Serde": ["serde", "serde_json"]}.items():
     rule(n, dep=dw(*d), **({"path": r"(^|/)%s/" % n.lower()} if n in ("Vue","Svelte","Astro") else {}))
@@ -112,6 +112,7 @@ rule("GabySQL (Rust)")
 # --- BI ---
 rule("Power BI (.pbix ×3)", path=r"\.pbix$|(^|/)powerbi/")
 rule("DAX", path=r"\.dax$")
+rule("Excel", path=r"(?i)\.xlsx?$", dep=dw("openpyxl", "xlsxwriter"))
 rule("Star schema", readme=ci(r"star schema|esquema en estrella"))
 # --- nube / devops ---
 rule("AWS", dep=dw("boto3", "aws-sdk", "@aws-sdk/[\\w\\-]+", "aws-cdk", "aws-cdk-lib", "aws-lambda-powertools", "aws-sam-cli"), iac=r"(?i)provider\s+\"aws\"|AWS::|aws_[a-z_]+\"", wf=ci(r"aws-actions|configure-aws-credentials|aws s3|aws cloudformation|aws lambda"))

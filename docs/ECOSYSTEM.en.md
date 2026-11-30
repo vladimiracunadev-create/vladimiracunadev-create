@@ -56,6 +56,7 @@ Software that is downloaded, installed, and used — not only cloned.
 | [💳 **Universal Payments Engineering Lab**](https://github.com/vladimiracunadev-create/universal-payments-engineering-lab) | **28 payment families** in a local self-explaining demo: states, ledger, reconciliation, security, and implementation guides · [landing](https://vladimiracunadev-create.github.io/universal-payments-engineering-lab/) |
 | [🕹️ **Decentraland Social Arcade**](https://github.com/vladimiracunadev-create/decentraland-social-arcade) | Native Decentraland social 3D experience: one MVP and a multi-game architecture with SDK7, ECS, and TypeScript · Spanish documentation · no payments or telemetry |
 | [☁️ **AWS Projects**](https://github.com/vladimiracunadev-create/proyectos-aws) | Progressive cases where each one adds one AWS service **and** a new GitHub Actions capability · SAA-C03 · DVA-C02 · SOA-C02 coverage · complemented on GitLab by [proyectos-aws-gitlab](https://gitlab.com/vladimir.acuna.dev-group/proyectos-aws-gitlab): 16 cases A–P with GitLab CI → AWS |
+| [📊 **Applied Data Analysis Lab**](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab) | **v0.11.0** · real public data solved step by step: **17 cases**, **14 notebooks** and **20 problems** with Pandas, Polars, R, SQL and Excel · **772 tests** that cross-check numerical results and state what the data does **not** allow you to conclude · [notebooks](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab/blob/main/docs/cuadernos.md) |
 
 <a id="ai"></a>
 
@@ -114,7 +115,7 @@ Sequential programs in Spanish, with status and scope declared by each repositor
 
 <a id="forks"></a>
 
-## 🍴 Forks of third-party projects (60)
+## 🍴 Forks of third-party projects (65)
 
 These are forks of other people's projects kept in this account. **They are not my own work**: the credit belongs to their original authors, they count toward no figure in this profile, and each description summarizes what the original project declares, without implying support, audit or production experience of my own. Descriptions follow the original project · 2026-11-09.
 
@@ -142,7 +143,7 @@ These are forks of other people's projects kept in this account. **They are not 
 | [**treg**](https://github.com/vladimiracunadev-create/treg) | [superdesigndev/treg](https://github.com/superdesigndev/treg) | Python | "OpenRouter for agent tools" |
 | [**nod**](https://github.com/vladimiracunadev-create/nod) | [n8n-io/nod](https://github.com/n8n-io/nod) | TypeScript | Open-source personal agent with its own computer: chases invoices, preps calls and cancels trials on real websites, and asks before it acts |
 
-### 🧩 Skills, plugins and workflows for agents (12)
+### 🧩 Skills, plugins and workflows for agents (14)
 
 | Fork | Original project | Language | What it is |
 |---|---|---|---|
@@ -158,8 +159,10 @@ These are forks of other people's projects kept in this account. **They are not 
 | [**OpenExecutive**](https://github.com/vladimiracunadev-create/OpenExecutive) | [SenteLabsAI/OpenExecutive](https://github.com/SenteLabsAI/OpenExecutive) | Python | Virtual executive team: one executive persona backed by 8 specialist Claude agents |
 | [**n8n-mcp**](https://github.com/vladimiracunadev-create/n8n-mcp) | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | TypeScript | MCP server so Claude, Cursor or Windsurf can build n8n workflows |
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | Workflow automation platform with native AI: visual building or custom code, 400+ integrations |
+| [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | Profiles Python, Node or Ruby applications, ports the slow functions with a coding agent and proves they behave the same |
+| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | Free universal database tool and SQL client |
 
-### 🛡️ Security and software analysis (11)
+### 🛡️ Security and software analysis (13)
 
 | Fork | Original project | Language | What it is |
 |---|---|---|---|
@@ -174,8 +177,10 @@ These are forks of other people's projects kept in this account. **They are not 
 | [**ARTEX**](https://github.com/vladimiracunadev-create/ARTEX) | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | Autonomous AI penetration-testing system (English translation; upstream: Autumn-27/ARTEX, AGPL-3.0) |
 | [**ghidra**](https://github.com/vladimiracunadev-create/ghidra) | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | Java | Software reverse engineering (SRE) framework |
 | [**ScopeSentry**](https://github.com/vladimiracunadev-create/ScopeSentry) | [Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry) | Go | Cyberspace mapping: subdomain enumeration, port scanning, sensitive-information discovery, vulnerability scanning and distributed nodes |
+| [**open-code-review**](https://github.com/vladimiracunadev-create/open-code-review) | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | Hybrid code review (Alibaba): deterministic pipelines plus an LLM agent, with precise line-level comments |
+| [**jmeter**](https://github.com/vladimiracunadev-create/jmeter) | [apache/jmeter](https://github.com/apache/jmeter) | Java | Apache JMeter: load testing and performance measurement of services |
 
-### 🧠 AI models and infrastructure (6)
+### 🧠 AI models and infrastructure (7)
 
 | Fork | Original project | Language | What it is |
 |---|---|---|---|
@@ -185,6 +190,7 @@ These are forks of other people's projects kept in this account. **They are not 
 | [**DeepInfer**](https://github.com/vladimiracunadev-create/DeepInfer) | [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | Python | High-performance, large-scale inference framework for DeepSeek models |
 | [**heretic**](https://github.com/vladimiracunadev-create/heretic) | [p-e-w/heretic](https://github.com/p-e-w/heretic) | Python | Training-free language-model modification (censorship, sycophancy, etc.) |
 | [**freellmapi**](https://github.com/vladimiracunadev-create/freellmapi) | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | TypeScript | A single OpenAI-compatible /v1 endpoint with smart routing across dozens of free LLM providers |
+| [**PixelRAG**](https://github.com/vladimiracunadev-create/PixelRAG) | [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | Python | Pixel-native search as an alternative to parsing web HTML |
 
 ### 🏢 Business management and platforms (6)
 

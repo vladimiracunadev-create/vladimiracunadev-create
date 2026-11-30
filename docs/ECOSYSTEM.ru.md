@@ -56,6 +56,7 @@
 | [💳 **Universal Payments Engineering Lab**](https://github.com/vladimiracunadev-create/universal-payments-engineering-lab) | **28 платных семей**в демо-версии с местным самоопределением: государства, реестр, примирение, безопасность и руководства по реализации· [landing](https://vladimiracunadev-create.github.io/universal-payments-engineering-lab/) |
 | [🕹️ **Decentraland Social Arcade**](https://github.com/vladimiracunadev-create/decentraland-social-arcade) | Native Decentraland Social 3D: один MVP и многопользовательская архитектура с SDK7, ECS и TypeScript·Испанская документация·Никаких платежей или телеметрии |
 | [☁️ **AWS Projects**](https://github.com/vladimiracunadev-create/proyectos-aws) | Прогрессивные случаи, когда каждый добавляет один сервис AWS**и**Новая функция GitHub Actions·САА-С03·DVA-C02·Покрытие SOA-C02 · дополнен на GitLab проектом [proyectos-aws-gitlab](https://gitlab.com/vladimir.acuna.dev-group/proyectos-aws-gitlab): 16 кейсов A–P с GitLab CI → AWS |
+| [📊 **Applied Data Analysis Lab**](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab) | **v0.11.0** · реальные открытые данные с пошаговым решением: **17 кейсов**, **14 ноутбуков** и **20 задач** на Pandas, Polars, R, SQL и Excel · **772 теста**, которые перекрёстно проверяют числовые результаты и указывают, чего данные **не** позволяют заключить · [ноутбуки](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab/blob/main/docs/cuadernos.md) |
 
 <a id="ai"></a>
 
@@ -114,7 +115,7 @@
 
 <a id="forks"></a>
 
-## 🍴 Форки сторонних проектов (60)
+## 🍴 Форки сторонних проектов (65)
 
 Это форки чужих проектов, хранящиеся в этом аккаунте. **Это не моя собственная работа**: заслуга принадлежит их первоначальным авторам, они не входят ни в одну цифру этого профиля, а каждое описание пересказывает то, что заявляет исходный проект, и не подразумевает поддержки, аудита или собственного производственного опыта. Описания по исходному проекту · 2026-11-09.
 
@@ -142,7 +143,7 @@
 | [**treg**](https://github.com/vladimiracunadev-create/treg) | [superdesigndev/treg](https://github.com/superdesigndev/treg) | Python | «OpenRouter для инструментов агентов» |
 | [**nod**](https://github.com/vladimiracunadev-create/nod) | [n8n-io/nod](https://github.com/n8n-io/nod) | TypeScript | Персональный агент с открытым кодом и собственным компьютером: напоминает об оплате счетов, готовит звонки и отменяет пробные подписки на реальных сайтах, а перед действием спрашивает |
 
-### 🧩 Навыки (skills), плагины и сценарии для агентов (12)
+### 🧩 Навыки (skills), плагины и сценарии для агентов (14)
 
 | Форк | Исходный проект | Язык | Что это |
 |---|---|---|---|
@@ -158,8 +159,10 @@
 | [**OpenExecutive**](https://github.com/vladimiracunadev-create/OpenExecutive) | [SenteLabsAI/OpenExecutive](https://github.com/SenteLabsAI/OpenExecutive) | Python | Виртуальная команда руководителей: одна управленческая персона на базе 8 специализированных агентов Claude |
 | [**n8n-mcp**](https://github.com/vladimiracunadev-create/n8n-mcp) | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | TypeScript | MCP-сервер, чтобы Claude, Cursor или Windsurf строили процессы n8n |
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | Платформа автоматизации рабочих процессов со встроенным ИИ: визуальная сборка или собственный код, более 400 интеграций |
+| [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | Профилирует приложения на Python, Node или Ruby, переносит медленные функции с помощью кодового агента и доказывает, что поведение не изменилось |
+| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | Свободный универсальный инструмент для баз данных и SQL-клиент |
 
-### 🛡️ Безопасность и анализ ПО (11)
+### 🛡️ Безопасность и анализ ПО (13)
 
 | Форк | Исходный проект | Язык | Что это |
 |---|---|---|---|
@@ -174,8 +177,10 @@
 | [**ARTEX**](https://github.com/vladimiracunadev-create/ARTEX) | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | Автономная система тестирования на проникновение на основе ИИ (перевод на английский; первоисточник: Autumn-27/ARTEX, AGPL-3.0) |
 | [**ghidra**](https://github.com/vladimiracunadev-create/ghidra) | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | Java | Фреймворк обратной разработки ПО (SRE) |
 | [**ScopeSentry**](https://github.com/vladimiracunadev-create/ScopeSentry) | [Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry) | Go | Картографирование киберпространства: перебор поддоменов, сканирование портов, поиск чувствительной информации, сканирование уязвимостей и распределённые узлы |
+| [**open-code-review**](https://github.com/vladimiracunadev-create/open-code-review) | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | Гибридное ревью кода (Alibaba): детерминированные конвейеры и LLM-агент, с точными построчными комментариями |
+| [**jmeter**](https://github.com/vladimiracunadev-create/jmeter) | [apache/jmeter](https://github.com/apache/jmeter) | Java | Apache JMeter: нагрузочное тестирование и измерение производительности сервисов |
 
-### 🧠 Модели ИИ и инфраструктура (6)
+### 🧠 Модели ИИ и инфраструктура (7)
 
 | Форк | Исходный проект | Язык | Что это |
 |---|---|---|---|
@@ -185,6 +190,7 @@
 | [**DeepInfer**](https://github.com/vladimiracunadev-create/DeepInfer) | [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | Python | Высокопроизводительный фреймворк масштабного инференса для моделей DeepSeek |
 | [**heretic**](https://github.com/vladimiracunadev-create/heretic) | [p-e-w/heretic](https://github.com/p-e-w/heretic) | Python | Модификация языковых моделей без дообучения (цензура, угодливость и др.) |
 | [**freellmapi**](https://github.com/vladimiracunadev-create/freellmapi) | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | TypeScript | Единая OpenAI-совместимая точка /v1 с умной маршрутизацией между десятками бесплатных провайдеров LLM |
+| [**PixelRAG**](https://github.com/vladimiracunadev-create/PixelRAG) | [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | Python | Поиск по пикселям как альтернатива разбору HTML веб-страниц |
 
 ### 🏢 Управление бизнесом и платформы (6)
 

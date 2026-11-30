@@ -26,7 +26,7 @@
 ## شواهد قابل استفادهٔ مجدد
 
 - **E1 — سابقهٔ فنی:** معمار راه‌حل، نوسازی سامانه‌های قدیمی، Senior Full-Stack / Tech Lead و خودکارسازی با هوش مصنوعی؛ نمایه بیش از ۱۶ سال را اعلام می‌کند.
-- **E2 — تحویل و عملیات:** ۶۸ مخزن عمومی شخصی، ۱۶۶ انتشار، CI/CD، مشاهده‌پذیری، راهنمای عملیاتی، امنیت زنجیرهٔ تأمین و دستاوردهای قابل نصب.
+- **E2 — تحویل و عملیات:** ۶۹ مخزن عمومی شخصی، ۱۷۸ انتشار، CI/CD، مشاهده‌پذیری، راهنمای عملیاتی، امنیت زنجیرهٔ تأمین و دستاوردهای قابل نصب.
 - **E3 — کسب‌وکار و عملیات:** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile)، [Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system)، [ایجاد کسب‌وکار](https://github.com/vladimiracunadev-create/modern-business-creation-program)، [بازاریابی و فروش](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) و [رهبری اجرایی](https://github.com/vladimiracunadev-create/executive-leadership-founder-program). محصولات و محتوای قابل راستی‌آزمایی هستند؛ جایگزین تجربهٔ مدیریتی نمی‌شوند.
 - **E4 — پروژه‌ها، فرایندها و کیفیت:** نقشه‌های راه، issueها، مشخصات، آزمون‌ها، دروازه‌ها، سنجه‌ها و مستندات مخصوص هر گروه مخاطب که در سراسر اکوسیستم پراکنده است.
 - **E5 — امنیت و تداوم:** خانوادهٔ RootCause، کنترل‌ها، SBOM، تحلیل ریسک، تاب‌آوری، رخدادها و شواهد قابل بازتولید.

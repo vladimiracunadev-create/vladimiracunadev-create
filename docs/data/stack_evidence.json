@@ -1,7 +1,7 @@
 {
  "meta": {
-  "fecha": "2026-11-24",
-  "repositorios_github": 67,
+  "fecha": "2026-11-30",
+  "repositorios_github": 68,
   "repositorios_gitlab": 1
  },
  "tecnologias": {
@@ -57,6 +57,14 @@
      "archivos": []
     },
     {
+     "repo": "applied-data-analysis-and-assessment-lab",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "langgraph-realworld",
      "plataforma": "github",
      "evidencia": [
@@ -66,6 +74,14 @@
     },
     {
      "repo": "python-data-science-program",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "executive-leadership-founder-program",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -98,14 +114,6 @@
     },
     {
      "repo": "modern-cybersecurity-program",
-     "plataforma": "github",
-     "evidencia": [
-      "lang"
-     ],
-     "archivos": []
-    },
-    {
-     "repo": "executive-leadership-founder-program",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -185,6 +193,14 @@
      "archivos": []
     },
     {
+     "repo": "learning-path-datasets",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "database-systems-labs",
      "plataforma": "github",
      "evidencia": [
@@ -202,6 +218,14 @@
     },
     {
      "repo": "framework-ecosystems-labs",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "modern-business-creation-program",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -242,14 +266,6 @@
     },
     {
      "repo": "modern-gamedev-program",
-     "plataforma": "github",
-     "evidencia": [
-      "lang"
-     ],
-     "archivos": []
-    },
-    {
-     "repo": "modern-business-creation-program",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -306,14 +322,6 @@
     },
     {
      "repo": "universal-code-scanner",
-     "plataforma": "github",
-     "evidencia": [
-      "lang"
-     ],
-     "archivos": []
-    },
-    {
-     "repo": "learning-path-datasets",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -458,6 +466,19 @@
     },
     {
      "repo": "unikernel-labs",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    }
+   ]
+  },
+  "R": {
+   "bloque": 0,
+   "repos": [
+    {
+     "repo": "applied-data-analysis-and-assessment-lab",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -4206,6 +4227,16 @@
    "bloque": 8,
    "repos": [
     {
+     "repo": "applied-data-analysis-and-assessment-lab",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "pyproject.toml"
+     ]
+    },
+    {
      "repo": "python-data-science-program",
      "plataforma": "github",
      "evidencia": [
@@ -4220,6 +4251,16 @@
   "pandas": {
    "bloque": 1,
    "repos": [
+    {
+     "repo": "applied-data-analysis-and-assessment-lab",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "pyproject.toml"
+     ]
+    },
     {
      "repo": "computational-mathematics-program",
      "plataforma": "github",
@@ -4255,6 +4296,16 @@
   "NumPy": {
    "bloque": 1,
    "repos": [
+    {
+     "repo": "applied-data-analysis-and-assessment-lab",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "pyproject.toml"
+     ]
+    },
     {
      "repo": "astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program",
      "plataforma": "github",
@@ -4307,6 +4358,61 @@
     },
     {
      "repo": "psychometrics-and-assessment-program",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "pyproject.toml"
+     ]
+    },
+    {
+     "repo": "python-data-science-program",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "requirements.txt"
+     ]
+    }
+   ]
+  },
+  "Matplotlib": {
+   "bloque": 1,
+   "repos": [
+    {
+     "repo": "applied-data-analysis-and-assessment-lab",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "pyproject.toml"
+     ]
+    },
+    {
+     "repo": "astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "programa/clases/B07/B07-C13-entornos-y-dependencias-con-uv/proyecto_laboratorios/pyproject.toml"
+     ]
+    },
+    {
+     "repo": "computational-mathematics-program",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "pyproject.toml"
+     ]
+    },
+    {
+     "repo": "neural-network-training-labs",
      "plataforma": "github",
      "evidencia": [
       "manifest"
@@ -4457,6 +4563,16 @@
    "repos": [
     {
      "repo": "ai-dataset-foundry",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "pyproject.toml"
+     ]
+    },
+    {
+     "repo": "applied-data-analysis-and-assessment-lab",
      "plataforma": "github",
      "evidencia": [
       "manifest"
@@ -4640,6 +4756,18 @@
   "Jupyter": {
    "bloque": 1,
    "repos": [
+    {
+     "repo": "applied-data-analysis-and-assessment-lab",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest",
+      "path"
+     ],
+     "archivos": [
+      "pyproject.toml",
+      "cases/bip_lugares_carga/cuaderno/colab.ipynb"
+     ]
+    },
     {
      "repo": "computational-mathematics-program",
      "plataforma": "github",
@@ -6442,6 +6570,16 @@
      ]
     },
     {
+     "repo": "applied-data-analysis-and-assessment-lab",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/ci.yml"
+     ]
+    },
+    {
      "repo": "architecture-built-environment-learning-program",
      "plataforma": "github",
      "evidencia": [
@@ -7221,6 +7359,16 @@
    "bloque": 3,
    "repos": [
     {
+     "repo": "applied-data-analysis-and-assessment-lab",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "pyproject.toml"
+     ]
+    },
+    {
      "repo": "automa-pc",
      "plataforma": "github",
      "evidencia": [
@@ -7327,6 +7475,16 @@
      "archivos": [
       "cases/05-laravel-to-react/dest/package.json",
       "docker-compose.yml"
+     ]
+    },
+    {
+     "repo": "applied-data-analysis-and-assessment-lab",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "pyproject.toml"
      ]
     },
     {
@@ -7533,6 +7691,16 @@
   "DuckDB": {
    "bloque": 3,
    "repos": [
+    {
+     "repo": "applied-data-analysis-and-assessment-lab",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "pyproject.toml"
+     ]
+    },
     {
      "repo": "database-systems-labs",
      "plataforma": "github",
@@ -7756,6 +7924,33 @@
      ],
      "archivos": [
       "README.md"
+     ]
+    }
+   ]
+  },
+  "Excel": {
+   "bloque": 4,
+   "repos": [
+    {
+     "repo": "applied-data-analysis-and-assessment-lab",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest",
+      "path"
+     ],
+     "archivos": [
+      "pyproject.toml",
+      "cases/bip_lugares_carga/cuaderno/practica.xlsx"
+     ]
+    },
+    {
+     "repo": "architecture-built-environment-learning-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "templates/presupuesto-vivienda-ampliacion.xlsx"
      ]
     }
    ]
@@ -8251,6 +8446,16 @@
      ],
      "archivos": [
       ".github/dependabot.yml"
+     ]
+    },
+    {
+     "repo": "applied-data-analysis-and-assessment-lab",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/ci.yml"
      ]
     },
     {
@@ -8915,6 +9120,14 @@
      "archivos": []
     },
     {
+     "repo": "applied-data-analysis-and-assessment-lab",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "architecture-built-environment-learning-program",
      "plataforma": "github",
      "evidencia": [
@@ -9457,6 +9670,14 @@
     },
     {
      "repo": "ai-dataset-foundry",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "applied-data-analysis-and-assessment-lab",
      "plataforma": "github",
      "evidencia": [
       "all"
@@ -10555,6 +10776,16 @@
      ],
      "archivos": [
       ".github/dependabot.yml"
+     ]
+    },
+    {
+     "repo": "applied-data-analysis-and-assessment-lab",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/ci.yml"
      ]
     },
     {
@@ -12301,6 +12532,16 @@
      ]
     },
     {
+     "repo": "chilean-school-learning-path",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      ".claude/agents/auditor-derechos-datos.md"
+     ]
+    },
+    {
      "repo": "docker-labs",
      "plataforma": "github",
      "evidencia": [
@@ -12337,7 +12578,7 @@
       "path"
      ],
      "archivos": [
-      ".claude/agents/auditor-derechos-datos.md"
+      ".claude/agents/auditor-contenidos.md"
      ]
     },
     {
@@ -12446,6 +12687,16 @@
      ]
     },
     {
+     "repo": "chilean-school-learning-path",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      ".claude/skills/dataset-conocimiento-extraer/SKILL.md"
+     ]
+    },
+    {
      "repo": "claude-skills-toolkit",
      "plataforma": "github",
      "evidencia": [
@@ -12482,7 +12733,7 @@
       "path"
      ],
      "archivos": [
-      ".claude/skills/dataset-conocimiento-extraer/SKILL.md"
+      ".claude/skills/contenido-revisar/SKILL.md"
      ]
     },
     {

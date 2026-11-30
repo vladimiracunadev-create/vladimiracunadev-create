@@ -56,6 +56,7 @@
 | [💳 **Universal Payments Engineering Lab**](https://github.com/vladimiracunadev-create/universal-payments-engineering-lab) | **28 خانواده پرداخت**در یک دموی محلی خود توضیحی: دولت ها، کللی، آشتی، امنیت و راهنماهای پیاده سازی· [landing](https://vladimiracunadev-create.github.io/universal-payments-engineering-lab/) |
 | [🕹️ **Decentraland Social Arcade**](https://github.com/vladimiracunadev-create/decentraland-social-arcade) | تجربه بومی Decentraland Social 3D: یک MVP و یک معماری چند بازی با SDK7، ECS و TypeScript·مستند اسپانیایی·پرداخت یا تلهومتر |
 | [☁️ **AWS Projects**](https://github.com/vladimiracunadev-create/proyectos-aws) | موارد پیشرفته که هر یک از آنها یک سرویس AWS را اضافه می کند**و**قابلیت جدید GitHub Actions·SAA-C03·DVA-C02·پوشش SOA-C02 · در GitLab با [proyectos-aws-gitlab](https://gitlab.com/vladimir.acuna.dev-group/proyectos-aws-gitlab) تکمیل می‌شود: ۱۶ مورد A–P با GitLab CI → AWS |
+| [📊 **Applied Data Analysis Lab**](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab) | **v0.11.0** · داده‌های عمومی واقعی که گام‌به‌گام حل شده‌اند: **۱۷ مورد**، **۱۴ دفترچه** و **۲۰ مسئله** با Pandas، Polars، R، SQL و Excel · **۷۷۲ آزمون** که نتایج عددی را با هم می‌سنجند و می‌گویند داده‌ها اجازهٔ چه نتیجه‌ای را **نمی‌دهند** · [دفترچه‌ها](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab/blob/main/docs/cuadernos.md) |
 
 <a id="ai"></a>
 
@@ -114,7 +115,7 @@
 
 <a id="forks"></a>
 
-## 🍴 forkهای پروژه‌های اشخاص ثالث (60)
+## 🍴 forkهای پروژه‌های اشخاص ثالث (65)
 
 این‌ها forkهایی از پروژه‌های دیگران هستند که در این حساب نگهداری می‌شوند. **کار خودم نیستند**: اعتبار آن‌ها متعلق به نویسندگان اصلی است، در هیچ رقمی از این پروفایل به حساب نمی‌آیند و هر توضیح فقط آنچه را پروژهٔ اصلی خودش اعلام کرده خلاصه می‌کند، بدون آنکه به معنای پشتیبانی، ممیزی یا تجربهٔ عملیاتی من باشد. توضیحات بر پایهٔ پروژهٔ اصلی · 2026-11-09.
 
@@ -142,7 +143,7 @@
 | [**treg**](https://github.com/vladimiracunadev-create/treg) | [superdesigndev/treg](https://github.com/superdesigndev/treg) | Python | «OpenRouter برای ابزارهای عامل» |
 | [**nod**](https://github.com/vladimiracunadev-create/nod) | [n8n-io/nod](https://github.com/n8n-io/nod) | TypeScript | عامل شخصی متن‌باز با رایانهٔ مخصوص خود: پیگیر فاکتورها می‌شود، تماس‌ها را آماده می‌کند و آزمایش‌های رایگان را در سایت‌های واقعی لغو می‌کند، و پیش از اقدام می‌پرسد |
 
-### 🧩 مهارت‌ها، افزونه‌ها و گردش‌کارها برای عامل‌ها (12)
+### 🧩 مهارت‌ها، افزونه‌ها و گردش‌کارها برای عامل‌ها (14)
 
 | Fork | پروژهٔ اصلی | زبان | چیست |
 |---|---|---|---|
@@ -158,8 +159,10 @@
 | [**OpenExecutive**](https://github.com/vladimiracunadev-create/OpenExecutive) | [SenteLabsAI/OpenExecutive](https://github.com/SenteLabsAI/OpenExecutive) | Python | تیم اجرایی مجازی: یک شخصیت اجرایی با پشتیبانی ۸ عامل تخصصی Claude |
 | [**n8n-mcp**](https://github.com/vladimiracunadev-create/n8n-mcp) | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | TypeScript | سرور MCP تا Claude، Cursor یا Windsurf گردش‌کارهای n8n بسازند |
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | پلتفرم خودکارسازی گردش‌کار با هوش مصنوعی بومی: ساخت بصری یا با کد دلخواه، بیش از ۴۰۰ یکپارچه‌سازی |
+| [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | برنامه‌های Python، Node یا Ruby را نمایه‌سازی می‌کند، توابع کند را با کمک عامل کدنویسی منتقل می‌کند و نشان می‌دهد رفتارشان یکسان است |
+| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | ابزار همه‌منظورهٔ پایگاه داده و کلاینت SQL متن‌باز |
 
-### 🛡️ امنیت و تحلیل نرم‌افزار (11)
+### 🛡️ امنیت و تحلیل نرم‌افزار (13)
 
 | Fork | پروژهٔ اصلی | زبان | چیست |
 |---|---|---|---|
@@ -174,8 +177,10 @@
 | [**ARTEX**](https://github.com/vladimiracunadev-create/ARTEX) | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | سامانهٔ خودمختار تست نفوذ با هوش مصنوعی (ترجمهٔ انگلیسی؛ منبع اصلی: Autumn-27/ARTEX، AGPL-3.0) |
 | [**ghidra**](https://github.com/vladimiracunadev-create/ghidra) | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | Java | چارچوب مهندسی معکوس نرم‌افزار (SRE) |
 | [**ScopeSentry**](https://github.com/vladimiracunadev-create/ScopeSentry) | [Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry) | Go | نگاشت فضای سایبری: شمارش زیردامنه‌ها، اسکن پورت، کشف اطلاعات حساس، اسکن آسیب‌پذیری و گره‌های توزیع‌شده |
+| [**open-code-review**](https://github.com/vladimiracunadev-create/open-code-review) | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | بازبینی ترکیبی کد (Alibaba): خط‌لوله‌های قطعی به‌همراه عامل LLM با توضیحات دقیق در سطح سطر |
+| [**jmeter**](https://github.com/vladimiracunadev-create/jmeter) | [apache/jmeter](https://github.com/apache/jmeter) | Java | Apache JMeter: آزمون بار و سنجش کارایی سرویس‌ها |
 
-### 🧠 مدل‌های هوش مصنوعی و زیرساخت (6)
+### 🧠 مدل‌های هوش مصنوعی و زیرساخت (7)
 
 | Fork | پروژهٔ اصلی | زبان | چیست |
 |---|---|---|---|
@@ -185,6 +190,7 @@
 | [**DeepInfer**](https://github.com/vladimiracunadev-create/DeepInfer) | [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | Python | چارچوب استنتاج پرکارایی و در مقیاس بزرگ برای مدل‌های DeepSeek |
 | [**heretic**](https://github.com/vladimiracunadev-create/heretic) | [p-e-w/heretic](https://github.com/p-e-w/heretic) | Python | تغییر مدل‌های زبانی بدون بازآموزی (سانسور، چاپلوسی و غیره) |
 | [**freellmapi**](https://github.com/vladimiracunadev-create/freellmapi) | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | TypeScript | یک نقطهٔ پایانی /v1 سازگار با OpenAI با مسیریابی هوشمند میان ده‌ها ارائه‌دهندهٔ رایگان LLM |
+| [**PixelRAG**](https://github.com/vladimiracunadev-create/PixelRAG) | [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | Python | جست‌وجوی مبتنی بر پیکسل به‌جای تجزیهٔ HTML وب |
 
 ### 🏢 مدیریت کسب‌وکار و پلتفرم‌ها (6)
 

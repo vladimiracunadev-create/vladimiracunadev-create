@@ -92,7 +92,7 @@ No es «un repo»: es un ecosistema con estándares comunes.
 
 Tecnologías detectadas en los repositorios públicos (manifiestos, dependencias, contenedores y código), agrupadas por área. Aparecer en un repositorio —incluidos laboratorios y currículos— es evidencia de uso, no una afirmación de años de experiencia productiva.
 
-![🛠️ Stack tecnológico](docs/img/stack.es.d95139ce.svg)
+![🛠️ Stack tecnológico](docs/img/stack.es.5b75cd31.svg)
 
 👉 **[De dónde sale el Stack tecnológico](docs/STACK_SOURCES.md)**
 
@@ -102,7 +102,7 @@ Tecnologías detectadas en los repositorios públicos (manifiestos, dependencias
 
 **Análisis de datos y BI**
 
-<sub>Power BI (.pbix ×3) · DAX · Star schema → [social-bot-scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler)</sub>
+<sub>Power BI (.pbix ×3) · DAX · Star schema → [social-bot-scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler) · Excel · R · Pandas · Polars → [applied-data-analysis-and-assessment-lab](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab)</sub>
 
 **AWS: servicios usados (casos en GitLab CI)**
 

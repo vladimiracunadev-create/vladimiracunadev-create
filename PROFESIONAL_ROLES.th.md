@@ -26,7 +26,7 @@
 ## หลักฐานที่นำกลับมาใช้ได้
 
 - **E1 — ประวัติการทำงานด้านเทคนิค:** Solution Architect, การปรับปรุงระบบเดิม, Senior Full-Stack / Tech Lead และระบบอัตโนมัติด้วย AI; โปรไฟล์ระบุประสบการณ์กว่า 16 ปี
-- **E2 — การส่งมอบและการปฏิบัติการ:** คลังโค้ดสาธารณะของตนเอง 68 รายการ, 166 รุ่นที่เผยแพร่, CI/CD, การสังเกตการณ์ระบบ, คู่มือปฏิบัติการ, ความปลอดภัยของห่วงโซ่อุปทาน และผลงานที่ติดตั้งได้
+- **E2 — การส่งมอบและการปฏิบัติการ:** คลังโค้ดสาธารณะของตนเอง 69 รายการ, 178 รุ่นที่เผยแพร่, CI/CD, การสังเกตการณ์ระบบ, คู่มือปฏิบัติการ, ความปลอดภัยของห่วงโซ่อุปทาน และผลงานที่ติดตั้งได้
 - **E3 — ธุรกิจและการปฏิบัติการ:** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile), [Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system), [การสร้างธุรกิจ](https://github.com/vladimiracunadev-create/modern-business-creation-program), [การตลาดและการขาย](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) และ [ภาวะผู้นำระดับบริหาร](https://github.com/vladimiracunadev-create/executive-leadership-founder-program) เป็นผลิตภัณฑ์และเนื้อหาที่ตรวจสอบได้ ไม่ได้ทดแทนประสบการณ์ด้านการบริหารจัดการ
 - **E4 — โครงการ กระบวนการ และคุณภาพ:** แผนงาน, issue, ข้อกำหนด, การทดสอบ, ด่านตรวจสอบ, ตัวชี้วัด และเอกสารสำหรับกลุ่มผู้อ่านต่างๆ ที่กระจายอยู่ทั่วระบบนิเวศ
 - **E5 — ความปลอดภัยและความต่อเนื่อง:** ตระกูล RootCause, มาตรการควบคุม, SBOM, การวิเคราะห์ความเสี่ยง, ความยืดหยุ่น, เหตุการณ์ และหลักฐานที่ทำซ้ำได้

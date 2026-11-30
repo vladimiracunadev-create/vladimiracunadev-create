@@ -26,7 +26,7 @@
 ## Повторно используемые свидетельства
 
 - **E1 — технический послужной список:** Solution Architect, модернизация унаследованных систем, Senior Full-Stack / Tech Lead и ИИ-автоматизация; в профиле заявлено более 16 лет.
-- **E2 — поставка и эксплуатация:** 68 собственных публичных репозиториев, 166 релизов, CI/CD, наблюдаемость, ранбуки, безопасность цепочки поставок и устанавливаемые артефакты.
+- **E2 — поставка и эксплуатация:** 69 собственных публичных репозиториев, 178 релизов, CI/CD, наблюдаемость, ранбуки, безопасность цепочки поставок и устанавливаемые артефакты.
 - **E3 — бизнес и операции:** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile), [Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system), [создание бизнеса](https://github.com/vladimiracunadev-create/modern-business-creation-program), [маркетинг и продажи](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) и [управленческое лидерство](https://github.com/vladimiracunadev-create/executive-leadership-founder-program). Это проверяемые продукты и материалы; они не заменяют управленческий опыт.
 - **E4 — проекты, процессы и качество:** дорожные карты, issues, спецификации, тесты, гейты, метрики и документация для разных аудиторий по всей экосистеме.
 - **E5 — безопасность и непрерывность:** семейство RootCause, контроли, SBOM, анализ рисков, устойчивость, инциденты и воспроизводимые свидетельства.

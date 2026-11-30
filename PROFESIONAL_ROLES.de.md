@@ -26,7 +26,7 @@ Diese Matrix erweitert das berufliche Feld, ohne Ausbildung, persönliche Projek
 ## Wiederverwendbare Belege
 
 - **E1 — technischer Werdegang:** Lösungsarchitekt, Modernisierung von Altsystemen, Senior Full-Stack / Tech Lead und KI-Automatisierung; über 16 Jahre im Profil angegeben.
-- **E2 — Lieferung und Betrieb:** 68 eigene öffentliche Repositories, 166 Releases, CI/CD, Observability, Runbooks, Sicherheit der Lieferkette und installierbare Artefakte.
+- **E2 — Lieferung und Betrieb:** 69 eigene öffentliche Repositories, 178 Releases, CI/CD, Observability, Runbooks, Sicherheit der Lieferkette und installierbare Artefakte.
 - **E3 — Business und Betrieb:** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile), [Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system), [Unternehmensgründung](https://github.com/vladimiracunadev-create/modern-business-creation-program), [Marketing und Vertrieb](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) und [Executive Leadership](https://github.com/vladimiracunadev-create/executive-leadership-founder-program). Es sind überprüfbare Produkte und Inhalte, die keine Führungserfahrung ersetzen.
 - **E4 — Projekte, Prozesse und Qualität:** Roadmaps, Issues, Spezifikationen, Tests, Gates, Metriken und zielgruppengerechte Dokumentation im gesamten Ökosystem.
 - **E5 — Sicherheit und Kontinuität:** RootCause-Familie, Kontrollen, SBOM, Risikoanalysen, Resilienz, Vorfälle und reproduzierbare Belege.

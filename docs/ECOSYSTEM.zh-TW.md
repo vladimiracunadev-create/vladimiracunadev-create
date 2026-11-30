@@ -56,6 +56,7 @@
 | [💳 **Universal Payments Engineering Lab**](https://github.com/vladimiracunadev-create/universal-payments-engineering-lab) | **28個支付家庭**當地自我解釋演示:狀態、分類賬、對賬、安全和執行指南· [landing](https://vladimiracunadev-create.github.io/universal-payments-engineering-lab/) |
 | [🕹️ **Decentraland Social Arcade**](https://github.com/vladimiracunadev-create/decentraland-social-arcade) | 原生的Decentraliand 社交 三維體驗:一個MVP和多遊戲架構,並配有 SDK7, ECS, 和 TypeScript·西班牙文文件·無付款或遙測 |
 | [☁️ **AWS Projects**](https://github.com/vladimiracunadev-create/proyectos-aws) | Progressive cases where each one adds one AWS service **and** a new GitHub Actions capability · SAA-C03 · DVA-C02 · SOA-C02 coverage · 在 GitLab 上由 [proyectos-aws-gitlab](https://gitlab.com/vladimir.acuna.dev-group/proyectos-aws-gitlab) 補充：16 個案例（A–P），使用 GitLab CI → AWS |
+| [📊 **Applied Data Analysis Lab**](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab) | **v0.11.0** · 逐步解決的真實公開資料：用 Pandas、Polars、R、SQL 與 Excel 完成 **17 個案例**、**14 本筆記本**與 **20 個問題** · **772 項測試**交叉核對數值結果，並聲明資料**無法**得出的結論 · [筆記本](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab/blob/main/docs/cuadernos.md) |
 
 <a id="ai"></a>
 
@@ -114,7 +115,7 @@
 
 <a id="forks"></a>
 
-## 🍴 第三方專案的 fork (60)
+## 🍴 第三方專案的 fork (65)
 
 這些是保存在本帳號中的他人專案 fork。**它們不是我的原創作品**：功勞屬於原作者，不計入本檔案的任何數字，每則說明僅概述原專案自身的聲明，並不代表我提供支援、稽核或具備正式環境經驗。說明依據原專案 · 2026-11-09。
 
@@ -142,7 +143,7 @@
 | [**treg**](https://github.com/vladimiracunadev-create/treg) | [superdesigndev/treg](https://github.com/superdesigndev/treg) | Python | 「面向代理工具的 OpenRouter」 |
 | [**nod**](https://github.com/vladimiracunadev-create/nod) | [n8n-io/nod](https://github.com/n8n-io/nod) | TypeScript | 擁有自己電腦的開源個人智慧體：追收發票、準備通話、在真實網站上取消試用，並在行動前先詢問 |
 
-### 🧩 面向代理的技能、外掛與工作流程 (12)
+### 🧩 面向代理的技能、外掛與工作流程 (14)
 
 | Fork | 原專案 | 語言 | 簡介 |
 |---|---|---|---|
@@ -158,8 +159,10 @@
 | [**OpenExecutive**](https://github.com/vladimiracunadev-create/OpenExecutive) | [SenteLabsAI/OpenExecutive](https://github.com/SenteLabsAI/OpenExecutive) | Python | 虛擬管理團隊：由 8 個專業 Claude 代理支撐的一位管理者形象 |
 | [**n8n-mcp**](https://github.com/vladimiracunadev-create/n8n-mcp) | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | TypeScript | 讓 Claude、Cursor 或 Windsurf 建立 n8n 工作流程的 MCP 伺服器 |
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | 原生整合 AI 的工作流自動化平臺：視覺化構建或自定義程式碼，400 多個整合 |
+| [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | 分析 Python、Node 或 Ruby 應用程式的效能，藉助編碼代理移植緩慢函式，並證明行為一致 |
+| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | 開源的通用資料庫工具與 SQL 用戶端 |
 
-### 🛡️ 資安與軟體分析 (11)
+### 🛡️ 資安與軟體分析 (13)
 
 | Fork | 原專案 | 語言 | 簡介 |
 |---|---|---|---|
@@ -174,8 +177,10 @@
 | [**ARTEX**](https://github.com/vladimiracunadev-create/ARTEX) | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | 基於 AI 的自主滲透測試系統（英文譯本；上游：Autumn-27/ARTEX，AGPL-3.0） |
 | [**ghidra**](https://github.com/vladimiracunadev-create/ghidra) | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | Java | 軟體逆向工程（SRE）框架 |
 | [**ScopeSentry**](https://github.com/vladimiracunadev-create/ScopeSentry) | [Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry) | Go | 網路空間測繪：子域名列舉、埠掃描、敏感資訊發現、漏洞掃描和分散式節點 |
+| [**open-code-review**](https://github.com/vladimiracunadev-create/open-code-review) | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | 混合式程式碼審查（阿里巴巴）：確定性流水線加上 LLM 代理，提供精確到行的評論 |
+| [**jmeter**](https://github.com/vladimiracunadev-create/jmeter) | [apache/jmeter](https://github.com/apache/jmeter) | Java | Apache JMeter：服務的負載測試與效能量測 |
 
-### 🧠 AI 模型與基礎設施 (6)
+### 🧠 AI 模型與基礎設施 (7)
 
 | Fork | 原專案 | 語言 | 簡介 |
 |---|---|---|---|
@@ -185,6 +190,7 @@
 | [**DeepInfer**](https://github.com/vladimiracunadev-create/DeepInfer) | [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | Python | 面向 DeepSeek 模型的高效能大規模推論框架 |
 | [**heretic**](https://github.com/vladimiracunadev-create/heretic) | [p-e-w/heretic](https://github.com/p-e-w/heretic) | Python | 無需重新訓練即可修改語言模型（審查、諂媚等） |
 | [**freellmapi**](https://github.com/vladimiracunadev-create/freellmapi) | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | TypeScript | 單一的 OpenAI 相容 /v1 端點，可在數十家免費 LLM 提供商之間智慧路由 |
+| [**PixelRAG**](https://github.com/vladimiracunadev-create/PixelRAG) | [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | Python | 直接以像素為基礎的搜尋，取代解析網頁 HTML |
 
 ### 🏢 企業管理與平台 (6)
 

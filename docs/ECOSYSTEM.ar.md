@@ -56,6 +56,7 @@
 | [💳 **Universal Payments Engineering Lab**](https://github.com/vladimiracunadev-create/universal-payments-engineering-lab) | **28 أسرة مستفيدة**في مركز محلي للتفسير الذاتي: الولايات، ودفتر الأستاذ، والمصالحة، والأمن، وأدلة التنفيذ· [landing](https://vladimiracunadev-create.github.io/universal-payments-engineering-lab/) |
 | [🕹️ **Decentraland Social Arcade**](https://github.com/vladimiracunadev-create/decentraland-social-arcade) | Native Decentraland social 3D experience: one MVP and a multi-game structure with SDK7, ECS, and TypeScript·الوثائق الإسبانية·عدم دفع أي مدفوعات أو قياس عن بعد |
 | [☁️ **AWS Projects**](https://github.com/vladimiracunadev-create/proyectos-aws) | حالات تقدم حيث يضيف كل واحد خدمة واحدة من خدمات الأسلحة النووية**و**(أ) قدرة جديدة على العمل في (غيت هوب·SA-C03·DVA-C02·SOA-C02 coverage · يكمّله على GitLab مشروع [proyectos-aws-gitlab](https://gitlab.com/vladimir.acuna.dev-group/proyectos-aws-gitlab): 16 حالة A–P باستخدام GitLab CI → AWS |
+| [📊 **Applied Data Analysis Lab**](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab) | **v0.11.0** · بيانات عامة حقيقية محلولة خطوة بخطوة: **17 حالة** و**14 دفتراً** و**20 مسألة** باستخدام Pandas وPolars وR وSQL وExcel · **772 اختباراً** تقارن النتائج العددية وتصرّح بما **لا** تسمح البيانات باستنتاجه · [الدفاتر](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab/blob/main/docs/cuadernos.md) |
 
 <a id="ai"></a>
 
@@ -114,7 +115,7 @@
 
 <a id="forks"></a>
 
-## 🍴 forks لمشاريع أطراف ثالثة (60)
+## 🍴 forks لمشاريع أطراف ثالثة (65)
 
 هذه forks لمشاريع يملكها آخرون محفوظة في هذا الحساب. **ليست عملاً خاصاً بي**: الفضل لمؤلفيها الأصليين، ولا تدخل في أي رقم في هذا الملف، ويلخّص كل وصف ما يعلنه المشروع الأصلي نفسه دون أن يعني ذلك دعماً أو تدقيقاً أو خبرة إنتاجية خاصة بي. الأوصاف وفق المشروع الأصلي · 2026-11-09.
 
@@ -142,7 +143,7 @@
 | [**treg**](https://github.com/vladimiracunadev-create/treg) | [superdesigndev/treg](https://github.com/superdesigndev/treg) | Python | «OpenRouter لأدوات الوكلاء» |
 | [**nod**](https://github.com/vladimiracunadev-create/nod) | [n8n-io/nod](https://github.com/n8n-io/nod) | TypeScript | وكيل شخصي مفتوح المصدر بحاسوبه الخاص: يتابع الفواتير ويجهّز المكالمات ويلغي الفترات التجريبية على مواقع حقيقية، ويسأل قبل أن يتصرف |
 
-### 🧩 المهارات والإضافات وسير العمل للوكلاء (12)
+### 🧩 المهارات والإضافات وسير العمل للوكلاء (14)
 
 | Fork | المشروع الأصلي | اللغة | ما هو |
 |---|---|---|---|
@@ -158,8 +159,10 @@
 | [**OpenExecutive**](https://github.com/vladimiracunadev-create/OpenExecutive) | [SenteLabsAI/OpenExecutive](https://github.com/SenteLabsAI/OpenExecutive) | Python | فريق تنفيذي افتراضي: شخصية تنفيذية واحدة يدعمها 8 وكلاء Claude متخصصين |
 | [**n8n-mcp**](https://github.com/vladimiracunadev-create/n8n-mcp) | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | TypeScript | خادم MCP ليبني Claude أو Cursor أو Windsurf سير عمل n8n |
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | منصة لأتمتة سير العمل بذكاء اصطناعي مدمج: بناء مرئي أو بشيفرة خاصة، وأكثر من 400 تكامل |
+| [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | يحلّل أداء تطبيقات Python أو Node أو Ruby وينقل الدوال البطيئة بمساعدة وكيل برمجة ويثبت أن سلوكها لم يتغير |
+| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | أداة قواعد بيانات شاملة وعميل SQL مفتوح المصدر |
 
-### 🛡️ الأمن وتحليل البرمجيات (11)
+### 🛡️ الأمن وتحليل البرمجيات (13)
 
 | Fork | المشروع الأصلي | اللغة | ما هو |
 |---|---|---|---|
@@ -174,8 +177,10 @@
 | [**ARTEX**](https://github.com/vladimiracunadev-create/ARTEX) | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | نظام ذاتي لاختبار الاختراق بالذكاء الاصطناعي (ترجمة إنجليزية؛ الأصل: Autumn-27/ARTEX، AGPL-3.0) |
 | [**ghidra**](https://github.com/vladimiracunadev-create/ghidra) | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | Java | إطار عمل للهندسة العكسية للبرمجيات (SRE) |
 | [**ScopeSentry**](https://github.com/vladimiracunadev-create/ScopeSentry) | [Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry) | Go | رسم خريطة الفضاء السيبراني: تعداد النطاقات الفرعية، فحص المنافذ، اكتشاف المعلومات الحساسة، فحص الثغرات، وعقد موزعة |
+| [**open-code-review**](https://github.com/vladimiracunadev-create/open-code-review) | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | مراجعة شيفرة هجينة (Alibaba): مسارات حتمية مع وكيل LLM وتعليقات دقيقة على مستوى السطر |
+| [**jmeter**](https://github.com/vladimiracunadev-create/jmeter) | [apache/jmeter](https://github.com/apache/jmeter) | Java | Apache JMeter: اختبارات التحميل وقياس أداء الخدمات |
 
-### 🧠 نماذج الذكاء الاصطناعي والبنية التحتية (6)
+### 🧠 نماذج الذكاء الاصطناعي والبنية التحتية (7)
 
 | Fork | المشروع الأصلي | اللغة | ما هو |
 |---|---|---|---|
@@ -185,6 +190,7 @@
 | [**DeepInfer**](https://github.com/vladimiracunadev-create/DeepInfer) | [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | Python | إطار استدلال عالي الأداء وواسع النطاق لنماذج DeepSeek |
 | [**heretic**](https://github.com/vladimiracunadev-create/heretic) | [p-e-w/heretic](https://github.com/p-e-w/heretic) | Python | تعديل نماذج اللغة دون إعادة تدريب (الرقابة، التملّق، إلخ) |
 | [**freellmapi**](https://github.com/vladimiracunadev-create/freellmapi) | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | TypeScript | نقطة نهاية /v1 واحدة متوافقة مع OpenAI مع توجيه ذكي بين عشرات مزودي LLM المجانيين |
+| [**PixelRAG**](https://github.com/vladimiracunadev-create/PixelRAG) | [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | Python | بحث يعتمد على البكسلات مباشرة بديلاً عن تحليل HTML للويب |
 
 ### 🏢 إدارة الأعمال والمنصات (6)
 

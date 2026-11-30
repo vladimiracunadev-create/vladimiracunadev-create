@@ -26,7 +26,7 @@ Bu matris, eğitimi, kişisel projeleri veya belgelenmiş bilgiyi kanıtlanmamı
 ## Yeniden kullanılabilir kanıtlar
 
 - **E1 — teknik geçmiş:** Çözüm Mimarı, eski sistemlerin modernizasyonu, kıdemli Full-Stack / Tech Lead ve yapay zekâ otomasyonu; profilde 16+ yıl beyan edilmiştir.
-- **E2 — teslimat ve operasyon:** 68 kendi herkese açık deposu, 166 sürüm, CI/CD, gözlemlenebilirlik, çalışma kılavuzları, tedarik zinciri güvenliği ve kurulabilir çıktılar.
+- **E2 — teslimat ve operasyon:** 69 kendi herkese açık deposu, 178 sürüm, CI/CD, gözlemlenebilirlik, çalışma kılavuzları, tedarik zinciri güvenliği ve kurulabilir çıktılar.
 - **E3 — iş ve operasyon:** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile), [Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system), [girişimcilik](https://github.com/vladimiracunadev-create/modern-business-creation-program), [pazarlama ve satış](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) ve [yönetici liderliği](https://github.com/vladimiracunadev-create/executive-leadership-founder-program). Doğrulanabilir ürün ve içeriklerdir; yönetim deneyiminin yerini tutmaz.
 - **E4 — projeler, süreçler ve kalite:** yol haritaları, issue'lar, şartnameler, testler, geçitler, metrikler ve ekosisteme yayılmış kitleye özel dokümantasyon.
 - **E5 — güvenlik ve süreklilik:** RootCause ailesi, kontroller, SBOM, risk analizi, dayanıklılık, olaylar ve yeniden üretilebilir kanıt.
