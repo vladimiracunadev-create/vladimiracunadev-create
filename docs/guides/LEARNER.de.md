@@ -38,5 +38,3 @@ Unsicher, wohin? Das [Lifelong Learning Ecosystem](https://github.com/vladimirac
 ## Nächster Schritt
 
 Sehen Sie sich die [Komplette technische Lehrpläne](../ECOSYSTEM.de.md#curricula) an, wählen Sie eines aus und klonen Sie es oder öffnen Sie seine Website.
-
-👉 [Bildungsangebot](../EDUCATION.de.md)

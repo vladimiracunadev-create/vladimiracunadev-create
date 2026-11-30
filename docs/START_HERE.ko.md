@@ -13,7 +13,7 @@
 | 🛠️ **기술 리더십, CTO 또는 동료** | 엔지니어링 판단력과 품질을 10분 안에 평가 | [기술 평가](guides/TECH_LEAD.ko.md) |
 | 🏢 **비즈니스, 경영 또는 공공 부문** | 프로그래밍이 없는 역할과 경영 지향 제품 | [비즈니스·경영](guides/BUSINESS.ko.md) |
 | 🤝 **협업, 오픈소스 또는 보안** | 기여, 취약점 신고, 라이선스 | [협업과 보안](guides/COLLABORATOR.ko.md) |
-| 🎓 **배우기 또는 가르치기** | 목표에 따라 22개 프로그램 중 선택 | [배우기·가르치기](guides/LEARNER.ko.md) · [교육 범위](EDUCATION.ko.md) |
+| 🎓 **배우기 또는 가르치기** | 목표에 따라 22개 프로그램 중 선택 | [배우기·가르치기](guides/LEARNER.ko.md) |
 | 🛰️ **해커톤과 팀 작업** | 최신 팀 프로젝트 보기: AstroTrack · SPHEREx (NASA Space Apps 2026) | [해커톤](HACKATHON.ko.md) |
 
 ## ⏱️ 60초밖에 없다면

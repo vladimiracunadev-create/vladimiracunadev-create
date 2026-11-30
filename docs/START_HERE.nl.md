@@ -13,7 +13,7 @@ Kies je situatie en ga direct naar wat je nodig hebt. Elke gids lees je in 1–2
 | 🛠️ **Technisch leiderschap, CTO of vakgenoot** | Engineering-oordeel en kwaliteit beoordelen in 10 minuten | [Technische beoordeling](guides/TECH_LEAD.nl.md) |
 | 🏢 **Business, management of overheid** | Functies zonder programmeren en managementgerichte producten | [Business en management](guides/BUSINESS.nl.md) |
 | 🤝 **Samenwerking, open source of beveiliging** | Bijdragen, een kwetsbaarheid melden, licenties | [Samenwerking en beveiliging](guides/COLLABORATOR.nl.md) |
-| 🎓 **Leren of lesgeven** | Kiezen uit de 22 programma's op basis van je doel | [Leren of lesgeven](guides/LEARNER.nl.md) · [Educatief bereik](EDUCATION.nl.md) |
+| 🎓 **Leren of lesgeven** | Kiezen uit de 22 programma's op basis van je doel | [Leren of lesgeven](guides/LEARNER.nl.md) |
 | 🛰️ **Hackathon en teamwerk** | Het laatste teamproject bekijken: AstroTrack · SPHEREx (NASA Space Apps 2026) | [Hackathon](HACKATHON.nl.md) |
 
 ## ⏱️ Als je maar 60 seconden hebt

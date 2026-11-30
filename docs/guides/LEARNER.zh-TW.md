@@ -38,5 +38,3 @@
 ## 下一步
 
 查看[完成技術課程](../ECOSYSTEM.zh-TW.md#curricula)，選一個課程並複製它或開啟其網站。
-
-👉 [教育覆蓋範圍](../EDUCATION.zh-TW.md)

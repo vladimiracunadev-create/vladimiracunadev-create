@@ -38,5 +38,3 @@ Weet je niet waar te beginnen? Het [Lifelong Learning Ecosystem](https://github.
 ## Volgende stap
 
 Bekijk de [Complete technische Curricula](../ECOSYSTEM.nl.md#curricula), kies er een en kloon het of open de site.
-
-👉 [Educatief bereik](../EDUCATION.nl.md)

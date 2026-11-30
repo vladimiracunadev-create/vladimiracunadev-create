@@ -38,5 +38,3 @@ Not sure where to go? The [Lifelong Learning Ecosystem](https://github.com/vladi
 ## Next step
 
 See the [full table of programs](../ECOSYSTEM.en.md#curricula), pick one, and clone it or open its site.
-
-👉 [Educational scope](../EDUCATION.en.md)

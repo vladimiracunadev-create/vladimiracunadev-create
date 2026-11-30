@@ -141,14 +141,6 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 👉 **[مشاهدهٔ کل اکوسیستم](docs/ECOSYSTEM.fa.md)** · [🍴 forkهای پروژه‌های اشخاص ثالث](docs/ECOSYSTEM.fa.md#forks)
 
-<a id="education"></a>
-
-## 🎓 گسترهٔ آموزشی
-
-![🎓 گسترهٔ آموزشی](docs/img/education.fa.14658ac9.svg)
-
-👉 **[مستندات ژرف](docs/EDUCATION.fa.md)** · [جدول برنامه‌ها و گسترهٔ آن‌ها](docs/ECOSYSTEM.fa.md#curricula)
-
 <a id="hackathon"></a>
 
 ## 🛰️ هکاتون NASA Space Apps 2026

@@ -13,7 +13,7 @@ Durumunuzu seçin ve doğrudan ihtiyacınız olana gidin. Her rehber 1–2 dakik
 | 🛠️ **Teknik liderlik, CTO veya meslektaş** | Mühendislik muhakemesini ve kaliteyi 10 dakikada değerlendirin | [Teknik değerlendirme](guides/TECH_LEAD.tr.md) |
 | 🏢 **İş, yönetim veya kamu sektörü** | Programlama içermeyen roller ve yönetim odaklı ürünler | [İş ve yönetim](guides/BUSINESS.tr.md) |
 | 🤝 **İş birliği, açık kaynak veya güvenlik** | Katkıda bulunun, açık bildirin, lisanslar | [İş birliği ve güvenlik](guides/COLLABORATOR.tr.md) |
-| 🎓 **Öğrenmek veya öğretmek** | Hedefe göre 22 program arasından seçin | [Öğrenme veya öğretme](guides/LEARNER.tr.md) · [Eğitim kapsamı](EDUCATION.tr.md) |
+| 🎓 **Öğrenmek veya öğretmek** | Hedefe göre 22 program arasından seçin | [Öğrenme veya öğretme](guides/LEARNER.tr.md) |
 | 🛰️ **Hackathon ve ekip çalışması** | En son ekip projesini görün: AstroTrack · SPHEREx (NASA Space Apps 2026) | [Hackathon](HACKATHON.tr.md) |
 
 ## ⏱️ Yalnızca 60 saniyeniz varsa

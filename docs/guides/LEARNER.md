@@ -38,5 +38,3 @@
 ## Siguiente paso
 
 Mira la [tabla completa de programas](../ECOSYSTEM.md#curricula), elige uno y clónalo o ábrelo en su sitio.
-
-👉 [Alcance educacional](../EDUCATION.md)

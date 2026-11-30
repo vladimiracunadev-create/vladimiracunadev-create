@@ -38,5 +38,3 @@ Não sabe por onde ir? O [Lifelong Learning Ecosystem](https://github.com/vladim
 ## Próximo passo
 
 Veja os [Currículos Técnicos Completos](../ECOSYSTEM.pt.md#curricula), escolha um e clone-o ou abra o seu site.
-
-👉 [Alcance educacional](../EDUCATION.pt.md)

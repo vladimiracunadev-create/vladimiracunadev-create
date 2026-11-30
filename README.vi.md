@@ -141,14 +141,6 @@ Phần thực hành của hồ sơ nằm trong một tài liệu riêng: phần 
 
 👉 **[Xem toàn bộ hệ sinh thái](docs/ECOSYSTEM.vi.md)** · [🍴 Fork của dự án bên thứ ba](docs/ECOSYSTEM.vi.md#forks)
 
-<a id="education"></a>
-
-## 🎓 Phạm vi giáo dục
-
-![🎓 Phạm vi giáo dục](docs/img/education.vi.decf61c2.svg)
-
-👉 **[Tài liệu chuyên sâu](docs/EDUCATION.vi.md)** · [Bảng giáo trình và phạm vi](docs/ECOSYSTEM.vi.md#curricula)
-
 <a id="hackathon"></a>
 
 ## 🛰️ Hackathon NASA Space Apps 2026

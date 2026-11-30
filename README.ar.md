@@ -141,14 +141,6 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 👉 **[عرض المنظومة كاملة](docs/ECOSYSTEM.ar.md)** · [🍴 forks لمشاريع أطراف ثالثة](docs/ECOSYSTEM.ar.md#forks)
 
-<a id="education"></a>
-
-## 🎓 النطاق التعليمي
-
-![🎓 النطاق التعليمي](docs/img/education.ar.b2902f78.svg)
-
-👉 **[توثيق معمّق](docs/EDUCATION.ar.md)** · [جدول المناهج ونطاقها](docs/ECOSYSTEM.ar.md#curricula)
-
 <a id="hackathon"></a>
 
 ## 🛰️ هاكاثون NASA Space Apps 2026

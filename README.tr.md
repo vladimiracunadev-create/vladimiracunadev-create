@@ -141,14 +141,6 @@ Profilin uygulamalı işleri ayrı bir belgede yer alır: indirilip kurulan yaz�
 
 👉 **[Ekosistemin tamamını gör](docs/ECOSYSTEM.tr.md)** · [🍴 Üçüncü taraf projelerin fork'ları](docs/ECOSYSTEM.tr.md#forks)
 
-<a id="education"></a>
-
-## 🎓 Eğitim kapsamı
-
-![🎓 Eğitim kapsamı](docs/img/education.tr.f9107341.svg)
-
-👉 **[Ayrıntılı belgeler](docs/EDUCATION.tr.md)** · [Müfredat tablosu ve kapsamı](docs/ECOSYSTEM.tr.md#curricula)
-
 <a id="hackathon"></a>
 
 ## 🛰️ NASA Space Apps 2026 hackathon'u

@@ -140,14 +140,6 @@ Il lavoro pratico del profilo vive in un documento a parte: software da scaricar
 
 👉 **[Vedi l'ecosistema completo](docs/ECOSYSTEM.it.md)** · [🍴 Fork di progetti di terzi](docs/ECOSYSTEM.it.md#forks)
 
-<a id="education"></a>
-
-## 🎓 Ambito educativo
-
-![🎓 Ambito educativo](docs/img/education.it.bc071aaf.svg)
-
-👉 **[Documentazione approfondita](docs/EDUCATION.it.md)** · [Tabella dei curricoli e loro ambito](docs/ECOSYSTEM.it.md#curricula)
-
 <a id="hackathon"></a>
 
 ## 🛰️ Hackathon NASA Space Apps 2026

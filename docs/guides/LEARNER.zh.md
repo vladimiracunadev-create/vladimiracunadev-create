@@ -38,5 +38,3 @@
 ## 下一步
 
 查看[完整技术课程](../ECOSYSTEM.zh.md#curricula)，选一个课程并克隆它或打开其网站。
-
-👉 [教育覆盖范围](../EDUCATION.zh.md)

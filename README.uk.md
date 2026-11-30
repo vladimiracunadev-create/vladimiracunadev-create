@@ -141,14 +141,6 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 👉 **[Переглянути всю екосистему](docs/ECOSYSTEM.uk.md)** · [🍴 Форки сторонніх проєктів](docs/ECOSYSTEM.uk.md#forks)
 
-<a id="education"></a>
-
-## 🎓 Освітнє охоплення
-
-![🎓 Освітнє охоплення](docs/img/education.uk.5e40bf7d.svg)
-
-👉 **[Докладна документація](docs/EDUCATION.uk.md)** · [Таблиця навчальних планів та їх охоплення](docs/ECOSYSTEM.uk.md#curricula)
-
 <a id="hackathon"></a>
 
 ## 🛰️ Хакатон NASA Space Apps 2026

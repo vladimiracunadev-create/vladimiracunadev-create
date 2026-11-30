@@ -141,14 +141,6 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 👉 **[पूरा पारिस्थितिकी तंत्र देखें](docs/ECOSYSTEM.hi.md)** · [🍴 तृतीय-पक्ष प्रोजेक्ट्स के fork](docs/ECOSYSTEM.hi.md#forks)
 
-<a id="education"></a>
-
-## 🎓 शैक्षिक दायरा
-
-![🎓 शैक्षिक दायरा](docs/img/education.hi.5e6503b3.svg)
-
-👉 **[विस्तृत दस्तावेज़](docs/EDUCATION.hi.md)** · [पाठ्यक्रम तालिका और दायरा](docs/ECOSYSTEM.hi.md#curricula)
-
 <a id="hackathon"></a>
 
 ## 🛰️ NASA Space Apps 2026 हैकाथॉन

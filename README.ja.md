@@ -141,14 +141,6 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 👉 **[エコシステム全体を見る](docs/ECOSYSTEM.ja.md)** · [🍴 サードパーティプロジェクトのフォーク](docs/ECOSYSTEM.ja.md#forks)
 
-<a id="education"></a>
-
-## 🎓 教育分野の取り組み範囲
-
-![🎓 教育分野の取り組み範囲](docs/img/education.ja.9ac15a74.svg)
-
-👉 **[詳細ドキュメント](docs/EDUCATION.ja.md)** · [カリキュラム表と範囲](docs/ECOSYSTEM.ja.md#curricula)
-
 <a id="hackathon"></a>
 
 ## 🛰️ NASA Space Apps 2026 ハッカソン

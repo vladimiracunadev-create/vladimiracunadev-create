@@ -38,5 +38,3 @@ Nie wiesz, od czego zacząć? [Lifelong Learning Ecosystem](https://github.com/v
 ## Następny krok
 
 Zobacz [Kompletne programy nauczania technicznego](../ECOSYSTEM.pl.md#curricula), wybierz jeden i sklonuj go lub otwórz jego stronę.
-
-👉 [Zakres edukacyjny](../EDUCATION.pl.md)

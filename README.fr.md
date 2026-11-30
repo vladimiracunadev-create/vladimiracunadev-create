@@ -140,14 +140,6 @@ Le travail concret du profil vit dans un document à part : logiciels à téléc
 
 👉 **[Voir l'écosystème complet](docs/ECOSYSTEM.fr.md)** · [🍴 Forks de projets tiers](docs/ECOSYSTEM.fr.md#forks)
 
-<a id="education"></a>
-
-## 🎓 Portée éducative
-
-![🎓 Portée éducative](docs/img/education.fr.229f3e33.svg)
-
-👉 **[Documentation approfondie](docs/EDUCATION.fr.md)** · [Tableau des cursus et leur portée](docs/ECOSYSTEM.fr.md#curricula)
-
 <a id="hackathon"></a>
 
 ## 🛰️ Hackathon NASA Space Apps 2026

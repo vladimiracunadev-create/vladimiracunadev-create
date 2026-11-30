@@ -38,5 +38,3 @@ Non sai da dove cominciare? Il [Lifelong Learning Ecosystem](https://github.com/
 ## Passo successivo
 
 Consulta i [Curricula Tecnici Completi](../ECOSYSTEM.it.md#curricula), scegline uno e clonalo o aprine il sito.
-
-👉 [Ambito educativo](../EDUCATION.it.md)

@@ -38,5 +38,3 @@ Nereye gideceğinizden emin değil misiniz? [Lifelong Learning Ecosystem](https:
 ## Sonraki adım
 
 [Eksiksiz teknik müfredatlar](../ECOSYSTEM.tr.md#curricula) sayfasına bakın, birini seçin ve klonlayın ya da sitesini açın.
-
-👉 [Eğitim kapsamı](../EDUCATION.tr.md)

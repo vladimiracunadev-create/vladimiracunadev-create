@@ -140,14 +140,6 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 👉 **[查看完整生态系统](docs/ECOSYSTEM.zh.md)** · [🍴 第三方项目的 fork](docs/ECOSYSTEM.zh.md#forks)
 
-<a id="education"></a>
-
-## 🎓 教育覆盖范围
-
-![🎓 教育覆盖范围](docs/img/education.zh.ee94a6ac.svg)
-
-👉 **[深入文档](docs/EDUCATION.zh.md)** · [课程表及其范围](docs/ECOSYSTEM.zh.md#curricula)
-
 <a id="hackathon"></a>
 
 ## 🛰️ NASA Space Apps 2026 黑客松

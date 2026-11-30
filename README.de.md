@@ -141,14 +141,6 @@ Die praktische Arbeit des Profils steht in einem eigenen Dokument: Software zum 
 
 👉 **[Das vollständige Ökosystem ansehen](docs/ECOSYSTEM.de.md)** · [🍴 Forks von Drittprojekten](docs/ECOSYSTEM.de.md#forks)
 
-<a id="education"></a>
-
-## 🎓 Bildungsangebot
-
-![🎓 Bildungsangebot](docs/img/education.de.cf892c8e.svg)
-
-👉 **[Ausführliche Dokumentation](docs/EDUCATION.de.md)** · [Curriculumtabelle mit Umfang](docs/ECOSYSTEM.de.md#curricula)
-
 <a id="hackathon"></a>
 
 ## 🛰️ NASA-Space-Apps-Hackathon 2026

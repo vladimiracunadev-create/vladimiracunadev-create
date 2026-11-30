@@ -38,5 +38,3 @@
 ## 다음 단계
 
 [완전한 기술 교육과정](../ECOSYSTEM.ko.md#curricula)을 보고 프로그램을 골라 복제하거나 사이트를 열어 보세요.
-
-👉 [교육 범위](../EDUCATION.ko.md)

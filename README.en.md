@@ -141,14 +141,6 @@ The hands-on work of this profile lives in its own document: software you downlo
 
 👉 **[See the full ecosystem](docs/ECOSYSTEM.en.md)** · [🍴 Forks of third-party projects](docs/ECOSYSTEM.en.md#forks)
 
-<a id="education"></a>
-
-## 🎓 Educational scope
-
-![🎓 Educational scope](docs/img/education.en.9829f13c.svg)
-
-👉 **[In-depth documentation](docs/EDUCATION.en.md)** · [Curriculum table and its scope](docs/ECOSYSTEM.en.md#curricula)
-
 <a id="hackathon"></a>
 
 ## 🛰️ NASA Space Apps 2026 hackathon

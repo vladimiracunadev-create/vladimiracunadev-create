@@ -38,5 +38,3 @@ Bingung harus ke mana? [Lifelong Learning Ecosystem](https://github.com/vladimir
 ## Langkah berikutnya
 
 Lihat [Curricula Teknis Lengkap](../ECOSYSTEM.id.md#curricula), pilih satu, lalu clone atau buka situsnya.
-
-👉 [Cakupan pendidikan](../EDUCATION.id.md)

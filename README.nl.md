@@ -141,14 +141,6 @@ Het praktische werk van dit profiel staat in een eigen document: software die je
 
 👉 **[Bekijk het volledige ecosysteem](docs/ECOSYSTEM.nl.md)** · [🍴 Forks van projecten van derden](docs/ECOSYSTEM.nl.md#forks)
 
-<a id="education"></a>
-
-## 🎓 Educatief bereik
-
-![🎓 Educatief bereik](docs/img/education.nl.b68855ef.svg)
-
-👉 **[Verdiepende documentatie](docs/EDUCATION.nl.md)** · [Curriculumtabel en bereik](docs/ECOSYSTEM.nl.md#curricula)
-
 <a id="hackathon"></a>
 
 ## 🛰️ NASA Space Apps-hackathon 2026

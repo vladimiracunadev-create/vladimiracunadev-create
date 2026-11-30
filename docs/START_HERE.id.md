@@ -13,7 +13,7 @@ Pilih kasus Anda dan langsung menuju yang Anda butuhkan. Setiap panduan dibaca d
 | 🛠️ **Kepemimpinan teknis, CTO, atau rekan sejawat** | Menilai pertimbangan dan kualitas rekayasa dalam 10 menit | [Evaluasi teknis](guides/TECH_LEAD.id.md) |
 | 🏢 **Bisnis, manajemen, atau sektor publik** | Peran tanpa pemrograman dan produk berorientasi manajemen | [Bisnis dan manajemen](guides/BUSINESS.id.md) |
 | 🤝 **Kolaborasi, open source, atau keamanan** | Berkontribusi, melaporkan kerentanan, lisensi | [Kolaborasi dan keamanan](guides/COLLABORATOR.id.md) |
-| 🎓 **Belajar atau mengajar** | Memilih di antara 22 program sesuai tujuan | [Belajar atau mengajar](guides/LEARNER.id.md) · [Cakupan pendidikan](EDUCATION.id.md) |
+| 🎓 **Belajar atau mengajar** | Memilih di antara 22 program sesuai tujuan | [Belajar atau mengajar](guides/LEARNER.id.md) |
 | 🛰️ **Hackathon dan kerja tim** | Lihat proyek tim terbaru: AstroTrack · SPHEREx (NASA Space Apps 2026) | [Hackathon](HACKATHON.id.md) |
 
 ## ⏱️ Jika Anda hanya punya 60 detik

@@ -141,14 +141,6 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 👉 **[Δείτε ολόκληρο το οικοσύστημα](docs/ECOSYSTEM.el.md)** · [🍴 Forks έργων τρίτων](docs/ECOSYSTEM.el.md#forks)
 
-<a id="education"></a>
-
-## 🎓 Εκπαιδευτικό εύρος
-
-![🎓 Εκπαιδευτικό εύρος](docs/img/education.el.0f4341a4.svg)
-
-👉 **[Αναλυτική τεκμηρίωση](docs/EDUCATION.el.md)** · [Πίνακας προγραμμάτων και εύρος](docs/ECOSYSTEM.el.md#curricula)
-
 <a id="hackathon"></a>
 
 ## 🛰️ Hackathon NASA Space Apps 2026

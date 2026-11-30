@@ -13,7 +13,7 @@ Pick your case and go straight to what you need. Each guide takes 1–2 minutes 
 | 🛠️ **Tech leadership, CTO or peer** | Assess engineering judgment and quality in 10 minutes | [Technical evaluation](guides/TECH_LEAD.en.md) |
 | 🏢 **Business, management or public sector** | Roles without programming and management-oriented products | [Business and management](guides/BUSINESS.en.md) |
 | 🤝 **Collaboration, open source or security** | Contribute, report a vulnerability, licenses | [Collaboration](guides/COLLABORATOR.en.md) |
-| 🎓 **Learning or teaching** | Choose among the 22 programs by goal | [Learning](guides/LEARNER.en.md) · [Educational scope](EDUCATION.en.md) |
+| 🎓 **Learning or teaching** | Choose among the 22 programs by goal | [Learning](guides/LEARNER.en.md) |
 | 🛰️ **Hackathon and teamwork** | See the latest team project: AstroTrack · SPHEREx (NASA Space Apps 2026) | [Hackathon](HACKATHON.en.md) |
 
 ## ⏱️ If you only have 60 seconds

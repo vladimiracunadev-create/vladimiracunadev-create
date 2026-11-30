@@ -13,7 +13,7 @@ Wybierz swój przypadek i przejdź prosto do tego, czego potrzebujesz. Każdy pr
 | 🛠️ **Przywództwo techniczne, CTO lub kolega po fachu** | Ocenić inżynierskie podejście i jakość w 10 minut | [Ocena techniczna](guides/TECH_LEAD.pl.md) |
 | 🏢 **Biznes, zarządzanie lub sektor publiczny** | Role bez programowania i produkty zorientowane na zarządzanie | [Biznes i zarządzanie](guides/BUSINESS.pl.md) |
 | 🤝 **Współpraca, open source lub bezpieczeństwo** | Wnieść wkład, zgłosić podatność, licencje | [Współpraca i bezpieczeństwo](guides/COLLABORATOR.pl.md) |
-| 🎓 **Uczyć się lub uczyć innych** | Wybrać spośród 22 programów według celu | [Nauka lub nauczanie](guides/LEARNER.pl.md) · [Zakres edukacyjny](EDUCATION.pl.md) |
+| 🎓 **Uczyć się lub uczyć innych** | Wybrać spośród 22 programów według celu | [Nauka lub nauczanie](guides/LEARNER.pl.md) |
 | 🛰️ **Hackathon i praca zespołowa** | Zobacz najnowszy projekt zespołowy: AstroTrack · SPHEREx (NASA Space Apps 2026) | [Hackathon](HACKATHON.pl.md) |
 
 ## ⏱️ Jeśli masz tylko 60 sekund

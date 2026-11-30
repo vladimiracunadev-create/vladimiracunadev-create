@@ -141,14 +141,6 @@ Praktyczna część profilu mieści się w osobnym dokumencie: oprogramowanie do
 
 👉 **[Zobacz pełny ekosystem](docs/ECOSYSTEM.pl.md)** · [🍴 Forki projektów osób trzecich](docs/ECOSYSTEM.pl.md#forks)
 
-<a id="education"></a>
-
-## 🎓 Zakres edukacyjny
-
-![🎓 Zakres edukacyjny](docs/img/education.pl.24aac632.svg)
-
-👉 **[Pogłębiona dokumentacja](docs/EDUCATION.pl.md)** · [Tabela programów i ich zakres](docs/ECOSYSTEM.pl.md#curricula)
-
 <a id="hackathon"></a>
 
 ## 🛰️ Hackathon NASA Space Apps 2026

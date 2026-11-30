@@ -11,7 +11,7 @@ from pathlib import Path
 LANGS = ["en", "pt", "it", "fr", "zh", "zh-TW", "ja", "ko", "tr", "ru", "vi", "th", "de",
          "uk", "pl", "ar", "fa", "id", "nl", "hi", "el"]
 FAMILIES = ["README", "PROFESIONAL_ROLES", "CONTRIBUTING", "SECURITY", "CODE_OF_CONDUCT",
-            "docs/ECOSYSTEM", "docs/STACK_SOURCES", "docs/EDUCATION", "docs/HACKATHON", "docs/MANAGEMENT", "docs/START_HERE",
+            "docs/ECOSYSTEM", "docs/STACK_SOURCES", "docs/HACKATHON", "docs/MANAGEMENT", "docs/START_HERE",
             *[f"docs/guides/{g}" for g in ("RECRUITER", "FREELANCE", "TECH_LEAD", "BUSINESS", "COLLABORATOR", "LEARNER")]]
 errors = []
 
@@ -127,18 +127,6 @@ if ref and len(ref) > 3 and badge_prog:
         digitos = re.sub(r"\D", "", re.sub(r"<[^>]*>", "", tit).translate(PERS8))
         if f"{badge_prog.group(1)}{ref[3]}" not in digitos:
             err(f"{sv}: el título de currículos no muestra {badge_prog.group(1)} programas y {ref[3]} clases")
-
-# 6c) alcance educacional: gráfico y documento de cada idioma muestran las clases del contador (si falla: python3 scripts/education.py)
-if ref and len(ref) > 3:
-    PERSE = str.maketrans("۰۱۲۳۴۵۶۷۸۹", "0123456789")
-    for lg in [""] + LANGS:
-        p = f"docs/EDUCATION{'.' + lg if lg else ''}.md"
-        cifras = {re.sub(r"\D", "", x) for x in re.findall(r"\*\*([\d., ]+)\*\*", read(p).translate(PERSE))} if os.path.exists(p) else set()
-        if ref[3] not in cifras:
-            err(f"{p}: el total de clases no es {ref[3]} (ejecuta python3 scripts/education.py)")
-        sv = glob.glob(f"docs/img/education.{lg or 'es'}.*.svg")
-        if len(sv) != 1 or ref[3] not in {re.sub(r"\D", "", x) for x in re.findall(r">([\d., ]+)</text>", read(sv[0]).replace("‏", ""))}:
-            err(f"education.{lg or 'es'}: falta el gráfico o no muestra {ref[3]} clases (ejecuta python3 scripts/education.py)")
 
 # 7) forks: el total del encabezado, la suma de sus categorías y las filas deben coincidir con el contador de forks de terceros
 if ref and len(ref) > 5:

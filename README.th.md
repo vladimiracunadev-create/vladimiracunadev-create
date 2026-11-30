@@ -141,14 +141,6 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 👉 **[ดูระบบนิเวศทั้งหมด](docs/ECOSYSTEM.th.md)** · [🍴 Fork ของโปรเจกต์บุคคลที่สาม](docs/ECOSYSTEM.th.md#forks)
 
-<a id="education"></a>
-
-## 🎓 ขอบเขตด้านการศึกษา
-
-![🎓 ขอบเขตด้านการศึกษา](docs/img/education.th.2ba645e8.svg)
-
-👉 **[เอกสารเชิงลึก](docs/EDUCATION.th.md)** · [ตารางหลักสูตรและขอบเขต](docs/ECOSYSTEM.th.md#curricula)
-
 <a id="hackathon"></a>
 
 ## 🛰️ แฮกกาธอน NASA Space Apps 2026

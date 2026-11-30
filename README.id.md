@@ -141,14 +141,6 @@ Karya praktis profil ini ada di dokumen tersendiri: perangkat lunak yang diunduh
 
 👉 **[Lihat ekosistem lengkap](docs/ECOSYSTEM.id.md)** · [🍴 Fork proyek pihak ketiga](docs/ECOSYSTEM.id.md#forks)
 
-<a id="education"></a>
-
-## 🎓 Cakupan pendidikan
-
-![🎓 Cakupan pendidikan](docs/img/education.id.b4dbcd96.svg)
-
-👉 **[Dokumentasi mendalam](docs/EDUCATION.id.md)** · [Tabel kurikulum dan cakupannya](docs/ECOSYSTEM.id.md#curricula)
-
 <a id="hackathon"></a>
 
 ## 🛰️ Hackathon NASA Space Apps 2026

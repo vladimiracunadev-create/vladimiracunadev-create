@@ -38,5 +38,3 @@ Pas sûr de la direction ? Le [Lifelong Learning Ecosystem](https://github.com/v
 ## Prochaine étape
 
 Consultez les [Cursus Techniques Complets](../ECOSYSTEM.fr.md#curricula), choisissez-en un et clonez-le ou ouvrez son site.
-
-👉 [Portée éducative](../EDUCATION.fr.md)

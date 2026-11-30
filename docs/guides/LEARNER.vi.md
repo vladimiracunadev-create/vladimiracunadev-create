@@ -38,5 +38,3 @@ Chưa biết đi đâu? [Lifelong Learning Ecosystem](https://github.com/vladimi
 ## Bước tiếp theo
 
 Xem [Máy tính trình duyệt kỹ thuật toàn bộ](../ECOSYSTEM.vi.md#curricula), chọn một chương trình rồi clone hoặc mở trang web của nó.
-
-👉 [Phạm vi giáo dục](../EDUCATION.vi.md)
