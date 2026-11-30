@@ -143,7 +143,7 @@ Sequential programs in Spanish, with status and scope declared by each repositor
 | [**treg**](https://github.com/vladimiracunadev-create/treg) | [superdesigndev/treg](https://github.com/superdesigndev/treg) | Python | «OpenRouter cho công cụ của agent» |
 | [**nod**](https://github.com/vladimiracunadev-create/nod) | [n8n-io/nod](https://github.com/n8n-io/nod) | TypeScript | Tác tử cá nhân mã nguồn mở có máy tính riêng: theo dõi hóa đơn, chuẩn bị cuộc gọi và hủy dùng thử trên các trang web thật, và hỏi trước khi hành động |
 
-### 🧩 Skill, plugin và quy trình cho agent (14)
+### 🧩 Skill, plugin và quy trình cho agent (13)
 
 | Fork | Dự án gốc | Ngôn ngữ | Đó là gì |
 |---|---|---|---|
@@ -160,7 +160,6 @@ Sequential programs in Spanish, with status and scope declared by each repositor
 | [**n8n-mcp**](https://github.com/vladimiracunadev-create/n8n-mcp) | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | TypeScript | Máy chủ MCP để Claude, Cursor hoặc Windsurf dựng quy trình n8n |
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | Nền tảng tự động hóa quy trình với AI tích hợp: xây dựng trực quan hoặc bằng mã riêng, hơn 400 tích hợp |
 | [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | Đo hiệu năng ứng dụng Python, Node hoặc Ruby, chuyển các hàm chậm bằng tác nhân lập trình và chứng minh hành vi không đổi |
-| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | Công cụ cơ sở dữ liệu đa năng và trình khách SQL mã nguồn mở |
 
 ### 🛡️ Bảo mật và phân tích phần mềm (13)
 
@@ -192,7 +191,7 @@ Sequential programs in Spanish, with status and scope declared by each repositor
 | [**freellmapi**](https://github.com/vladimiracunadev-create/freellmapi) | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | TypeScript | Một endpoint /v1 tương thích OpenAI duy nhất, định tuyến thông minh giữa hàng chục nhà cung cấp LLM miễn phí |
 | [**PixelRAG**](https://github.com/vladimiracunadev-create/PixelRAG) | [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | Python | Tìm kiếm trực tiếp trên điểm ảnh thay cho phân tích HTML của web |
 
-### 🏢 Quản trị doanh nghiệp và nền tảng (6)
+### 🏢 Quản trị doanh nghiệp và nền tảng (7)
 
 | Fork | Dự án gốc | Ngôn ngữ | Đó là gì |
 |---|---|---|---|
@@ -202,6 +201,7 @@ Sequential programs in Spanish, with status and scope declared by each repositor
 | [**crm**](https://github.com/vladimiracunadev-create/crm) | [trycompai/crm](https://github.com/trycompai/crm) | TypeScript | CRM mã nguồn mở thiết kế cho agent AI (Comp AI) |
 | [**harness**](https://github.com/vladimiracunadev-create/harness) | [harness/harness](https://github.com/harness/harness) | Go | Nền tảng phát triển trọn gói: quản lý mã nguồn, CI/CD, môi trường và kho artifact |
 | [**traccar**](https://github.com/vladimiracunadev-create/traccar) | [traccar/traccar](https://github.com/traccar/traccar) | Java | Nền tảng theo dõi GPS mã nguồn mở, hơn 200 giao thức thiết bị |
+| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | Công cụ cơ sở dữ liệu đa năng và trình khách SQL mã nguồn mở |
 
 ### 🎓 Giáo dục và tham khảo (6)
 

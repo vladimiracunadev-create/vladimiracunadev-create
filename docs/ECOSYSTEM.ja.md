@@ -143,7 +143,7 @@
 | [**treg**](https://github.com/vladimiracunadev-create/treg) | [superdesigndev/treg](https://github.com/superdesigndev/treg) | Python | 「エージェントツール版OpenRouter」 |
 | [**nod**](https://github.com/vladimiracunadev-create/nod) | [n8n-io/nod](https://github.com/n8n-io/nod) | TypeScript | 専用のコンピューターを持つオープンソースの個人エージェント：請求書の督促、通話の準備、実在サイトでの試用解約を行い、実行前に確認を取る |
 
-### 🧩 エージェント向けスキル・プラグイン・ワークフロー (14)
+### 🧩 エージェント向けスキル・プラグイン・ワークフロー (13)
 
 | フォーク | 元プロジェクト | 言語 | 概要 |
 |---|---|---|---|
@@ -160,7 +160,6 @@
 | [**n8n-mcp**](https://github.com/vladimiracunadev-create/n8n-mcp) | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | TypeScript | Claude・Cursor・Windsurfにn8nワークフローを構築させるMCPサーバー |
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | AI をネイティブに備えたワークフロー自動化プラットフォーム：ビジュアル構築または独自コード、400 以上の連携 |
 | [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | Python・Node・Ruby アプリをプロファイルし、遅い関数をコーディングエージェントで移植して、挙動が同じことを証明 |
-| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | オープンソースの汎用データベースツール兼 SQL クライアント |
 
 ### 🛡️ セキュリティとソフトウェア解析 (13)
 
@@ -192,7 +191,7 @@
 | [**freellmapi**](https://github.com/vladimiracunadev-create/freellmapi) | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | TypeScript | OpenAI 互換の単一 /v1 エンドポイントで、数十の無料 LLM プロバイダーをスマートにルーティング |
 | [**PixelRAG**](https://github.com/vladimiracunadev-create/PixelRAG) | [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | Python | Web の HTML 解析に代わる、ピクセルネイティブな検索 |
 
-### 🏢 企業経営とプラットフォーム (6)
+### 🏢 企業経営とプラットフォーム (7)
 
 | フォーク | 元プロジェクト | 言語 | 概要 |
 |---|---|---|---|
@@ -202,6 +201,7 @@
 | [**crm**](https://github.com/vladimiracunadev-create/crm) | [trycompai/crm](https://github.com/trycompai/crm) | TypeScript | AIエージェント向けに設計されたオープンソースCRM（Comp AI） |
 | [**harness**](https://github.com/vladimiracunadev-create/harness) | [harness/harness](https://github.com/harness/harness) | Go | ソース管理・CI/CD・環境・アーティファクトレジストリを備えたエンドツーエンドの開発プラットフォーム |
 | [**traccar**](https://github.com/vladimiracunadev-create/traccar) | [traccar/traccar](https://github.com/traccar/traccar) | Java | オープンソースのGPS追跡プラットフォーム。200以上のデバイスプロトコルに対応 |
+| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | オープンソースの汎用データベースツール兼 SQL クライアント |
 
 ### 🎓 教育とリファレンス (6)
 

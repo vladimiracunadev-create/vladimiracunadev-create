@@ -143,7 +143,7 @@
 | [**treg**](https://github.com/vladimiracunadev-create/treg) | [superdesigndev/treg](https://github.com/superdesigndev/treg) | Python | «OpenRouter για εργαλεία πρακτόρων» |
 | [**nod**](https://github.com/vladimiracunadev-create/nod) | [n8n-io/nod](https://github.com/n8n-io/nod) | TypeScript | Προσωπικός πράκτορας ανοιχτού κώδικα με δικό του υπολογιστή: κυνηγά τιμολόγια, προετοιμάζει κλήσεις και ακυρώνει δοκιμαστικές συνδρομές σε πραγματικούς ιστότοπους, και ρωτά πριν ενεργήσει |
 
-### 🧩 Skills, πρόσθετα και ροές εργασίας για πράκτορες (14)
+### 🧩 Skills, πρόσθετα και ροές εργασίας για πράκτορες (13)
 
 | Fork | Αρχικό έργο | Γλώσσα | Τι είναι |
 |---|---|---|---|
@@ -160,7 +160,6 @@
 | [**n8n-mcp**](https://github.com/vladimiracunadev-create/n8n-mcp) | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | TypeScript | Διακομιστής MCP ώστε το Claude, το Cursor ή το Windsurf να δημιουργούν ροές n8n |
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | Πλατφόρμα αυτοματοποίησης ροών εργασίας με ενσωματωμένη AI: οπτική δόμηση ή δικός σας κώδικας, πάνω από 400 ενσωματώσεις |
 | [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | Κάνει profiling σε εφαρμογές Python, Node ή Ruby, μεταφέρει τις αργές συναρτήσεις με πράκτορα κώδικα και αποδεικνύει ότι συμπεριφέρονται το ίδιο |
-| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | Ελεύθερο καθολικό εργαλείο βάσεων δεδομένων και πελάτης SQL |
 
 ### 🛡️ Ασφάλεια και ανάλυση λογισμικού (13)
 
@@ -192,7 +191,7 @@
 | [**freellmapi**](https://github.com/vladimiracunadev-create/freellmapi) | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | TypeScript | Ένα ενιαίο OpenAI-συμβατό endpoint /v1 με έξυπνη δρομολόγηση μεταξύ δεκάδων δωρεάν παρόχων LLM |
 | [**PixelRAG**](https://github.com/vladimiracunadev-create/PixelRAG) | [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | Python | Αναζήτηση απευθείας σε pixel ως εναλλακτική στην ανάλυση HTML του ιστού |
 
-### 🏢 Διοίκηση επιχειρήσεων και πλατφόρμες (6)
+### 🏢 Διοίκηση επιχειρήσεων και πλατφόρμες (7)
 
 | Fork | Αρχικό έργο | Γλώσσα | Τι είναι |
 |---|---|---|---|
@@ -202,6 +201,7 @@
 | [**crm**](https://github.com/vladimiracunadev-create/crm) | [trycompai/crm](https://github.com/trycompai/crm) | TypeScript | CRM ανοικτού κώδικα σχεδιασμένο για πράκτορες ΤΝ (Comp AI) |
 | [**harness**](https://github.com/vladimiracunadev-create/harness) | [harness/harness](https://github.com/harness/harness) | Go | Ολοκληρωμένη πλατφόρμα ανάπτυξης: έλεγχος κώδικα, CI/CD, περιβάλλοντα και μητρώα αντικειμένων |
 | [**traccar**](https://github.com/vladimiracunadev-create/traccar) | [traccar/traccar](https://github.com/traccar/traccar) | Java | Πλατφόρμα εντοπισμού GPS ανοικτού κώδικα, πάνω από 200 πρωτόκολλα συσκευών |
+| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | Ελεύθερο καθολικό εργαλείο βάσεων δεδομένων και πελάτης SQL |
 
 ### 🎓 Εκπαίδευση και αναφορά (6)
 

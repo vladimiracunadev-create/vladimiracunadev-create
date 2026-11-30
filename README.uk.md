@@ -126,7 +126,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 ## 🗺️Екосистема на погляді
 
-![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.uk.155528d7.svg)
+![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.uk.a1c98a06.svg)
 
 ## 🗂️ Екосистема: продукти, лабораторії, прикладний ШІ, навчальні програми та наукові обчислення
 

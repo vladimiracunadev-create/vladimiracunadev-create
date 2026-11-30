@@ -143,7 +143,7 @@
 | [**treg**](https://github.com/vladimiracunadev-create/treg) | [superdesigndev/treg](https://github.com/superdesigndev/treg) | Python | «OpenRouter برای ابزارهای عامل» |
 | [**nod**](https://github.com/vladimiracunadev-create/nod) | [n8n-io/nod](https://github.com/n8n-io/nod) | TypeScript | عامل شخصی متن‌باز با رایانهٔ مخصوص خود: پیگیر فاکتورها می‌شود، تماس‌ها را آماده می‌کند و آزمایش‌های رایگان را در سایت‌های واقعی لغو می‌کند، و پیش از اقدام می‌پرسد |
 
-### 🧩 مهارت‌ها، افزونه‌ها و گردش‌کارها برای عامل‌ها (14)
+### 🧩 مهارت‌ها، افزونه‌ها و گردش‌کارها برای عامل‌ها (13)
 
 | Fork | پروژهٔ اصلی | زبان | چیست |
 |---|---|---|---|
@@ -160,7 +160,6 @@
 | [**n8n-mcp**](https://github.com/vladimiracunadev-create/n8n-mcp) | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | TypeScript | سرور MCP تا Claude، Cursor یا Windsurf گردش‌کارهای n8n بسازند |
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | پلتفرم خودکارسازی گردش‌کار با هوش مصنوعی بومی: ساخت بصری یا با کد دلخواه، بیش از ۴۰۰ یکپارچه‌سازی |
 | [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | برنامه‌های Python، Node یا Ruby را نمایه‌سازی می‌کند، توابع کند را با کمک عامل کدنویسی منتقل می‌کند و نشان می‌دهد رفتارشان یکسان است |
-| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | ابزار همه‌منظورهٔ پایگاه داده و کلاینت SQL متن‌باز |
 
 ### 🛡️ امنیت و تحلیل نرم‌افزار (13)
 
@@ -192,7 +191,7 @@
 | [**freellmapi**](https://github.com/vladimiracunadev-create/freellmapi) | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | TypeScript | یک نقطهٔ پایانی /v1 سازگار با OpenAI با مسیریابی هوشمند میان ده‌ها ارائه‌دهندهٔ رایگان LLM |
 | [**PixelRAG**](https://github.com/vladimiracunadev-create/PixelRAG) | [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | Python | جست‌وجوی مبتنی بر پیکسل به‌جای تجزیهٔ HTML وب |
 
-### 🏢 مدیریت کسب‌وکار و پلتفرم‌ها (6)
+### 🏢 مدیریت کسب‌وکار و پلتفرم‌ها (7)
 
 | Fork | پروژهٔ اصلی | زبان | چیست |
 |---|---|---|---|
@@ -202,6 +201,7 @@
 | [**crm**](https://github.com/vladimiracunadev-create/crm) | [trycompai/crm](https://github.com/trycompai/crm) | TypeScript | CRM متن‌باز طراحی‌شده برای عامل‌های هوش مصنوعی (Comp AI) |
 | [**harness**](https://github.com/vladimiracunadev-create/harness) | [harness/harness](https://github.com/harness/harness) | Go | پلتفرم توسعهٔ سرتاسری: مدیریت کد، CI/CD، محیط‌ها و رجیستری مصنوعات |
 | [**traccar**](https://github.com/vladimiracunadev-create/traccar) | [traccar/traccar](https://github.com/traccar/traccar) | Java | پلتفرم ردیابی GPS متن‌باز با بیش از ۲۰۰ پروتکل دستگاه |
+| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | ابزار همه‌منظورهٔ پایگاه داده و کلاینت SQL متن‌باز |
 
 ### 🎓 آموزش و مرجع (6)
 

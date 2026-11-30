@@ -143,7 +143,7 @@
 | [**treg**](https://github.com/vladimiracunadev-create/treg) | [superdesigndev/treg](https://github.com/superdesigndev/treg) | Python | «OpenRouter لأدوات الوكلاء» |
 | [**nod**](https://github.com/vladimiracunadev-create/nod) | [n8n-io/nod](https://github.com/n8n-io/nod) | TypeScript | وكيل شخصي مفتوح المصدر بحاسوبه الخاص: يتابع الفواتير ويجهّز المكالمات ويلغي الفترات التجريبية على مواقع حقيقية، ويسأل قبل أن يتصرف |
 
-### 🧩 المهارات والإضافات وسير العمل للوكلاء (14)
+### 🧩 المهارات والإضافات وسير العمل للوكلاء (13)
 
 | Fork | المشروع الأصلي | اللغة | ما هو |
 |---|---|---|---|
@@ -160,7 +160,6 @@
 | [**n8n-mcp**](https://github.com/vladimiracunadev-create/n8n-mcp) | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | TypeScript | خادم MCP ليبني Claude أو Cursor أو Windsurf سير عمل n8n |
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | منصة لأتمتة سير العمل بذكاء اصطناعي مدمج: بناء مرئي أو بشيفرة خاصة، وأكثر من 400 تكامل |
 | [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | يحلّل أداء تطبيقات Python أو Node أو Ruby وينقل الدوال البطيئة بمساعدة وكيل برمجة ويثبت أن سلوكها لم يتغير |
-| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | أداة قواعد بيانات شاملة وعميل SQL مفتوح المصدر |
 
 ### 🛡️ الأمن وتحليل البرمجيات (13)
 
@@ -192,7 +191,7 @@
 | [**freellmapi**](https://github.com/vladimiracunadev-create/freellmapi) | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | TypeScript | نقطة نهاية /v1 واحدة متوافقة مع OpenAI مع توجيه ذكي بين عشرات مزودي LLM المجانيين |
 | [**PixelRAG**](https://github.com/vladimiracunadev-create/PixelRAG) | [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | Python | بحث يعتمد على البكسلات مباشرة بديلاً عن تحليل HTML للويب |
 
-### 🏢 إدارة الأعمال والمنصات (6)
+### 🏢 إدارة الأعمال والمنصات (7)
 
 | Fork | المشروع الأصلي | اللغة | ما هو |
 |---|---|---|---|
@@ -202,6 +201,7 @@
 | [**crm**](https://github.com/vladimiracunadev-create/crm) | [trycompai/crm](https://github.com/trycompai/crm) | TypeScript | نظام CRM مفتوح المصدر مصمم لوكلاء الذكاء الاصطناعي (Comp AI) |
 | [**harness**](https://github.com/vladimiracunadev-create/harness) | [harness/harness](https://github.com/harness/harness) | Go | منصة تطوير متكاملة: التحكم بالشيفرة وCI/CD والبيئات وسجلات القطع |
 | [**traccar**](https://github.com/vladimiracunadev-create/traccar) | [traccar/traccar](https://github.com/traccar/traccar) | Java | منصة تتبع GPS مفتوحة المصدر بأكثر من 200 بروتوكول أجهزة |
+| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | أداة قواعد بيانات شاملة وعميل SQL مفتوح المصدر |
 
 ### 🎓 التعليم والمراجع (6)
 

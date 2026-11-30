@@ -143,7 +143,7 @@
 | [**treg**](https://github.com/vladimiracunadev-create/treg) | [superdesigndev/treg](https://github.com/superdesigndev/treg) | Python | "OpenRouter สำหรับเครื่องมือเอเจนต์" |
 | [**nod**](https://github.com/vladimiracunadev-create/nod) | [n8n-io/nod](https://github.com/n8n-io/nod) | TypeScript | เอเจนต์ส่วนตัวโอเพนซอร์สที่มีคอมพิวเตอร์ของตัวเอง: ตามเรื่องใบแจ้งหนี้ เตรียมสายสนทนา และยกเลิกการทดลองใช้บนเว็บไซต์จริง และถามก่อนลงมือ |
 
-### 🧩 สกิล ปลั๊กอิน และเวิร์กโฟลว์สำหรับเอเจนต์ (14)
+### 🧩 สกิล ปลั๊กอิน และเวิร์กโฟลว์สำหรับเอเจนต์ (13)
 
 | Fork | โปรเจกต์ต้นฉบับ | ภาษา | คืออะไร |
 |---|---|---|---|
@@ -160,7 +160,6 @@
 | [**n8n-mcp**](https://github.com/vladimiracunadev-create/n8n-mcp) | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | TypeScript | เซิร์ฟเวอร์ MCP ให้ Claude, Cursor หรือ Windsurf สร้างเวิร์กโฟลว์ n8n |
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | แพลตฟอร์มอัตโนมัติเวิร์กโฟลว์ที่มี AI ในตัว: สร้างด้วยภาพหรือเขียนโค้ดเอง มีการเชื่อมต่อมากกว่า 400 รายการ |
 | [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | วิเคราะห์ประสิทธิภาพแอป Python, Node หรือ Ruby ย้ายฟังก์ชันที่ช้าด้วยเอเจนต์เขียนโค้ด และพิสูจน์ว่าทำงานเหมือนเดิม |
-| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | เครื่องมือฐานข้อมูลอเนกประสงค์และไคลเอนต์ SQL แบบโอเพนซอร์ส |
 
 ### 🛡️ ความปลอดภัยและการวิเคราะห์ซอฟต์แวร์ (13)
 
@@ -192,7 +191,7 @@
 | [**freellmapi**](https://github.com/vladimiracunadev-create/freellmapi) | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | TypeScript | endpoint /v1 เดียวที่เข้ากันได้กับ OpenAI พร้อมการกำหนดเส้นทางอัจฉริยะข้ามผู้ให้บริการ LLM ฟรีหลายสิบราย |
 | [**PixelRAG**](https://github.com/vladimiracunadev-create/PixelRAG) | [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | Python | การค้นหาบนพิกเซลโดยตรง แทนการแยกวิเคราะห์ HTML ของเว็บ |
 
-### 🏢 การบริหารธุรกิจและแพลตฟอร์ม (6)
+### 🏢 การบริหารธุรกิจและแพลตฟอร์ม (7)
 
 | Fork | โปรเจกต์ต้นฉบับ | ภาษา | คืออะไร |
 |---|---|---|---|
@@ -202,6 +201,7 @@
 | [**crm**](https://github.com/vladimiracunadev-create/crm) | [trycompai/crm](https://github.com/trycompai/crm) | TypeScript | CRM โอเพนซอร์สที่ออกแบบสำหรับเอเจนต์ AI (Comp AI) |
 | [**harness**](https://github.com/vladimiracunadev-create/harness) | [harness/harness](https://github.com/harness/harness) | Go | แพลตฟอร์มพัฒนาครบวงจร: ควบคุมซอร์สโค้ด CI/CD สภาพแวดล้อม และรีจิสทรีอาร์ทิแฟกต์ |
 | [**traccar**](https://github.com/vladimiracunadev-create/traccar) | [traccar/traccar](https://github.com/traccar/traccar) | Java | แพลตฟอร์มติดตาม GPS โอเพนซอร์ส รองรับโปรโตคอลอุปกรณ์กว่า 200 แบบ |
+| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | เครื่องมือฐานข้อมูลอเนกประสงค์และไคลเอนต์ SQL แบบโอเพนซอร์ส |
 
 ### 🎓 การศึกษาและเอกสารอ้างอิง (6)
 

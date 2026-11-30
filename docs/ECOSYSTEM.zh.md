@@ -143,7 +143,7 @@
 | [**treg**](https://github.com/vladimiracunadev-create/treg) | [superdesigndev/treg](https://github.com/superdesigndev/treg) | Python | “面向代理工具的 OpenRouter” |
 | [**nod**](https://github.com/vladimiracunadev-create/nod) | [n8n-io/nod](https://github.com/n8n-io/nod) | TypeScript | 拥有自己电脑的开源个人智能体：追收发票、准备通话、在真实网站上取消试用，并在行动前先询问 |
 
-### 🧩 面向代理的技能、插件与工作流 (14)
+### 🧩 面向代理的技能、插件与工作流 (13)
 
 | Fork | 原项目 | 语言 | 简介 |
 |---|---|---|---|
@@ -160,7 +160,6 @@
 | [**n8n-mcp**](https://github.com/vladimiracunadev-create/n8n-mcp) | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | TypeScript | 让 Claude、Cursor 或 Windsurf 构建 n8n 工作流的 MCP 服务器 |
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | 原生集成 AI 的工作流自动化平台：可视化构建或自定义代码，400 多个集成 |
 | [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | 分析 Python、Node 或 Ruby 应用的性能，借助编码代理移植慢函数，并证明行为一致 |
-| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | 开源的通用数据库工具与 SQL 客户端 |
 
 ### 🛡️ 安全与软件分析 (13)
 
@@ -192,7 +191,7 @@
 | [**freellmapi**](https://github.com/vladimiracunadev-create/freellmapi) | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | TypeScript | 单一的 OpenAI 兼容 /v1 端点，可在数十家免费 LLM 提供商之间智能路由 |
 | [**PixelRAG**](https://github.com/vladimiracunadev-create/PixelRAG) | [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | Python | 直接基于像素的搜索，替代解析网页 HTML |
 
-### 🏢 企业管理与平台 (6)
+### 🏢 企业管理与平台 (7)
 
 | Fork | 原项目 | 语言 | 简介 |
 |---|---|---|---|
@@ -202,6 +201,7 @@
 | [**crm**](https://github.com/vladimiracunadev-create/crm) | [trycompai/crm](https://github.com/trycompai/crm) | TypeScript | 为 AI 代理设计的开源 CRM（Comp AI） |
 | [**harness**](https://github.com/vladimiracunadev-create/harness) | [harness/harness](https://github.com/harness/harness) | Go | 端到端开发平台：代码管理、CI/CD、环境与制品库 |
 | [**traccar**](https://github.com/vladimiracunadev-create/traccar) | [traccar/traccar](https://github.com/traccar/traccar) | Java | 开源 GPS 追踪平台，支持 200 多种设备协议 |
+| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | 开源的通用数据库工具与 SQL 客户端 |
 
 ### 🎓 教育与参考 (6)
 

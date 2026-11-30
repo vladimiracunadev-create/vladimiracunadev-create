@@ -143,7 +143,7 @@
 | [**treg**](https://github.com/vladimiracunadev-create/treg) | [superdesigndev/treg](https://github.com/superdesigndev/treg) | Python | "에이전트 도구용 OpenRouter" |
 | [**nod**](https://github.com/vladimiracunadev-create/nod) | [n8n-io/nod](https://github.com/n8n-io/nod) | TypeScript | 자기만의 컴퓨터를 가진 오픈 소스 개인 에이전트: 청구서를 챙기고 통화를 준비하며 실제 사이트의 체험판을 해지하고, 실행 전에 먼저 묻습니다 |
 
-### 🧩 에이전트용 스킬, 플러그인, 워크플로 (14)
+### 🧩 에이전트용 스킬, 플러그인, 워크플로 (13)
 
 | 포크 | 원 프로젝트 | 언어 | 설명 |
 |---|---|---|---|
@@ -160,7 +160,6 @@
 | [**n8n-mcp**](https://github.com/vladimiracunadev-create/n8n-mcp) | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | TypeScript | Claude, Cursor, Windsurf가 n8n 워크플로를 만들 수 있게 하는 MCP 서버 |
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | AI를 기본 탑재한 워크플로 자동화 플랫폼: 시각적 구성 또는 자체 코드, 400개 이상의 연동 |
 | [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | Python·Node·Ruby 애플리케이션을 프로파일링하고, 느린 함수를 코딩 에이전트로 이식한 뒤 동작이 같음을 증명 |
-| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | 오픈 소스 범용 데이터베이스 도구이자 SQL 클라이언트 |
 
 ### 🛡️ 보안 및 소프트웨어 분석 (13)
 
@@ -192,7 +191,7 @@
 | [**freellmapi**](https://github.com/vladimiracunadev-create/freellmapi) | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | TypeScript | 수십 개의 무료 LLM 제공자를 지능적으로 라우팅하는 OpenAI 호환 단일 /v1 엔드포인트 |
 | [**PixelRAG**](https://github.com/vladimiracunadev-create/PixelRAG) | [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | Python | 웹 HTML 파싱을 대신하는 픽셀 기반 검색 |
 
-### 🏢 기업 경영과 플랫폼 (6)
+### 🏢 기업 경영과 플랫폼 (7)
 
 | 포크 | 원 프로젝트 | 언어 | 설명 |
 |---|---|---|---|
@@ -202,6 +201,7 @@
 | [**crm**](https://github.com/vladimiracunadev-create/crm) | [trycompai/crm](https://github.com/trycompai/crm) | TypeScript | AI 에이전트를 위해 설계된 오픈소스 CRM (Comp AI) |
 | [**harness**](https://github.com/vladimiracunadev-create/harness) | [harness/harness](https://github.com/harness/harness) | Go | 소스 관리, CI/CD, 환경, 아티팩트 레지스트리를 갖춘 종단 간 개발 플랫폼 |
 | [**traccar**](https://github.com/vladimiracunadev-create/traccar) | [traccar/traccar](https://github.com/traccar/traccar) | Java | 오픈소스 GPS 추적 플랫폼, 200개 이상의 장치 프로토콜 |
+| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | 오픈 소스 범용 데이터베이스 도구이자 SQL 클라이언트 |
 
 ### 🎓 교육과 참고 자료 (6)
 

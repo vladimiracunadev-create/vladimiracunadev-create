@@ -143,7 +143,7 @@
 | [**treg**](https://github.com/vladimiracunadev-create/treg) | [superdesigndev/treg](https://github.com/superdesigndev/treg) | Python | "एजेंट टूल्स के लिए OpenRouter" |
 | [**nod**](https://github.com/vladimiracunadev-create/nod) | [n8n-io/nod](https://github.com/n8n-io/nod) | TypeScript | अपने कंप्यूटर वाला ओपन-सोर्स व्यक्तिगत एजेंट: बिल पर नज़र रखता है, कॉल की तैयारी करता है और असली वेबसाइटों पर ट्रायल रद्द करता है, और कार्रवाई से पहले पूछता है |
 
-### 🧩 एजेंटों के लिए स्किल, प्लगइन और वर्कफ़्लो (14)
+### 🧩 एजेंटों के लिए स्किल, प्लगइन और वर्कफ़्लो (13)
 
 | Fork | मूल प्रोजेक्ट | भाषा | यह क्या है |
 |---|---|---|---|
@@ -160,7 +160,6 @@
 | [**n8n-mcp**](https://github.com/vladimiracunadev-create/n8n-mcp) | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | TypeScript | ऐसा MCP सर्वर जिससे Claude, Cursor या Windsurf n8n वर्कफ़्लो बना सकें |
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | नेटिव AI वाला वर्कफ़्लो ऑटोमेशन प्लेटफ़ॉर्म: विज़ुअल निर्माण या अपना कोड, 400 से अधिक इंटीग्रेशन |
 | [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | Python, Node या Ruby ऐप्स की प्रोफ़ाइलिंग करता है, धीमे फ़ंक्शन कोडिंग एजेंट से पोर्ट करता है और सिद्ध करता है कि व्यवहार वही है |
-| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | ओपन-सोर्स सार्वभौमिक डेटाबेस टूल और SQL क्लाइंट |
 
 ### 🛡️ सुरक्षा और सॉफ़्टवेयर विश्लेषण (13)
 
@@ -192,7 +191,7 @@
 | [**freellmapi**](https://github.com/vladimiracunadev-create/freellmapi) | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | TypeScript | एक ही OpenAI-संगत /v1 एंडपॉइंट, दर्जनों मुफ़्त LLM प्रदाताओं के बीच स्मार्ट रूटिंग के साथ |
 | [**PixelRAG**](https://github.com/vladimiracunadev-create/PixelRAG) | [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | Python | वेब HTML पार्स करने के विकल्प के रूप में पिक्सेल-आधारित खोज |
 
-### 🏢 व्यवसाय प्रबंधन और प्लेटफ़ॉर्म (6)
+### 🏢 व्यवसाय प्रबंधन और प्लेटफ़ॉर्म (7)
 
 | Fork | मूल प्रोजेक्ट | भाषा | यह क्या है |
 |---|---|---|---|
@@ -202,6 +201,7 @@
 | [**crm**](https://github.com/vladimiracunadev-create/crm) | [trycompai/crm](https://github.com/trycompai/crm) | TypeScript | AI एजेंटों के लिए बना ओपन-सोर्स CRM (Comp AI) |
 | [**harness**](https://github.com/vladimiracunadev-create/harness) | [harness/harness](https://github.com/harness/harness) | Go | एंड-टू-एंड डेवलपर प्लेटफ़ॉर्म: सोर्स कंट्रोल, CI/CD, एनवायरनमेंट और आर्टिफ़ैक्ट रजिस्ट्री |
 | [**traccar**](https://github.com/vladimiracunadev-create/traccar) | [traccar/traccar](https://github.com/traccar/traccar) | Java | ओपन-सोर्स GPS ट्रैकिंग प्लेटफ़ॉर्म, 200+ डिवाइस प्रोटोकॉल |
+| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | ओपन-सोर्स सार्वभौमिक डेटाबेस टूल और SQL क्लाइंट |
 
 ### 🎓 शिक्षा और संदर्भ (6)
 

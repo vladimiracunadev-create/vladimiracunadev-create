@@ -143,7 +143,7 @@ To forki cudzych projektów przechowywane na tym koncie. **Nie są moim dziełem
 | [**treg**](https://github.com/vladimiracunadev-create/treg) | [superdesigndev/treg](https://github.com/superdesigndev/treg) | Python | „OpenRouter dla narzędzi agentów” |
 | [**nod**](https://github.com/vladimiracunadev-create/nod) | [n8n-io/nod](https://github.com/n8n-io/nod) | TypeScript | Osobisty agent open source z własnym komputerem: ściga faktury, przygotowuje rozmowy i anuluje okresy próbne na prawdziwych stronach, a przed działaniem pyta |
 
-### 🧩 Skille, wtyczki i przepływy dla agentów (14)
+### 🧩 Skille, wtyczki i przepływy dla agentów (13)
 
 | Fork | Projekt źródłowy | Język | Czym jest |
 |---|---|---|---|
@@ -160,7 +160,6 @@ To forki cudzych projektów przechowywane na tym koncie. **Nie są moim dziełem
 | [**n8n-mcp**](https://github.com/vladimiracunadev-create/n8n-mcp) | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | TypeScript | Serwer MCP, dzięki któremu Claude, Cursor lub Windsurf budują przepływy n8n |
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | Platforma automatyzacji przepływów z natywną AI: budowanie wizualne lub własnym kodem, ponad 400 integracji |
 | [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | Profiluje aplikacje w Pythonie, Node lub Ruby, przenosi wolne funkcje z pomocą agenta kodu i dowodzi, że działają tak samo |
-| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | Otwarte uniwersalne narzędzie do baz danych i klient SQL |
 
 ### 🛡️ Bezpieczeństwo i analiza oprogramowania (13)
 
@@ -192,7 +191,7 @@ To forki cudzych projektów przechowywane na tym koncie. **Nie są moim dziełem
 | [**freellmapi**](https://github.com/vladimiracunadev-create/freellmapi) | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | TypeScript | Jeden zgodny z OpenAI endpoint /v1 z inteligentnym kierowaniem między dziesiątkami darmowych dostawców LLM |
 | [**PixelRAG**](https://github.com/vladimiracunadev-create/PixelRAG) | [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | Python | Wyszukiwanie natywnie na pikselach jako alternatywa dla parsowania HTML |
 
-### 🏢 Zarządzanie firmą i platformy (6)
+### 🏢 Zarządzanie firmą i platformy (7)
 
 | Fork | Projekt źródłowy | Język | Czym jest |
 |---|---|---|---|
@@ -202,6 +201,7 @@ To forki cudzych projektów przechowywane na tym koncie. **Nie są moim dziełem
 | [**crm**](https://github.com/vladimiracunadev-create/crm) | [trycompai/crm](https://github.com/trycompai/crm) | TypeScript | CRM open source zaprojektowany dla agentów AI (Comp AI) |
 | [**harness**](https://github.com/vladimiracunadev-create/harness) | [harness/harness](https://github.com/harness/harness) | Go | Kompleksowa platforma deweloperska: kontrola kodu, CI/CD, środowiska i rejestry artefaktów |
 | [**traccar**](https://github.com/vladimiracunadev-create/traccar) | [traccar/traccar](https://github.com/traccar/traccar) | Java | Platforma śledzenia GPS open source, ponad 200 protokołów urządzeń |
+| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | Otwarte uniwersalne narzędzie do baz danych i klient SQL |
 
 ### 🎓 Edukacja i materiały referencyjne (6)
 

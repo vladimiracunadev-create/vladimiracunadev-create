@@ -143,7 +143,7 @@ Bunlar bu hesapta tutulan başkalarının projelerinin fork'larıdır. **Kendi e
 | [**treg**](https://github.com/vladimiracunadev-create/treg) | [superdesigndev/treg](https://github.com/superdesigndev/treg) | Python | "Ajan araçları için OpenRouter" |
 | [**nod**](https://github.com/vladimiracunadev-create/nod) | [n8n-io/nod](https://github.com/n8n-io/nod) | TypeScript | Kendi bilgisayarı olan açık kaynaklı kişisel ajan: faturaları takip eder, görüşmelere hazırlanır ve gerçek sitelerdeki denemeleri iptal eder; harekete geçmeden önce sorar |
 
-### 🧩 Ajanlar için skill'ler, eklentiler ve iş akışları (14)
+### 🧩 Ajanlar için skill'ler, eklentiler ve iş akışları (13)
 
 | Fork | Özgün proje | Dil | Nedir |
 |---|---|---|---|
@@ -160,7 +160,6 @@ Bunlar bu hesapta tutulan başkalarının projelerinin fork'larıdır. **Kendi e
 | [**n8n-mcp**](https://github.com/vladimiracunadev-create/n8n-mcp) | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | TypeScript | Claude, Cursor veya Windsurf'ün n8n iş akışları kurması için MCP sunucusu |
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | Yerel yapay zekâlı iş akışı otomasyon platformu: görsel veya özel kodla geliştirme, 400'den fazla entegrasyon |
 | [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | Python, Node veya Ruby uygulamalarının profilini çıkarır, yavaş işlevleri bir kod ajanıyla taşır ve aynı davrandıklarını kanıtlar |
-| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | Açık kaynaklı evrensel veritabanı aracı ve SQL istemcisi |
 
 ### 🛡️ Güvenlik ve yazılım analizi (13)
 
@@ -192,7 +191,7 @@ Bunlar bu hesapta tutulan başkalarının projelerinin fork'larıdır. **Kendi e
 | [**freellmapi**](https://github.com/vladimiracunadev-create/freellmapi) | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | TypeScript | Onlarca ücretsiz LLM sağlayıcısı arasında akıllı yönlendirme yapan, OpenAI uyumlu tek bir /v1 uç noktası |
 | [**PixelRAG**](https://github.com/vladimiracunadev-create/PixelRAG) | [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | Python | Web HTML'ini ayrıştırmaya alternatif olarak piksel tabanlı arama |
 
-### 🏢 İşletme yönetimi ve platformlar (6)
+### 🏢 İşletme yönetimi ve platformlar (7)
 
 | Fork | Özgün proje | Dil | Nedir |
 |---|---|---|---|
@@ -202,6 +201,7 @@ Bunlar bu hesapta tutulan başkalarının projelerinin fork'larıdır. **Kendi e
 | [**crm**](https://github.com/vladimiracunadev-create/crm) | [trycompai/crm](https://github.com/trycompai/crm) | TypeScript | Yapay zekâ ajanları için tasarlanmış açık kaynaklı CRM (Comp AI) |
 | [**harness**](https://github.com/vladimiracunadev-create/harness) | [harness/harness](https://github.com/harness/harness) | Go | Uçtan uca geliştirici platformu: kaynak kontrolü, CI/CD, ortamlar ve artefakt kayıtları |
 | [**traccar**](https://github.com/vladimiracunadev-create/traccar) | [traccar/traccar](https://github.com/traccar/traccar) | Java | Açık kaynaklı GPS izleme platformu, 200'den fazla cihaz protokolü |
+| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | Açık kaynaklı evrensel veritabanı aracı ve SQL istemcisi |
 
 ### 🎓 Eğitim ve referans (6)
 

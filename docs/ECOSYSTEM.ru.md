@@ -143,7 +143,7 @@
 | [**treg**](https://github.com/vladimiracunadev-create/treg) | [superdesigndev/treg](https://github.com/superdesigndev/treg) | Python | «OpenRouter для инструментов агентов» |
 | [**nod**](https://github.com/vladimiracunadev-create/nod) | [n8n-io/nod](https://github.com/n8n-io/nod) | TypeScript | Персональный агент с открытым кодом и собственным компьютером: напоминает об оплате счетов, готовит звонки и отменяет пробные подписки на реальных сайтах, а перед действием спрашивает |
 
-### 🧩 Навыки (skills), плагины и сценарии для агентов (14)
+### 🧩 Навыки (skills), плагины и сценарии для агентов (13)
 
 | Форк | Исходный проект | Язык | Что это |
 |---|---|---|---|
@@ -160,7 +160,6 @@
 | [**n8n-mcp**](https://github.com/vladimiracunadev-create/n8n-mcp) | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | TypeScript | MCP-сервер, чтобы Claude, Cursor или Windsurf строили процессы n8n |
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | Платформа автоматизации рабочих процессов со встроенным ИИ: визуальная сборка или собственный код, более 400 интеграций |
 | [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | Профилирует приложения на Python, Node или Ruby, переносит медленные функции с помощью кодового агента и доказывает, что поведение не изменилось |
-| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | Свободный универсальный инструмент для баз данных и SQL-клиент |
 
 ### 🛡️ Безопасность и анализ ПО (13)
 
@@ -192,7 +191,7 @@
 | [**freellmapi**](https://github.com/vladimiracunadev-create/freellmapi) | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | TypeScript | Единая OpenAI-совместимая точка /v1 с умной маршрутизацией между десятками бесплатных провайдеров LLM |
 | [**PixelRAG**](https://github.com/vladimiracunadev-create/PixelRAG) | [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | Python | Поиск по пикселям как альтернатива разбору HTML веб-страниц |
 
-### 🏢 Управление бизнесом и платформы (6)
+### 🏢 Управление бизнесом и платформы (7)
 
 | Форк | Исходный проект | Язык | Что это |
 |---|---|---|---|
@@ -202,6 +201,7 @@
 | [**crm**](https://github.com/vladimiracunadev-create/crm) | [trycompai/crm](https://github.com/trycompai/crm) | TypeScript | CRM с открытым исходным кодом, созданная для ИИ-агентов (Comp AI) |
 | [**harness**](https://github.com/vladimiracunadev-create/harness) | [harness/harness](https://github.com/harness/harness) | Go | Сквозная платформа разработки: контроль кода, CI/CD, среды и реестры артефактов |
 | [**traccar**](https://github.com/vladimiracunadev-create/traccar) | [traccar/traccar](https://github.com/traccar/traccar) | Java | Платформа GPS-слежения с открытым кодом, более 200 протоколов устройств |
+| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | Свободный универсальный инструмент для баз данных и SQL-клиент |
 
 ### 🎓 Образование и справочные материалы (6)
 

@@ -126,7 +126,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 ## 🗺️生態系統一一
 
-![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.zh-TW.9917b36f.svg)
+![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.zh-TW.e99c9bd1.svg)
 
 ## 🗂️ 生態系統：產品、實驗室、應用 AI、課程與科學運算
 

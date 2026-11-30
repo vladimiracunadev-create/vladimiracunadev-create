@@ -143,7 +143,7 @@ Ini adalah fork proyek milik orang lain yang disimpan di akun ini. **Bukan karya
 | [**treg**](https://github.com/vladimiracunadev-create/treg) | [superdesigndev/treg](https://github.com/superdesigndev/treg) | Python | «OpenRouter untuk alat agen» |
 | [**nod**](https://github.com/vladimiracunadev-create/nod) | [n8n-io/nod](https://github.com/n8n-io/nod) | TypeScript | Agen pribadi sumber terbuka dengan komputernya sendiri: menagih faktur, menyiapkan panggilan, dan membatalkan uji coba di situs nyata, serta bertanya sebelum bertindak |
 
-### 🧩 Skill, plugin, dan alur kerja untuk agen (14)
+### 🧩 Skill, plugin, dan alur kerja untuk agen (13)
 
 | Fork | Proyek asli | Bahasa | Apa itu |
 |---|---|---|---|
@@ -160,7 +160,6 @@ Ini adalah fork proyek milik orang lain yang disimpan di akun ini. **Bukan karya
 | [**n8n-mcp**](https://github.com/vladimiracunadev-create/n8n-mcp) | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | TypeScript | Server MCP agar Claude, Cursor, atau Windsurf membangun alur kerja n8n |
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | Platform otomasi alur kerja dengan AI bawaan: pembuatan visual atau kode sendiri, lebih dari 400 integrasi |
 | [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | Memprofilkan aplikasi Python, Node, atau Ruby, memindahkan fungsi yang lambat dengan agen kode, dan membuktikan perilakunya sama |
-| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | Alat basis data universal dan klien SQL bersumber terbuka |
 
 ### 🛡️ Keamanan dan analisis perangkat lunak (13)
 
@@ -192,7 +191,7 @@ Ini adalah fork proyek milik orang lain yang disimpan di akun ini. **Bukan karya
 | [**freellmapi**](https://github.com/vladimiracunadev-create/freellmapi) | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | TypeScript | Satu endpoint /v1 yang kompatibel dengan OpenAI dengan perutean cerdas di puluhan penyedia LLM gratis |
 | [**PixelRAG**](https://github.com/vladimiracunadev-create/PixelRAG) | [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | Python | Pencarian berbasis piksel sebagai alternatif dari mengurai HTML web |
 
-### 🏢 Manajemen bisnis dan platform (6)
+### 🏢 Manajemen bisnis dan platform (7)
 
 | Fork | Proyek asli | Bahasa | Apa itu |
 |---|---|---|---|
@@ -202,6 +201,7 @@ Ini adalah fork proyek milik orang lain yang disimpan di akun ini. **Bukan karya
 | [**crm**](https://github.com/vladimiracunadev-create/crm) | [trycompai/crm](https://github.com/trycompai/crm) | TypeScript | CRM sumber terbuka yang dirancang untuk agen AI (Comp AI) |
 | [**harness**](https://github.com/vladimiracunadev-create/harness) | [harness/harness](https://github.com/harness/harness) | Go | Platform pengembang menyeluruh: kontrol kode sumber, CI/CD, lingkungan, dan registri artefak |
 | [**traccar**](https://github.com/vladimiracunadev-create/traccar) | [traccar/traccar](https://github.com/traccar/traccar) | Java | Platform pelacakan GPS sumber terbuka, 200+ protokol perangkat |
+| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | Alat basis data universal dan klien SQL bersumber terbuka |
 
 ### 🎓 Pendidikan dan referensi (6)
 

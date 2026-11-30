@@ -143,7 +143,7 @@ These are forks of other people's projects kept in this account. **They are not 
 | [**treg**](https://github.com/vladimiracunadev-create/treg) | [superdesigndev/treg](https://github.com/superdesigndev/treg) | Python | "OpenRouter for agent tools" |
 | [**nod**](https://github.com/vladimiracunadev-create/nod) | [n8n-io/nod](https://github.com/n8n-io/nod) | TypeScript | Open-source personal agent with its own computer: chases invoices, preps calls and cancels trials on real websites, and asks before it acts |
 
-### 🧩 Skills, plugins and workflows for agents (14)
+### 🧩 Skills, plugins and workflows for agents (13)
 
 | Fork | Original project | Language | What it is |
 |---|---|---|---|
@@ -160,7 +160,6 @@ These are forks of other people's projects kept in this account. **They are not 
 | [**n8n-mcp**](https://github.com/vladimiracunadev-create/n8n-mcp) | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | TypeScript | MCP server so Claude, Cursor or Windsurf can build n8n workflows |
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | Workflow automation platform with native AI: visual building or custom code, 400+ integrations |
 | [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | Profiles Python, Node or Ruby applications, ports the slow functions with a coding agent and proves they behave the same |
-| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | Free universal database tool and SQL client |
 
 ### 🛡️ Security and software analysis (13)
 
@@ -192,7 +191,7 @@ These are forks of other people's projects kept in this account. **They are not 
 | [**freellmapi**](https://github.com/vladimiracunadev-create/freellmapi) | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | TypeScript | A single OpenAI-compatible /v1 endpoint with smart routing across dozens of free LLM providers |
 | [**PixelRAG**](https://github.com/vladimiracunadev-create/PixelRAG) | [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | Python | Pixel-native search as an alternative to parsing web HTML |
 
-### 🏢 Business management and platforms (6)
+### 🏢 Business management and platforms (7)
 
 | Fork | Original project | Language | What it is |
 |---|---|---|---|
@@ -202,6 +201,7 @@ These are forks of other people's projects kept in this account. **They are not 
 | [**crm**](https://github.com/vladimiracunadev-create/crm) | [trycompai/crm](https://github.com/trycompai/crm) | TypeScript | Open-source CRM designed for AI agents (Comp AI) |
 | [**harness**](https://github.com/vladimiracunadev-create/harness) | [harness/harness](https://github.com/harness/harness) | Go | End-to-end developer platform: source control, CI/CD, environments and artifact registries |
 | [**traccar**](https://github.com/vladimiracunadev-create/traccar) | [traccar/traccar](https://github.com/traccar/traccar) | Java | Open-source GPS tracking platform, 200+ device protocols |
+| [**dbeaver**](https://github.com/vladimiracunadev-create/dbeaver) | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | Java | Free universal database tool and SQL client |
 
 ### 🎓 Education and reference (6)
 
