@@ -171,7 +171,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 두 가지 전공 —**컴퓨터·정보공학 + 경영학**— 덕분에 사업 목표를 기술 결정으로, 기술 제약을 운영·제품·고객·경영진이 이해할 수 있는 선택지로 바꿀 수 있습니다.
 
-![✅ 직무 범위](docs/img/scope.ko.ebc68b60.svg)
+![✅ 직무 범위](docs/img/scope.ko.83a0d12f.svg)
 
 👉 **[전체 직무 매트릭스 보기](PROFESIONAL_ROLES.ko.md)** · [비개발 관리 직무](docs/MANAGEMENT.ko.md)
 

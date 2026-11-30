@@ -171,7 +171,7 @@ The hands-on work of this profile lives in its own document: software you downlo
 
 My dual background —**Computer & Informatics Engineering + Business Administration**— lets me turn business goals into technical decisions, and technical constraints into clear options for operations, product, customers and leadership.
 
-![✅ Professional scope](docs/img/scope.en.4bf31b4b.svg)
+![✅ Professional scope](docs/img/scope.en.6b005c3f.svg)
 
 👉 **[See the full role matrix](PROFESIONAL_ROLES.en.md)** · [Non-coding management](docs/MANAGEMENT.en.md)
 

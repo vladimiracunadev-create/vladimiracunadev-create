@@ -171,7 +171,7 @@ Karya praktis profil ini ada di dokumen tersendiri: perangkat lunak yang diunduh
 
 Latar ganda saya —**Teknik Informatika dan Komputer + Administrasi Bisnis**— memungkinkan saya menerjemahkan tujuan bisnis menjadi keputusan teknis, dan kendala teknis menjadi pilihan yang jelas bagi operasi, produk, pelanggan, dan pimpinan.
 
-![✅ Cakupan profesional](docs/img/scope.id.d7b1ed0f.svg)
+![✅ Cakupan profesional](docs/img/scope.id.d72aa6b1.svg)
 
 👉 **[Lihat matriks jabatan lengkap](PROFESIONAL_ROLES.id.md)** · [Manajemen tanpa pemrograman](docs/MANAGEMENT.id.md)
 

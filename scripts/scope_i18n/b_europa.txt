@@ -13,6 +13,8 @@ h_comp|Complementary scope
 n_roles|{n} roles
 h_mgmt|Management, administration and business
 n_mgmt|{n} roles in {m} areas
+h_legend|Legend · what each code means
+combo|With two codes, the role falls between both categories; its colour and count follow the first one.
 note|The classification does not turn education or personal projects into work experience: the gaps for each role are detailed in the matrix.
 r_arch|Solution Architect
 d1|Modular, scalable system design with evolutionary judgment
@@ -42,6 +44,8 @@ h_comp|Alcance complementar
 n_roles|{n} cargos
 h_mgmt|Gestão, administração e negócios
 n_mgmt|{n} cargos em {m} áreas
+h_legend|Legenda · o que significa cada sigla
+combo|Com duas siglas, o cargo fica entre as duas categorias; a cor e a contagem correspondem à primeira.
 note|A classificação não transforma formação nem projetos próprios em experiência profissional: as lacunas de cada cargo estão detalhadas na matriz.
 r_arch|Arquiteto de Soluções
 d1|Desenho de sistemas modulares, escaláveis e com critério evolutivo
@@ -71,6 +75,8 @@ h_comp|Ambito complementare
 n_roles|{n} ruoli
 h_mgmt|Gestione, amministrazione e business
 n_mgmt|{n} ruoli in {m} aree
+h_legend|Legenda · cosa significa ogni sigla
+combo|Con due sigle, il ruolo si colloca tra le due categorie; colore e conteggio corrispondono alla prima.
 note|La classificazione non trasforma la formazione o i progetti personali in esperienza lavorativa: le lacune di ogni ruolo sono descritte nella matrice.
 r_arch|Architetto di soluzioni
 d1|Progettazione di sistemi modulari, scalabili e con criterio evolutivo
@@ -100,6 +106,8 @@ h_comp|Périmètre complémentaire
 n_roles|{n} postes
 h_mgmt|Gestion, administration et affaires
 n_mgmt|{n} postes dans {m} domaines
+h_legend|Légende · signification de chaque sigle
+combo|Avec deux sigles, le poste se situe entre les deux catégories ; sa couleur et son décompte suivent le premier.
 note|Le classement ne transforme ni la formation ni les projets personnels en expérience professionnelle : les écarts de chaque poste sont détaillés dans la matrice.
 r_arch|Architecte de solutions
 d1|Conception de systèmes modulaires, évolutifs et capables de monter en charge
@@ -129,6 +137,8 @@ h_comp|Ergänzende Rollen
 n_roles|{n} Rollen
 h_mgmt|Management, Verwaltung und Business
 n_mgmt|{n} Rollen in {m} Bereichen
+h_legend|Legende · Bedeutung der Kürzel
+combo|Bei zwei Kürzeln liegt die Stelle zwischen beiden Kategorien; Farbe und Zählung richten sich nach dem ersten.
 note|Die Einstufung macht aus Ausbildung oder eigenen Projekten keine Berufserfahrung: Die Lücken jeder Rolle stehen in der Matrix.
 r_arch|Lösungsarchitekt
 d1|Entwurf modularer, skalierbarer Systeme mit Blick auf ihre Weiterentwicklung
@@ -158,6 +168,8 @@ h_comp|Aanvullend bereik
 n_roles|{n} functies
 h_mgmt|Management, administratie en business
 n_mgmt|{n} functies in {m} gebieden
+h_legend|Legenda · wat elke afkorting betekent
+combo|Bij twee afkortingen valt de functie tussen beide categorieën; kleur en telling volgen de eerste.
 note|De indeling maakt van opleiding of eigen projecten geen werkervaring: de hiaten per functie staan in de matrix.
 r_arch|Oplossingsarchitect
 d1|Ontwerp van modulaire, schaalbare systemen met oog voor doorontwikkeling
@@ -187,6 +199,8 @@ h_comp|Cakupan pelengkap
 n_roles|{n} jabatan
 h_mgmt|Manajemen, administrasi, dan bisnis
 n_mgmt|{n} jabatan dalam {m} bidang
+h_legend|Legenda · arti setiap singkatan
+combo|Jika ada dua singkatan, posisi berada di antara kedua kategori; warna dan hitungannya mengikuti yang pertama.
 note|Klasifikasi ini tidak mengubah pendidikan atau proyek pribadi menjadi pengalaman kerja: kesenjangan tiap jabatan dirinci dalam matriks.
 r_arch|Arsitek Solusi
 d1|Perancangan sistem modular dan skalabel dengan pertimbangan evolusi
@@ -216,6 +230,8 @@ h_comp|Tamamlayıcı kapsam
 n_roles|{n} görev
 h_mgmt|Yönetim, idare ve iş dünyası
 n_mgmt|{m} alanda {n} görev
+h_legend|Açıklama · her kısaltmanın anlamı
+combo|İki kısaltma varsa pozisyon iki kategori arasındadır; rengi ve sayımı ilk kısaltmaya göredir.
 note|Sınıflama, eğitimi veya kişisel projeleri iş deneyimine dönüştürmez: her görevin eksikleri matriste ayrıntılıdır.
 r_arch|Çözüm Mimarı
 d1|Modüler, ölçeklenebilir ve evrime açık sistem tasarımı

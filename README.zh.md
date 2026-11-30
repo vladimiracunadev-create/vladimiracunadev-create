@@ -170,7 +170,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 我的双重教育背景 —**计算机与信息工程 + 工商管理**— 使我能够把业务目标转化为技术决策，并把技术约束转化为运营、产品、客户和管理层都能理解的选项。
 
-![✅ 专业范围](docs/img/scope.zh.d23f0104.svg)
+![✅ 专业范围](docs/img/scope.zh.55b2c8b5.svg)
 
 👉 **[查看完整岗位矩阵](PROFESIONAL_ROLES.zh.md)** · [无需编程的管理岗位](docs/MANAGEMENT.zh.md)
 

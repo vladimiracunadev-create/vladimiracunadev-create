@@ -170,7 +170,7 @@ Il lavoro pratico del profilo vive in un documento a parte: software da scaricar
 
 La mia doppia formazione —**Ingegneria Informatica + Amministrazione d'Impresa**— mi permette di tradurre gli obiettivi di business in decisioni tecniche e i vincoli tecnici in opzioni chiare per operazioni, prodotto, clienti e direzione.
 
-![✅ Ambito professionale](docs/img/scope.it.a941f3f5.svg)
+![✅ Ambito professionale](docs/img/scope.it.f92e3cd0.svg)
 
 👉 **[Vedi la matrice completa dei ruoli](PROFESIONAL_ROLES.it.md)** · [Gestione senza programmazione](docs/MANAGEMENT.it.md)
 

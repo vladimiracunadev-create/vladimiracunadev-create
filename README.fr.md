@@ -170,7 +170,7 @@ Le travail concret du profil vit dans un document à part : logiciels à téléc
 
 Ma double formation —**Ingénierie informatique + Administration des entreprises**— me permet de traduire les objectifs métier en décisions techniques, et les contraintes techniques en options claires pour les opérations, le produit, les clients et la direction.
 
-![✅ Périmètre professionnel](docs/img/scope.fr.c099a3bf.svg)
+![✅ Périmètre professionnel](docs/img/scope.fr.714c2874.svg)
 
 👉 **[Voir la matrice complète des postes](PROFESIONAL_ROLES.fr.md)** · [Gestion sans programmation](docs/MANAGEMENT.fr.md)
 

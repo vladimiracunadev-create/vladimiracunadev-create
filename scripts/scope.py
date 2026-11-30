@@ -41,8 +41,8 @@ def matriz(lg):
     """(áreas [(título, [(cargo, código)])], significado de cada sigla) de PROFESIONAL_ROLES."""
     t = leer(f"PROFESIONAL_ROLES{sf(lg)}.md")
     areas, sentido = [], {}
-    for m in re.finditer(r"^\| \*\*(EA|CT|PP|OD)\*\* \| ([^|]+) \|", t, re.M):
-        sentido[m.group(1)] = m.group(2).strip()
+    for m in re.finditer(r"^\| \*\*(EA|CT|PP|OD)\*\* \| ([^|]+) \| ([^|]+) \|", t, re.M):
+        sentido[m.group(1)] = (m.group(2).strip(), m.group(3).strip())  # categoría y significado
     for bloque in re.split(r"\n## ", t):
         cab = re.match(r"\d+\.\s*(.+)", bloque.split("\n")[0])
         if not cab:
@@ -135,17 +135,37 @@ def grafico(lg, s):
     comp = [nombre(c, s) for c in COMPLEMENTO]
     y = bloque(y, f"⚙️ {s['h_comp']} · {s['n_roles'].format(n=len(comp))}", comp, "#fbefff", "#8250df", "#3b1d73")
 
-    # gestión: encabezado y leyenda
-    leyenda = [(k, f"{k} · {sentido[k]} ({cuenta[k]})") for k in ESTILO]
-    filas = en_filas(leyenda, 940, lambda it: ancho(lg, it[1], 11) + 22, 10)
-    h = 36 + len(filas) * 26 + 2
-    L.rect(16, y, 968, h, "#f6f8fa", "#d0d7de")
-    L.texto(30, y + 23, f"🧭 {s['h_mgmt']} · {s['n_mgmt'].format(n=total, m=len(areas))}", 13, "#24292f", True, maxw=940)
-    for j, f in enumerate(filas):
-        for (k, t), x, w in f:
-            bg, bd, tx, _ = ESTILO[k]
-            L.rect(30 + x, y + 33 + j * 26, w, 21, bg, bd, 10)
-            L.texto(30 + x + w / 2, y + 47 + j * 26, t, 11, tx, False, "middle", maxw=w - 14)
+    # gestión: encabezado
+    L.rect(16, y, 968, 36, "#1f2328")
+    L.texto(30, y + 23, f"🧭 {s['h_mgmt']} · {s['n_mgmt'].format(n=total, m=len(areas))}", 13, "#ffffff", True, maxw=940)
+    y += 44
+
+    # leyenda: una fila por sigla, con su categoría y su significado
+    claves = [(k, partir(lg, f"{sentido[k][0]} ({cuenta[k]})", 12, 215, True), partir(lg, sentido[k][1], 11.5, 616)) for k in ESTILO]
+    altos = [max(34, 17 + max(len(n), len(d)) * 15) for _, n, d in claves]
+    combo = partir(lg, s["combo"], 11.5, 790)
+    alto_combo = max(34, 17 + len(combo) * 15)
+    h = 36 + sum(altos) + alto_combo + 6
+    L.rect(16, y, 968, h, "#ffffff", "#bf8700", extra=' style="stroke-width:2.5"')
+    L.texto(30, y + 24, f"📖 {s['h_legend']}", 14, "#4d2d00", True, maxw=940)
+    yy = y + 36
+    for (k, nom, sig), alto_f in zip(claves, altos):
+        bg, bd, tx, _ = ESTILO[k]
+        L.linea(30, yy, 970, yy, "#d0d7de", 1)
+        L.rect(30, yy + 6, 58, 23, bg, bd, 11)
+        L.texto(59, yy + 22, k, 12.5, tx, True, "middle")
+        for j, t in enumerate(nom):
+            L.texto(102, yy + 22 + j * 15, t, 12, "#1f2328", True, maxw=220)
+        for j, t in enumerate(sig):
+            L.texto(342, yy + 22 + j * 15, t, 11.5, "#1f2328", maxw=624)
+        yy += alto_f
+    L.linea(30, yy, 970, yy, "#d0d7de", 1)
+    for i, k in enumerate(("CT/PP", "PP/OD")):
+        bg, bd, tx, _ = ESTILO[k.split("/")[0]]
+        L.rect(30 + i * 66, yy + 6, 58, 23, bg, bd, 11)
+        L.texto(59 + i * 66, yy + 22, k, 11.5, tx, True, "middle", maxw=50)
+    for j, t in enumerate(combo):
+        L.texto(170, yy + 22 + j * 15, t, 11.5, "#1f2328", maxw=796)
     y += h + 10
 
     # áreas en dos columnas

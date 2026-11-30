@@ -171,7 +171,7 @@ Die praktische Arbeit des Profils steht in einem eigenen Dokument: Software zum 
 
 Meine Doppelausbildung —**Informatik-Ingenieurwesen + Betriebswirtschaft**— erlaubt mir, Geschäftsziele in technische Entscheidungen und technische Einschränkungen in verständliche Optionen für Betrieb, Produkt, Kunden und Führung zu übersetzen.
 
-![✅ Berufliches Profil](docs/img/scope.de.7caa707c.svg)
+![✅ Berufliches Profil](docs/img/scope.de.4bae11d9.svg)
 
 👉 **[Vollständige Rollenmatrix ansehen](PROFESIONAL_ROLES.de.md)** · [Management ohne Programmierung](docs/MANAGEMENT.de.md)
 

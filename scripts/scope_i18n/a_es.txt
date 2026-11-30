@@ -13,6 +13,8 @@ h_comp|Alcance complementario
 n_roles|{n} cargos
 h_mgmt|Gestión, administración y negocio
 n_mgmt|{n} cargos en {m} áreas
+h_legend|Leyenda · qué significa cada sigla
+combo|Con dos siglas, el cargo queda entre ambas categorías; su color y su conteo corresponden a la primera.
 note|La clasificación no convierte formación ni proyectos propios en experiencia laboral: las brechas de cada cargo se detallan en la matriz.
 r_arch|Arquitecto de Soluciones
 d1|Diseño de sistemas modulares, escalables y con criterio evolutivo
