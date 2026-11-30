@@ -30,7 +30,7 @@ Bu matris, eğitimi, kişisel projeleri veya belgelenmiş bilgiyi kanıtlanmamı
 - **E3 — iş ve operasyon:** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile), [Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system), [girişimcilik](https://github.com/vladimiracunadev-create/modern-business-creation-program), [pazarlama ve satış](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) ve [yönetici liderliği](https://github.com/vladimiracunadev-create/executive-leadership-founder-program). Doğrulanabilir ürün ve içeriklerdir; yönetim deneyiminin yerini tutmaz.
 - **E4 — projeler, süreçler ve kalite:** yol haritaları, issue'lar, şartnameler, testler, geçitler, metrikler ve ekosisteme yayılmış kitleye özel dokümantasyon.
 - **E5 — güvenlik ve süreklilik:** RootCause ailesi, kontroller, SBOM, risk analizi, dayanıklılık, olaylar ve yeniden üretilebilir kanıt.
-- **E6 — veri ve yapay zekâ:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry), [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld), [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents) ve izlenebilirlik/insan onay geçitleri.
+- **E6 — veri ve yapay zekâ:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry), [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld), [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents), [Claude Skills Toolkit](https://github.com/vladimiracunadev-create/claude-skills-toolkit), [Codex Skills Toolkit](https://github.com/vladimiracunadev-create/codex-skills-toolkit), [Agentic Plugins Toolkit](https://github.com/vladimiracunadev-create/agentic-plugins-toolkit) ve izlenebilirlik/insan onay geçitleri.
 - **E7 — eğitim:** 22 program, 22.915 ders, role göre öğrenme yolları, laboratuvarlar, kılavuzlar, çevrimdışı portallar ve çok biçimli içerik. Bu, eğitim tasarımını ve üretimini kanıtlar; resmî öğretmenlik ve öğrenme sonuçları ayrı kanıt gerektirir.
 - **E8 — finans ve kontrol:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, metrikler ve izlenebilirlik. Bunlar çıktılarda uygulanmış bilginin kanıtıdır, kurumsal finansal sorumluluk değildir.
 
@@ -43,15 +43,15 @@ Bu matris, eğitimi, kişisel projeleri veya belgelenmiş bilgiyi kanıtlanmamı
 | Çözüm Mimarı | Modüler, ölçeklenebilir ve evrime açık sistem tasarımı |
 | Legacy Modernization Architect | Gerçek eski sistem dönüşümü (PHP 5.x→8.x, operasyonu kesmeden aşamalı yeniden düzenleme) |
 | Senior Full-Stack / Tech Lead | Gerçek platformlarda mimari, uygulama ve standartlar (16+ yıl) |
-| AI Automation Architect | LangGraph/MCP ile ajan tabanlı sistemler ve korumalı n8n akışları |
+| AI Agents & Automation Architect | Kendi ajanlarım, skill ve eklentilerim (Claude Code, Codex, MCP), LangGraph ve n8n; değerlendirmeler ve insan onayıyla |
 
 ## ↗ Doğal genişleme
 
-**Teknik Danışman (teknoloji, veri ve YZ)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Dijital Dönüşüm Danışmanı** · **Business / Functional Analyst** · **Teknik Product Operations** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Teknoloji öğretim elemanı / eğitmeni** · **Instructional Designer (EdTech)** · **Technical Mentor**
+**Teknik Danışman (teknoloji, veri ve YZ)** · **AI Agent / Orchestration Engineer** · **AI Enablement Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Dijital Dönüşüm Danışmanı** · **Business / Functional Analyst** · **Teknik Product Operations** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Teknoloji öğretim elemanı / eğitmeni** · **Instructional Designer (EdTech)** · **Technical Mentor**
 
 ## ⚙️ Tamamlayıcı kapsam
 
-Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · Uygulama SRE · Automation Engineer · Teknik satış danışmanı · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · Uygulama SRE · Automation Engineer · Teknik satış danışmanı · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel · Developer Experience (DevEx) Engineer
 
 <!-- TECH:END -->
 

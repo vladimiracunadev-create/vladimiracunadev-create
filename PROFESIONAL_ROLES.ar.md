@@ -30,7 +30,7 @@
 - **E3 — الأعمال والعمليات:** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile) و[Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system) و[تأسيس الأعمال](https://github.com/vladimiracunadev-create/modern-business-creation-program) و[التسويق والمبيعات](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) و[القيادة التنفيذية](https://github.com/vladimiracunadev-create/executive-leadership-founder-program). هي منتجات ومحتويات قابلة للتحقق؛ ولا تحل محل الخبرة الإدارية.
 - **E4 — المشاريع والعمليات والجودة:** خرائط طريق، وissues، ومواصفات، واختبارات، وبوابات، ومقاييس، وتوثيق موجّه لكل فئة من القراء منتشر في أنحاء المنظومة.
 - **E5 — الأمن والاستمرارية:** عائلة RootCause، وضوابط، وSBOM، وتحليل المخاطر، والمرونة، والحوادث، وأدلة قابلة لإعادة الإنتاج.
-- **E6 — البيانات والذكاء الاصطناعي:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry) و[LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld) و[Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents) وقابلية التتبع/البوابات البشرية.
+- **E6 — البيانات والذكاء الاصطناعي:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry) و[LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld) و[Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents) و[Claude Skills Toolkit](https://github.com/vladimiracunadev-create/claude-skills-toolkit) و[Codex Skills Toolkit](https://github.com/vladimiracunadev-create/codex-skills-toolkit) و[Agentic Plugins Toolkit](https://github.com/vladimiracunadev-create/agentic-plugins-toolkit) وقابلية التتبع/البوابات البشرية.
 - **E7 — التعليم:** 22 برنامجًا و22,915 درسًا ومسارات حسب الدور ومختبرات وأدلة ومنافذ دون اتصال ومحتوى متعدد الصيغ. يثبت هذا تصميم المحتوى التعليمي وإنتاجه؛ أما التدريس الرسمي ونتائج التعلم فتتطلب أدلة منفصلة.
 - **E8 — المالية والرقابة:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program) وFinOps والمقاييس وقابلية التتبع. هي أدلة على معرفة مطبّقة في المخرجات، وليست مسؤولية مالية مؤسسية.
 
@@ -43,15 +43,15 @@
 | مهندس حلول | تصميم أنظمة معيارية قابلة للتوسع ومراعية لتطورها |
 | Legacy Modernization Architect | تحديث فعلي للأنظمة القديمة (PHP 5.x→8.x، إعادة هيكلة تدريجية دون إيقاف التشغيل) |
 | Senior Full-Stack / Tech Lead | البنية والتنفيذ والمعايير على منصات حقيقية (أكثر من 16 عاماً) |
-| AI Automation Architect | أنظمة وكلاء بـ LangGraph/MCP ومسارات n8n بضوابط أمان |
+| AI Agents & Automation Architect | وكلاء ومهارات وإضافات من تطويري (Claude Code وCodex وMCP)، مع LangGraph وn8n وتقييمات ومراجعة بشرية |
 
 ## ↗ التوسع الطبيعي
 
-**مستشار تقني (التقنية والبيانات والذكاء الاصطناعي)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **مستشار التحول الرقمي** · **Business / Functional Analyst** · **عمليات المنتج التقنية** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **مدرّس / محاضر / مدرّب تقنيات** · **Instructional Designer (EdTech)** · **Technical Mentor**
+**مستشار تقني (التقنية والبيانات والذكاء الاصطناعي)** · **AI Agent / Orchestration Engineer** · **AI Enablement Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **مستشار التحول الرقمي** · **Business / Functional Analyst** · **عمليات المنتج التقنية** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **مدرّس / محاضر / مدرّب تقنيات** · **Instructional Designer (EdTech)** · **Technical Mentor**
 
 ## ⚙️ النطاق التكميلي
 
-Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · مهندس موثوقية التطبيقات (SRE) · Automation Engineer · مستشار تقني تجاري · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · مهندس موثوقية التطبيقات (SRE) · Automation Engineer · مستشار تقني تجاري · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel · Developer Experience (DevEx) Engineer
 
 <!-- TECH:END -->
 

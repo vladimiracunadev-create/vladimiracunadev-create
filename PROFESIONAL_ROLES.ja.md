@@ -30,7 +30,7 @@
 - **E3 — ビジネスと運営:** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile)、[Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system)、[起業](https://github.com/vladimiracunadev-create/modern-business-creation-program)、[マーケティングと営業](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program)、[エグゼクティブ・リーダーシップ](https://github.com/vladimiracunadev-create/executive-leadership-founder-program)。検証可能なプロダクトとコンテンツであり、マネジメント経験の代わりにはなりません。
 - **E4 — プロジェクト・プロセス・品質:** ロードマップ、issue、仕様書、テスト、ゲート、指標、そしてエコシステム全体に散らばる読者別のドキュメント。
 - **E5 — セキュリティと継続性:** RootCause ファミリー、統制、SBOM、リスク分析、レジリエンス、インシデント、再現可能なエビデンス。
-- **E6 — データと AI:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry)、[LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld)、[Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents)、トレーサビリティと人間による承認ゲート。
+- **E6 — データと AI:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry)、[LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld)、[Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents)、[Claude Skills Toolkit](https://github.com/vladimiracunadev-create/claude-skills-toolkit)、[Codex Skills Toolkit](https://github.com/vladimiracunadev-create/codex-skills-toolkit)、[Agentic Plugins Toolkit](https://github.com/vladimiracunadev-create/agentic-plugins-toolkit)、トレーサビリティと人間による承認ゲート。
 - **E7 — 教育:** 22プログラム、22,915クラス、役割別の学習パス、ラボ、マニュアル、オフラインポータル、マルチフォーマットのコンテンツ。教育設計と制作の裏付けにはなりますが、正式な授業や学習成果には別のエビデンスが必要です。
 - **E8 — 財務と統制:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program)、FinOps、指標、トレーサビリティ。成果物に表れた応用知識のエビデンスであり、企業の財務責任ではありません。
 
@@ -43,15 +43,15 @@
 | ソリューションアーキテクト | モジュール化され拡張でき、進化を見据えたシステム設計 |
 | Legacy Modernization Architect | レガシーの実際の刷新（PHP 5.x→8.x、運用を止めない段階的リファクタリング） |
 | Senior Full-Stack / Tech Lead | 実運用プラットフォームでの設計・実装・標準化（16年以上） |
-| AI Automation Architect | LangGraph/MCP のエージェント型システムとガードレール付き n8n フロー |
+| AI Agents & Automation Architect | 自作のエージェント・スキル・プラグイン（Claude Code、Codex、MCP）、LangGraph と n8n。評価と人による承認つき |
 
 ## ↗ 自然な拡張
 
-**技術アドバイザー（技術・データ・AI）** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **DXコンサルタント** · **Business / Functional Analyst** · **テクニカル・プロダクトオペレーションズ** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **技術系の教員 / 講師 / インストラクター** · **Instructional Designer (EdTech)** · **Technical Mentor**
+**技術アドバイザー（技術・データ・AI）** · **AI Agent / Orchestration Engineer** · **AI Enablement Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **DXコンサルタント** · **Business / Functional Analyst** · **テクニカル・プロダクトオペレーションズ** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **技術系の教員 / 講師 / インストラクター** · **Instructional Designer (EdTech)** · **Technical Mentor**
 
 ## ⚙️ 補完的な範囲
 
-Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · アプリケーション SRE · Automation Engineer · 技術営業コンサルタント · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · アプリケーション SRE · Automation Engineer · 技術営業コンサルタント · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel · Developer Experience (DevEx) Engineer
 
 <!-- TECH:END -->
 

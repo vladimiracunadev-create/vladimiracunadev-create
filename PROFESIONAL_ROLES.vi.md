@@ -30,7 +30,7 @@ Ma trận này mở rộng phạm vi nghề nghiệp mà không biến học v�
 - **E3 — kinh doanh và vận hành:** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile), [Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system), [khởi nghiệp](https://github.com/vladimiracunadev-create/modern-business-creation-program), [marketing và bán hàng](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) và [lãnh đạo điều hành](https://github.com/vladimiracunadev-create/executive-leadership-founder-program). Đó là sản phẩm và nội dung có thể kiểm chứng; chúng không thay thế kinh nghiệm quản lý.
 - **E4 — dự án, quy trình và chất lượng:** lộ trình, issue, đặc tả, kiểm thử, cổng chất lượng, chỉ số và tài liệu theo từng nhóm đối tượng trải khắp hệ sinh thái.
 - **E5 — bảo mật và liên tục:** họ RootCause, các biện pháp kiểm soát, SBOM, phân tích rủi ro, khả năng phục hồi, sự cố và bằng chứng có thể tái lập.
-- **E6 — dữ liệu và AI:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry), [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld), [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents) và truy vết/cổng kiểm duyệt của con người.
+- **E6 — dữ liệu và AI:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry), [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld), [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents), [Claude Skills Toolkit](https://github.com/vladimiracunadev-create/claude-skills-toolkit), [Codex Skills Toolkit](https://github.com/vladimiracunadev-create/codex-skills-toolkit), [Agentic Plugins Toolkit](https://github.com/vladimiracunadev-create/agentic-plugins-toolkit) và truy vết/cổng kiểm duyệt của con người.
 - **E7 — giáo dục:** 22 chương trình, 22.915 bài học, lộ trình theo vai trò, phòng thực hành, sổ tay, cổng thông tin ngoại tuyến và nội dung đa định dạng. Điều này chứng minh thiết kế và sản xuất nội dung giáo dục; việc giảng dạy chính thức và kết quả học tập cần bằng chứng riêng.
 - **E8 — tài chính và kiểm soát:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, chỉ số và truy vết. Đó là bằng chứng về kiến thức được áp dụng trong sản phẩm, không phải trách nhiệm tài chính doanh nghiệp.
 
@@ -43,15 +43,15 @@ Ma trận này mở rộng phạm vi nghề nghiệp mà không biến học v�
 | Kiến trúc sư giải pháp | Thiết kế hệ thống mô-đun, mở rộng được và tính đến sự tiến hóa |
 | Legacy Modernization Architect | Hiện đại hóa hệ thống cũ trên thực tế (PHP 5.x→8.x, tái cấu trúc từng bước không dừng vận hành) |
 | Senior Full-Stack / Tech Lead | Kiến trúc, triển khai và tiêu chuẩn trên nền tảng thực (hơn 16 năm) |
-| AI Automation Architect | Hệ thống tác nhân với LangGraph/MCP và luồng n8n có rào chắn |
+| AI Agents & Automation Architect | Tác nhân, skill và plugin tự xây dựng (Claude Code, Codex, MCP), LangGraph và n8n, có đánh giá và con người kiểm duyệt |
 
 ## ↗ Mở rộng tự nhiên
 
-**Cố vấn kỹ thuật (công nghệ, dữ liệu và AI)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Chuyên gia tư vấn chuyển đổi số** · **Business / Functional Analyst** · **Product Operations kỹ thuật** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Giảng viên / Báo cáo viên / Huấn luyện viên công nghệ** · **Instructional Designer (EdTech)** · **Technical Mentor**
+**Cố vấn kỹ thuật (công nghệ, dữ liệu và AI)** · **AI Agent / Orchestration Engineer** · **AI Enablement Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Chuyên gia tư vấn chuyển đổi số** · **Business / Functional Analyst** · **Product Operations kỹ thuật** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Giảng viên / Báo cáo viên / Huấn luyện viên công nghệ** · **Instructional Designer (EdTech)** · **Technical Mentor**
 
 ## ⚙️ Phạm vi bổ sung
 
-Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · SRE ứng dụng · Automation Engineer · Tư vấn kỹ thuật - thương mại · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · SRE ứng dụng · Automation Engineer · Tư vấn kỹ thuật - thương mại · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel · Developer Experience (DevEx) Engineer
 
 <!-- TECH:END -->
 

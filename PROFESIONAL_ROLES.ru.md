@@ -30,7 +30,7 @@
 - **E3 — бизнес и операции:** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile), [Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system), [создание бизнеса](https://github.com/vladimiracunadev-create/modern-business-creation-program), [маркетинг и продажи](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) и [управленческое лидерство](https://github.com/vladimiracunadev-create/executive-leadership-founder-program). Это проверяемые продукты и материалы; они не заменяют управленческий опыт.
 - **E4 — проекты, процессы и качество:** дорожные карты, issues, спецификации, тесты, гейты, метрики и документация для разных аудиторий по всей экосистеме.
 - **E5 — безопасность и непрерывность:** семейство RootCause, контроли, SBOM, анализ рисков, устойчивость, инциденты и воспроизводимые свидетельства.
-- **E6 — данные и ИИ:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry), [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld), [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents) и трассируемость/человеческие гейты.
+- **E6 — данные и ИИ:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry), [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld), [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents), [Claude Skills Toolkit](https://github.com/vladimiracunadev-create/claude-skills-toolkit), [Codex Skills Toolkit](https://github.com/vladimiracunadev-create/codex-skills-toolkit), [Agentic Plugins Toolkit](https://github.com/vladimiracunadev-create/agentic-plugins-toolkit) и трассируемость/человеческие гейты.
 - **E7 — образование:** 22 программа, 22 915 занятий, траектории по ролям, лаборатории, руководства, офлайн-порталы и контент в нескольких форматах. Это подтверждает проектирование и производство обучения; формальное преподавание и результаты обучения требуют отдельных свидетельств.
 - **E8 — финансы и контроль:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, метрики и трассируемость. Это свидетельства прикладных знаний в артефактах, а не корпоративной финансовой ответственности.
 
@@ -43,15 +43,15 @@
 | Архитектор решений | Проектирование модульных масштабируемых систем с расчётом на развитие |
 | Legacy Modernization Architect | Реальное обновление унаследованных систем (PHP 5.x→8.x, постепенный рефакторинг без остановки работы) |
 | Senior Full-Stack / Tech Lead | Архитектура, реализация и стандарты на реальных платформах (16+ лет) |
-| AI Automation Architect | Агентные системы на LangGraph/MCP и потоки n8n с защитными ограничениями |
+| AI Agents & Automation Architect | Собственные агенты, навыки и плагины (Claude Code, Codex, MCP), LangGraph и n8n, с проверками и контролем человека |
 
 ## ↗ Естественное расширение
 
-**Технический советник (технологии, данные и ИИ)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Консультант по цифровой трансформации** · **Business / Functional Analyst** · **Технический Product Operations** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Преподаватель / лектор / инструктор по технологиям** · **Instructional Designer (EdTech)** · **Technical Mentor**
+**Технический советник (технологии, данные и ИИ)** · **AI Agent / Orchestration Engineer** · **AI Enablement Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Консультант по цифровой трансформации** · **Business / Functional Analyst** · **Технический Product Operations** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Преподаватель / лектор / инструктор по технологиям** · **Instructional Designer (EdTech)** · **Technical Mentor**
 
 ## ⚙️ Дополнительный охват
 
-Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · SRE приложений · Automation Engineer · Технико-коммерческий консультант · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · SRE приложений · Automation Engineer · Технико-коммерческий консультант · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel · Developer Experience (DevEx) Engineer
 
 <!-- TECH:END -->
 

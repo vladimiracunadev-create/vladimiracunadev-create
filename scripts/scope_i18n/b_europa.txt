@@ -20,7 +20,7 @@ r_arch|Solution Architect
 d1|Modular, scalable system design with evolutionary judgment
 d2|Real legacy evolution (PHP 5.x→8.x, incremental refactoring without stopping operations)
 d3|Architecture, delivery and standards on real platforms (16+ years)
-d4|Agentic systems with LangGraph/MCP and n8n flows with guardrails
+d4|Own agents, skills and plugins (Claude Code, Codex, MCP), LangGraph and n8n, with evals and human validation
 r_advisor|Technical Advisor (technology, data and AI)
 r_dtc|Digital Transformation Consultant
 r_pops|Technical Product Operations
@@ -51,7 +51,7 @@ r_arch|Arquiteto de Soluções
 d1|Desenho de sistemas modulares, escaláveis e com critério evolutivo
 d2|Evolução real de legado (PHP 5.x→8.x, refatoração incremental sem interromper a operação)
 d3|Arquitetura, execução e padrões em plataformas reais (+16 anos)
-d4|Sistemas agênticos com LangGraph/MCP e fluxos n8n com guardrails
+d4|Agentes, skills e plugins próprios (Claude Code, Codex, MCP), LangGraph e n8n, com avaliações e validação humana
 r_advisor|Assessor Técnico (tecnologia, dados e IA)
 r_dtc|Consultor de Transformação Digital
 r_pops|Product Operations Técnico
@@ -82,7 +82,7 @@ r_arch|Architetto di soluzioni
 d1|Progettazione di sistemi modulari, scalabili e con criterio evolutivo
 d2|Evoluzione reale del legacy (PHP 5.x→8.x, refactoring incrementale senza fermare l'operatività)
 d3|Architettura, realizzazione e standard su piattaforme reali (oltre 16 anni)
-d4|Sistemi agentici con LangGraph/MCP e flussi n8n con guardrail
+d4|Agenti, skill e plugin propri (Claude Code, Codex, MCP), LangGraph e n8n, con valutazioni e validazione umana
 r_advisor|Consulente tecnico (tecnologia, dati e IA)
 r_dtc|Consulente di trasformazione digitale
 r_pops|Product Operations tecnico
@@ -113,7 +113,7 @@ r_arch|Architecte de solutions
 d1|Conception de systèmes modulaires, évolutifs et capables de monter en charge
 d2|Évolution réelle de l'existant (PHP 5.x→8.x, refactorisation incrémentale sans arrêter l'exploitation)
 d3|Architecture, réalisation et standards sur des plateformes réelles (plus de 16 ans)
-d4|Systèmes agentiques avec LangGraph/MCP et flux n8n avec garde-fous
+d4|Agents, skills et plugins maison (Claude Code, Codex, MCP), LangGraph et n8n, avec évaluations et validation humaine
 r_advisor|Conseiller technique (technologie, données et IA)
 r_dtc|Consultant en transformation numérique
 r_pops|Product Operations technique
@@ -144,7 +144,7 @@ r_arch|Lösungsarchitekt
 d1|Entwurf modularer, skalierbarer Systeme mit Blick auf ihre Weiterentwicklung
 d2|Reale Modernisierung von Altsystemen (PHP 5.x→8.x, schrittweises Refactoring ohne Betriebsunterbrechung)
 d3|Architektur, Umsetzung und Standards auf echten Plattformen (über 16 Jahre)
-d4|Agentische Systeme mit LangGraph/MCP und n8n-Abläufe mit Leitplanken
+d4|Eigene Agenten, Skills und Plugins (Claude Code, Codex, MCP), LangGraph und n8n, mit Evals und menschlicher Prüfung
 r_advisor|Technischer Berater (Technologie, Daten und KI)
 r_dtc|Berater für digitale Transformation
 r_pops|Technische Product Operations
@@ -175,7 +175,7 @@ r_arch|Oplossingsarchitect
 d1|Ontwerp van modulaire, schaalbare systemen met oog voor doorontwikkeling
 d2|Echte modernisering van legacy (PHP 5.x→8.x, stapsgewijze refactoring zonder de operatie te stoppen)
 d3|Architectuur, uitvoering en standaarden op echte platforms (ruim 16 jaar)
-d4|Agentische systemen met LangGraph/MCP en n8n-flows met vangrails
+d4|Eigen agents, skills en plugins (Claude Code, Codex, MCP), LangGraph en n8n, met evaluaties en menselijke controle
 r_advisor|Technisch adviseur (technologie, data en AI)
 r_dtc|Consultant digitale transformatie
 r_pops|Technische Product Operations
@@ -206,7 +206,7 @@ r_arch|Arsitek Solusi
 d1|Perancangan sistem modular dan skalabel dengan pertimbangan evolusi
 d2|Evolusi sistem lama secara nyata (PHP 5.x→8.x, refaktor bertahap tanpa menghentikan operasi)
 d3|Arsitektur, pelaksanaan, dan standar pada platform nyata (16+ tahun)
-d4|Sistem agentik dengan LangGraph/MCP dan alur n8n berpagar pengaman
+d4|Agen, skill, dan plugin buatan sendiri (Claude Code, Codex, MCP), LangGraph dan n8n, dengan evaluasi dan validasi manusia
 r_advisor|Penasihat Teknis (teknologi, data, dan AI)
 r_dtc|Konsultan Transformasi Digital
 r_pops|Product Operations Teknis
@@ -237,7 +237,7 @@ r_arch|Çözüm Mimarı
 d1|Modüler, ölçeklenebilir ve evrime açık sistem tasarımı
 d2|Gerçek eski sistem dönüşümü (PHP 5.x→8.x, operasyonu kesmeden aşamalı yeniden düzenleme)
 d3|Gerçek platformlarda mimari, uygulama ve standartlar (16+ yıl)
-d4|LangGraph/MCP ile ajan tabanlı sistemler ve korumalı n8n akışları
+d4|Kendi ajanlarım, skill ve eklentilerim (Claude Code, Codex, MCP), LangGraph ve n8n; değerlendirmeler ve insan onayıyla
 r_advisor|Teknik Danışman (teknoloji, veri ve YZ)
 r_dtc|Dijital Dönüşüm Danışmanı
 r_pops|Teknik Product Operations

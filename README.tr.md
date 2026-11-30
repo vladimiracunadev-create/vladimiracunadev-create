@@ -171,7 +171,7 @@ Profilin uygulamalı işleri ayrı bir belgede yer alır: indirilip kurulan yaz�
 
 Çift eğitimim —**Bilgisayar ve Bilişim Mühendisliği + İşletme**— iş hedeflerini teknik kararlara, teknik kısıtları ise operasyon, ürün, müşteriler ve yönetim için anlaşılır seçeneklere dönüştürmemi sağlar.
 
-![✅ Profesyonel kapsam](docs/img/scope.tr.48818e5e.svg)
+![✅ Profesyonel kapsam](docs/img/scope.tr.227b62d0.svg)
 
 👉 **[Tüm görev matrisini gör](PROFESIONAL_ROLES.tr.md)** · [Programlama dışı yönetim](docs/MANAGEMENT.tr.md)
 

@@ -30,7 +30,7 @@ Matriks ini memperluas bidang profesional tanpa mengubah pendidikan, proyek prib
 - **E3 — bisnis dan operasi:** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile), [Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system), [pendirian bisnis](https://github.com/vladimiracunadev-create/modern-business-creation-program), [pemasaran dan penjualan](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program), dan [kepemimpinan eksekutif](https://github.com/vladimiracunadev-create/executive-leadership-founder-program). Semuanya produk dan konten yang dapat diverifikasi; tidak menggantikan pengalaman manajerial.
 - **E4 — proyek, proses, dan kualitas:** peta jalan, issue, spesifikasi, pengujian, gerbang mutu, metrik, dan dokumentasi per jenis pembaca yang tersebar di seluruh ekosistem.
 - **E5 — keamanan dan kesinambungan:** keluarga RootCause, kontrol, SBOM, analisis risiko, ketahanan, insiden, dan bukti yang dapat direproduksi.
-- **E6 — data dan AI:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry), [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld), [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents), serta keterlacakan/gerbang persetujuan manusia.
+- **E6 — data dan AI:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry), [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld), [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents), [Claude Skills Toolkit](https://github.com/vladimiracunadev-create/claude-skills-toolkit), [Codex Skills Toolkit](https://github.com/vladimiracunadev-create/codex-skills-toolkit), [Agentic Plugins Toolkit](https://github.com/vladimiracunadev-create/agentic-plugins-toolkit), serta keterlacakan/gerbang persetujuan manusia.
 - **E7 — pendidikan:** 22 program, 22.915 kelas, jalur belajar berdasarkan peran, lab, manual, portal luring, dan konten multiformat. Ini membuktikan perancangan dan produksi pendidikan; pengajaran formal dan capaian belajar memerlukan bukti terpisah.
 - **E8 — keuangan dan pengendalian:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, metrik, dan keterlacakan. Ini bukti pengetahuan yang diterapkan pada artefak, bukan tanggung jawab keuangan korporasi.
 
@@ -43,15 +43,15 @@ Matriks ini memperluas bidang profesional tanpa mengubah pendidikan, proyek prib
 | Arsitek Solusi | Perancangan sistem modular dan skalabel dengan pertimbangan evolusi |
 | Legacy Modernization Architect | Evolusi sistem lama secara nyata (PHP 5.x→8.x, refaktor bertahap tanpa menghentikan operasi) |
 | Senior Full-Stack / Tech Lead | Arsitektur, pelaksanaan, dan standar pada platform nyata (16+ tahun) |
-| AI Automation Architect | Sistem agentik dengan LangGraph/MCP dan alur n8n berpagar pengaman |
+| AI Agents & Automation Architect | Agen, skill, dan plugin buatan sendiri (Claude Code, Codex, MCP), LangGraph dan n8n, dengan evaluasi dan validasi manusia |
 
 ## ↗ Perluasan alami
 
-**Penasihat Teknis (teknologi, data, dan AI)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Konsultan Transformasi Digital** · **Business / Functional Analyst** · **Product Operations Teknis** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Pengajar / Pemateri / Instruktur teknologi** · **Instructional Designer (EdTech)** · **Technical Mentor**
+**Penasihat Teknis (teknologi, data, dan AI)** · **AI Agent / Orchestration Engineer** · **AI Enablement Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Konsultan Transformasi Digital** · **Business / Functional Analyst** · **Product Operations Teknis** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Pengajar / Pemateri / Instruktur teknologi** · **Instructional Designer (EdTech)** · **Technical Mentor**
 
 ## ⚙️ Cakupan pelengkap
 
-Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · SRE aplikasi · Automation Engineer · Konsultan teknis-komersial · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · SRE aplikasi · Automation Engineer · Konsultan teknis-komersial · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel · Developer Experience (DevEx) Engineer
 
 <!-- TECH:END -->
 

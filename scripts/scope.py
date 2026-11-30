@@ -19,13 +19,13 @@ from graphic_names import main as sellar
 from svgkit import LANGS, Lienzo, ancho, cadenas, escribir, guardar_grafico, leer, partir, sf
 
 # «@clave» = nombre traducido; el resto se usa igual en todos los idiomas
-IDENTIDAD = [("@r_arch", "d1"), ("Legacy Modernization Architect", "d2"), ("Senior Full-Stack / Tech Lead", "d3"), ("AI Automation Architect", "d4")]
-EXPANSION = ["@r_advisor", "AI Orchestration Engineer", "Systems / Rust Engineer", "Mobile Engineer (Flutter)", "Solutions Engineer",
+IDENTIDAD = [("@r_arch", "d1"), ("Legacy Modernization Architect", "d2"), ("Senior Full-Stack / Tech Lead", "d3"), ("AI Agents & Automation Architect", "d4")]
+EXPANSION = ["@r_advisor", "AI Agent / Orchestration Engineer", "AI Enablement Engineer", "Systems / Rust Engineer", "Mobile Engineer (Flutter)", "Solutions Engineer",
              "Technical Product Builder", "Technical Trainer", "@r_dtc", "Business / Functional Analyst", "@r_pops", "AI Engineer (LLM / ML)",
              "Data Engineer", "DevSecOps / AppSec Engineer", "QA Automation / Test Engineer", "Technical Writer", "@r_teach",
              "Instructional Designer (EdTech)", "Technical Mentor"]
 COMPLEMENTO = ["Platform Engineer / IDP", "DevOps / CI-CD", "Cloud / AWS Engineer", "@r_sre", "Automation Engineer", "@r_tcc",
-               "Backend / API Engineer", "Fintech / Payments Engineer", "Developer Advocate / DevRel"]
+               "Backend / API Engineer", "Fintech / Payments Engineer", "Developer Advocate / DevRel", "Developer Experience (DevEx) Engineer"]
 ORDEN = ["EA", "CT", "CT/PP", "PP", "PP/OD", "OD"]
 # primera sigla del código: (fondo, borde, texto, color de la sigla)
 ESTILO = {"EA": ("#1a7f37", "#1a7f37", "#ffffff", "#ffffff"), "CT": ("#dafbe1", "#1a7f37", "#1f2328", "#116329"),

@@ -30,7 +30,7 @@
 - **E3 — 商業與運營：** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile)、[Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system)、[創業](https://github.com/vladimiracunadev-create/modern-business-creation-program)、[營銷與銷售](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) 和 [高管領導力](https://github.com/vladimiracunadev-create/executive-leadership-founder-program)。它們是可驗證的產品和內容，不能替代管理經驗。
 - **E4 — 專案、流程與質量：** 路線圖、issue、規格說明、測試、質量關卡、指標，以及分佈在整個生態中的面向不同受眾的文件。
 - **E5 — 安全與連續性：** RootCause 系列、控制措施、SBOM、風險分析、韌性、事件和可復現的證據。
-- **E6 — 資料與 AI：** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry)、[LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld)、[Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents)，以及可追溯性和人工關卡。
+- **E6 — 資料與 AI：** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry)、[LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld)、[Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents)、[Claude Skills Toolkit](https://github.com/vladimiracunadev-create/claude-skills-toolkit)、[Codex Skills Toolkit](https://github.com/vladimiracunadev-create/codex-skills-toolkit)、[Agentic Plugins Toolkit](https://github.com/vladimiracunadev-create/agentic-plugins-toolkit)，以及可追溯性和人工關卡。
 - **E7 — 教育：** 22個課程專案、22,915節課、按角色劃分的學習路徑、實驗、手冊、離線門戶和多格式內容。這證明了教學設計與內容生產能力；正式授課和學習成果需要另行提供證據。
 - **E8 — 財務與控制：** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program)、FinOps、指標和可追溯性。它們是成果物中體現的應用知識證據，而不是企業財務責任。
 
@@ -40,18 +40,18 @@
 
 | 崗位 | 依據 |
 |---|---|
-| 解決方案架構師 | 設計模組化、可擴充套件且便於演進的系統 |
+| 解決方案架構師 | 設計模組化、可擴充且便於演進的系統 |
 | Legacy Modernization Architect | 遺留系統的真實演進（PHP 5.x→8.x，不中斷運營的漸進式重構） |
 | Senior Full-Stack / Tech Lead | 在真實平臺上負責架構、交付與規範（16 年以上） |
-| AI Automation Architect | 基於 LangGraph/MCP 的智慧體系統與帶護欄的 n8n 流程 |
+| AI Agents & Automation Architect | 自研智慧體、技能和外掛（Claude Code、Codex、MCP）、LangGraph 與 n8n，配有評測和人工稽核 |
 
 ## ↗ 自然拓展
 
-**技術顧問（技術、資料與 AI）** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **數字化轉型顧問** · **Business / Functional Analyst** · **技術型產品運營** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **技術課程教師 / 講師 / 培訓師** · **Instructional Designer (EdTech)** · **Technical Mentor**
+**技術顧問（技術、資料與 AI）** · **AI Agent / Orchestration Engineer** · **AI Enablement Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **數字化轉型顧問** · **Business / Functional Analyst** · **技術型產品運營** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **技術課程教師 / 講師 / 培訓師** · **Instructional Designer (EdTech)** · **Technical Mentor**
 
 ## ⚙️ 補充範圍
 
-Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · 應用 SRE · Automation Engineer · 技術商務顧問 · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · 應用 SRE · Automation Engineer · 技術商務顧問 · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel · Developer Experience (DevEx) Engineer
 
 <!-- TECH:END -->
 

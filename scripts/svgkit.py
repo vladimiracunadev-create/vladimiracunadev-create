@@ -50,7 +50,7 @@ def cadenas(carpeta):
     if "zh-TW" not in out and "zh" in out:  # chino tradicional a partir del simplificado
         from opencc import OpenCC
         cc = OpenCC("s2twp")
-        out["zh-TW"] = {k: cc.convert(v) for k, v in out["zh"].items()}
+        out["zh-TW"] = {k: cc.convert(v).replace("可擴充套件", "可擴充") for k, v in out["zh"].items()}  # «扩展» no es un complemento
     base = set(out["es"])
     for lg in LANGS:
         if lg not in out:

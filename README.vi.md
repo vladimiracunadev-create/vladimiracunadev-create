@@ -171,7 +171,7 @@ Phần thực hành của hồ sơ nằm trong một tài liệu riêng: phần 
 
 Nền tảng kép —**Kỹ sư Máy tính và Tin học + Quản trị kinh doanh**— giúp tôi chuyển mục tiêu kinh doanh thành quyết định kỹ thuật, và chuyển ràng buộc kỹ thuật thành những lựa chọn dễ hiểu cho vận hành, sản phẩm, khách hàng và lãnh đạo.
 
-![✅ Phạm vi nghề nghiệp](docs/img/scope.vi.1f93f379.svg)
+![✅ Phạm vi nghề nghiệp](docs/img/scope.vi.99a22937.svg)
 
 👉 **[Xem ma trận vị trí đầy đủ](PROFESIONAL_ROLES.vi.md)** · [Quản lý không lập trình](docs/MANAGEMENT.vi.md)
 

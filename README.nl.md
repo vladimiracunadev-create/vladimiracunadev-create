@@ -171,7 +171,7 @@ Het praktische werk van dit profiel staat in een eigen document: software die je
 
 Mijn dubbele opleiding —**Informatica-ingenieur + Bedrijfskunde**— stelt me in staat bedrijfsdoelen te vertalen naar technische keuzes, en technische beperkingen naar heldere opties voor operatie, product, klanten en directie.
 
-![✅ Professioneel bereik](docs/img/scope.nl.69e8c1dd.svg)
+![✅ Professioneel bereik](docs/img/scope.nl.94aa0dc4.svg)
 
 👉 **[Bekijk de volledige functiematrix](PROFESIONAL_ROLES.nl.md)** · [Management zonder programmeren](docs/MANAGEMENT.nl.md)
 

@@ -30,7 +30,7 @@ Esta matriz amplía el campo profesional sin convertir formación, proyectos per
 - **E3 — negocio y operación:** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile), [Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system), [creación de empresas](https://github.com/vladimiracunadev-create/modern-business-creation-program), [marketing y ventas](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) y [liderazgo ejecutivo](https://github.com/vladimiracunadev-create/executive-leadership-founder-program). Son productos y contenidos verificables, no sustituyen experiencia gerencial.
 - **E4 — proyectos, procesos y calidad:** roadmaps, issues, especificaciones, pruebas, gates, métricas y documentación por audiencia distribuidos en el ecosistema.
 - **E5 — seguridad y continuidad:** familia RootCause, controles, SBOM, análisis de riesgos, resiliencia, incidentes y evidencia reproducible.
-- **E6 — datos e IA:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry), [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld), [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents) y trazabilidad/gates humanos.
+- **E6 — datos e IA:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry), [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld), [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents), [Claude Skills Toolkit](https://github.com/vladimiracunadev-create/claude-skills-toolkit), [Codex Skills Toolkit](https://github.com/vladimiracunadev-create/codex-skills-toolkit), [Agentic Plugins Toolkit](https://github.com/vladimiracunadev-create/agentic-plugins-toolkit) y trazabilidad/gates humanos.
 - **E7 — educación:** 22 programas, 22.915 clases, rutas por rol, laboratorios, manuales, portales offline y contenido multiformato. Esto acredita diseño y producción educativa; la docencia formal y los resultados de aprendizaje requieren evidencia separada.
 - **E8 — finanzas y control:** [Finanzas y Banca](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, métricas y trazabilidad. Son evidencia de conocimiento aplicado en artefactos, no responsabilidad financiera corporativa.
 
@@ -43,15 +43,15 @@ Esta matriz amplía el campo profesional sin convertir formación, proyectos per
 | Arquitecto de Soluciones | Diseño de sistemas modulares, escalables y con criterio evolutivo |
 | Legacy Modernization Architect | Evolución real de legado (PHP 5.x→8.x, refactor incremental sin cortar operación) |
 | Senior Full-Stack / Tech Lead | Arquitectura, ejecución y estándares en plataformas reales (+16 años) |
-| AI Automation Architect | Sistemas agénticos con LangGraph/MCP y flujos n8n con guardrails |
+| AI Agents & Automation Architect | Agentes, skills y plugins propios (Claude Code, Codex, MCP), LangGraph y n8n, con evaluaciones y validación humana |
 
 ## ↗ Expansión natural
 
-**Asesor Técnico (tecnología, datos e IA)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Consultor de Transformación Digital** · **Business / Functional Analyst** · **Product Operations Técnico** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Docente / Relator / Instructor de tecnología** · **Instructional Designer (EdTech)** · **Technical Mentor**
+**Asesor Técnico (tecnología, datos e IA)** · **AI Agent / Orchestration Engineer** · **AI Enablement Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Consultor de Transformación Digital** · **Business / Functional Analyst** · **Product Operations Técnico** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Docente / Relator / Instructor de tecnología** · **Instructional Designer (EdTech)** · **Technical Mentor**
 
 ## ⚙️ Alcance complementario
 
-Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · SRE de aplicaciones · Automation Engineer · Consultor técnico-comercial · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · SRE de aplicaciones · Automation Engineer · Consultor técnico-comercial · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel · Developer Experience (DevEx) Engineer
 
 <!-- TECH:END -->
 

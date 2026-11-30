@@ -30,7 +30,7 @@ Deze matrix verbreedt het professionele veld zonder opleiding, persoonlijke proj
 - **E3 — bedrijf en operatie:** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile), [Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system), [bedrijfsoprichting](https://github.com/vladimiracunadev-create/modern-business-creation-program), [marketing en verkoop](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) en [executive leadership](https://github.com/vladimiracunadev-create/executive-leadership-founder-program). Het zijn verifieerbare producten en inhoud; ze vervangen geen managementervaring.
 - **E4 — projecten, processen en kwaliteit:** roadmaps, issues, specificaties, tests, gates, metrieken en documentatie per doelgroep, verspreid over het ecosysteem.
 - **E5 — beveiliging en continuïteit:** de RootCause-familie, beheersmaatregelen, SBOM, risicoanalyse, veerkracht, incidenten en reproduceerbaar bewijs.
-- **E6 — data en AI:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry), [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld), [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents) en traceerbaarheid/menselijke gates.
+- **E6 — data en AI:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry), [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld), [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents), [Claude Skills Toolkit](https://github.com/vladimiracunadev-create/claude-skills-toolkit), [Codex Skills Toolkit](https://github.com/vladimiracunadev-create/codex-skills-toolkit), [Agentic Plugins Toolkit](https://github.com/vladimiracunadev-create/agentic-plugins-toolkit) en traceerbaarheid/menselijke gates.
 - **E7 — onderwijs:** 22 programma's, 22.915 lessen, rolgebaseerde leerpaden, labs, handleidingen, offlineportalen en content in meerdere formaten. Dit bewijst onderwijsontwerp en -productie; formeel lesgeven en leerresultaten vragen apart bewijs.
 - **E8 — financiën en beheersing:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, metrieken en traceerbaarheid. Dit is bewijs van toegepaste kennis in artefacten, geen zakelijke financiële verantwoordelijkheid.
 
@@ -43,15 +43,15 @@ Deze matrix verbreedt het professionele veld zonder opleiding, persoonlijke proj
 | Oplossingsarchitect | Ontwerp van modulaire, schaalbare systemen met oog voor doorontwikkeling |
 | Legacy Modernization Architect | Echte modernisering van legacy (PHP 5.x→8.x, stapsgewijze refactoring zonder de operatie te stoppen) |
 | Senior Full-Stack / Tech Lead | Architectuur, uitvoering en standaarden op echte platforms (ruim 16 jaar) |
-| AI Automation Architect | Agentische systemen met LangGraph/MCP en n8n-flows met vangrails |
+| AI Agents & Automation Architect | Eigen agents, skills en plugins (Claude Code, Codex, MCP), LangGraph en n8n, met evaluaties en menselijke controle |
 
 ## ↗ Natuurlijke uitbreiding
 
-**Technisch adviseur (technologie, data en AI)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Consultant digitale transformatie** · **Business / Functional Analyst** · **Technische Product Operations** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Docent / Trainer / Instructeur technologie** · **Instructional Designer (EdTech)** · **Technical Mentor**
+**Technisch adviseur (technologie, data en AI)** · **AI Agent / Orchestration Engineer** · **AI Enablement Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Consultant digitale transformatie** · **Business / Functional Analyst** · **Technische Product Operations** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Docent / Trainer / Instructeur technologie** · **Instructional Designer (EdTech)** · **Technical Mentor**
 
 ## ⚙️ Aanvullend bereik
 
-Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · Application SRE · Automation Engineer · Technisch-commercieel adviseur · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · Application SRE · Automation Engineer · Technisch-commercieel adviseur · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel · Developer Experience (DevEx) Engineer
 
 <!-- TECH:END -->
 

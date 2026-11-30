@@ -30,7 +30,7 @@
 - **E3 — επιχείρηση και λειτουργία:** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile), [Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system), [δημιουργία επιχείρησης](https://github.com/vladimiracunadev-create/modern-business-creation-program), [μάρκετινγκ και πωλήσεις](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) και [ηγεσία στελεχών](https://github.com/vladimiracunadev-create/executive-leadership-founder-program). Είναι επαληθεύσιμα προϊόντα και περιεχόμενο· δεν αντικαθιστούν τη διοικητική εμπειρία.
 - **E4 — έργα, διαδικασίες και ποιότητα:** χάρτες πορείας, issues, προδιαγραφές, δοκιμές, πύλες, μετρικές και τεκμηρίωση ανά κοινό, διάσπαρτη σε όλο το οικοσύστημα.
 - **E5 — ασφάλεια και συνέχεια:** η οικογένεια RootCause, έλεγχοι, SBOM, ανάλυση κινδύνου, ανθεκτικότητα, περιστατικά και αναπαραγώγιμα τεκμήρια.
-- **E6 — δεδομένα και ΤΝ:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry), [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld), [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents) και ιχνηλασιμότητα/ανθρώπινες πύλες.
+- **E6 — δεδομένα και ΤΝ:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry), [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld), [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents), [Claude Skills Toolkit](https://github.com/vladimiracunadev-create/claude-skills-toolkit), [Codex Skills Toolkit](https://github.com/vladimiracunadev-create/codex-skills-toolkit), [Agentic Plugins Toolkit](https://github.com/vladimiracunadev-create/agentic-plugins-toolkit) και ιχνηλασιμότητα/ανθρώπινες πύλες.
 - **E7 — εκπαίδευση:** 22 προγράμματα, 22.915 μαθήματα, διαδρομές ανά ρόλο, εργαστήρια, εγχειρίδια, πύλες εκτός σύνδεσης και περιεχόμενο πολλών μορφών. Αυτό αποδεικνύει εκπαιδευτικό σχεδιασμό και παραγωγή· η τυπική διδασκαλία και τα μαθησιακά αποτελέσματα απαιτούν ξεχωριστά τεκμήρια.
 - **E8 — χρηματοοικονομικά και έλεγχος:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, μετρικές και ιχνηλασιμότητα. Είναι τεκμήρια εφαρμοσμένης γνώσης σε παραδοτέα, όχι εταιρική χρηματοοικονομική ευθύνη.
 
@@ -43,15 +43,15 @@
 | Αρχιτέκτονας λύσεων | Σχεδίαση αρθρωτών, κλιμακώσιμων συστημάτων με προοπτική εξέλιξης |
 | Legacy Modernization Architect | Πραγματική εξέλιξη παλαιών συστημάτων (PHP 5.x→8.x, σταδιακή αναδόμηση χωρίς διακοπή λειτουργίας) |
 | Senior Full-Stack / Tech Lead | Αρχιτεκτονική, υλοποίηση και πρότυπα σε πραγματικές πλατφόρμες (16+ χρόνια) |
-| AI Automation Architect | Συστήματα με πράκτορες σε LangGraph/MCP και ροές n8n με δικλίδες ασφαλείας |
+| AI Agents & Automation Architect | Δικοί μου πράκτορες, skills και plugins (Claude Code, Codex, MCP), LangGraph και n8n, με αξιολογήσεις και ανθρώπινο έλεγχο |
 
 ## ↗ Φυσική επέκταση
 
-**Τεχνικός σύμβουλος (τεχνολογία, δεδομένα και ΤΝ)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Σύμβουλος ψηφιακού μετασχηματισμού** · **Business / Functional Analyst** · **Τεχνικό Product Operations** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Διδάσκων / εισηγητής / εκπαιδευτής τεχνολογίας** · **Instructional Designer (EdTech)** · **Technical Mentor**
+**Τεχνικός σύμβουλος (τεχνολογία, δεδομένα και ΤΝ)** · **AI Agent / Orchestration Engineer** · **AI Enablement Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Σύμβουλος ψηφιακού μετασχηματισμού** · **Business / Functional Analyst** · **Τεχνικό Product Operations** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Διδάσκων / εισηγητής / εκπαιδευτής τεχνολογίας** · **Instructional Designer (EdTech)** · **Technical Mentor**
 
 ## ⚙️ Συμπληρωματικό εύρος
 
-Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · SRE εφαρμογών · Automation Engineer · Τεχνικο-εμπορικός σύμβουλος · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · SRE εφαρμογών · Automation Engineer · Τεχνικο-εμπορικός σύμβουλος · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel · Developer Experience (DevEx) Engineer
 
 <!-- TECH:END -->
 

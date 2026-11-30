@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1703" width="1000" height="1703" role="img" aria-labelledby="t d" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Noto Sans','Noto Sans CJK SC','Noto Sans Arabic','Noto Sans Thai','Noto Sans Devanagari',Arial,sans-serif">
 <title id="t">✅ Berufliches Profil</title>
-<desc id="d">Lösungsarchitekt · Legacy Modernization Architect · Senior Full-Stack / Tech Lead · AI Automation Architect · Technischer Berater (Technologie, Daten und KI) · AI Orchestration Engineer · Systems / Rust Engineer · Mobile Engineer (Flutter) · Solutions Engineer · Technical Product Builder · Technical Trainer · Berater für digitale Transformation · Business / Functional Analyst · Technische Product Operations · AI Engineer (LLM / ML) · Data Engineer · DevSecOps / AppSec Engineer · QA Automation / Test Engineer · Technical Writer · Dozent / Referent / Trainer für Technologie · Instructional Designer (EdTech) · Technical Mentor · Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · Application SRE · Automation Engineer · Technischer Vertriebsberater · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel · 71 Rollen in 14 Bereichen</desc>
+<desc id="d">Lösungsarchitekt · Legacy Modernization Architect · Senior Full-Stack / Tech Lead · AI Agents &amp; Automation Architect · Technischer Berater (Technologie, Daten und KI) · AI Agent / Orchestration Engineer · AI Enablement Engineer · Systems / Rust Engineer · Mobile Engineer (Flutter) · Solutions Engineer · Technical Product Builder · Technical Trainer · Berater für digitale Transformation · Business / Functional Analyst · Technische Product Operations · AI Engineer (LLM / ML) · Data Engineer · DevSecOps / AppSec Engineer · QA Automation / Test Engineer · Technical Writer · Dozent / Referent / Trainer für Technologie · Instructional Designer (EdTech) · Technical Mentor · Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · Application SRE · Automation Engineer · Technischer Vertriebsberater · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel · Developer Experience (DevEx) Engineer · 71 Rollen in 14 Bereichen</desc>
 <rect x="0.7" y="0.7" width="998.6" height="1702" rx="12" fill="#ffffff" stroke="#d0d7de"/>
 <rect x="16.0" y="16.0" width="968.0" height="60.0" rx="8" fill="#1f2328"/>
 <text x="32.0" y="43.0" font-size="16" fill="#ffffff" font-weight="bold">✅ Berufliches Profil · Rollen, die ich übernehmen kann</text>
@@ -24,50 +24,54 @@
 <text x="512.0" y="159.0" font-size="11" fill="#1f2328">Architektur, Umsetzung und Standards</text>
 <text x="512.0" y="174.0" font-size="11" fill="#1f2328">auf echten Plattformen (über 16 Jahre)</text>
 <rect x="738.0" y="120.0" width="228.0" height="120.0" rx="8" fill="#ffffff" stroke="#1a7f37" stroke-width="1.4"/>
-<text x="748.0" y="140.0" font-size="12.5" fill="#0f3d1e" font-weight="bold">AI Automation Architect</text>
-<text x="748.0" y="159.0" font-size="11" fill="#1f2328">Agentische Systeme mit</text>
-<text x="748.0" y="174.0" font-size="11" fill="#1f2328">LangGraph/MCP und n8n-Abläufe mit</text>
-<text x="748.0" y="189.0" font-size="11" fill="#1f2328">Leitplanken</text>
+<text x="748.0" y="140.0" font-size="12.5" fill="#0f3d1e" font-weight="bold">AI Agents &amp; Automation</text>
+<text x="748.0" y="157.0" font-size="12.5" fill="#0f3d1e" font-weight="bold">Architect</text>
+<text x="748.0" y="176.0" font-size="11" fill="#1f2328">Eigene Agenten, Skills und Plugins</text>
+<text x="748.0" y="191.0" font-size="11" fill="#1f2328">(Claude Code, Codex, MCP),</text>
+<text x="748.0" y="206.0" font-size="11" fill="#1f2328">LangGraph und n8n, mit Evals und</text>
+<text x="748.0" y="221.0" font-size="11" fill="#1f2328">menschlicher Prüfung</text>
 <rect x="16.0" y="260.0" width="968.0" height="154.0" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.4"/>
-<text x="30.0" y="283.0" font-size="13" fill="#0a3069" font-weight="bold">↗ Natürliche Erweiterung · 18 Rollen</text>
+<text x="30.0" y="283.0" font-size="13" fill="#0a3069" font-weight="bold">↗ Natürliche Erweiterung · 19 Rollen</text>
 <rect x="30.0" y="294.0" width="312.9" height="23.0" rx="11" fill="#0969da" stroke="#0969da" stroke-width="1.4"/>
 <text x="186.4" y="310.0" font-size="11.5" fill="#ffffff" font-weight="bold" text-anchor="middle">Technischer Berater (Technologie, Daten und KI)</text>
-<rect x="349.9" y="294.0" width="169.0" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
-<text x="434.4" y="310.0" font-size="11.5" fill="#1f2328" text-anchor="middle">AI Orchestration Engineer</text>
-<rect x="525.9" y="294.0" width="161.7" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
-<text x="606.7" y="310.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Systems / Rust Engineer</text>
-<rect x="694.5" y="294.0" width="163.8" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
-<text x="776.4" y="310.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Mobile Engineer (Flutter)</text>
-<rect x="30.0" y="323.0" width="131.2" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
-<text x="95.6" y="339.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Solutions Engineer</text>
-<rect x="168.2" y="323.0" width="169.0" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
-<text x="252.7" y="339.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Technical Product Builder</text>
-<rect x="344.2" y="323.0" width="121.7" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
-<text x="405.1" y="339.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Technical Trainer</text>
-<rect x="472.9" y="323.0" width="216.2" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
-<text x="581.0" y="339.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Berater für digitale Transformation</text>
-<rect x="696.2" y="323.0" width="189.0" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
-<text x="790.6" y="339.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Business / Functional Analyst</text>
-<rect x="30.0" y="352.0" width="201.5" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
-<text x="130.8" y="368.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Technische Product Operations</text>
-<rect x="238.5" y="352.0" width="153.2" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
-<text x="315.2" y="368.0" font-size="11.5" fill="#1f2328" text-anchor="middle">AI Engineer (LLM / ML)</text>
-<rect x="398.8" y="352.0" width="105.0" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
-<text x="451.3" y="368.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Data Engineer</text>
-<rect x="510.7" y="352.0" width="200.5" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
-<text x="611.0" y="368.0" font-size="11.5" fill="#1f2328" text-anchor="middle">DevSecOps / AppSec Engineer</text>
-<rect x="718.2" y="352.0" width="197.3" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
-<text x="816.9" y="368.0" font-size="11.5" fill="#1f2328" text-anchor="middle">QA Automation / Test Engineer</text>
-<rect x="30.0" y="381.0" width="114.4" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
-<text x="87.2" y="397.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Technical Writer</text>
-<rect x="151.4" y="381.0" width="264.5" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
-<text x="283.7" y="397.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Dozent / Referent / Trainer für Technologie</text>
-<rect x="422.9" y="381.0" width="202.6" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
-<text x="524.2" y="397.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Instructional Designer (EdTech)</text>
-<rect x="632.5" y="381.0" width="120.7" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
-<text x="692.8" y="397.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Technical Mentor</text>
+<rect x="349.9" y="294.0" width="212.1" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
+<text x="455.9" y="310.0" font-size="11.5" fill="#1f2328" text-anchor="middle">AI Agent / Orchestration Engineer</text>
+<rect x="568.9" y="294.0" width="161.7" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
+<text x="649.7" y="310.0" font-size="11.5" fill="#1f2328" text-anchor="middle">AI Enablement Engineer</text>
+<rect x="737.6" y="294.0" width="161.7" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
+<text x="818.4" y="310.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Systems / Rust Engineer</text>
+<rect x="30.0" y="323.0" width="163.8" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
+<text x="111.9" y="339.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Mobile Engineer (Flutter)</text>
+<rect x="200.8" y="323.0" width="131.2" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
+<text x="266.4" y="339.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Solutions Engineer</text>
+<rect x="338.9" y="323.0" width="169.0" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
+<text x="423.4" y="339.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Technical Product Builder</text>
+<rect x="514.9" y="323.0" width="121.7" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
+<text x="575.8" y="339.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Technical Trainer</text>
+<rect x="643.7" y="323.0" width="216.2" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
+<text x="751.8" y="339.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Berater für digitale Transformation</text>
+<rect x="30.0" y="352.0" width="189.0" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
+<text x="124.5" y="368.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Business / Functional Analyst</text>
+<rect x="226.0" y="352.0" width="201.5" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
+<text x="326.7" y="368.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Technische Product Operations</text>
+<rect x="434.5" y="352.0" width="153.2" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
+<text x="511.1" y="368.0" font-size="11.5" fill="#1f2328" text-anchor="middle">AI Engineer (LLM / ML)</text>
+<rect x="594.7" y="352.0" width="105.0" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
+<text x="647.2" y="368.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Data Engineer</text>
+<rect x="706.7" y="352.0" width="200.5" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
+<text x="806.9" y="368.0" font-size="11.5" fill="#1f2328" text-anchor="middle">DevSecOps / AppSec Engineer</text>
+<rect x="30.0" y="381.0" width="197.3" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
+<text x="128.7" y="397.0" font-size="11.5" fill="#1f2328" text-anchor="middle">QA Automation / Test Engineer</text>
+<rect x="234.3" y="381.0" width="114.4" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
+<text x="291.5" y="397.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Technical Writer</text>
+<rect x="355.7" y="381.0" width="264.5" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
+<text x="488.0" y="397.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Dozent / Referent / Trainer für Technologie</text>
+<rect x="627.3" y="381.0" width="202.6" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
+<text x="728.5" y="397.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Instructional Designer (EdTech)</text>
+<rect x="836.8" y="381.0" width="120.7" height="23.0" rx="11" fill="#ffffff" stroke="#0969da" stroke-width="1.4"/>
+<text x="897.2" y="397.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Technical Mentor</text>
 <rect x="16.0" y="424.0" width="968.0" height="96.0" rx="8" fill="#fbefff" stroke="#8250df" stroke-width="1.4"/>
-<text x="30.0" y="447.0" font-size="13" fill="#3b1d73" font-weight="bold">⚙️ Ergänzende Rollen · 9 Rollen</text>
+<text x="30.0" y="447.0" font-size="13" fill="#3b1d73" font-weight="bold">⚙️ Ergänzende Rollen · 10 Rollen</text>
 <rect x="30.0" y="458.0" width="155.3" height="23.0" rx="11" fill="#ffffff" stroke="#8250df" stroke-width="1.4"/>
 <text x="107.7" y="474.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Platform Engineer / IDP</text>
 <rect x="192.3" y="458.0" width="113.4" height="23.0" rx="11" fill="#ffffff" stroke="#8250df" stroke-width="1.4"/>
@@ -86,6 +90,8 @@
 <text x="287.4" y="503.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Fintech / Payments Engineer</text>
 <rect x="387.2" y="487.0" width="191.1" height="23.0" rx="11" fill="#ffffff" stroke="#8250df" stroke-width="1.4"/>
 <text x="482.8" y="503.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Developer Advocate / DevRel</text>
+<rect x="585.3" y="487.0" width="255.1" height="23.0" rx="11" fill="#ffffff" stroke="#8250df" stroke-width="1.4"/>
+<text x="712.8" y="503.0" font-size="11.5" fill="#1f2328" text-anchor="middle">Developer Experience (DevEx) Engineer</text>
 <rect x="16.0" y="530.0" width="968.0" height="36.0" rx="8" fill="#1f2328"/>
 <text x="30.0" y="553.0" font-size="13" fill="#ffffff" font-weight="bold">🧭 Management, Verwaltung und Business · 71 Rollen in 14 Bereichen</text>
 <rect x="16.0" y="574.0" width="968.0" height="264.0" rx="8" fill="#ffffff" stroke="#bf8700" stroke-width="1.4" style="stroke-width:2.5"/>

@@ -171,7 +171,7 @@ La obra práctica del perfil vive en un documento propio: software que se descar
 
 Mi formación dual —**Ingeniería en Informática y Computación + Administración de Empresas**— me permite traducir objetivos de negocio en decisiones técnicas, y restricciones técnicas en opciones comprensibles para operaciones, producto, clientes y dirección.
 
-![✅ Alcance profesional](docs/img/scope.es.b2d2ce69.svg)
+![✅ Alcance profesional](docs/img/scope.es.cff51b9f.svg)
 
 👉 **[Ver la matriz completa de cargos](PROFESIONAL_ROLES.md)** · [Gestión sin programación](docs/MANAGEMENT.md)
 

@@ -171,7 +171,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 二つの専門 —**コンピュータ・情報工学 + 経営学**— により、事業目標を技術的な判断に、技術的な制約を運用・プロダクト・顧客・経営層に分かりやすい選択肢に置き換えられます。
 
-![✅ 職務の対応範囲](docs/img/scope.ja.4028d3fd.svg)
+![✅ 職務の対応範囲](docs/img/scope.ja.91c8186f.svg)
 
 👉 **[職種マトリクス全体を見る](PROFESIONAL_ROLES.ja.md)** · [プログラミング以外の管理職](docs/MANAGEMENT.ja.md)
 

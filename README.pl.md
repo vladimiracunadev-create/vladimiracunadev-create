@@ -171,7 +171,7 @@ Praktyczna część profilu mieści się w osobnym dokumencie: oprogramowanie do
 
 Moje podwójne wykształcenie —**Inżynieria informatyczna + Zarządzanie przedsiębiorstwem**— pozwala przekładać cele biznesowe na decyzje techniczne, a ograniczenia techniczne na zrozumiałe opcje dla operacji, produktu, klientów i kierownictwa.
 
-![✅ Zakres zawodowy](docs/img/scope.pl.ca344d77.svg)
+![✅ Zakres zawodowy](docs/img/scope.pl.3d5e7b17.svg)
 
 👉 **[Zobacz pełną macierz stanowisk](PROFESIONAL_ROLES.pl.md)** · [Zarządzanie bez programowania](docs/MANAGEMENT.pl.md)
 

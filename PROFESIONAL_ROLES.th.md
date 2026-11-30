@@ -30,7 +30,7 @@
 - **E3 — ธุรกิจและการปฏิบัติการ:** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile), [Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system), [การสร้างธุรกิจ](https://github.com/vladimiracunadev-create/modern-business-creation-program), [การตลาดและการขาย](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) และ [ภาวะผู้นำระดับบริหาร](https://github.com/vladimiracunadev-create/executive-leadership-founder-program) เป็นผลิตภัณฑ์และเนื้อหาที่ตรวจสอบได้ ไม่ได้ทดแทนประสบการณ์ด้านการบริหารจัดการ
 - **E4 — โครงการ กระบวนการ และคุณภาพ:** แผนงาน, issue, ข้อกำหนด, การทดสอบ, ด่านตรวจสอบ, ตัวชี้วัด และเอกสารสำหรับกลุ่มผู้อ่านต่างๆ ที่กระจายอยู่ทั่วระบบนิเวศ
 - **E5 — ความปลอดภัยและความต่อเนื่อง:** ตระกูล RootCause, มาตรการควบคุม, SBOM, การวิเคราะห์ความเสี่ยง, ความยืดหยุ่น, เหตุการณ์ และหลักฐานที่ทำซ้ำได้
-- **E6 — ข้อมูลและ AI:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry), [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld), [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents) และการตรวจสอบย้อนกลับ/ด่านตรวจสอบโดยมนุษย์
+- **E6 — ข้อมูลและ AI:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry), [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld), [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents), [Claude Skills Toolkit](https://github.com/vladimiracunadev-create/claude-skills-toolkit), [Codex Skills Toolkit](https://github.com/vladimiracunadev-create/codex-skills-toolkit), [Agentic Plugins Toolkit](https://github.com/vladimiracunadev-create/agentic-plugins-toolkit) และการตรวจสอบย้อนกลับ/ด่านตรวจสอบโดยมนุษย์
 - **E7 — การศึกษา:** 22 โปรแกรม, 22,915 คาบเรียน, เส้นทางการเรียนตามบทบาท, ห้องปฏิบัติการ, คู่มือ, พอร์ทัลออฟไลน์ และเนื้อหาหลายรูปแบบ สิ่งนี้พิสูจน์การออกแบบและการผลิตสื่อการเรียนรู้ ส่วนการสอนอย่างเป็นทางการและผลลัพธ์การเรียนรู้ต้องมีหลักฐานแยกต่างหาก
 - **E8 — การเงินและการควบคุม:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, ตัวชี้วัด และการตรวจสอบย้อนกลับ เป็นหลักฐานของความรู้ที่นำไปประยุกต์ในผลงาน ไม่ใช่ความรับผิดชอบด้านการเงินขององค์กร
 
@@ -43,15 +43,15 @@
 | สถาปนิกโซลูชัน | ออกแบบระบบแบบโมดูล ขยายได้ และคำนึงถึงการพัฒนาต่อ |
 | Legacy Modernization Architect | ปรับระบบเดิมจริง (PHP 5.x→8.x ปรับโครงสร้างทีละส่วนโดยไม่หยุดการทำงาน) |
 | Senior Full-Stack / Tech Lead | สถาปัตยกรรม การลงมือทำ และมาตรฐานบนแพลตฟอร์มจริง (กว่า 16 ปี) |
-| AI Automation Architect | ระบบเอเจนต์ด้วย LangGraph/MCP และโฟลว์ n8n ที่มีแนวป้องกัน |
+| AI Agents & Automation Architect | เอเจนต์ สกิล และปลั๊กอินที่พัฒนาเอง (Claude Code, Codex, MCP), LangGraph และ n8n พร้อมการประเมินผลและการตรวจสอบ โดยมนุษย์ |
 
 ## ↗ การขยายตามธรรมชาติ
 
-**ที่ปรึกษาด้านเทคนิค (เทคโนโลยี ข้อมูล และ AI)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **ที่ปรึกษาการเปลี่ยนผ่านสู่ดิจิทัล** · **Business / Functional Analyst** · **Product Operations ด้านเทคนิค** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **อาจารย์ / วิทยากร / ผู้สอนเทคโนโลยี** · **Instructional Designer (EdTech)** · **Technical Mentor**
+**ที่ปรึกษาด้านเทคนิค (เทคโนโลยี ข้อมูล และ AI)** · **AI Agent / Orchestration Engineer** · **AI Enablement Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **ที่ปรึกษาการเปลี่ยนผ่านสู่ดิจิทัล** · **Business / Functional Analyst** · **Product Operations ด้านเทคนิค** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **อาจารย์ / วิทยากร / ผู้สอนเทคโนโลยี** · **Instructional Designer (EdTech)** · **Technical Mentor**
 
 ## ⚙️ ขอบเขตเสริม
 
-Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · SRE ของแอปพลิเคชัน · Automation Engineer · ที่ปรึกษาเทคนิคเชิงพาณิชย์ · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · SRE ของแอปพลิเคชัน · Automation Engineer · ที่ปรึกษาเทคนิคเชิงพาณิชย์ · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel · Developer Experience (DevEx) Engineer
 
 <!-- TECH:END -->
 

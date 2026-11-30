@@ -20,7 +20,7 @@ r_arch|Arquitecto de Soluciones
 d1|Diseño de sistemas modulares, escalables y con criterio evolutivo
 d2|Evolución real de legado (PHP 5.x→8.x, refactor incremental sin cortar operación)
 d3|Arquitectura, ejecución y estándares en plataformas reales (+16 años)
-d4|Sistemas agénticos con LangGraph/MCP y flujos n8n con guardrails
+d4|Agentes, skills y plugins propios (Claude Code, Codex, MCP), LangGraph y n8n, con evaluaciones y validación humana
 r_advisor|Asesor Técnico (tecnología, datos e IA)
 r_dtc|Consultor de Transformación Digital
 r_pops|Product Operations Técnico

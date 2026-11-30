@@ -30,7 +30,7 @@
 - **E3 — 비즈니스와 운영:** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile), [Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system), [창업](https://github.com/vladimiracunadev-create/modern-business-creation-program), [마케팅과 영업](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program), [경영진 리더십](https://github.com/vladimiracunadev-create/executive-leadership-founder-program). 검증 가능한 제품과 콘텐츠이며, 관리 경력을 대체하지 않습니다.
 - **E4 — 프로젝트, 프로세스, 품질:** 로드맵, 이슈, 명세서, 테스트, 게이트, 지표, 그리고 생태계 전반에 흩어져 있는 독자별 문서.
 - **E5 — 보안과 연속성:** RootCause 제품군, 통제, SBOM, 리스크 분석, 복원력, 인시던트, 재현 가능한 증거.
-- **E6 — 데이터와 AI:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry), [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld), [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents), 추적성과 사람 승인 게이트.
+- **E6 — 데이터와 AI:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry), [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld), [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents), [Claude Skills Toolkit](https://github.com/vladimiracunadev-create/claude-skills-toolkit), [Codex Skills Toolkit](https://github.com/vladimiracunadev-create/codex-skills-toolkit), [Agentic Plugins Toolkit](https://github.com/vladimiracunadev-create/agentic-plugins-toolkit), 추적성과 사람 승인 게이트.
 - **E7 — 교육:** 22개 프로그램, 22,915개 수업, 역할별 학습 경로, 실습, 매뉴얼, 오프라인 포털, 다중 형식 콘텐츠. 교육 설계와 제작을 입증하며, 공식 강의와 학습 성과에는 별도의 증거가 필요합니다.
 - **E8 — 재무와 통제:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, 지표, 추적성. 산출물에 나타난 응용 지식의 증거이며, 기업 재무 책임이 아닙니다.
 
@@ -43,15 +43,15 @@
 | 솔루션 아키텍트 | 모듈식으로 확장 가능하고 발전을 고려한 시스템 설계 |
 | Legacy Modernization Architect | 레거시의 실제 전환(PHP 5.x→8.x, 운영 중단 없는 점진적 리팩터링) |
 | Senior Full-Stack / Tech Lead | 실제 플랫폼의 아키텍처, 실행, 표준(16년 이상) |
-| AI Automation Architect | LangGraph/MCP 에이전트 시스템과 가드레일을 갖춘 n8n 흐름 |
+| AI Agents & Automation Architect | 직접 만든 에이전트·스킬·플러그인(Claude Code, Codex, MCP), LangGraph와 n8n, 평가와 사람의 검증 포함 |
 
 ## ↗ 자연스러운 확장
 
-**기술 자문역(기술·데이터·AI)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **디지털 전환 컨설턴트** · **Business / Functional Analyst** · **기술 Product Operations** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **기술 교원 / 강연자 / 강사** · **Instructional Designer (EdTech)** · **Technical Mentor**
+**기술 자문역(기술·데이터·AI)** · **AI Agent / Orchestration Engineer** · **AI Enablement Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **디지털 전환 컨설턴트** · **Business / Functional Analyst** · **기술 Product Operations** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **기술 교원 / 강연자 / 강사** · **Instructional Designer (EdTech)** · **Technical Mentor**
 
 ## ⚙️ 보완 범위
 
-Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · 애플리케이션 SRE · Automation Engineer · 기술 영업 컨설턴트 · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · 애플리케이션 SRE · Automation Engineer · 기술 영업 컨설턴트 · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel · Developer Experience (DevEx) Engineer
 
 <!-- TECH:END -->
 

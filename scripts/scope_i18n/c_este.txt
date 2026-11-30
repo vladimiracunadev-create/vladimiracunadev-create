@@ -20,7 +20,7 @@ r_arch|Architekt rozwiązań
 d1|Projektowanie modułowych, skalowalnych systemów z myślą o rozwoju
 d2|Rzeczywista modernizacja starszych systemów (PHP 5.x→8.x, stopniowy refaktoring bez przerywania pracy)
 d3|Architektura, realizacja i standardy na rzeczywistych platformach (ponad 16 lat)
-d4|Systemy agentowe z LangGraph/MCP i przepływy n8n z zabezpieczeniami
+d4|Własne agenty, skille i wtyczki (Claude Code, Codex, MCP), LangGraph i n8n, z ewaluacjami i weryfikacją przez człowieka
 r_advisor|Doradca techniczny (technologia, dane i AI)
 r_dtc|Konsultant ds. transformacji cyfrowej
 r_pops|Techniczne Product Operations
@@ -51,7 +51,7 @@ r_arch|Архитектор решений
 d1|Проектирование модульных масштабируемых систем с расчётом на развитие
 d2|Реальное обновление унаследованных систем (PHP 5.x→8.x, постепенный рефакторинг без остановки работы)
 d3|Архитектура, реализация и стандарты на реальных платформах (16+ лет)
-d4|Агентные системы на LangGraph/MCP и потоки n8n с защитными ограничениями
+d4|Собственные агенты, навыки и плагины (Claude Code, Codex, MCP), LangGraph и n8n, с проверками и контролем человека
 r_advisor|Технический советник (технологии, данные и ИИ)
 r_dtc|Консультант по цифровой трансформации
 r_pops|Технический Product Operations
@@ -82,7 +82,7 @@ r_arch|Архітектор рішень
 d1|Проєктування модульних масштабованих систем з розрахунком на розвиток
 d2|Реальне оновлення успадкованих систем (PHP 5.x→8.x, поступовий рефакторинг без зупинки роботи)
 d3|Архітектура, реалізація та стандарти на реальних платформах (16+ років)
-d4|Агентні системи на LangGraph/MCP і потоки n8n із запобіжниками
+d4|Власні агенти, навички та плагіни (Claude Code, Codex, MCP), LangGraph і n8n, з оцінюванням і перевіркою людиною
 r_advisor|Технічний радник (технології, дані та ШІ)
 r_dtc|Консультант із цифрової трансформації
 r_pops|Технічний Product Operations
@@ -113,7 +113,7 @@ r_arch|Αρχιτέκτονας λύσεων
 d1|Σχεδίαση αρθρωτών, κλιμακώσιμων συστημάτων με προοπτική εξέλιξης
 d2|Πραγματική εξέλιξη παλαιών συστημάτων (PHP 5.x→8.x, σταδιακή αναδόμηση χωρίς διακοπή λειτουργίας)
 d3|Αρχιτεκτονική, υλοποίηση και πρότυπα σε πραγματικές πλατφόρμες (16+ χρόνια)
-d4|Συστήματα με πράκτορες σε LangGraph/MCP και ροές n8n με δικλίδες ασφαλείας
+d4|Δικοί μου πράκτορες, skills και plugins (Claude Code, Codex, MCP), LangGraph και n8n, με αξιολογήσεις και ανθρώπινο έλεγχο
 r_advisor|Τεχνικός σύμβουλος (τεχνολογία, δεδομένα και ΤΝ)
 r_dtc|Σύμβουλος ψηφιακού μετασχηματισμού
 r_pops|Τεχνικό Product Operations
@@ -144,7 +144,7 @@ r_arch|Kiến trúc sư giải pháp
 d1|Thiết kế hệ thống mô-đun, mở rộng được và tính đến sự tiến hóa
 d2|Hiện đại hóa hệ thống cũ trên thực tế (PHP 5.x→8.x, tái cấu trúc từng bước không dừng vận hành)
 d3|Kiến trúc, triển khai và tiêu chuẩn trên nền tảng thực (hơn 16 năm)
-d4|Hệ thống tác nhân với LangGraph/MCP và luồng n8n có rào chắn
+d4|Tác nhân, skill và plugin tự xây dựng (Claude Code, Codex, MCP), LangGraph và n8n, có đánh giá và con người kiểm duyệt
 r_advisor|Cố vấn kỹ thuật (công nghệ, dữ liệu và AI)
 r_dtc|Chuyên gia tư vấn chuyển đổi số
 r_pops|Product Operations kỹ thuật

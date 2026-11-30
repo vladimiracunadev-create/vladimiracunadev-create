@@ -30,7 +30,7 @@
 - **E3 — व्यवसाय और संचालन:** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile), [Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system), [व्यवसाय निर्माण](https://github.com/vladimiracunadev-create/modern-business-creation-program), [मार्केटिंग और बिक्री](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) और [कार्यकारी नेतृत्व](https://github.com/vladimiracunadev-create/executive-leadership-founder-program)। ये सत्यापन योग्य उत्पाद और सामग्री हैं; ये प्रबंधन अनुभव का स्थान नहीं लेते।
 - **E4 — परियोजनाएँ, प्रक्रियाएँ और गुणवत्ता:** रोडमैप, issues, विनिर्देश, परीक्षण, गेट, मीट्रिक और पूरे इकोसिस्टम में फैला पाठक-वर्ग के अनुसार प्रलेखन।
 - **E5 — सुरक्षा और निरंतरता:** RootCause परिवार, नियंत्रण, SBOM, जोखिम विश्लेषण, सुदृढ़ता, घटनाएँ और पुनरुत्पादन योग्य प्रमाण।
-- **E6 — डेटा और AI:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry), [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld), [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents) और पता लगाने की क्षमता/मानवीय गेट।
+- **E6 — डेटा और AI:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry), [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld), [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents), [Claude Skills Toolkit](https://github.com/vladimiracunadev-create/claude-skills-toolkit), [Codex Skills Toolkit](https://github.com/vladimiracunadev-create/codex-skills-toolkit), [Agentic Plugins Toolkit](https://github.com/vladimiracunadev-create/agentic-plugins-toolkit) और पता लगाने की क्षमता/मानवीय गेट।
 - **E7 — शिक्षा:** 22 कार्यक्रम, 22,915 कक्षाएँ, भूमिका-आधारित मार्ग, लैब, मैनुअल, ऑफ़लाइन पोर्टल और बहु-प्रारूप सामग्री। यह शैक्षिक डिज़ाइन और निर्माण को प्रमाणित करता है; औपचारिक शिक्षण और सीखने के परिणामों के लिए अलग प्रमाण चाहिए।
 - **E8 — वित्त और नियंत्रण:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, मीट्रिक और पता लगाने की क्षमता। ये कृतियों में लागू किए गए ज्ञान के प्रमाण हैं, कॉर्पोरेट वित्तीय ज़िम्मेदारी नहीं।
 
@@ -43,15 +43,15 @@
 | सॉल्यूशन आर्किटेक्ट | मॉड्यूलर, विस्तार योग्य और विकास को ध्यान में रखने वाली प्रणालियों का डिज़ाइन |
 | Legacy Modernization Architect | पुरानी प्रणालियों का वास्तविक आधुनिकीकरण (PHP 5.x→8.x, संचालन रोके बिना क्रमिक रीफ़ैक्टरिंग) |
 | Senior Full-Stack / Tech Lead | वास्तविक प्लेटफ़ॉर्म पर आर्किटेक्चर, क्रियान्वयन और मानक (16+ वर्ष) |
-| AI Automation Architect | LangGraph/MCP वाली एजेंट प्रणालियाँ और सुरक्षा-सीमाओं वाले n8n प्रवाह |
+| AI Agents & Automation Architect | अपने बनाए एजेंट, स्किल और प्लगइन (Claude Code, Codex, MCP), LangGraph और n8n, मूल्यांकन और मानवीय जाँच के साथ |
 
 ## ↗ स्वाभाविक विस्तार
 
-**तकनीकी सलाहकार (प्रौद्योगिकी, डेटा और AI)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **डिजिटल परिवर्तन सलाहकार** · **Business / Functional Analyst** · **तकनीकी Product Operations** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **प्रौद्योगिकी शिक्षक / वक्ता / प्रशिक्षक** · **Instructional Designer (EdTech)** · **Technical Mentor**
+**तकनीकी सलाहकार (प्रौद्योगिकी, डेटा और AI)** · **AI Agent / Orchestration Engineer** · **AI Enablement Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **डिजिटल परिवर्तन सलाहकार** · **Business / Functional Analyst** · **तकनीकी Product Operations** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **प्रौद्योगिकी शिक्षक / वक्ता / प्रशिक्षक** · **Instructional Designer (EdTech)** · **Technical Mentor**
 
 ## ⚙️ पूरक दायरा
 
-Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · एप्लिकेशन SRE · Automation Engineer · तकनीकी-व्यावसायिक सलाहकार · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · एप्लिकेशन SRE · Automation Engineer · तकनीकी-व्यावसायिक सलाहकार · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel · Developer Experience (DevEx) Engineer
 
 <!-- TECH:END -->
 
