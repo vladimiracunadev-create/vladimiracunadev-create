@@ -17,7 +17,7 @@
 <!-- STATS:START -->
 [![Repos públicos](https://img.shields.io/badge/repos%20p%C3%BAblicos-69-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Releases publicadas](https://img.shields.io/badge/releases%20publicadas-178-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Lenguajes](https://img.shields.io/badge/lenguajes%20principales-10-0366d6?style=for-the-badge)](#-el-ecosistema-de-un-vistazo)
+[![Lenguajes](https://img.shields.io/badge/lenguajes%20principales-10-0366d6?style=for-the-badge)](#ecosystem)
 [![Clases](https://img.shields.io/badge/clases%20de%20curr%C3%ADculo-22915-3fb950?style=for-the-badge)](docs/ECOSYSTEM.md#curricula)
 [![Forks recibidos](https://img.shields.io/badge/forks%20recibidos-3-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Forks de terceros](https://img.shields.io/badge/forks%20de%20terceros-65-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.md#forks)
@@ -31,8 +31,8 @@
 
 [🧭 Por dónde empezar](docs/START_HERE.md) ·
 [🌐 Portafolio (22 idiomas)](https://vladimiracunadev-create.github.io/) ·
-[🧩 Ecosistema](#-el-ecosistema-de-un-vistazo) ·
-[🛠️ Stack tecnológico](#-stack-tecnológico) ·
+[🧩 Ecosistema](#ecosystem) ·
+[🛠️ Stack tecnológico](#stack) ·
 [⚡ Evalúame en 10 minutos](docs/guides/TECH_LEAD.md) ·
 [✅ Alcance profesional](#scope) ·
 [🧭 Gestión sin programación](docs/MANAGEMENT.md) ·
@@ -88,6 +88,8 @@ No es «un repo»: es un ecosistema con estándares comunes.
 | 🔒 **Telemetría** | Cero en los productos forenses y en Empresa Operativa Chile — verificada en cada build (sin permiso `INTERNET` en Android) |
 | 🌐 **Sitios publicados** | **58 sitios** en GitHub Pages —57 landings, una por producto, programa o navegador del ecosistema, más el portafolio— cada uno desplegado desde su propio repositorio · los 58 comprobados con respuesta `200` |
 
+<a id="stack"></a>
+
 ## 🛠️ Stack tecnológico
 
 Tecnologías detectadas en los repositorios públicos (manifiestos, dependencias, contenedores y código), agrupadas por área. Aparecer en un repositorio —incluidos laboratorios y currículos— es evidencia de uso, no una afirmación de años de experiencia productiva.
@@ -123,6 +125,8 @@ Tecnologías detectadas en los repositorios públicos (manifiestos, dependencias
 **Tecnologías de publicación**
 
 <sub>Cloudflare (trabajo personal) · Vercel (hackatón NASA Space Apps) · AWS (webs operativas, asociadas a GitLab) · GitHub Pages</sub>
+
+<a id="ecosystem"></a>
 
 ## 🗺️ El ecosistema de un vistazo
 

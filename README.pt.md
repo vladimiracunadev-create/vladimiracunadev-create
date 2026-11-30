@@ -17,7 +17,7 @@
 <!-- STATS:START -->
 [![Repositórios públicos](https://img.shields.io/badge/reposit%C3%B3rios%20p%C3%BAblicos-69-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Releases publicadas](https://img.shields.io/badge/releases%20publicadas-178-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Linguagens](https://img.shields.io/badge/linguagens%20principais-10-0366d6?style=for-the-badge)](#-ecossistema-em-uma-visão)
+[![Linguagens](https://img.shields.io/badge/linguagens%20principais-10-0366d6?style=for-the-badge)](#ecosystem)
 [![Aulas](https://img.shields.io/badge/aulas%20de%20curr%C3%ADculo-22915-3fb950?style=for-the-badge)](docs/ECOSYSTEM.pt.md#curricula)
 [![Forks recebidos](https://img.shields.io/badge/forks%20recebidos-3-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Forks de terceiros](https://img.shields.io/badge/forks%20de%20terceiros-65-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.pt.md#forks)
@@ -31,8 +31,8 @@
 
 [🧭 Por onde começar](docs/START_HERE.pt.md) ·
 [🌐 Portfólio (22 idiomas)](https://vladimiracunadev-create.github.io/) ·
-[🧩 Ecossistema](#-ecossistema-em-uma-visão) ·
-[🛠️ Stack tecnológico](#-stack-tecnológico) ·
+[🧩 Ecossistema](#ecosystem) ·
+[🛠️ Stack tecnológico](#stack) ·
 [⚡ Avalie-me em 10 minutos](docs/guides/TECH_LEAD.pt.md) ·
 [✅ Alcance profissional](#scope) ·
 [🧭 Gestão sem programação](docs/MANAGEMENT.pt.md) ·
@@ -87,6 +87,8 @@ Não é “um repo”: é um ecossistema com padrões comuns.
 | 🔒 **Telemetria** | Zero nos produtos forenses e em Empresa Operativa Chile — verificada em cada build (sem permissão `INTERNET` no Android) |
 | 🌐 **Sites publicados** | **58 sites** no GitHub Pages —57 landings, uma por produto, programa ou navegador do ecossistema, mais o portfólio— todos implantados a partir do próprio repositório · os 58 verificados com resposta `200` |
 
+<a id="stack"></a>
+
 ## 🛠️ Stack tecnológico
 
 Tecnologias detectadas nos repositórios públicos (manifestos, dependências, contêineres e código), agrupadas por área. Aparecer em um repositório —incluindo laboratórios e currículos— é evidência de uso, não uma afirmação de anos de experiência em produção.
@@ -122,6 +124,8 @@ Tecnologias detectadas nos repositórios públicos (manifestos, dependências, c
 **Tecnologias de publicação**
 
 <sub>Cloudflare (trabalho pessoal) · Vercel (hackathon NASA Space Apps) · AWS (sites operacionais, associados ao GitLab) · GitHub Pages</sub>
+
+<a id="ecosystem"></a>
 
 ## 🗺️ Ecossistema Em Uma Visão
 

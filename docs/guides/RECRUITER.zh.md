@@ -21,7 +21,7 @@
 
 ## 要点速览
 
-- **主要技术栈：**PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter · AWS · Terraform · Kubernetes · Docker · n8n · LangGraph/MCP。按领域的详情见[技术栈](../../README.zh.md#-技术栈)。
+- **主要技术栈：**PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter · AWS · Terraform · Kubernetes · Docker · n8n · LangGraph/MCP。按领域的详情见[技术栈](../../README.zh.md#stack)。
 - **方式：**远程或混合，视项目而定。
 - **简历：**[作品集](https://vladimiracunadev-create.github.io/)提供 22 种语言的 PDF。
 

@@ -17,7 +17,7 @@
 <!-- STATS:START -->
 [![Public repos](https://img.shields.io/badge/public%20repos-69-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Published releases](https://img.shields.io/badge/published%20releases-178-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#bir-bakışta-ekosistem)
+[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ecosystem)
 [![Classes](https://img.shields.io/badge/curriculum%20classes-22915-3fb950?style=for-the-badge)](docs/ECOSYSTEM.tr.md#curricula)
 [![Forks received](https://img.shields.io/badge/forks%20received-3-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Third-party forks](https://img.shields.io/badge/third-party%20forks-65-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.tr.md#forks)
@@ -31,8 +31,8 @@
 
 [🧭 Nereden başlamalı](docs/START_HERE.tr.md) ·
 [🌐 Portfolio (22 languages)](https://vladimiracunadev-create.github.io/) ·
-[🧩 Ecosystem](#bir-bakışta-ekosistem) ·
-[🛠️ Teknoloji yığını](#-teknoloji-yığını) ·
+[🧩 Ecosystem](#ecosystem) ·
+[🛠️ Teknoloji yığını](#stack) ·
 [⚡ Evaluate me in 10 minutes](docs/guides/TECH_LEAD.tr.md) ·
 [✅ Profesyonel kapsam](#scope) ·
 [🧭 Non-coding management](docs/MANAGEMENT.tr.md) ·
@@ -88,6 +88,8 @@ Bu “bir repo” değil: paylaşılan standartlarla bir ekosistemdir.
 | 🔒 **Telemetri** | Adli ürünler ve Empresa Operativa Chile'de Sıfır telemetri - her binada doğrulandı (no Android`INTERNET`İzin) |
 | 🌐 **Yayınlanmış siteleri** | **58 GitHub Pages siteleri**-57 iniş, bir ürün, program veya ekosistem navigator, artı portföy - her biri kendi depolarından dağıtıldı·58 kişi HTTP ile doğrulandı`200` |
 
+<a id="stack"></a>
+
 ## 🛠️ Teknoloji yığını
 
 Herkese açık depolarda tespit edilen teknolojiler (manifestolar, bağımlılıklar, konteynerler ve kod), alanlara göre gruplanmıştır. Bir depoda yer almak —laboratuvarlar ve müfredatlar dahil— kullanım kanıtıdır, yıllarca üretim deneyimi iddiası değildir.
@@ -123,6 +125,8 @@ Herkese açık depolarda tespit edilen teknolojiler (manifestolar, bağımlılı
 **Yayınlama teknolojileri**
 
 <sub>Cloudflare (kişisel çalışma) · Vercel (NASA Space Apps hackathon'u) · AWS (GitLab ile ilişkili operasyonel web siteleri) · GitHub Pages</sub>
+
+<a id="ecosystem"></a>
 
 ## 🗺️Bir bakışta ekosistem
 

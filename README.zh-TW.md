@@ -17,7 +17,7 @@
 <!-- STATS:START -->
 [![Public repos](https://img.shields.io/badge/public%20repos-69-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Published releases](https://img.shields.io/badge/published%20releases-178-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#生態系統一一)
+[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ecosystem)
 [![Classes](https://img.shields.io/badge/curriculum%20classes-22915-3fb950?style=for-the-badge)](docs/ECOSYSTEM.zh-TW.md#curricula)
 [![Forks received](https://img.shields.io/badge/forks%20received-3-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Third-party forks](https://img.shields.io/badge/third-party%20forks-65-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.zh-TW.md#forks)
@@ -31,8 +31,8 @@
 
 [🧭 從哪裡開始](docs/START_HERE.zh-TW.md) ·
 [🌐 Portfolio (22 languages)](https://vladimiracunadev-create.github.io/) ·
-[🧩 Ecosystem](#生態系統一一) ·
-[🛠️ 技術堆疊](#-技術堆疊) ·
+[🧩 Ecosystem](#ecosystem) ·
+[🛠️ 技術堆疊](#stack) ·
 [⚡ Evaluate me in 10 minutes](docs/guides/TECH_LEAD.zh-TW.md) ·
 [✅ 專業範圍](#scope) ·
 [🧭 Non-coding management](docs/MANAGEMENT.zh-TW.md) ·
@@ -88,6 +88,8 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 | 🔒 **遙測** | 法證產品和智利企業的零遙測——在每個建築中都得到核實(無Android)`INTERNET`許可權) |
 | 🌐 **出版網站** | **58個基特胡佈網頁網站**-57次著陸,每件產品、程式或生態系統導航員一次,加上組合——從自己的儲存庫部署·全部58個已與HTTP核實`200` |
 
+<a id="stack"></a>
+
 ## 🛠️ 技術堆疊
 
 在公開儲存庫中偵測到的技術（清單檔、相依套件、容器與程式碼），依領域分組。出現在某個儲存庫中——包括實驗室與課程——是使用的證據，而非多年正式環境經驗的聲明。
@@ -123,6 +125,8 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 **釋出技術**
 
 <sub>Cloudflare (個人工作) · Vercel (NASA Space Apps 駭客松) · AWS (與 GitLab 相關的運營網站) · GitHub Pages</sub>
+
+<a id="ecosystem"></a>
 
 ## 🗺️生態系統一一
 

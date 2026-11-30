@@ -17,7 +17,7 @@
 <!-- STATS:START -->
 [![Public repos](https://img.shields.io/badge/public%20repos-69-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Published releases](https://img.shields.io/badge/published%20releases-178-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ภาพรวมระบบนิเวศ)
+[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ecosystem)
 [![Classes](https://img.shields.io/badge/curriculum%20classes-22915-3fb950?style=for-the-badge)](docs/ECOSYSTEM.th.md#curricula)
 [![Forks received](https://img.shields.io/badge/forks%20received-3-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Third-party forks](https://img.shields.io/badge/third-party%20forks-65-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.th.md#forks)
@@ -31,8 +31,8 @@
 
 [🧭 เริ่มต้นที่ไหน](docs/START_HERE.th.md) ·
 [🌐 Portfolio (22 languages)](https://vladimiracunadev-create.github.io/) ·
-[🧩 Ecosystem](#ภาพรวมระบบนิเวศ) ·
-[🛠️ เทคโนโลยีสแตก](#-เทคโนโลยีสแตก) ·
+[🧩 Ecosystem](#ecosystem) ·
+[🛠️ เทคโนโลยีสแตก](#stack) ·
 [⚡ Evaluate me in 10 minutes](docs/guides/TECH_LEAD.th.md) ·
 [✅ ขอบเขตวิชาชีพ](#scope) ·
 [🧭 Non-coding management](docs/MANAGEMENT.th.md) ·
@@ -88,6 +88,8 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 | 🔒 **เส้นพริ้วไหว** | ซีโร่โทรเมชันในผลิตภัณฑ์นิติเวช และเอ็มพริซา โอเปราตีวา ชิลี — ได้รับการยืนยันในทุกอาคาร (โน อันดรอยด์)`INTERNET`อนุญาต |
 | 🌐 **เผยแพร่เว็บไซต์** | **58 เว็บไซต์ GitHub Pages**-57 เครื่องลงจอด 1 เครื่อง ต่อผลิตภัณฑ์ โปรแกรม หรือระบบนําทางระบบนิเวศ รวมกับชุดผลงาน แต่ละอันใช้จากคลังเก็บ·ทั้ง 58 คนตรวจสอบกับ HTTP`200` |
 
+<a id="stack"></a>
+
 ## 🛠️ เทคโนโลยีสแตก
 
 เทคโนโลยีที่ตรวจพบในคลังสาธารณะ (ไฟล์ manifest, ไลบรารีที่พึ่งพา, คอนเทนเนอร์ และโค้ด) จัดกลุ่มตามด้าน การปรากฏในคลังใด ๆ — รวมห้องปฏิบัติการและหลักสูตร — เป็นหลักฐานการใช้งาน ไม่ใช่การอ้างประสบการณ์ใช้งานจริงหลายปี
@@ -123,6 +125,8 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 **เทคโนโลยีการเผยแพร่**
 
 <sub>Cloudflare (งานส่วนตัว) · Vercel (แฮกกาธอน NASA Space Apps) · AWS (เว็บไซต์ที่ใช้งานจริง เชื่อมกับ GitLab) · GitHub Pages</sub>
+
+<a id="ecosystem"></a>
 
 ## 🗺️ภาพรวมระบบนิเวศ
 

@@ -21,7 +21,7 @@
 
 ## Коротко о главном
 
-- **Основной стек:** PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter · AWS · Terraform · Kubernetes · Docker · n8n · LangGraph/MCP. Подробности по областям — в [Технологический стек](../../README.ru.md#-технологический-стек).
+- **Основной стек:** PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter · AWS · Terraform · Kubernetes · Docker · n8n · LangGraph/MCP. Подробности по областям — в [Технологический стек](../../README.ru.md#stack).
 - **Формат:** удалённо или гибридно, в зависимости от проекта.
 - **Резюме:** [портфолио](https://vladimiracunadev-create.github.io/) предлагает PDF на 22 языках.
 

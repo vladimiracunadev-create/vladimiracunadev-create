@@ -21,7 +21,7 @@ Pełna klasyfikacja (udokumentowane doświadczenie, kompetencja przenośna, moż
 
 ## Szybkie fakty
 
-- **Główny stack:** PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter · AWS · Terraform · Kubernetes · Docker · n8n · LangGraph/MCP. Szczegóły według obszarów w [Stos technologiczny](../../README.pl.md#-stos-technologiczny).
+- **Główny stack:** PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter · AWS · Terraform · Kubernetes · Docker · n8n · LangGraph/MCP. Szczegóły według obszarów w [Stos technologiczny](../../README.pl.md#stack).
 - **Tryb:** zdalnie lub hybrydowo, zależnie od projektu.
 - **CV:** [portfolio](https://vladimiracunadev-create.github.io/) oferuje pliki PDF w 22 językach.
 

@@ -17,7 +17,7 @@
 <!-- STATS:START -->
 [![Repository pubblici](https://img.shields.io/badge/repository%20pubblici-69-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Release pubblicate](https://img.shields.io/badge/release%20pubblicate-178-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Linguaggi](https://img.shields.io/badge/linguaggi%20principali-10-0366d6?style=for-the-badge)](#-ecosistema-in-sintesi)
+[![Linguaggi](https://img.shields.io/badge/linguaggi%20principali-10-0366d6?style=for-the-badge)](#ecosystem)
 [![Classi](https://img.shields.io/badge/classi%20curricolari-22915-3fb950?style=for-the-badge)](docs/ECOSYSTEM.it.md#curricula)
 [![Fork ricevuti](https://img.shields.io/badge/fork%20ricevuti-3-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Fork di terzi](https://img.shields.io/badge/fork%20di%20terzi-65-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.it.md#forks)
@@ -31,8 +31,8 @@
 
 [🧭 Da dove iniziare](docs/START_HERE.it.md) ·
 [🌐 Portfolio (22 lingue)](https://vladimiracunadev-create.github.io/) ·
-[🧩 Ecosistema](#-ecosistema-in-sintesi) ·
-[🛠️ Stack tecnologico](#-stack-tecnologico) ·
+[🧩 Ecosistema](#ecosystem) ·
+[🛠️ Stack tecnologico](#stack) ·
 [⚡ Valutami in 10 minuti](docs/guides/TECH_LEAD.it.md) ·
 [✅ Ambito professionale](#scope) ·
 [🧭 Gestione senza programmazione](docs/MANAGEMENT.it.md) ·
@@ -87,6 +87,8 @@ Non è “un repo”: è un ecosistema con standard comuni.
 | 🔒 **Telemetria** | Zero nei prodotti forensi e in Empresa Operativa Chile — verificata in ogni build (senza permesso Android `INTERNET`) |
 | 🌐 **Siti pubblicati** | **58 siti** su GitHub Pages —57 landing, una per prodotto, programma o navigatore dell'ecosistema, più il portfolio— tutti distribuiti dal proprio repository · tutti verificati con risposta `200` |
 
+<a id="stack"></a>
+
 ## 🛠️ Stack tecnologico
 
 Tecnologie rilevate nei repository pubblici (manifest, dipendenze, container e codice), raggruppate per area. Comparire in un repository —inclusi laboratori e curricula— è evidenza di utilizzo, non un'affermazione di anni di esperienza in produzione.
@@ -122,6 +124,8 @@ Tecnologie rilevate nei repository pubblici (manifest, dipendenze, container e c
 **Tecnologie di pubblicazione**
 
 <sub>Cloudflare (lavoro personale) · Vercel (hackathon NASA Space Apps) · AWS (siti operativi, legati a GitLab) · GitHub Pages</sub>
+
+<a id="ecosystem"></a>
 
 ## 🗺️ Ecosistema In Sintesi
 

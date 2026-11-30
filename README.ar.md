@@ -17,7 +17,7 @@
 <!-- STATS:START -->
 [![Public repos](https://img.shields.io/badge/public%20repos-69-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Published releases](https://img.shields.io/badge/published%20releases-178-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#النظام-الإيكولوجي-في-غلاف)
+[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ecosystem)
 [![Classes](https://img.shields.io/badge/curriculum%20classes-22915-3fb950?style=for-the-badge)](docs/ECOSYSTEM.ar.md#curricula)
 [![Forks received](https://img.shields.io/badge/forks%20received-3-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Third-party forks](https://img.shields.io/badge/third-party%20forks-65-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.ar.md#forks)
@@ -31,8 +31,8 @@
 
 [🧭 من أين تبدأ](docs/START_HERE.ar.md) ·
 [🌐 Portfolio (22 languages)](https://vladimiracunadev-create.github.io/) ·
-[🧩 Ecosystem](#النظام-الإيكولوجي-في-غلاف) ·
-[🛠️ المكدس التقني](#-المكدس-التقني) ·
+[🧩 Ecosystem](#ecosystem) ·
+[🛠️ المكدس التقني](#stack) ·
 [⚡ Evaluate me in 10 minutes](docs/guides/TECH_LEAD.ar.md) ·
 [✅ النطاق المهني](#scope) ·
 [🧭 Non-coding management](docs/MANAGEMENT.ar.md) ·
@@ -88,6 +88,8 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 | 🔒 **التلف** | عدم إجراء أي قياس عن بعد في منتجات الطب الشرعي والإمبريسا أوبيراتيفا شيلي - تحقق من كل بناء (لا أندرويد)`INTERNET`إذن) |
 | 🌐 **المواقع المنشورة** | **58 موقعاً لصفحة جيب**- 57 هبوطاً، واحد لكل منتج أو برنامج أو ملاح للنظم الإيكولوجية، بالإضافة إلى حافظة كل منها من مستودعها الخاص·جميع الـ 58 تم التحقق منها`200` |
 
+<a id="stack"></a>
+
 ## 🛠️ المكدس التقني
 
 تقنيات رُصدت في المستودعات العامة (ملفات التعريف والاعتماديات والحاويات والشيفرة) ومجمّعة حسب المجال. الظهور في مستودع —بما في ذلك المختبرات والمناهج— دليل على الاستخدام وليس ادعاءً بسنوات من الخبرة الإنتاجية.
@@ -123,6 +125,8 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 **تقنيات النشر**
 
 <sub>Cloudflare (عمل شخصي) · Vercel (هاكاثون NASA Space Apps) · AWS (مواقع تشغيلية مرتبطة بـ GitLab) · GitHub Pages</sub>
+
+<a id="ecosystem"></a>
 
 ## 🗺️النظام الإيكولوجي في غلاف
 

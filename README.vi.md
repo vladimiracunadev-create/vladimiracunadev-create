@@ -17,7 +17,7 @@
 <!-- STATS:START -->
 [![Public repos](https://img.shields.io/badge/public%20repos-69-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Published releases](https://img.shields.io/badge/published%20releases-178-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#hệ-thống-sinh-thái-đang-hưng-thịnh)
+[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ecosystem)
 [![Classes](https://img.shields.io/badge/curriculum%20classes-22915-3fb950?style=for-the-badge)](docs/ECOSYSTEM.vi.md#curricula)
 [![Forks received](https://img.shields.io/badge/forks%20received-3-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Third-party forks](https://img.shields.io/badge/third-party%20forks-65-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.vi.md#forks)
@@ -31,8 +31,8 @@
 
 [🧭 Bắt đầu từ đâu](docs/START_HERE.vi.md) ·
 [🌐 Portfolio (22 languages)](https://vladimiracunadev-create.github.io/) ·
-[🧩 Ecosystem](#hệ-thống-sinh-thái-đang-hưng-thịnh) ·
-[🛠️ Ngăn xếp công nghệ](#-ngăn-xếp-công-nghệ) ·
+[🧩 Ecosystem](#ecosystem) ·
+[🛠️ Ngăn xếp công nghệ](#stack) ·
 [⚡ Evaluate me in 10 minutes](docs/guides/TECH_LEAD.vi.md) ·
 [✅ Phạm vi nghề nghiệp](#scope) ·
 [🧭 Non-coding management](docs/MANAGEMENT.vi.md) ·
@@ -88,6 +88,8 @@ Chọn trường hợp của bạn và đi thẳng đến nội dung cần:
 | 🔒 **Kính viễn vọng** | Không có máy đo trong sản phẩm pháp y và Empresa Operativa Chile — được kiểm tra trong mỗi tòa nhà (không có người máy)`INTERNET`Cho phép |
 | 🌐 **Xuất ra các trang** | **58 trang GitHub**-57 hạ cánh, mỗi sản phẩm, chương trình, hay hệ sinh thái, cộng với danh mục đầu tư - mỗi người triển khai từ kho riêng của mình·tất cả 58 được kiểm tra với HTTP`200` |
 
+<a id="stack"></a>
+
 ## 🛠️ Ngăn xếp công nghệ
 
 Các công nghệ được phát hiện trong kho mã công khai (tệp manifest, phụ thuộc, container và mã nguồn), nhóm theo lĩnh vực. Xuất hiện trong một kho mã — kể cả phòng thí nghiệm và giáo trình — là bằng chứng về việc sử dụng, không phải tuyên bố về nhiều năm kinh nghiệm vận hành thực tế.
@@ -123,6 +125,8 @@ Các công nghệ được phát hiện trong kho mã công khai (tệp manifest
 **Công nghệ xuất bản**
 
 <sub>Cloudflare (công việc cá nhân) · Vercel (hackathon NASA Space Apps) · AWS (các trang web đang vận hành, gắn với GitLab) · GitHub Pages</sub>
+
+<a id="ecosystem"></a>
 
 ## 🗺️Hệ thống sinh thái đang hưng thịnh
 

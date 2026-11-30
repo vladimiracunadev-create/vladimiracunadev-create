@@ -17,7 +17,7 @@
 <!-- STATS:START -->
 [![Dépôts publics](https://img.shields.io/badge/d%C3%A9p%C3%B4ts%20publics-69-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Releases publiées](https://img.shields.io/badge/releases%20publi%C3%A9es-178-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Langages](https://img.shields.io/badge/langages%20principaux-10-0366d6?style=for-the-badge)](#-lécosystème-en-un-coup-dœil)
+[![Langages](https://img.shields.io/badge/langages%20principaux-10-0366d6?style=for-the-badge)](#ecosystem)
 [![Classes](https://img.shields.io/badge/classes%20de%20cursus-22915-3fb950?style=for-the-badge)](docs/ECOSYSTEM.fr.md#curricula)
 [![Forks reçus](https://img.shields.io/badge/forks%20re%C3%A7us-3-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Forks tiers](https://img.shields.io/badge/forks%20tiers-65-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.fr.md#forks)
@@ -31,8 +31,8 @@
 
 [🧭 Par où commencer](docs/START_HERE.fr.md) ·
 [🌐 Portfolio (22 langues)](https://vladimiracunadev-create.github.io/) ·
-[🧩 Écosystème](#-lécosystème-en-un-coup-dœil) ·
-[🛠️ Stack technologique](#-stack-technologique) ·
+[🧩 Écosystème](#ecosystem) ·
+[🛠️ Stack technologique](#stack) ·
 [⚡ Évaluez-moi en 10 minutes](docs/guides/TECH_LEAD.fr.md) ·
 [✅ Périmètre professionnel](#scope) ·
 [🧭 Gestion sans programmation](docs/MANAGEMENT.fr.md) ·
@@ -87,6 +87,8 @@ Ce n’est pas « un repo » : c’est un écosystème avec des standards commun
 | 🔒 **Télémétrie** | Zéro dans les produits forensiques et Empresa Operativa Chile — vérifié à chaque build (aucune permission Android `INTERNET`) |
 | 🌐 **Sites publiés** | **58 sites** GitHub Pages —57 landings, une par produit, programme ou navigateur de l'écosystème, plus le portfolio— chacun déployé depuis son propre dépôt · les 58 vérifiés avec réponse `200` |
 
+<a id="stack"></a>
+
 ## 🛠️ Stack technologique
 
 Technologies détectées dans les dépôts publics (manifestes, dépendances, conteneurs et code), regroupées par domaine. Apparaître dans un dépôt —laboratoires et cursus compris— est une preuve d'usage, pas une affirmation d'années d'expérience en production.
@@ -122,6 +124,8 @@ Technologies détectées dans les dépôts publics (manifestes, dépendances, co
 **Technologies de publication**
 
 <sub>Cloudflare (travail personnel) · Vercel (hackathon NASA Space Apps) · AWS (sites opérationnels, liés à GitLab) · GitHub Pages</sub>
+
+<a id="ecosystem"></a>
 
 ## 🗺️ L’Écosystème En Un Coup D’Œil
 

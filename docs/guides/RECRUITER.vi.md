@@ -21,7 +21,7 @@ Bảng phân loại đầy đủ (kinh nghiệm đã chứng minh, năng lực c
 
 ## Thông tin nhanh
 
-- **Stack chính:** PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter · AWS · Terraform · Kubernetes · Docker · n8n · LangGraph/MCP. Chi tiết theo từng mảng trong [Ngăn xếp công nghệ](../../README.vi.md#-ngăn-xếp-công-nghệ).
+- **Stack chính:** PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter · AWS · Terraform · Kubernetes · Docker · n8n · LangGraph/MCP. Chi tiết theo từng mảng trong [Ngăn xếp công nghệ](../../README.vi.md#stack).
 - **Hình thức:** từ xa hoặc kết hợp, tùy dự án.
 - **CV:** [hồ sơ năng lực](https://vladimiracunadev-create.github.io/) cung cấp tệp PDF bằng 22 ngôn ngữ.
 

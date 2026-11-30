@@ -17,7 +17,7 @@
 <!-- STATS:START -->
 [![Public repos](https://img.shields.io/badge/public%20repos-69-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Published releases](https://img.shields.io/badge/published%20releases-178-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ecosysteem-bij-een-glance)
+[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ecosystem)
 [![Classes](https://img.shields.io/badge/curriculum%20classes-22915-3fb950?style=for-the-badge)](docs/ECOSYSTEM.nl.md#curricula)
 [![Forks received](https://img.shields.io/badge/forks%20received-3-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Third-party forks](https://img.shields.io/badge/third-party%20forks-65-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.nl.md#forks)
@@ -31,8 +31,8 @@
 
 [🧭 Waar te beginnen](docs/START_HERE.nl.md) ·
 [🌐 Portfolio (22 languages)](https://vladimiracunadev-create.github.io/) ·
-[🧩 Ecosystem](#ecosysteem-bij-een-glance) ·
-[🛠️ Technologiestack](#-technologiestack) ·
+[🧩 Ecosystem](#ecosystem) ·
+[🛠️ Technologiestack](#stack) ·
 [⚡ Evaluate me in 10 minutes](docs/guides/TECH_LEAD.nl.md) ·
 [✅ Professioneel bereik](#scope) ·
 [🧭 Non-coding management](docs/MANAGEMENT.nl.md) ·
@@ -88,6 +88,8 @@ Dit is geen repo: het is een ecosysteem met gedeelde standaarden.
 | 🔒 **Telemetrie** | Zero telemetrie in forensische producten en Empresa Operativa Chili `INTERNET`toestemming) |
 | 🌐 **Gepubliceerde sites** | **58 GitHub Pagina's sites**·alle 58 geverifieerd met HTTP`200` |
 
+<a id="stack"></a>
+
 ## 🛠️ Technologiestack
 
 Technologieën die in de openbare repositories zijn aangetroffen (manifesten, afhankelijkheden, containers en code), gegroepeerd per gebied. Voorkomen in een repository —inclusief labs en curricula— is bewijs van gebruik, geen claim van jarenlange productie-ervaring.
@@ -123,6 +125,8 @@ Technologieën die in de openbare repositories zijn aangetroffen (manifesten, af
 **Publicatietechnologieën**
 
 <sub>Cloudflare (persoonlijk werk) · Vercel (NASA Space Apps-hackathon) · AWS (operationele websites, gekoppeld aan GitLab) · GitHub Pages</sub>
+
+<a id="ecosystem"></a>
 
 ## 🗺️Ecosysteem bij een glance
 

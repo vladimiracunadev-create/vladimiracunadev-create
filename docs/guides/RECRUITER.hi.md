@@ -21,7 +21,7 @@
 
 ## संक्षिप्त तथ्य
 
-- **मुख्य स्टैक:** PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter · AWS · Terraform · Kubernetes · Docker · n8n · LangGraph/MCP। क्षेत्र-वार विवरण [टेक्नोलॉजी स्टैक](../../README.hi.md#-टेक्नोलॉजी-स्टैक) में।
+- **मुख्य स्टैक:** PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter · AWS · Terraform · Kubernetes · Docker · n8n · LangGraph/MCP। क्षेत्र-वार विवरण [टेक्नोलॉजी स्टैक](../../README.hi.md#stack) में।
 - **तरीका:** प्रोजेक्ट के अनुसार रिमोट या हाइब्रिड।
 - **CV:** [पोर्टफ़ोलियो](https://vladimiracunadev-create.github.io/) 22 भाषाओं में PDF देता है।
 

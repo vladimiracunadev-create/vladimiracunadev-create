@@ -17,7 +17,7 @@
 <!-- STATS:START -->
 [![Public repos](https://img.shields.io/badge/public%20repos-69-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Published releases](https://img.shields.io/badge/published%20releases-178-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ekosistem-pada-a-glance)
+[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ecosystem)
 [![Classes](https://img.shields.io/badge/curriculum%20classes-22915-3fb950?style=for-the-badge)](docs/ECOSYSTEM.id.md#curricula)
 [![Forks received](https://img.shields.io/badge/forks%20received-3-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Third-party forks](https://img.shields.io/badge/third-party%20forks-65-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.id.md#forks)
@@ -31,8 +31,8 @@
 
 [🧭 Mulai dari mana](docs/START_HERE.id.md) ·
 [🌐 Portfolio (22 languages)](https://vladimiracunadev-create.github.io/) ·
-[🧩 Ecosystem](#ekosistem-pada-a-glance) ·
-[🛠️ Tumpukan teknologi](#-tumpukan-teknologi) ·
+[🧩 Ecosystem](#ecosystem) ·
+[🛠️ Tumpukan teknologi](#stack) ·
 [⚡ Evaluate me in 10 minutes](docs/guides/TECH_LEAD.id.md) ·
 [✅ Cakupan profesional](#scope) ·
 [🧭 Non-coding management](docs/MANAGEMENT.id.md) ·
@@ -88,6 +88,8 @@ Ini bukan "satu repo": ini adalah ekosistem dengan standar bersama.
 | 🔒 **Telemetri** | Zero telemetry in forensic products and Empresa operativa Chile - verified in every build (no Android`INTERNET`ijin) |
 | 🌐 **Situs yang dipublikasikan** | **58 Situs Halaman GitHub**- 57 pendaratan, satu per produk, program, atau navigator ekosistem, ditambah portofolio - masing-masing dikerahkan dari repositori sendiri·semua 58 diverifikasi dengan HTTP`200` |
 
+<a id="stack"></a>
+
 ## 🛠️ Tumpukan teknologi
 
 Teknologi yang terdeteksi di repositori publik (manifes, dependensi, kontainer, dan kode), dikelompokkan per area. Muncul di sebuah repositori —termasuk laboratorium dan kurikulum— adalah bukti penggunaan, bukan klaim pengalaman produksi bertahun-tahun.
@@ -123,6 +125,8 @@ Teknologi yang terdeteksi di repositori publik (manifes, dependensi, kontainer, 
 **Teknologi publikasi**
 
 <sub>Cloudflare (pekerjaan pribadi) · Vercel (hackathon NASA Space Apps) · AWS (situs web operasional, terkait GitLab) · GitHub Pages</sub>
+
+<a id="ecosystem"></a>
 
 ## 🗺️Ekosistem Pada A Glance
 

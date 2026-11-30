@@ -17,7 +17,7 @@
 <!-- STATS:START -->
 [![Public repos](https://img.shields.io/badge/public%20repos-69-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Published releases](https://img.shields.io/badge/published%20releases-178-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#पारिस्थितिकी-तंत्र-एक-झलक-में)
+[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ecosystem)
 [![Classes](https://img.shields.io/badge/curriculum%20classes-22915-3fb950?style=for-the-badge)](docs/ECOSYSTEM.hi.md#curricula)
 [![Forks received](https://img.shields.io/badge/forks%20received-3-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Third-party forks](https://img.shields.io/badge/third-party%20forks-65-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.hi.md#forks)
@@ -31,8 +31,8 @@
 
 [🧭 कहाँ से शुरू करें](docs/START_HERE.hi.md) ·
 [🌐 Portfolio (22 languages)](https://vladimiracunadev-create.github.io/) ·
-[🧩 Ecosystem](#पारिस्थितिकी-तंत्र-एक-झलक-में) ·
-[🛠️ टेक्नोलॉजी स्टैक](#-टेक्नोलॉजी-स्टैक) ·
+[🧩 Ecosystem](#ecosystem) ·
+[🛠️ टेक्नोलॉजी स्टैक](#stack) ·
 [⚡ Evaluate me in 10 minutes](docs/guides/TECH_LEAD.hi.md) ·
 [✅ पेशेवर दायरा](#scope) ·
 [🧭 Non-coding management](docs/MANAGEMENT.hi.md) ·
@@ -88,6 +88,8 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 | 🔒 **टेलीमेट्री** | फोरेंसिक उत्पादों और Empresa ओपेरा चिले में शून्य टेलीमेट्री - हर निर्माण में सत्यापित (कोई Android नहीं)`INTERNET`अनुमति |
 | 🌐 **प्रकाशित स्थल** | **58 GitHub पेज साइटें**-57 लैंडिंग, एक प्रति उत्पाद, कार्यक्रम, या पारिस्थितिकी तंत्र नेविगेटर, साथ ही पोर्टफोलियो- प्रत्येक अपने स्वयं के भंडार से तैनात·सभी 58 HTTP के साथ सत्यापित`200` |
 
+<a id="stack"></a>
+
 ## 🛠️ टेक्नोलॉजी स्टैक
 
 सार्वजनिक रिपॉज़िटरी में पाई गई तकनीकें (मैनिफ़ेस्ट, निर्भरताएँ, कंटेनर और कोड), क्षेत्र के अनुसार समूहित। किसी रिपॉज़िटरी में दिखना —प्रयोगशालाओं और पाठ्यक्रमों सहित— उपयोग का प्रमाण है, वर्षों के प्रोडक्शन अनुभव का दावा नहीं।
@@ -123,6 +125,8 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 **प्रकाशन तकनीकें**
 
 <sub>Cloudflare (व्यक्तिगत कार्य) · Vercel (NASA Space Apps हैकाथॉन) · AWS (GitLab से जुड़ी संचालित वेबसाइटें) · GitHub Pages</sub>
+
+<a id="ecosystem"></a>
 
 ## 🗺️पारिस्थितिकी तंत्र एक झलक में
 

@@ -17,7 +17,7 @@
 <!-- STATS:START -->
 [![Public repos](https://img.shields.io/badge/public%20repos-69-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Published releases](https://img.shields.io/badge/published%20releases-178-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#سیستم-در-یک-نگاه)
+[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ecosystem)
 [![Classes](https://img.shields.io/badge/curriculum%20classes-22915-3fb950?style=for-the-badge)](docs/ECOSYSTEM.fa.md#curricula)
 [![Forks received](https://img.shields.io/badge/forks%20received-3-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Third-party forks](https://img.shields.io/badge/third-party%20forks-65-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.fa.md#forks)
@@ -31,8 +31,8 @@
 
 [🧭 از کجا شروع کنیم](docs/START_HERE.fa.md) ·
 [🌐 Portfolio (22 languages)](https://vladimiracunadev-create.github.io/) ·
-[🧩 Ecosystem](#سیستم-در-یک-نگاه) ·
-[🛠️ پشتهٔ فناوری](#-پشتهٔ-فناوری) ·
+[🧩 Ecosystem](#ecosystem) ·
+[🛠️ پشتهٔ فناوری](#stack) ·
 [⚡ Evaluate me in 10 minutes](docs/guides/TECH_LEAD.fa.md) ·
 [✅ گسترهٔ حرفه‌ای](#scope) ·
 [🧭 Non-coding management](docs/MANAGEMENT.fa.md) ·
@@ -88,6 +88,8 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 | 🔒 **تله** | عدم تقارن صفر در محصولات قانونی و عملکرد Empresa در هر ساخت (بدون Android)`INTERNET`اجازه) |
 | 🌐 **سایت های منتشر شده** | **58 صفحه**57 فرود، یک محصول، برنامه یا هدایت کننده اکوسیستم، به علاوه نمونه کارها – هر کدام از مخزن خود را·همه 58 تایید شده با HTTP`200` |
 
+<a id="stack"></a>
+
 ## 🛠️ پشتهٔ فناوری
 
 فناوری‌هایی که در مخزن‌های عمومی شناسایی شده‌اند (مانیفست‌ها، وابستگی‌ها، کانتینرها و کد) و بر اساس حوزه گروه‌بندی شده‌اند. حضور در یک مخزن —از جمله آزمایشگاه‌ها و برنامه‌های آموزشی— شواهدی از استفاده است، نه ادعای سال‌ها تجربهٔ عملیاتی.
@@ -123,6 +125,8 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 **فناوری‌های انتشار**
 
 <sub>Cloudflare (کار شخصی) · Vercel (هکاتون NASA Space Apps) · AWS (وب‌سایت‌های عملیاتی مرتبط با GitLab) · GitHub Pages</sub>
+
+<a id="ecosystem"></a>
 
 ## 🗺️سیستم در یک نگاه
 

@@ -17,7 +17,7 @@
 <!-- STATS:START -->
 [![公共仓库](https://img.shields.io/badge/public%20repos-69-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![已发布版本](https://img.shields.io/badge/published%20releases-178-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![主要语言](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#-生态系统概览)
+[![主要语言](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ecosystem)
 [![课程数](https://img.shields.io/badge/curriculum%20classes-22915-3fb950?style=for-the-badge)](docs/ECOSYSTEM.zh.md#curricula)
 [![已收到的 Fork](https://img.shields.io/badge/forks%20received-3-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![第三方 Fork](https://img.shields.io/badge/third-party%20forks-65-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.zh.md#forks)
@@ -31,8 +31,8 @@
 
 [🧭 从哪里开始](docs/START_HERE.zh.md) ·
 [🌐 作品集（22 种语言）](https://vladimiracunadev-create.github.io/) ·
-[🧩 生态系统](#-生态系统概览) ·
-[🛠️ 技术栈](#-技术栈) ·
+[🧩 生态系统](#ecosystem) ·
+[🛠️ 技术栈](#stack) ·
 [⚡ 10 分钟评估我](docs/guides/TECH_LEAD.zh.md) ·
 [✅ 专业范围](#scope) ·
 [🧭 无需编程的管理机会](docs/MANAGEMENT.zh.md) ·
@@ -87,6 +87,8 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 | 🔒 **遥测** | 取证产品和 Empresa Operativa Chile 中为零 — 每次 build 验证（Android 无 `INTERNET` 权限） |
 | 🌐 **已发布站点** | **58 个 GitHub Pages 站点** —57 个产品、项目或生态导航 landing 加主作品集— 每个都从自己的仓库部署 · 58 个均验证 HTTP `200` |
 
+<a id="stack"></a>
+
 ## 🛠️ 技术栈
 
 在公开仓库中检测到的技术（清单文件、依赖、容器与代码），按领域分组。出现在某个仓库中——包括实验室和课程——是使用的证据，而不是多年生产经验的声明。
@@ -122,6 +124,8 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 **发布技术**
 
 <sub>Cloudflare (个人工作) · Vercel (NASA Space Apps 黑客松) · AWS (与 GitLab 相关的运营网站) · GitHub Pages</sub>
+
+<a id="ecosystem"></a>
 
 ## 🗺️ 生态系统概览
 

@@ -21,7 +21,7 @@
 
 ## معلومات سريعة
 
-- **الحزمة الرئيسية:** PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter · AWS · Terraform · Kubernetes · Docker · n8n · LangGraph/MCP. التفاصيل حسب المجال في [المكدس التقني](../../README.ar.md#-المكدس-التقني).
+- **الحزمة الرئيسية:** PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter · AWS · Terraform · Kubernetes · Docker · n8n · LangGraph/MCP. التفاصيل حسب المجال في [المكدس التقني](../../README.ar.md#stack).
 - **النمط:** عن بُعد أو هجين بحسب المشروع.
 - **السيرة الذاتية:** يوفّر [الملف التعريفي للأعمال](https://vladimiracunadev-create.github.io/) ملفات PDF بـ22 لغة.
 

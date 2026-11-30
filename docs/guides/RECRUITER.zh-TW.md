@@ -21,7 +21,7 @@
 
 ## 重點速覽
 
-- **主要技術堆疊：**PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter · AWS · Terraform · Kubernetes · Docker · n8n · LangGraph/MCP。依領域的詳情見[技術堆疊](../../README.zh-TW.md#-技術堆疊)。
+- **主要技術堆疊：**PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter · AWS · Terraform · Kubernetes · Docker · n8n · LangGraph/MCP。依領域的詳情見[技術堆疊](../../README.zh-TW.md#stack)。
 - **方式：**遠端或混合，視專案而定。
 - **履歷：**[作品集](https://vladimiracunadev-create.github.io/)提供 22 種語言的 PDF。
 

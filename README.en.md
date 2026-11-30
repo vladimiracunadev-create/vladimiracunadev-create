@@ -17,7 +17,7 @@
 <!-- STATS:START -->
 [![Public repos](https://img.shields.io/badge/public%20repos-69-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Published releases](https://img.shields.io/badge/published%20releases-178-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#-ecosystem-at-a-glance)
+[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ecosystem)
 [![Classes](https://img.shields.io/badge/curriculum%20classes-22915-3fb950?style=for-the-badge)](docs/ECOSYSTEM.en.md#curricula)
 [![Forks received](https://img.shields.io/badge/forks%20received-3-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Third-party forks](https://img.shields.io/badge/third-party%20forks-65-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.en.md#forks)
@@ -31,8 +31,8 @@
 
 [🧭 Start here](docs/START_HERE.en.md) ·
 [🌐 Portfolio (22 languages)](https://vladimiracunadev-create.github.io/) ·
-[🧩 Ecosystem](#-ecosystem-at-a-glance) ·
-[🛠️ Technology stack](#-technology-stack) ·
+[🧩 Ecosystem](#ecosystem) ·
+[🛠️ Technology stack](#stack) ·
 [⚡ Evaluate me in 10 minutes](docs/guides/TECH_LEAD.en.md) ·
 [✅ Professional scope](#scope) ·
 [🧭 Non-coding management](docs/MANAGEMENT.en.md) ·
@@ -88,6 +88,8 @@ This is not “one repo”: it is an ecosystem with shared standards.
 | 🔒 **Telemetry** | Zero telemetry in forensic products and Empresa Operativa Chile — verified in every build (no Android `INTERNET` permission) |
 | 🌐 **Published sites** | **58 GitHub Pages sites** —57 landings, one per product, program, or ecosystem navigator, plus the portfolio— each deployed from its own repository · all 58 verified with HTTP `200` |
 
+<a id="stack"></a>
+
 ## 🛠️ Technology stack
 
 Technologies detected in the public repositories (manifests, dependencies, containers and code), grouped by area. Appearing in a repository —labs and curricula included— is evidence of use, not a claim of years of production experience.
@@ -123,6 +125,8 @@ Technologies detected in the public repositories (manifests, dependencies, conta
 **Publishing technologies**
 
 <sub>Cloudflare (personal work) · Vercel (NASA Space Apps hackathon) · AWS (operational websites, tied to GitLab) · GitHub Pages</sub>
+
+<a id="ecosystem"></a>
 
 ## 🗺️ Ecosystem At A Glance
 

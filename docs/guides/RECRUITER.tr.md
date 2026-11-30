@@ -21,7 +21,7 @@ Tam sınıflandırma (kanıtlı deneyim, aktarılabilir yetkinlik, başvuru olas
 
 ## Hızlı bilgiler
 
-- **Ana yığın:** PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter · AWS · Terraform · Kubernetes · Docker · n8n · LangGraph/MCP. Alan bazında ayrıntılar [Teknoloji yığını](../../README.tr.md#-teknoloji-yığını) içinde.
+- **Ana yığın:** PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter · AWS · Terraform · Kubernetes · Docker · n8n · LangGraph/MCP. Alan bazında ayrıntılar [Teknoloji yığını](../../README.tr.md#stack) içinde.
 - **Çalışma şekli:** projeye göre uzaktan veya hibrit.
 - **CV:** [portföy](https://vladimiracunadev-create.github.io/) 22 dilde PDF sunar.
 

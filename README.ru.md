@@ -17,7 +17,7 @@
 <!-- STATS:START -->
 [![Public repos](https://img.shields.io/badge/public%20repos-69-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Published releases](https://img.shields.io/badge/published%20releases-178-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#экосистема-с-первого-взгляда)
+[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ecosystem)
 [![Classes](https://img.shields.io/badge/curriculum%20classes-22915-3fb950?style=for-the-badge)](docs/ECOSYSTEM.ru.md#curricula)
 [![Forks received](https://img.shields.io/badge/forks%20received-3-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Third-party forks](https://img.shields.io/badge/third-party%20forks-65-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.ru.md#forks)
@@ -31,8 +31,8 @@
 
 [🧭 С чего начать](docs/START_HERE.ru.md) ·
 [🌐 Portfolio (22 languages)](https://vladimiracunadev-create.github.io/) ·
-[🧩 Ecosystem](#экосистема-с-первого-взгляда) ·
-[🛠️ Технологический стек](#-технологический-стек) ·
+[🧩 Ecosystem](#ecosystem) ·
+[🛠️ Технологический стек](#stack) ·
 [⚡ Evaluate me in 10 minutes](docs/guides/TECH_LEAD.ru.md) ·
 [✅ Профессиональный охват](#scope) ·
 [🧭 Non-coding management](docs/MANAGEMENT.ru.md) ·
@@ -88,6 +88,8 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 | 🔒 **телеметрия** | Нулевая телеметрия в судебных продуктах и Empresa Operativa Chile — проверена на каждой сборке (без Android)`INTERNET`разрешение |
 | 🌐 **Опубликованные сайты** | **58 страниц GitHub**57 посадок, по одной на продукт, программу или навигатор экосистемы, плюс портфель — каждая развернута из собственного хранилища·Все 58 проверены HTTP`200` |
 
+<a id="stack"></a>
+
 ## 🛠️ Технологический стек
 
 Технологии, обнаруженные в публичных репозиториях (манифесты, зависимости, контейнеры и код), сгруппированы по областям. Присутствие в репозитории — включая лаборатории и учебные программы — это свидетельство использования, а не заявление о годах производственного опыта.
@@ -123,6 +125,8 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 **Технологии публикации**
 
 <sub>Cloudflare (личная работа) · Vercel (хакатон NASA Space Apps) · AWS (рабочие веб-сайты, связанные с GitLab) · GitHub Pages</sub>
+
+<a id="ecosystem"></a>
 
 ## 🗺️Экосистема с первого взгляда
 

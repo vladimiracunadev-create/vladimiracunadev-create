@@ -21,7 +21,7 @@ The full classification (proven experience, transferable skill, application poss
 
 ## Quick facts
 
-- **Main stack:** PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter · AWS · Terraform · Kubernetes · Docker · n8n · LangGraph/MCP. Details by area in the [technology stack](../../README.en.md#-technology-stack).
+- **Main stack:** PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter · AWS · Terraform · Kubernetes · Docker · n8n · LangGraph/MCP. Details by area in the [technology stack](../../README.en.md#stack).
 - **Mode:** remote or hybrid, depending on the project.
 - **CV:** the [portfolio](https://vladimiracunadev-create.github.io/) offers PDFs in 22 languages.
 

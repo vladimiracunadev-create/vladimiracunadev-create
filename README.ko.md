@@ -17,7 +17,7 @@
 <!-- STATS:START -->
 [![Public repos](https://img.shields.io/badge/public%20repos-69-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Published releases](https://img.shields.io/badge/published%20releases-178-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#한눈에-보는-생태계)
+[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ecosystem)
 [![Classes](https://img.shields.io/badge/curriculum%20classes-22915-3fb950?style=for-the-badge)](docs/ECOSYSTEM.ko.md#curricula)
 [![Forks received](https://img.shields.io/badge/forks%20received-3-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Third-party forks](https://img.shields.io/badge/third-party%20forks-65-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.ko.md#forks)
@@ -31,8 +31,8 @@
 
 [🧭 시작하기](docs/START_HERE.ko.md) ·
 [🌐 Portfolio (22 languages)](https://vladimiracunadev-create.github.io/) ·
-[🧩 Ecosystem](#한눈에-보는-생태계) ·
-[🛠️ 기술 스택](#-기술-스택) ·
+[🧩 Ecosystem](#ecosystem) ·
+[🛠️ 기술 스택](#stack) ·
 [⚡ Evaluate me in 10 minutes](docs/guides/TECH_LEAD.ko.md) ·
 [✅ 직무 범위](#scope) ·
 [🧭 Non-coding management](docs/MANAGEMENT.ko.md) ·
@@ -88,6 +88,8 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 | 🔒 **원격 측정** | forensic 제품 및 Empresa Operativa Chile의 Zero telemetry - 모든 빌드에서 확인 (안드로이드 없음)`INTERNET`(주) |
 | 🌐 **관련 사이트** | **58 GitHub 페이지 사이트**—57 착륙, 제품, 프로그램, 또는 생태계 항해자 당 하나, 포트폴리오 플러스 - 각각 자체 저장소에서 배치·모든 58 HTTP로 확인`200` |
 
+<a id="stack"></a>
+
 ## 🛠️ 기술 스택
 
 공개 저장소에서 감지된 기술(매니페스트, 의존성, 컨테이너, 코드)을 영역별로 묶었습니다. 저장소에 나타난다는 것은 (연구소와 교육과정 포함) 사용의 증거일 뿐, 수년간의 운영 경험을 주장하는 것이 아닙니다.
@@ -123,6 +125,8 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 **배포 기술**
 
 <sub>Cloudflare (개인 작업) · Vercel (NASA Space Apps 해커톤) · AWS (GitLab과 연관된 운영 웹사이트) · GitHub Pages</sub>
+
+<a id="ecosystem"></a>
 
 ## 🗺️한눈에 보는 생태계
 

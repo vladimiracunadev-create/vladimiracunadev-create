@@ -17,7 +17,7 @@
 <!-- STATS:START -->
 [![Public repos](https://img.shields.io/badge/public%20repos-69-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Published releases](https://img.shields.io/badge/published%20releases-178-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ecosystem-σε-μια-λάμψη)
+[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ecosystem)
 [![Classes](https://img.shields.io/badge/curriculum%20classes-22915-3fb950?style=for-the-badge)](docs/ECOSYSTEM.el.md#curricula)
 [![Forks received](https://img.shields.io/badge/forks%20received-3-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Third-party forks](https://img.shields.io/badge/third-party%20forks-65-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.el.md#forks)
@@ -31,8 +31,8 @@
 
 [🧭 Από πού να ξεκινήσετε](docs/START_HERE.el.md) ·
 [🌐 Portfolio (22 languages)](https://vladimiracunadev-create.github.io/) ·
-[🧩 Ecosystem](#ecosystem-σε-μια-λάμψη) ·
-[🛠️ Στοίβα τεχνολογιών](#-στοίβα-τεχνολογιών) ·
+[🧩 Ecosystem](#ecosystem) ·
+[🛠️ Στοίβα τεχνολογιών](#stack) ·
 [⚡ Evaluate me in 10 minutes](docs/guides/TECH_LEAD.el.md) ·
 [✅ Επαγγελματικό εύρος](#scope) ·
 [🧭 Non-coding management](docs/MANAGEMENT.el.md) ·
@@ -88,6 +88,8 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 | 🔒 **Τηλεμετρία** | Μηδενική τηλεμετρία σε εγκληματολογικά προϊόντα και Empresa Operativa Χιλή — επαληθεύεται σε κάθε κατασκευή (όχι Android`INTERNET`άδεια) |
 | 🌐 **Δημοσιευμένοι ιστότοποι** | **58 GitHub Σελίδες ιστοσελίδες**—57 εκφορτώσεις, μία ανά προϊόν, πρόγραμμα ή οικοσύστημα, συν το χαρτοφυλάκιο— καθεμία από τις οποίες έχει αναπτυχθεί από το δικό της αποθετήριο·και τα 58 επαληθεύτηκαν με HTTP`200` |
 
+<a id="stack"></a>
+
 ## 🛠️ Στοίβα τεχνολογιών
 
 Τεχνολογίες που εντοπίστηκαν στα δημόσια αποθετήρια (manifests, εξαρτήσεις, containers και κώδικας), ομαδοποιημένες ανά τομέα. Η εμφάνιση σε ένα αποθετήριο —συμπεριλαμβανομένων εργαστηρίων και προγραμμάτων σπουδών— αποτελεί ένδειξη χρήσης, όχι δήλωση ετών εμπειρίας παραγωγής.
@@ -123,6 +125,8 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 **Τεχνολογίες δημοσίευσης**
 
 <sub>Cloudflare (προσωπική εργασία) · Vercel (hackathon NASA Space Apps) · AWS (λειτουργικοί ιστότοποι, συνδεδεμένοι με το GitLab) · GitHub Pages</sub>
+
+<a id="ecosystem"></a>
 
 ## 🗺️Ecosystem σε μια λάμψη
 

@@ -17,7 +17,7 @@
 <!-- STATS:START -->
 [![Public repos](https://img.shields.io/badge/public%20repos-69-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Published releases](https://img.shields.io/badge/published%20releases-178-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#地球の環境システム)
+[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ecosystem)
 [![Classes](https://img.shields.io/badge/curriculum%20classes-22915-3fb950?style=for-the-badge)](docs/ECOSYSTEM.ja.md#curricula)
 [![Forks received](https://img.shields.io/badge/forks%20received-3-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Third-party forks](https://img.shields.io/badge/third-party%20forks-65-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.ja.md#forks)
@@ -31,8 +31,8 @@
 
 [🧭 はじめに](docs/START_HERE.ja.md) ·
 [🌐 Portfolio (22 languages)](https://vladimiracunadev-create.github.io/) ·
-[🧩 Ecosystem](#地球の環境システム) ·
-[🛠️ 技術スタック](#-技術スタック) ·
+[🧩 Ecosystem](#ecosystem) ·
+[🛠️ 技術スタック](#stack) ·
 [⚡ Evaluate me in 10 minutes](docs/guides/TECH_LEAD.ja.md) ·
 [✅ 職務の対応範囲](#scope) ·
 [🧭 Non-coding management](docs/MANAGEMENT.ja.md) ·
@@ -88,6 +88,8 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 | 🔒 **テレメトリー** | フォレンジック製品とエンドレスバ・オペラティバ・チリのゼロテレメトリー — あらゆるビルドで検証 (Android なし)`INTERNET`許可) |
 | 🌐 **公開サイト** | **58 GitHub ページサイト**—57 のランディング、製品、プログラム、またはエコシステム・ナビゲーター、およびポートフォリオごとに1つ、それぞれが独自のリポジトリから展開·全て 58 検証済み HTTP で検証済み`200` |
 
+<a id="stack"></a>
+
 ## 🛠️ 技術スタック
 
 公開リポジトリで検出された技術（マニフェスト、依存関係、コンテナ、コード）を領域別に整理しています。リポジトリに登場することは（ラボやカリキュラムを含め）使用の証拠であり、長年の本番経験を主張するものではありません。
@@ -123,6 +125,8 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 **公開技術**
 
 <sub>Cloudflare (個人の仕事) · Vercel (NASA Space Apps ハッカソン) · AWS (GitLab に関連する運用中のウェブサイト) · GitHub Pages</sub>
+
+<a id="ecosystem"></a>
 
 ## 🗺️地球の環境システム
 

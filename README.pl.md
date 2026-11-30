@@ -17,7 +17,7 @@
 <!-- STATS:START -->
 [![Public repos](https://img.shields.io/badge/public%20repos-69-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Published releases](https://img.shields.io/badge/published%20releases-178-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ekosystem-w-odblasku)
+[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ecosystem)
 [![Classes](https://img.shields.io/badge/curriculum%20classes-22915-3fb950?style=for-the-badge)](docs/ECOSYSTEM.pl.md#curricula)
 [![Forks received](https://img.shields.io/badge/forks%20received-3-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Third-party forks](https://img.shields.io/badge/third-party%20forks-65-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.pl.md#forks)
@@ -31,8 +31,8 @@
 
 [🧭 Od czego zacząć](docs/START_HERE.pl.md) ·
 [🌐 Portfolio (22 languages)](https://vladimiracunadev-create.github.io/) ·
-[🧩 Ecosystem](#ekosystem-w-odblasku) ·
-[🛠️ Stos technologiczny](#-stos-technologiczny) ·
+[🧩 Ecosystem](#ecosystem) ·
+[🛠️ Stos technologiczny](#stack) ·
 [⚡ Evaluate me in 10 minutes](docs/guides/TECH_LEAD.pl.md) ·
 [✅ Zakres zawodowy](#scope) ·
 [🧭 Non-coding management](docs/MANAGEMENT.pl.md) ·
@@ -88,6 +88,8 @@ Nie jest to "jeden repo": jest to ekosystem o wspólnych standardach.
 | 🔒 **Telemetria** | Zero telemetrii w wyrobach kryminalistycznych i Empresa Operativa Chile - zweryfikowane w każdej budowie (nie Android`INTERNET`(pozwolenie) |
 | 🌐 **Published sites** | **58 GitHub Pages sites** —57 landings, one per product, program, or ecosystem navigator, plus the portfolio— each deployed from its own repository · all 58 verified with HTTP `200` |
 
+<a id="stack"></a>
+
 ## 🛠️ Stos technologiczny
 
 Technologie wykryte w publicznych repozytoriach (manifesty, zależności, kontenery i kod), pogrupowane według obszarów. Obecność w repozytorium —także w laboratoriach i programach nauczania— jest dowodem użycia, a nie deklaracją lat doświadczenia produkcyjnego.
@@ -123,6 +125,8 @@ Technologie wykryte w publicznych repozytoriach (manifesty, zależności, konten
 **Technologie publikacji**
 
 <sub>Cloudflare (praca osobista) · Vercel (hackathon NASA Space Apps) · AWS (operacyjne strony, powiązane z GitLab) · GitHub Pages</sub>
+
+<a id="ecosystem"></a>
 
 ## 🗺️Ekosystem w odblasku
 

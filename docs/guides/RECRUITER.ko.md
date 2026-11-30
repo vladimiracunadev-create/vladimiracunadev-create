@@ -21,7 +21,7 @@
 
 ## 핵심 정보
 
-- **주요 스택:** PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter · AWS · Terraform · Kubernetes · Docker · n8n · LangGraph/MCP. 영역별 상세는 [기술 스택](../../README.ko.md#-기술-스택)에서 확인하세요.
+- **주요 스택:** PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter · AWS · Terraform · Kubernetes · Docker · n8n · LangGraph/MCP. 영역별 상세는 [기술 스택](../../README.ko.md#stack)에서 확인하세요.
 - **방식:** 프로젝트에 따라 원격 또는 하이브리드.
 - **이력서:** [포트폴리오](https://vladimiracunadev-create.github.io/)에서 22개 언어의 PDF를 제공합니다.
 

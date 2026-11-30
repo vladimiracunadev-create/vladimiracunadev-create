@@ -17,7 +17,7 @@
 <!-- STATS:START -->
 [![Public repos](https://img.shields.io/badge/public%20repos-69-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Published releases](https://img.shields.io/badge/published%20releases-178-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ökosystem-auf-einen-blick)
+[![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ecosystem)
 [![Classes](https://img.shields.io/badge/curriculum%20classes-22915-3fb950?style=for-the-badge)](docs/ECOSYSTEM.de.md#curricula)
 [![Forks received](https://img.shields.io/badge/forks%20received-3-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Third-party forks](https://img.shields.io/badge/third-party%20forks-65-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.de.md#forks)
@@ -31,8 +31,8 @@
 
 [🧭 Wo anfangen](docs/START_HERE.de.md) ·
 [🌐 Portfolio (22 languages)](https://vladimiracunadev-create.github.io/) ·
-[🧩 Ecosystem](#ökosystem-auf-einen-blick) ·
-[🛠️ Technologie-Stack](#-technologie-stack) ·
+[🧩 Ecosystem](#ecosystem) ·
+[🛠️ Technologie-Stack](#stack) ·
 [⚡ Evaluate me in 10 minutes](docs/guides/TECH_LEAD.de.md) ·
 [✅ Berufliches Profil](#scope) ·
 [🧭 Non-coding management](docs/MANAGEMENT.de.md) ·
@@ -88,6 +88,8 @@ Dies ist kein „One Repo: Es ist ein Ökosystem mit gemeinsamen Standards.
 | 🔒 **Telemetrie** | Null Telemetrie in forensischen Produkten und Empresa Operativa Chile - in jedem Build verifiziert (kein Android)`INTERNET`Erlaubnis |
 | 🌐 **Veröffentlichte Websites** | **58 GitHub Seiten**57 Landungen, eine pro Produkt, Programm oder Ökosystem-Navigator, plus das Portfolio - jede aus ihrem eigenen Repository bereitgestellt·alle 58 verifiziert mit HTTP`200` |
 
+<a id="stack"></a>
+
 ## 🛠️ Technologie-Stack
 
 In den öffentlichen Repositories erkannte Technologien (Manifeste, Abhängigkeiten, Container und Code), nach Bereichen gruppiert. Das Auftauchen in einem Repository – auch in Laboren und Lehrplänen – ist ein Nutzungsnachweis, keine Behauptung jahrelanger Produktionserfahrung.
@@ -123,6 +125,8 @@ In den öffentlichen Repositories erkannte Technologien (Manifeste, Abhängigkei
 **Veröffentlichungs-Technologien**
 
 <sub>Cloudflare (persönliche Arbeit) · Vercel (NASA-Space-Apps-Hackathon) · AWS (operative Websites, mit GitLab verbunden) · GitHub Pages</sub>
+
+<a id="ecosystem"></a>
 
 ## 🗺️Ökosystem auf einen Blick
 

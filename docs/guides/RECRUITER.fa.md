@@ -21,7 +21,7 @@
 
 ## نکات سریع
 
-- **پشتهٔ اصلی:** PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter · AWS · Terraform · Kubernetes · Docker · n8n · LangGraph/MCP. جزئیات به تفکیک حوزه در [پشتهٔ فناوری](../../README.fa.md#-پشتهٔ-فناوری).
+- **پشتهٔ اصلی:** PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter · AWS · Terraform · Kubernetes · Docker · n8n · LangGraph/MCP. جزئیات به تفکیک حوزه در [پشتهٔ فناوری](../../README.fa.md#stack).
 - **شیوه:** دورکاری یا ترکیبی، بسته به پروژه.
 - **رزومه:** [نمونه‌کارها](https://vladimiracunadev-create.github.io/) فایل‌های PDF را به ۲۲ زبان ارائه می‌دهد.
 
