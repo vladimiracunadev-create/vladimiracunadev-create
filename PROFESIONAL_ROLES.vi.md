@@ -34,6 +34,27 @@ Ma trận này mở rộng phạm vi nghề nghiệp mà không biến học v�
 - **E7 — giáo dục:** 22 chương trình, 22.915 bài học, lộ trình theo vai trò, phòng thực hành, sổ tay, cổng thông tin ngoại tuyến và nội dung đa định dạng. Điều này chứng minh thiết kế và sản xuất nội dung giáo dục; việc giảng dạy chính thức và kết quả học tập cần bằng chứng riêng.
 - **E8 — tài chính và kiểm soát:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, chỉ số và truy vết. Đó là bằng chứng về kiến thức được áp dụng trong sản phẩm, không phải trách nhiệm tài chính doanh nghiệp.
 
+<!-- TECH:START -->
+
+## 🎯 Bản sắc chính
+
+| Vai trò | Cơ sở |
+|---|---|
+| Kiến trúc sư giải pháp | Thiết kế hệ thống mô-đun, mở rộng được và tính đến sự tiến hóa |
+| Legacy Modernization Architect | Hiện đại hóa hệ thống cũ trên thực tế (PHP 5.x→8.x, tái cấu trúc từng bước không dừng vận hành) |
+| Senior Full-Stack / Tech Lead | Kiến trúc, triển khai và tiêu chuẩn trên nền tảng thực (hơn 16 năm) |
+| AI Automation Architect | Hệ thống tác nhân với LangGraph/MCP và luồng n8n có rào chắn |
+
+## ↗ Mở rộng tự nhiên
+
+**Cố vấn kỹ thuật (công nghệ, dữ liệu và AI)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Chuyên gia tư vấn chuyển đổi số** · **Business / Functional Analyst** · **Product Operations kỹ thuật** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Giảng viên / Báo cáo viên / Huấn luyện viên công nghệ** · **Instructional Designer (EdTech)** · **Technical Mentor**
+
+## ⚙️ Phạm vi bổ sung
+
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · SRE ứng dụng · Automation Engineer · Tư vấn kỹ thuật - thương mại · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+
+<!-- TECH:END -->
+
 ## 1. Lãnh đạo công nghệ
 
 | Vai trò và tên tương đương | Mục tiêu và trách nhiệm thường gặp | Lập trình | Kinh nghiệm / cấp độ thường gặp | Phân loại và mức phù hợp | Bằng chứng | Khoảng trống và phần bổ sung hữu ích |

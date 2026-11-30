@@ -34,6 +34,27 @@ Cette matrice élargit le champ professionnel sans transformer la formation, les
 - **E7 — éducation :** 22 programmes, 22 915 classes, parcours par rôle, laboratoires, manuels, portails hors ligne et contenu multiformat. Cela atteste une conception et une production pédagogiques ; l'enseignement formel et les résultats d'apprentissage exigent une preuve distincte.
 - **E8 — finance et contrôle :** [Finance et Banque](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, métriques et traçabilité. Ce sont des preuves de connaissances appliquées dans des artefacts, non une responsabilité financière en entreprise.
 
+<!-- TECH:START -->
+
+## 🎯 Identité principale
+
+| Rôle | Éléments d'appui |
+|---|---|
+| Architecte de solutions | Conception de systèmes modulaires, évolutifs et capables de monter en charge |
+| Legacy Modernization Architect | Évolution réelle de l'existant (PHP 5.x→8.x, refactorisation incrémentale sans arrêter l'exploitation) |
+| Senior Full-Stack / Tech Lead | Architecture, réalisation et standards sur des plateformes réelles (plus de 16 ans) |
+| AI Automation Architect | Systèmes agentiques avec LangGraph/MCP et flux n8n avec garde-fous |
+
+## ↗ Extension naturelle
+
+**Conseiller technique (technologie, données et IA)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Consultant en transformation numérique** · **Business / Functional Analyst** · **Product Operations technique** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Enseignant / Animateur / Formateur en technologie** · **Instructional Designer (EdTech)** · **Technical Mentor**
+
+## ⚙️ Périmètre complémentaire
+
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · SRE applicatif · Automation Engineer · Consultant technico-commercial · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+
+<!-- TECH:END -->
+
 ## 1. Direction technologique
 
 | Poste et équivalents | Objectif et responsabilités habituelles | Prog. | Expérience / niveau habituel | Classification et compatibilité | Preuves | Écart et complément utile |

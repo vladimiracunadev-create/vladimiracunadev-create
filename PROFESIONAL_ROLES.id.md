@@ -34,6 +34,27 @@ Matriks ini memperluas bidang profesional tanpa mengubah pendidikan, proyek prib
 - **E7 — pendidikan:** 22 program, 22.915 kelas, jalur belajar berdasarkan peran, lab, manual, portal luring, dan konten multiformat. Ini membuktikan perancangan dan produksi pendidikan; pengajaran formal dan capaian belajar memerlukan bukti terpisah.
 - **E8 — keuangan dan pengendalian:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, metrik, dan keterlacakan. Ini bukti pengetahuan yang diterapkan pada artefak, bukan tanggung jawab keuangan korporasi.
 
+<!-- TECH:START -->
+
+## 🎯 Identitas utama
+
+| Peran | Dukungan |
+|---|---|
+| Arsitek Solusi | Perancangan sistem modular dan skalabel dengan pertimbangan evolusi |
+| Legacy Modernization Architect | Evolusi sistem lama secara nyata (PHP 5.x→8.x, refaktor bertahap tanpa menghentikan operasi) |
+| Senior Full-Stack / Tech Lead | Arsitektur, pelaksanaan, dan standar pada platform nyata (16+ tahun) |
+| AI Automation Architect | Sistem agentik dengan LangGraph/MCP dan alur n8n berpagar pengaman |
+
+## ↗ Perluasan alami
+
+**Penasihat Teknis (teknologi, data, dan AI)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Konsultan Transformasi Digital** · **Business / Functional Analyst** · **Product Operations Teknis** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Pengajar / Pemateri / Instruktur teknologi** · **Instructional Designer (EdTech)** · **Technical Mentor**
+
+## ⚙️ Cakupan pelengkap
+
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · SRE aplikasi · Automation Engineer · Konsultan teknis-komersial · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+
+<!-- TECH:END -->
+
 ## 1. Kepemimpinan teknologi
 
 | Peran dan padanannya | Tujuan dan tanggung jawab yang lazim | Prog. | Pengalaman / jenjang lazim | Klasifikasi dan kecocokan | Bukti | Kesenjangan dan pelengkap yang berguna |

@@ -1,0 +1,145 @@
+@@ pl
+title|Zakres zawodowy
+sub|stanowiska, które mogę objąć
+form|Inżynieria informatyczna + Zarządzanie przedsiębiorstwem
+years|ponad 16 lat
+intro|Moje podwójne wykształcenie —**Inżynieria informatyczna + Zarządzanie przedsiębiorstwem**— pozwala przekładać cele biznesowe na decyzje techniczne, a ograniczenia techniczne na zrozumiałe opcje dla operacji, produktu, klientów i kierownictwa.
+h_id|Główna tożsamość
+h_id_sub|doświadczenie potwierdzające profil
+th_role|Rola
+th_back|Potwierdzenie
+h_exp|Naturalne rozszerzenie
+h_comp|Zakres uzupełniający
+n_roles|stanowiska: {n}
+h_mgmt|Zarządzanie, administracja i biznes
+n_mgmt|stanowiska: {n}, obszary: {m}
+note|Klasyfikacja nie zamienia wykształcenia ani własnych projektów w doświadczenie zawodowe: braki dla każdego stanowiska opisano w macierzy.
+r_arch|Architekt rozwiązań
+d1|Projektowanie modułowych, skalowalnych systemów z myślą o rozwoju
+d2|Rzeczywista modernizacja starszych systemów (PHP 5.x→8.x, stopniowy refaktoring bez przerywania pracy)
+d3|Architektura, realizacja i standardy na rzeczywistych platformach (ponad 16 lat)
+d4|Systemy agentowe z LangGraph/MCP i przepływy n8n z zabezpieczeniami
+r_advisor|Doradca techniczny (technologia, dane i AI)
+r_dtc|Konsultant ds. transformacji cyfrowej
+r_pops|Techniczne Product Operations
+r_teach|Wykładowca / prelegent / instruktor technologii
+r_sre|SRE aplikacji
+r_tcc|Konsultant techniczno-handlowy
+l_matrix|Zobacz pełną macierz stanowisk
+l_mgmt|Zarządzanie bez programowania
+@@ ru
+title|Профессиональный охват
+sub|должности, которые я могу занять
+form|Инженер по информатике и вычислительной технике + бизнес-администрирование
+years|16+ лет
+intro|Двойное образование —**инженер по информатике и вычислительной технике + бизнес-администрирование**— позволяет переводить бизнес-цели в технические решения, а технические ограничения — в понятные варианты для операций, продукта, клиентов и руководства.
+h_id|Основная специализация
+h_id_sub|опыт, подтверждающий профиль
+th_role|Роль
+th_back|Подтверждение
+h_exp|Естественное расширение
+h_comp|Дополнительный охват
+n_roles|должностей: {n}
+h_mgmt|Управление, администрирование и бизнес
+n_mgmt|должностей: {n}, областей: {m}
+note|Классификация не превращает образование и собственные проекты в опыт работы: пробелы по каждой должности подробно описаны в матрице.
+r_arch|Архитектор решений
+d1|Проектирование модульных масштабируемых систем с расчётом на развитие
+d2|Реальное обновление унаследованных систем (PHP 5.x→8.x, постепенный рефакторинг без остановки работы)
+d3|Архитектура, реализация и стандарты на реальных платформах (16+ лет)
+d4|Агентные системы на LangGraph/MCP и потоки n8n с защитными ограничениями
+r_advisor|Технический советник (технологии, данные и ИИ)
+r_dtc|Консультант по цифровой трансформации
+r_pops|Технический Product Operations
+r_teach|Преподаватель / лектор / инструктор по технологиям
+r_sre|SRE приложений
+r_tcc|Технико-коммерческий консультант
+l_matrix|Вся матрица должностей
+l_mgmt|Управление без программирования
+@@ uk
+title|Професійне охоплення
+sub|посади, які я можу обійняти
+form|Інженер з інформатики та обчислювальної техніки + бізнес-адміністрування
+years|16+ років
+intro|Подвійна освіта —**інженер з інформатики та обчислювальної техніки + бізнес-адміністрування**— дає змогу перетворювати бізнес-цілі на технічні рішення, а технічні обмеження — на зрозумілі варіанти для операцій, продукту, клієнтів і керівництва.
+h_id|Основна спеціалізація
+h_id_sub|досвід, що підтверджує профіль
+th_role|Роль
+th_back|Підтвердження
+h_exp|Природне розширення
+h_comp|Додаткове охоплення
+n_roles|посад: {n}
+h_mgmt|Управління, адміністрування та бізнес
+n_mgmt|посад: {n}, напрямів: {m}
+note|Класифікація не перетворює освіту чи власні проєкти на досвід роботи: прогалини щодо кожної посади докладно описано в матриці.
+r_arch|Архітектор рішень
+d1|Проєктування модульних масштабованих систем з розрахунком на розвиток
+d2|Реальне оновлення успадкованих систем (PHP 5.x→8.x, поступовий рефакторинг без зупинки роботи)
+d3|Архітектура, реалізація та стандарти на реальних платформах (16+ років)
+d4|Агентні системи на LangGraph/MCP і потоки n8n із запобіжниками
+r_advisor|Технічний радник (технології, дані та ШІ)
+r_dtc|Консультант із цифрової трансформації
+r_pops|Технічний Product Operations
+r_teach|Викладач / лектор / інструктор з технологій
+r_sre|SRE застосунків
+r_tcc|Техніко-комерційний консультант
+l_matrix|Уся матриця посад
+l_mgmt|Управління без програмування
+@@ el
+title|Επαγγελματικό εύρος
+sub|θέσεις που μπορώ να αναλάβω
+form|Μηχανικός Πληροφορικής και Υπολογιστών + Διοίκηση Επιχειρήσεων
+years|16+ χρόνια
+intro|Η διπλή μου εκπαίδευση —**Μηχανικός Πληροφορικής και Υπολογιστών + Διοίκηση Επιχειρήσεων**— μου επιτρέπει να μεταφράζω επιχειρηματικούς στόχους σε τεχνικές αποφάσεις και τεχνικούς περιορισμούς σε σαφείς επιλογές για τις λειτουργίες, το προϊόν, τους πελάτες και τη διοίκηση.
+h_id|Βασική ταυτότητα
+h_id_sub|εμπειρία που στηρίζει το προφίλ
+th_role|Ρόλος
+th_back|Τεκμηρίωση
+h_exp|Φυσική επέκταση
+h_comp|Συμπληρωματικό εύρος
+n_roles|{n} θέσεις
+h_mgmt|Διοίκηση, διαχείριση και επιχειρήσεις
+n_mgmt|{n} θέσεις σε {m} τομείς
+note|Η κατάταξη δεν μετατρέπει την εκπαίδευση ή τα προσωπικά έργα σε εργασιακή εμπειρία: τα κενά κάθε θέσης αναλύονται στον πίνακα.
+r_arch|Αρχιτέκτονας λύσεων
+d1|Σχεδίαση αρθρωτών, κλιμακώσιμων συστημάτων με προοπτική εξέλιξης
+d2|Πραγματική εξέλιξη παλαιών συστημάτων (PHP 5.x→8.x, σταδιακή αναδόμηση χωρίς διακοπή λειτουργίας)
+d3|Αρχιτεκτονική, υλοποίηση και πρότυπα σε πραγματικές πλατφόρμες (16+ χρόνια)
+d4|Συστήματα με πράκτορες σε LangGraph/MCP και ροές n8n με δικλίδες ασφαλείας
+r_advisor|Τεχνικός σύμβουλος (τεχνολογία, δεδομένα και ΤΝ)
+r_dtc|Σύμβουλος ψηφιακού μετασχηματισμού
+r_pops|Τεχνικό Product Operations
+r_teach|Διδάσκων / εισηγητής / εκπαιδευτής τεχνολογίας
+r_sre|SRE εφαρμογών
+r_tcc|Τεχνικο-εμπορικός σύμβουλος
+l_matrix|Δείτε τον πλήρη πίνακα θέσεων
+l_mgmt|Διοίκηση χωρίς προγραμματισμό
+@@ vi
+title|Phạm vi nghề nghiệp
+sub|những vị trí tôi có thể đảm nhận
+form|Kỹ sư Máy tính và Tin học + Quản trị kinh doanh
+years|hơn 16 năm
+intro|Nền tảng kép —**Kỹ sư Máy tính và Tin học + Quản trị kinh doanh**— giúp tôi chuyển mục tiêu kinh doanh thành quyết định kỹ thuật, và chuyển ràng buộc kỹ thuật thành những lựa chọn dễ hiểu cho vận hành, sản phẩm, khách hàng và lãnh đạo.
+h_id|Bản sắc chính
+h_id_sub|kinh nghiệm làm cơ sở cho hồ sơ
+th_role|Vai trò
+th_back|Cơ sở
+h_exp|Mở rộng tự nhiên
+h_comp|Phạm vi bổ sung
+n_roles|{n} vị trí
+h_mgmt|Quản lý, hành chính và kinh doanh
+n_mgmt|{n} vị trí trong {m} lĩnh vực
+note|Việc xếp loại không biến học vấn hay dự án cá nhân thành kinh nghiệm làm việc: khoảng trống của từng vị trí được nêu chi tiết trong ma trận.
+r_arch|Kiến trúc sư giải pháp
+d1|Thiết kế hệ thống mô-đun, mở rộng được và tính đến sự tiến hóa
+d2|Hiện đại hóa hệ thống cũ trên thực tế (PHP 5.x→8.x, tái cấu trúc từng bước không dừng vận hành)
+d3|Kiến trúc, triển khai và tiêu chuẩn trên nền tảng thực (hơn 16 năm)
+d4|Hệ thống tác nhân với LangGraph/MCP và luồng n8n có rào chắn
+r_advisor|Cố vấn kỹ thuật (công nghệ, dữ liệu và AI)
+r_dtc|Chuyên gia tư vấn chuyển đổi số
+r_pops|Product Operations kỹ thuật
+r_teach|Giảng viên / Báo cáo viên / Huấn luyện viên công nghệ
+r_sre|SRE ứng dụng
+r_tcc|Tư vấn kỹ thuật - thương mại
+l_matrix|Xem ma trận vị trí đầy đủ
+l_mgmt|Quản lý không lập trình

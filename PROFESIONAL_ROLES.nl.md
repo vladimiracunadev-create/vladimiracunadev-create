@@ -34,6 +34,27 @@ Deze matrix verbreedt het professionele veld zonder opleiding, persoonlijke proj
 - **E7 — onderwijs:** 22 programma's, 22.915 lessen, rolgebaseerde leerpaden, labs, handleidingen, offlineportalen en content in meerdere formaten. Dit bewijst onderwijsontwerp en -productie; formeel lesgeven en leerresultaten vragen apart bewijs.
 - **E8 — financiën en beheersing:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, metrieken en traceerbaarheid. Dit is bewijs van toegepaste kennis in artefacten, geen zakelijke financiële verantwoordelijkheid.
 
+<!-- TECH:START -->
+
+## 🎯 Kernidentiteit
+
+| Functie | Onderbouwing |
+|---|---|
+| Oplossingsarchitect | Ontwerp van modulaire, schaalbare systemen met oog voor doorontwikkeling |
+| Legacy Modernization Architect | Echte modernisering van legacy (PHP 5.x→8.x, stapsgewijze refactoring zonder de operatie te stoppen) |
+| Senior Full-Stack / Tech Lead | Architectuur, uitvoering en standaarden op echte platforms (ruim 16 jaar) |
+| AI Automation Architect | Agentische systemen met LangGraph/MCP en n8n-flows met vangrails |
+
+## ↗ Natuurlijke uitbreiding
+
+**Technisch adviseur (technologie, data en AI)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Consultant digitale transformatie** · **Business / Functional Analyst** · **Technische Product Operations** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Docent / Trainer / Instructeur technologie** · **Instructional Designer (EdTech)** · **Technical Mentor**
+
+## ⚙️ Aanvullend bereik
+
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · Application SRE · Automation Engineer · Technisch-commercieel adviseur · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+
+<!-- TECH:END -->
+
 ## 1. Technologisch leiderschap
 
 | Rol en equivalenten | Doel en gebruikelijke verantwoordelijkheden | Prog. | Ervaring / gebruikelijk niveau | Classificatie en geschiktheid | Bewijs | Hiaat en nuttige aanvulling |

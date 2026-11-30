@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vladimir_Acuña-0a66c2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29/)
 [![Email](https://img.shields.io/badge/Email-vladimir.acuna.dev-c14438?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vladimir.acuna.dev@gmail.com)
 
-[![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#profesyonel-kapsam)
+[![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#scope)
 [![Products](https://img.shields.io/badge/products-verifiable%20artifacts-007c83?style=for-the-badge)](docs/ECOSYSTEM.tr.md)
 [![Curricula](https://img.shields.io/badge/curricula-22%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.tr.md#curricula)
 
@@ -34,8 +34,8 @@
 [🧩 Ecosystem](#bir-bakışta-ekosistem) ·
 [🛠️ Teknoloji yığını](#-teknoloji-yığını) ·
 [⚡ Evaluate me in 10 minutes](docs/guides/TECH_LEAD.tr.md) ·
-[✅ Professional scope](#profesyonel-kapsam) ·
-[🧭 Non-coding management](#yönetim-yönetim-ve-kariyer-fırsatları) ·
+[✅ Profesyonel kapsam](#scope) ·
+[🧭 Non-coding management](docs/MANAGEMENT.tr.md) ·
 [📋 Rol matrisi](PROFESIONAL_ROLES.tr.md) ·
 [📬 Contact](#i̇letişim)
 
@@ -161,34 +161,15 @@ Profilin uygulamalı işleri ayrı bir belgede yer alır: indirilip kurulan yaz�
 - **Model outward** — the domain is designed first; the interface is a projection.
 - **Dış çalışma dışsal olarak ilan edilir** — üçüncü taraf projelerin [65 fork'u](docs/ECOSYSTEM.tr.md#forks) tek tek açıklanır ve bu profildeki tüm kendi eser rakamlarının dışında kalır.
 
-## ✅Profesyonel Kapsam
+<a id="scope"></a>
 
-Çift geçmişim –**Bilgisayar Bilimi ve Bilgisayar Mühendisliği + İşletme Yönetimi**- iş hedeflerini teknik kararlara ve teknik kısıtlamalara, operasyonlar, ürün, müşteriler ve liderlik için açık seçeneklere dönüştürmeme yardımcı olur.
+## ✅ Profesyonel kapsam
 
-### 🎯Temel kimlik
+Çift eğitimim —**Bilgisayar ve Bilişim Mühendisliği + İşletme**— iş hedeflerini teknik kararlara, teknik kısıtları ise operasyon, ürün, müşteriler ve yönetim için anlaşılır seçeneklere dönüştürmemi sağlar.
 
-| Role | Backing |
-|---|---|
-| **Çözüm Mimarı** | modüler, ölçeklenebilir sistem tasarımı evrimsel yargı ile |
-| **Legacy Modernization Architect** | Real legacy evolution (PHP 5.x→8.x, incremental refactoring without interrupting operations) |
-| **Senior Full-Stack / Tech Lead** | Mimari, yürütme ve gerçek platformlarda standartlar (+16 yıl) |
-| **AI Otomasyon Mimar** | LangGraph/MCP ile Agentic sistemler ve n8n bekçilerle akışlar |
+![✅ Profesyonel kapsam](docs/img/scope.tr.1f95f0c0.svg)
 
-### ↗ Doğal genişleme
-
-**Teknik Danışman (teknoloji, veri ve yapay zekâ)** · **AI Oryantasyon Mühendisi** · **Systems / Rust Mühendis** · **Mobile Mühendis (Flutter)** · **Çözümleri Mühendis** · **Teknik Ürün Builder** · **Teknik Trener** · **Dijital Dönüşüm Danışmanı** · **İş / Fonksiyonel Analist** · **Teknik Ürün Operasyonları** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Öğretmen / Eğitmen / Teknoloji Eğitmeni** · **Instructional Designer (EdTech)** · **Technical Mentor**
-
-### ⚙️Tamamlayıcı Kapsam
-
-Platform Mühendis / IDP·DevOps / CI-CD·Bulut / AWS Mühendisi·Uygulama SRE·Otomasyon Mühendisi·Teknik-kommercial danışman · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
-
-## 🧭Yönetim, Yönetim ve Kariyer Fırsatları
-
-Bilişim ile işletmenin, programlama temel görev olmadan katkı sağladığı yönetim, idare ve iş rolleri; dürüstçe sınıflandırılmış (aktarılabilir yetkinlik, başvuru olasılığı veya gelecek hedefi) ve her birinin açığıyla birlikte. Kapsanan alanlar:
-
-Technology leadership · Proje Yönetimi · Business administration · Strateji ve değişim · Business analysis · Ürün ve hizmet · Cybersecurity management · Ticari ve satış · Finance and management control · Quality · Education · Logistics and suppliers · Data and AI Governance · Public sector
-
-👉 **[Fırsat matrisinin tamamını gör](docs/MANAGEMENT.tr.md)**
+👉 **[Tüm görev matrisini gör](PROFESIONAL_ROLES.tr.md)** · [Programlama dışı yönetim](docs/MANAGEMENT.tr.md)
 
 ## 📌Kullanılabilirlik
 

@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vladimir_Acuña-0a66c2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29/)
 [![Email](https://img.shields.io/badge/Email-vladimir.acuna.dev-c14438?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vladimir.acuna.dev@gmail.com)
 
-[![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#scope-profesional)
+[![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#scope)
 [![Products](https://img.shields.io/badge/products-verifiable%20artifacts-007c83?style=for-the-badge)](docs/ECOSYSTEM.id.md)
 [![Curricula](https://img.shields.io/badge/curricula-22%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.id.md#curricula)
 
@@ -34,8 +34,8 @@
 [🧩 Ecosystem](#ekosistem-pada-a-glance) ·
 [🛠️ Tumpukan teknologi](#-tumpukan-teknologi) ·
 [⚡ Evaluate me in 10 minutes](docs/guides/TECH_LEAD.id.md) ·
-[✅ Professional scope](#scope-profesional) ·
-[🧭 Non-coding management](#manajemen-administrasi-dan-non--coding-kesempatan-karir) ·
+[✅ Cakupan profesional](#scope) ·
+[🧭 Non-coding management](docs/MANAGEMENT.id.md) ·
 [📋 Matriks jabatan](PROFESIONAL_ROLES.id.md) ·
 [📬 Contact](#kontak)
 
@@ -161,34 +161,15 @@ Karya praktis profil ini ada di dokumen tersendiri: perangkat lunak yang diunduh
 - **Model keluar**- domain dirancang pertama; antarmuka adalah proyeksi.
 - **Pekerjaan eksternal dinyatakan sebagai eksternal** — [65 fork](docs/ECOSYSTEM.id.md#forks) proyek pihak ketiga dijelaskan satu per satu dan berada di luar semua angka karya sendiri di profil ini.
 
-## ✅Scope Profesional
+<a id="scope"></a>
 
-Latar belakangku...**Ilmu Komputer dan Teknik Komputer + Administrasi Bisnis**- membantu saya menerjemahkan tujuan bisnis ke dalam keputusan teknis dan kendala teknis ke pilihan yang jelas untuk operasi, produk, pelanggan, dan kepemimpinan.
+## ✅ Cakupan profesional
 
-### 🎯Identitas Inti
+Latar ganda saya —**Teknik Informatika dan Komputer + Administrasi Bisnis**— memungkinkan saya menerjemahkan tujuan bisnis menjadi keputusan teknis, dan kendala teknis menjadi pilihan yang jelas bagi operasi, produk, pelanggan, dan pimpinan.
 
-| Peran | Backing |
-|---|---|
-| **Arsitek Solusi** | Modular, rancangan sistem skalable dengan penilaian evolusioner |
-| **Arsitek Modernisasi Legacy** | Evolusi warisan nyata (PHP 5.x 8.x, refaktoring insurmental tanpa mengganggu operasi) |
-| **Ketua Senior Stack / Tech** | Arsitektur, eksekusi, dan standar pada platform nyata (+ 16 tahun) |
-| **Arsitek Audisi AI Automatisasi** | Sistem bawaan dengan LangGraph / MCP dan n8n arus dengan guardrails |
+![✅ Cakupan profesional](docs/img/scope.id.d7b1ed0f.svg)
 
-### ↗ Ekspansi alami
-
-**Penasihat Teknis (teknologi, data, dan AI)** · **Insinyur Orkestra AI** · **Sistem / Mesin Rust** · **Engineer Mobile (Flutter)** · **Insinyur Solusi** · **Pembangun Produk Teknis** · **Teknisi Trainer** · **Konsultan Transformasi Digital** · **Penganalisa Bisnis / Fungsional** · **Operasi Produk Teknis** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Pengajar / Pelatih / Instruktur teknologi** · **Instructional Designer (EdTech)** · **Technical Mentor**
-
-### ⚙️Ruang lingkup pelengkap
-
-Insinyur Platform / IDP·DevOps / CI- CD·Cloud / AWS Engineer·Aplikasi SRE·Insinyur Automatisasi·Konsultan teknik- komersial · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
-
-## 🧭Manajemen, Administrasi, dan Non- Coding Kesempatan Karir
-
-Peran manajemen, administrasi, dan bisnis di mana informatika dan administrasi memberi kontribusi tanpa pemrograman sebagai tugas utama, diklasifikasikan secara jujur (kompetensi yang dapat ditransfer, peluang melamar, atau tujuan masa depan) beserta kesenjangan masing-masing. Area yang dicakup:
-
-Teknologi kepemimpinan · Manajemen projek · Administrasi bisnis · Strategi dan perubahan · Analisis bisnis · Produk dan layanan · Manajemen keamanan cyber · Komersial dan penjualan · Keuangan dan kontrol manajemen · Kualitas · Pendidikan · Penyontrolan dan pemasok · Pemerintahan Data dan AI · Sektor publik
-
-👉 **[Lihat matriks peluang lengkap](docs/MANAGEMENT.id.md)**
+👉 **[Lihat matriks jabatan lengkap](PROFESIONAL_ROLES.id.md)** · [Manajemen tanpa pemrograman](docs/MANAGEMENT.id.md)
 
 ## 📌Ketersediaan
 

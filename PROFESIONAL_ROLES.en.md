@@ -34,6 +34,27 @@ This matrix widens the professional field without turning education, personal pr
 - **E7 — education:** 22 programs, 22,915 classes, role-based paths, labs, manuals, offline portals and multi-format content. This proves educational design and production; formal teaching and learning outcomes require separate evidence.
 - **E8 — finance and control:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, metrics and traceability. They are evidence of applied knowledge in artifacts, not corporate financial responsibility.
 
+<!-- TECH:START -->
+
+## 🎯 Core identity
+
+| Role | Backing |
+|---|---|
+| Solution Architect | Modular, scalable system design with evolutionary judgment |
+| Legacy Modernization Architect | Real legacy evolution (PHP 5.x→8.x, incremental refactoring without stopping operations) |
+| Senior Full-Stack / Tech Lead | Architecture, delivery and standards on real platforms (16+ years) |
+| AI Automation Architect | Agentic systems with LangGraph/MCP and n8n flows with guardrails |
+
+## ↗ Natural expansion
+
+**Technical Advisor (technology, data and AI)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Digital Transformation Consultant** · **Business / Functional Analyst** · **Technical Product Operations** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Technology Lecturer / Facilitator / Instructor** · **Instructional Designer (EdTech)** · **Technical Mentor**
+
+## ⚙️ Complementary scope
+
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · Application SRE · Automation Engineer · Technical Sales Consultant · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+
+<!-- TECH:END -->
+
 ## 1. Technology leadership
 
 | Role and equivalents | Objective and usual responsibilities | Prog. | Experience / usual level | Classification and compatibility | Evidence | Gap and useful complement |

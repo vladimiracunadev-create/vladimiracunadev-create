@@ -34,6 +34,27 @@
 - **E7 — 교육:** 22개 프로그램, 22,915개 수업, 역할별 학습 경로, 실습, 매뉴얼, 오프라인 포털, 다중 형식 콘텐츠. 교육 설계와 제작을 입증하며, 공식 강의와 학습 성과에는 별도의 증거가 필요합니다.
 - **E8 — 재무와 통제:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, 지표, 추적성. 산출물에 나타난 응용 지식의 증거이며, 기업 재무 책임이 아닙니다.
 
+<!-- TECH:START -->
+
+## 🎯 핵심 정체성
+
+| 역할 | 근거 |
+|---|---|
+| 솔루션 아키텍트 | 모듈식으로 확장 가능하고 발전을 고려한 시스템 설계 |
+| Legacy Modernization Architect | 레거시의 실제 전환(PHP 5.x→8.x, 운영 중단 없는 점진적 리팩터링) |
+| Senior Full-Stack / Tech Lead | 실제 플랫폼의 아키텍처, 실행, 표준(16년 이상) |
+| AI Automation Architect | LangGraph/MCP 에이전트 시스템과 가드레일을 갖춘 n8n 흐름 |
+
+## ↗ 자연스러운 확장
+
+**기술 자문역(기술·데이터·AI)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **디지털 전환 컨설턴트** · **Business / Functional Analyst** · **기술 Product Operations** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **기술 교원 / 강연자 / 강사** · **Instructional Designer (EdTech)** · **Technical Mentor**
+
+## ⚙️ 보완 범위
+
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · 애플리케이션 SRE · Automation Engineer · 기술 영업 컨설턴트 · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+
+<!-- TECH:END -->
+
 ## 1. 기술 리더십
 
 | 직무 및 유사 명칭 | 목적과 일반적인 책임 | 프로그래밍 | 경력 / 일반적 수준 | 분류 및 적합도 | 증거 | 부족한 점과 유용한 보완 |

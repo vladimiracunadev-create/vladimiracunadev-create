@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vladimir_Acuña-0a66c2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29/)
 [![Email](https://img.shields.io/badge/Email-vladimir.acuna.dev-c14438?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vladimir.acuna.dev@gmail.com)
 
-[![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#النطاق-المهني)
+[![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#scope)
 [![Products](https://img.shields.io/badge/products-verifiable%20artifacts-007c83?style=for-the-badge)](docs/ECOSYSTEM.ar.md)
 [![Curricula](https://img.shields.io/badge/curricula-22%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.ar.md#curricula)
 
@@ -34,8 +34,8 @@
 [🧩 Ecosystem](#النظام-الإيكولوجي-في-غلاف) ·
 [🛠️ المكدس التقني](#-المكدس-التقني) ·
 [⚡ Evaluate me in 10 minutes](docs/guides/TECH_LEAD.ar.md) ·
-[✅ Professional scope](#النطاق-المهني) ·
-[🧭 Non-coding management](#فرص-العمل-في-مجالات-الإدارة-والإدارة-وغير-الترميز) ·
+[✅ النطاق المهني](#scope) ·
+[🧭 Non-coding management](docs/MANAGEMENT.ar.md) ·
 [📋 مصفوفة المناصب](PROFESIONAL_ROLES.ar.md) ·
 [📬 Contact](#الاتصال)
 
@@ -161,34 +161,15 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 - **النموذج الخارجي**- تم تصميم المجال أولا؛ والواجهة هي إسقاط.
 - **يُعلن عن العمل الخارجي كعمل خارجي** — توصف [65 fork](docs/ECOSYSTEM.ar.md#forks) لمشاريع الأطراف الثالثة واحداً واحداً وتبقى خارج جميع أرقام الأعمال الخاصة في هذا الملف.
 
-## ✅النطاق المهني
+<a id="scope"></a>
 
-خلفيتي المزدوجة**الهندسة الحاسوبية والحساب الإلكتروني + إدارة الأعمال**- يساعدني على ترجمة أهداف الأعمال إلى قرارات تقنية وقيود تقنية إلى خيارات واضحة للعمليات، والناتج، والعملاء، والقيادة.
+## ✅ النطاق المهني
 
-### 🎯الهوية الأساسية
+يتيح لي تأهيلي المزدوج —**هندسة الحاسوب والمعلوماتية + إدارة الأعمال**— تحويل أهداف العمل إلى قرارات تقنية، وتحويل القيود التقنية إلى خيارات مفهومة للعمليات والمنتج والعملاء والإدارة.
 
-| الدور | المساندة |
-|---|---|
-| **Solution Architect** | تصميم نظام متنقل قابل للتكدس مع حكم تطوري |
-| **مهندسة تحديث الجراثيم** | التطور الحقيقي (PHP 5.x)8.x، إعادة التصنيع التدريجي دون توقف العمليات) |
-| **أقدم مجموعة كاملة من التكنولوجيا** | الهيكلة والتنفيذ والمعايير المتعلقة بالمنابر الحقيقية (+16 سنة) |
-| **AI Automation Architect** | Agentic systems with LangGraph/MCP and n8n flows with guardrails |
+![✅ النطاق المهني](docs/img/scope.ar.c3a075a1.svg)
 
-### ↗ التوسع الطبيعي
-
-**مستشار تقني (التقنية والبيانات والذكاء الاصطناعي)** · **مهندس أورشات** · **مهندس /مهند** · **مهندس متنقل (مُتمر)** · **مهندس الحلول** · **بناء المنتجات التقنية** · **التدريب التقني** · **خبير استشاري في التحول الرقمي** · **محلل أعمال/عمليات** · **العمليات التقنية للمنتجات** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **مدرّس / مدرّب / مُعلّم تقنية** · **Instructional Designer (EdTech)** · **Technical Mentor**
-
-### ⚙️النطاق التكميلي
-
-مهندس منبر/معهد التنمية الدولية·أجهزة تنقية/مبادرة مكافحة التصحر·مهندس / ملاح·التطبيق·مهندس آلي·خبير استشاري تقني - تجاري · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
-
-## 🧭فرص العمل في مجالات الإدارة والإدارة وغير الترميز
-
-وظائف إدارية وتنظيمية وتجارية تسهم فيها المعلوماتية والإدارة دون أن تكون البرمجة هي المهمة المحورية، مصنَّفة بصدق (كفاءة قابلة للنقل، أو إمكانية تقديم، أو هدف مستقبلي) مع الفجوة الخاصة بكل منها. المجالات المشمولة:
-
-قيادة التكنولوجيا · إدارة المشروع · إدارة الأعمال · الاستراتيجية والتغيير · تحليل الأعمال · المنتجات والخدمات · إدارة أمن الفضاء الإلكتروني · التجارة والمبيعات · الرقابة المالية والإدارية · النوعية · التعليم · السوقيات والموردون · إدارة البيانات والمبادرة · القطاع العام
-
-👉 **[عرض مصفوفة الفرص كاملة](docs/MANAGEMENT.ar.md)**
+👉 **[عرض مصفوفة الوظائف كاملة](PROFESIONAL_ROLES.ar.md)** · [وظائف إدارية دون برمجة](docs/MANAGEMENT.ar.md)
 
 ## 📌توافر
 

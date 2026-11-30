@@ -34,6 +34,27 @@ Questa matrice amplia il campo professionale senza trasformare formazione, proge
 - **E7 — formazione:** 22 programmi, 22.915 lezioni, percorsi per ruolo, laboratori, manuali, portali offline e contenuti multiformato. Questo attesta progettazione e produzione formativa; la docenza formale e i risultati di apprendimento richiedono evidenza separata.
 - **E8 — finanza e controllo:** [Finanza e Banca](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, metriche e tracciabilità. Sono evidenza di conoscenza applicata negli artefatti, non responsabilità finanziaria aziendale.
 
+<!-- TECH:START -->
+
+## 🎯 Identità principale
+
+| Ruolo | A sostegno |
+|---|---|
+| Architetto di soluzioni | Progettazione di sistemi modulari, scalabili e con criterio evolutivo |
+| Legacy Modernization Architect | Evoluzione reale del legacy (PHP 5.x→8.x, refactoring incrementale senza fermare l'operatività) |
+| Senior Full-Stack / Tech Lead | Architettura, realizzazione e standard su piattaforme reali (oltre 16 anni) |
+| AI Automation Architect | Sistemi agentici con LangGraph/MCP e flussi n8n con guardrail |
+
+## ↗ Espansione naturale
+
+**Consulente tecnico (tecnologia, dati e IA)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Consulente di trasformazione digitale** · **Business / Functional Analyst** · **Product Operations tecnico** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Docente / Relatore / Istruttore di tecnologia** · **Instructional Designer (EdTech)** · **Technical Mentor**
+
+## ⚙️ Ambito complementare
+
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · SRE applicativo · Automation Engineer · Consulente tecnico-commerciale · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+
+<!-- TECH:END -->
+
 ## 1. Direzione tecnologica
 
 | Ruolo ed equivalenti | Obiettivo e responsabilità abituali | Prog. | Esperienza / livello abituale | Classificazione e compatibilità | Evidenza | Lacuna e complemento utile |

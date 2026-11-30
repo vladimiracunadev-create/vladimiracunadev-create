@@ -34,6 +34,27 @@
 - **E7 — การศึกษา:** 22 โปรแกรม, 22,915 คาบเรียน, เส้นทางการเรียนตามบทบาท, ห้องปฏิบัติการ, คู่มือ, พอร์ทัลออฟไลน์ และเนื้อหาหลายรูปแบบ สิ่งนี้พิสูจน์การออกแบบและการผลิตสื่อการเรียนรู้ ส่วนการสอนอย่างเป็นทางการและผลลัพธ์การเรียนรู้ต้องมีหลักฐานแยกต่างหาก
 - **E8 — การเงินและการควบคุม:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, ตัวชี้วัด และการตรวจสอบย้อนกลับ เป็นหลักฐานของความรู้ที่นำไปประยุกต์ในผลงาน ไม่ใช่ความรับผิดชอบด้านการเงินขององค์กร
 
+<!-- TECH:START -->
+
+## 🎯 บทบาทหลัก
+
+| บทบาท | สิ่งรองรับ |
+|---|---|
+| สถาปนิกโซลูชัน | ออกแบบระบบแบบโมดูล ขยายได้ และคำนึงถึงการพัฒนาต่อ |
+| Legacy Modernization Architect | ปรับระบบเดิมจริง (PHP 5.x→8.x ปรับโครงสร้างทีละส่วนโดยไม่หยุดการทำงาน) |
+| Senior Full-Stack / Tech Lead | สถาปัตยกรรม การลงมือทำ และมาตรฐานบนแพลตฟอร์มจริง (กว่า 16 ปี) |
+| AI Automation Architect | ระบบเอเจนต์ด้วย LangGraph/MCP และโฟลว์ n8n ที่มีแนวป้องกัน |
+
+## ↗ การขยายตามธรรมชาติ
+
+**ที่ปรึกษาด้านเทคนิค (เทคโนโลยี ข้อมูล และ AI)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **ที่ปรึกษาการเปลี่ยนผ่านสู่ดิจิทัล** · **Business / Functional Analyst** · **Product Operations ด้านเทคนิค** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **อาจารย์ / วิทยากร / ผู้สอนเทคโนโลยี** · **Instructional Designer (EdTech)** · **Technical Mentor**
+
+## ⚙️ ขอบเขตเสริม
+
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · SRE ของแอปพลิเคชัน · Automation Engineer · ที่ปรึกษาเทคนิคเชิงพาณิชย์ · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+
+<!-- TECH:END -->
+
 ## 1. ภาวะผู้นำด้านเทคโนโลยี
 
 | บทบาทและตำแหน่งที่เทียบเท่า | วัตถุประสงค์และความรับผิดชอบโดยทั่วไป | โปรแกรม | ประสบการณ์ / ระดับโดยทั่วไป | การจัดหมวดหมู่และความเหมาะสม | หลักฐาน | ช่องว่างและส่วนเสริมที่เป็นประโยชน์ |

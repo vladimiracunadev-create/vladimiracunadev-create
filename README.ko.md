@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vladimir_Acuña-0a66c2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29/)
 [![Email](https://img.shields.io/badge/Email-vladimir.acuna.dev-c14438?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vladimir.acuna.dev@gmail.com)
 
-[![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#전문-범위)
+[![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#scope)
 [![Products](https://img.shields.io/badge/products-verifiable%20artifacts-007c83?style=for-the-badge)](docs/ECOSYSTEM.ko.md)
 [![Curricula](https://img.shields.io/badge/curricula-22%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.ko.md#curricula)
 
@@ -34,8 +34,8 @@
 [🧩 Ecosystem](#한눈에-보는-생태계) ·
 [🛠️ 기술 스택](#-기술-스택) ·
 [⚡ Evaluate me in 10 minutes](docs/guides/TECH_LEAD.ko.md) ·
-[✅ Professional scope](#전문-범위) ·
-[🧭 Non-coding management](#관리-관리-비-코딩-경력-기회) ·
+[✅ 직무 범위](#scope) ·
+[🧭 Non-coding management](docs/MANAGEMENT.ko.md) ·
 [📋 직무 매트릭스](PROFESIONAL_ROLES.ko.md) ·
 [📬 Contact](#연락처)
 
@@ -161,34 +161,15 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 - **모델 outward**— 도메인은 먼저 설계; 인터페이스는 투사입니다.
 - **외부 작업은 외부로 선언됩니다.** — 제3자 프로젝트의 [포크 65개](docs/ECOSYSTEM.ko.md#forks)는 하나씩 설명하며, 이 프로필의 자체 작업물 수치에서 제외됩니다.
 
-## ✅전문 범위
+<a id="scope"></a>
 
-내 이중 배경 —**컴퓨터 과학 및 컴퓨팅 공학 + 비즈니스 관리**— 저는 사업 목표에 기술 결정과 기술 제약을 작업, 제품, 고객 및 리더십에 대한 명확한 옵션으로 번역하는 데 도움이됩니다.
+## ✅ 직무 범위
 
-### 🎯핵심 정체성
+두 가지 전공 —**컴퓨터·정보공학 + 경영학**— 덕분에 사업 목표를 기술 결정으로, 기술 제약을 운영·제품·고객·경영진이 이해할 수 있는 선택지로 바꿀 수 있습니다.
 
-| - 연혁 | 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 의 |
-|---|---|
-| **솔루션 Architect** | 모듈, 진화 판을 가진 확장 가능한 시스템 설계 |
-| **건축 설계** | 실제 유산 진화 (PHP 5.x→8.x, 중단 작업 없이 증가하는) |
-| **수석 풀스택 / 기술 리드** | 실제 플랫폼의 아키텍처, 실행 및 표준 (+16 년) |
-| **AI 자동화 건축** | 랑그래프/MCP와 n8n를 가진 대리인 체계는 난간을 가진 흐릅니다 |
+![✅ 직무 범위](docs/img/scope.ko.ebc68b60.svg)
 
-### ↗ 자연스러운 확장
-
-**기술 자문역(기술·데이터·AI)** · **AI 관현 엔지니어** · **시스템 / Rust 엔지니어** · **모바일 엔지니어 (Flutter)** · **솔루션 엔지니어** · **기술 제품 Builder** · **기술 트레이너** · **디지털 전환 컨설턴트** · **사업/기능분석** · **기술 제품 운영** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **강사 / 트레이너 / 기술 교육 강사** · **Instructional Designer (EdTech)** · **Technical Mentor**
-
-### ⚙️관련 범위
-
-플랫폼 엔지니어 / IDP·DevOps / CI-CD의·클라우드/ASME 엔지니어·신청 SRE·자동화 엔지니어·기술 협력사 · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
-
-## 🧭관리, 관리, 비 코딩 경력 기회
-
-정보기술과 경영 역량이 기여하되 프로그래밍이 핵심 업무가 아닌 경영·관리·비즈니스 직무로, 정직하게 분류하고(이전 가능한 역량, 지원 가능성, 향후 목표) 각 직무의 격차를 함께 밝힙니다. 다루는 영역:
-
-기술 리더십 · 사업소개 · 사업 관리 · 전략 및 변화 · 사업 분석 · 제품 및 서비스 · Cybersecurity 관리 · 상업 및 판매 · 금융 및 관리 제어 · Quality · 교육과정 · 물류 및 공급 업체 · 데이터 및 AI 관리 · 공공 부문
-
-👉 **[전체 기회 매트릭스 보기](docs/MANAGEMENT.ko.md)**
+👉 **[전체 직무 매트릭스 보기](PROFESIONAL_ROLES.ko.md)** · [비개발 관리 직무](docs/MANAGEMENT.ko.md)
 
 ## 📌가용성
 

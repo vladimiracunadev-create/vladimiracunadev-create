@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vladimir_Acuña-0a66c2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29/)
 [![Email](https://img.shields.io/badge/Email-vladimir.acuna.dev-c14438?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vladimir.acuna.dev@gmail.com)
 
-[![Expérience](https://img.shields.io/badge/exp%C3%A9rience-%2B16%20ans-e67e22?style=for-the-badge)](#-périmètre-professionnel)
+[![Expérience](https://img.shields.io/badge/exp%C3%A9rience-%2B16%20ans-e67e22?style=for-the-badge)](#scope)
 [![Produits](https://img.shields.io/badge/produits-artefacts%20v%C3%A9rifiables-007c83?style=for-the-badge)](docs/ECOSYSTEM.fr.md)
 [![Cursus](https://img.shields.io/badge/cursus-22%20programmes-3fb950?style=for-the-badge)](docs/ECOSYSTEM.fr.md#curricula)
 
@@ -34,8 +34,8 @@
 [🧩 Écosystème](#-lécosystème-en-un-coup-dœil) ·
 [🛠️ Stack technologique](#-stack-technologique) ·
 [⚡ Évaluez-moi en 10 minutes](docs/guides/TECH_LEAD.fr.md) ·
-[✅ Périmètre professionnel](#-périmètre-professionnel) ·
-[🧭 Gestion sans programmation](#-gestion-administration-et-opportunités-professionnelles-sans-programmation) ·
+[✅ Périmètre professionnel](#scope) ·
+[🧭 Gestion sans programmation](docs/MANAGEMENT.fr.md) ·
 [📋 Matrice des rôles](PROFESIONAL_ROLES.fr.md) ·
 [📬 Contact](#-contact)
 
@@ -160,34 +160,15 @@ Le travail concret du profil vit dans un document à part : logiciels à téléc
 - **Du modèle vers l’extérieur** — le domaine est conçu d’abord ; l’interface est une projection.
 - **Ce qui est externe est déclaré** — les [65 forks](docs/ECOSYSTEM.fr.md#forks) de projets tiers sont décrits un par un et restent en dehors de tous les chiffres d'œuvre personnelle de ce profil.
 
-## ✅ Périmètre Professionnel
+<a id="scope"></a>
 
-Ma double formation —**Ingénierie informatique et sciences du calcul + Administration d'entreprise**— traduit les objectifs métier en décisions techniques et les contraintes techniques en options claires pour les opérations, le produit, les clients et la direction.
+## ✅ Périmètre professionnel
 
-### 🎯 Identité Principale
+Ma double formation —**Ingénierie informatique + Administration des entreprises**— me permet de traduire les objectifs métier en décisions techniques, et les contraintes techniques en options claires pour les opérations, le produit, les clients et la direction.
 
-| Rôle | Appui |
-|---|---|
-| **Architecte de Solutions** | Conception de systèmes modulaires, scalables et évolutifs |
-| **Architecte de Modernisation Legacy** | Évolution réelle du legacy (PHP 5.x→8.x, refactoring incrémental sans interrompre l’opération) |
-| **Senior Full-Stack / Tech Lead** | Architecture, exécution et standards sur plateformes réelles (+16 ans) |
-| **AI Automation Architect** | Systèmes agentiques avec LangGraph/MCP et flows n8n avec guardrails |
+![✅ Périmètre professionnel](docs/img/scope.fr.c099a3bf.svg)
 
-### ↗ Expansion Naturelle
-
-**Conseiller Technique (technologie, données et IA)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Consultant en transformation numérique** · **Business / Functional Analyst** · **Technical Product Operations** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Enseignant / Formateur / Instructeur en technologie** · **Instructional Designer (EdTech)** · **Technical Mentor**
-
-### ⚙️ Périmètre Complémentaire
-
-Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · SRE applicatif · Automation Engineer · Consultant technico-commercial · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
-
-## 🧭 Gestion, Administration et Opportunités Professionnelles sans Programmation
-
-Postes de gestion, d'administration et d'affaires où l'informatique et l'administration apportent sans que programmer soit la tâche centrale, classés avec honnêteté (compétence transférable, possibilité de candidature ou objectif futur) et avec l'écart de chacun. Domaines couverts :
-
-Direction technologique · Projets · Administration · Stratégie · Business analysis · Produit et service · GRC et continuité · Commercial · Finance et contrôle · Qualité · Éducation · Logistique · Données et IA · Secteur public
-
-👉 **[Voir la matrice complète des opportunités](docs/MANAGEMENT.fr.md)**
+👉 **[Voir la matrice complète des postes](PROFESIONAL_ROLES.fr.md)** · [Gestion sans programmation](docs/MANAGEMENT.fr.md)
 
 ## 📌 Disponibilité
 

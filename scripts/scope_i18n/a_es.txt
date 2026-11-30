@@ -1,0 +1,29 @@
+@@ es
+title|Alcance profesional
+sub|cargos que puedo asumir
+form|Ingeniería en Informática y Computación + Administración de Empresas
+years|+16 años
+intro|Mi formación dual —**Ingeniería en Informática y Computación + Administración de Empresas**— me permite traducir objetivos de negocio en decisiones técnicas, y restricciones técnicas en opciones comprensibles para operaciones, producto, clientes y dirección.
+h_id|Identidad principal
+h_id_sub|experiencia que respalda el perfil
+th_role|Rol
+th_back|Respaldo
+h_exp|Expansión natural
+h_comp|Alcance complementario
+n_roles|{n} cargos
+h_mgmt|Gestión, administración y negocio
+n_mgmt|{n} cargos en {m} áreas
+note|La clasificación no convierte formación ni proyectos propios en experiencia laboral: las brechas de cada cargo se detallan en la matriz.
+r_arch|Arquitecto de Soluciones
+d1|Diseño de sistemas modulares, escalables y con criterio evolutivo
+d2|Evolución real de legado (PHP 5.x→8.x, refactor incremental sin cortar operación)
+d3|Arquitectura, ejecución y estándares en plataformas reales (+16 años)
+d4|Sistemas agénticos con LangGraph/MCP y flujos n8n con guardrails
+r_advisor|Asesor Técnico (tecnología, datos e IA)
+r_dtc|Consultor de Transformación Digital
+r_pops|Product Operations Técnico
+r_teach|Docente / Relator / Instructor de tecnología
+r_sre|SRE de aplicaciones
+r_tcc|Consultor técnico-comercial
+l_matrix|Ver la matriz completa de cargos
+l_mgmt|Gestión sin programación

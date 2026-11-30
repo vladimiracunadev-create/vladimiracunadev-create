@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vladimir_Acuña-0a66c2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29/)
 [![Email](https://img.shields.io/badge/Email-vladimir.acuna.dev-c14438?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vladimir.acuna.dev@gmail.com)
 
-[![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#beroepsterrein)
+[![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#scope)
 [![Products](https://img.shields.io/badge/products-verifiable%20artifacts-007c83?style=for-the-badge)](docs/ECOSYSTEM.nl.md)
 [![Curricula](https://img.shields.io/badge/curricula-22%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.nl.md#curricula)
 
@@ -34,8 +34,8 @@
 [🧩 Ecosystem](#ecosysteem-bij-een-glance) ·
 [🛠️ Technologiestack](#-technologiestack) ·
 [⚡ Evaluate me in 10 minutes](docs/guides/TECH_LEAD.nl.md) ·
-[✅ Professional scope](#beroepsterrein) ·
-[🧭 Non-coding management](#management-administratie-en-niet-coding-carrièremogelijkheden) ·
+[✅ Professioneel bereik](#scope) ·
+[🧭 Non-coding management](docs/MANAGEMENT.nl.md) ·
 [📋 Functiematrix](PROFESIONAL_ROLES.nl.md) ·
 [📬 Contact](#contactpersoon)
 
@@ -161,34 +161,15 @@ Het praktische werk van dit profiel staat in een eigen document: software die je
 - **Model naar buiten**. . het domein is eerst ontworpen; de interface is een projectie.
 - **Extern werk wordt als extern aangegeven** — de [65 forks](docs/ECOSYSTEM.nl.md#forks) van projecten van derden worden één voor één beschreven en vallen buiten alle cijfers van eigen werk in dit profiel.
 
-## ✅Beroepsterrein
+<a id="scope"></a>
 
-Mijn dubbele achtergrond .**Computerwetenschappen en computersystemen en bedrijfsadministratie**
+## ✅ Professioneel bereik
 
-### 🎯Kernidentiteit
+Mijn dubbele opleiding —**Informatica-ingenieur + Bedrijfskunde**— stelt me in staat bedrijfsdoelen te vertalen naar technische keuzes, en technische beperkingen naar heldere opties voor operatie, product, klanten en directie.
 
-| Rol | Ondersteuning |
-|---|---|
-| **Oplossingsarchitect** | Modulaire, schaalbare systeemontwerp met evolutionaire beoordeling |
-| **Legacy Modernization Architect** | Echte legacy evolutie (PHP 5.x→8.x, incrementele refactoring zonder onderbreking van de operaties) |
-| **Senior Full-Stack / Tech Lead** | Architectuur, uitvoering en normen op echte platforms (+16 jaar) |
-| **AI-automatiseringsarchitect** | Agentische systemen met LangGraph/MCP en n8n stromen met vangrails |
+![✅ Professioneel bereik](docs/img/scope.nl.bf977c52.svg)
 
-### ↗ Natuurlijke uitbreiding
-
-**Technisch adviseur (technologie, data en AI)** · **AI Orchestration Engineer** · **Systemen / Rust ingenieur** · **Mobiele ingenieur (Flutter)** · **Oplossingen ingenieur** · **Technische productbouwer** · **Technische trainer** · **Digitale Transformatie Consultant** · **Bedrijfs-/functionele analist** · **Technische productbewerkingen** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Docent / Trainer / Technologie-instructeur** · **Instructional Designer (EdTech)** · **Technical Mentor**
-
-### ⚙️Aanvullende werkingssfeer
-
-Platform ingenieur / IDP·DevOps / CI-CD·Cloud / AWS Engineer·Toepassing SRE·Automatiseringsingenieur·Technisch-commerciële adviseur · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
-
-## 🧭Management, administratie en niet-coding carrièremogelijkheden
-
-Management-, administratie- en businessfuncties waarin informatica en bedrijfskunde bijdragen zonder dat programmeren de kerntaak is, eerlijk ingedeeld (overdraagbare competentie, sollicitatiemogelijkheid of toekomstdoel) en met de kloof per functie. Behandelde gebieden:
-
-Technologieleiderschap · Projectbeheer · Bedrijfsadministratie · Strategie en verandering · Bedrijfsanalyse · Product en dienst · Cybersecurity-beheer · Handel en verkoop · Financiën en beheerscontrole · Kwaliteit · Onderwijs · Logistiek en leveranciers · Gegevens en AI-governance · Openbare sector
-
-👉 **[Bekijk de volledige kansenmatrix](docs/MANAGEMENT.nl.md)**
+👉 **[Bekijk de volledige functiematrix](PROFESIONAL_ROLES.nl.md)** · [Management zonder programmeren](docs/MANAGEMENT.nl.md)
 
 ## 📌Beschikbaarheid
 

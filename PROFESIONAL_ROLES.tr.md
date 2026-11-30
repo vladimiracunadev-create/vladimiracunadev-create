@@ -34,6 +34,27 @@ Bu matris, eğitimi, kişisel projeleri veya belgelenmiş bilgiyi kanıtlanmamı
 - **E7 — eğitim:** 22 program, 22.915 ders, role göre öğrenme yolları, laboratuvarlar, kılavuzlar, çevrimdışı portallar ve çok biçimli içerik. Bu, eğitim tasarımını ve üretimini kanıtlar; resmî öğretmenlik ve öğrenme sonuçları ayrı kanıt gerektirir.
 - **E8 — finans ve kontrol:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, metrikler ve izlenebilirlik. Bunlar çıktılarda uygulanmış bilginin kanıtıdır, kurumsal finansal sorumluluk değildir.
 
+<!-- TECH:START -->
+
+## 🎯 Temel kimlik
+
+| Rol | Dayanak |
+|---|---|
+| Çözüm Mimarı | Modüler, ölçeklenebilir ve evrime açık sistem tasarımı |
+| Legacy Modernization Architect | Gerçek eski sistem dönüşümü (PHP 5.x→8.x, operasyonu kesmeden aşamalı yeniden düzenleme) |
+| Senior Full-Stack / Tech Lead | Gerçek platformlarda mimari, uygulama ve standartlar (16+ yıl) |
+| AI Automation Architect | LangGraph/MCP ile ajan tabanlı sistemler ve korumalı n8n akışları |
+
+## ↗ Doğal genişleme
+
+**Teknik Danışman (teknoloji, veri ve YZ)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Dijital Dönüşüm Danışmanı** · **Business / Functional Analyst** · **Teknik Product Operations** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Teknoloji öğretim elemanı / eğitmeni** · **Instructional Designer (EdTech)** · **Technical Mentor**
+
+## ⚙️ Tamamlayıcı kapsam
+
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · Uygulama SRE · Automation Engineer · Teknik satış danışmanı · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+
+<!-- TECH:END -->
+
 ## 1. Teknoloji liderliği
 
 | Rol ve eşdeğerleri | Amaç ve olağan sorumluluklar | Prog. | Deneyim / olağan seviye | Sınıflandırma ve uyum | Kanıt | Eksik ve faydalı tamamlayıcı |

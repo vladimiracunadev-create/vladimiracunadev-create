@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vladimir_Acuña-0a66c2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29/)
 [![Email](https://img.shields.io/badge/Email-vladimir.acuna.dev-c14438?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vladimir.acuna.dev@gmail.com)
 
-[![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#حرفه-ای)
+[![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#scope)
 [![Products](https://img.shields.io/badge/products-verifiable%20artifacts-007c83?style=for-the-badge)](docs/ECOSYSTEM.fa.md)
 [![Curricula](https://img.shields.io/badge/curricula-22%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.fa.md#curricula)
 
@@ -34,8 +34,8 @@
 [🧩 Ecosystem](#سیستم-در-یک-نگاه) ·
 [🛠️ پشتهٔ فناوری](#-پشتهٔ-فناوری) ·
 [⚡ Evaluate me in 10 minutes](docs/guides/TECH_LEAD.fa.md) ·
-[✅ Professional scope](#حرفه-ای) ·
-[🧭 Non-coding management](#مدیریت-مدیریت-و-فرصت-های-شغلی-غیر-مشارکتی) ·
+[✅ گسترهٔ حرفه‌ای](#scope) ·
+[🧭 Non-coding management](docs/MANAGEMENT.fa.md) ·
 [📋 ماتریس مشاغل](PROFESIONAL_ROLES.fa.md) ·
 [📬 Contact](#تماس)
 
@@ -161,34 +161,15 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 - **مدل خارجی**- دامنه ابتدا طراحی شده است؛ رابط یک پیش بینی است.
 - **کار خارجی به عنوان خارجی اعلام می شود** — [65 fork](docs/ECOSYSTEM.fa.md#forks) پروژه‌های اشخاص ثالث یکی‌یکی توصیف می‌شوند و از همهٔ ارقام کارهای شخصی این پروفایل بیرون می‌مانند.
 
-## ✅حرفه ای
+<a id="scope"></a>
 
-پس زمینه دوگانه من -**مهندسی کامپیوتر و محاسبات + مدیریت کسب و کار**- به من کمک می کند تا اهداف کسب و کار را به تصمیمات فنی و محدودیت های فنی به گزینه های روشن برای عملیات، محصول، مشتریان و رهبری تبدیل کنم.
+## ✅ گسترهٔ حرفه‌ای
 
-### 🎯هویت اصلی
+تحصیلات دوگانه‌ام —**مهندسی کامپیوتر و انفورماتیک + مدیریت کسب‌وکار**— امکان می‌دهد هدف‌های کسب‌وکار را به تصمیم‌های فنی و محدودیت‌های فنی را به گزینه‌هایی روشن برای عملیات، محصول، مشتریان و مدیریت تبدیل کنم.
 
-| Role | Backing |
-|---|---|
-| **راه حل معماری** | طراحی سیستم های مقیاس پذیر با قضاوت تکاملی |
-| **معماری مدرن سازی** | تکامل میراث واقعی (PHP 5.x) 8.x، بازسازی تدریجی بدون وقفه عملیات |
-| **ارشد Full-Stack / Tech Lead** | معماری، اجرای و استانداردهای سیستم عامل های واقعی (+16 سال) |
-| **معماری اتوماسیون AI** | سیستم های عامل با LangGraph /MCP و n8n با محافظان جریان می یابد |
+![✅ گسترهٔ حرفه‌ای](docs/img/scope.fa.3cc89782.svg)
 
-### ↗ گسترش طبیعی
-
-**مشاور فنی (فناوری، داده و هوش مصنوعی)** · **مهندسی ارکستر AI** · **سیستم ها / مهندس Rust** · **مهندس موبایل (Flutter)** · **راه حل های مهندسی** · **سازنده محصول فنی** · **مربی فنی** · **مشاور تحول دیجیتال** · **Business / Applied Analysis** · **عملیات محصول فنی** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **مدرس / مربی / مربی فناوری** · **Instructional Designer (EdTech)** · **Technical Mentor**
-
-### ⚙️محدوده های تکمیلی
-
-مهندسی پلتفرم / IDP·DevOps / CI-CD·مهندسی Cloud / AWS·کاربرد SRE·مهندسی اتوماسیون·مشاور فنی تجاری · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
-
-## 🧭مدیریت، مدیریت و فرصت های شغلی غیر مشارکتی
-
-نقش‌های مدیریتی، اداری و کسب‌وکار که در آن‌ها دانش انفورماتیک و مدیریت بدون محوریت برنامه‌نویسی ارزش می‌آفریند؛ با طبقه‌بندی صادقانه (مهارت قابل انتقال، امکان درخواست شغل یا هدف آینده) و با شکاف هر کدام. حوزه‌های پوشش‌داده‌شده:
-
-رهبری تکنولوژی · مدیریت پروژه · مدیریت کسب و کار · استراتژی و تغییر · تحلیل کسب و کار · محصول و خدمات · مدیریت امنیت سایبری · تجارت و فروش · مدیریت و مدیریت کنترل · Quality · Education · تدارکات و تامین کنندگان · داده ها و مدیریت AI · بخش عمومی
-
-👉 **[مشاهدهٔ ماتریس کامل فرصت‌ها](docs/MANAGEMENT.fa.md)**
+👉 **[دیدن ماتریس کامل شغل‌ها](PROFESIONAL_ROLES.fa.md)** · [مدیریت بدون برنامه‌نویسی](docs/MANAGEMENT.fa.md)
 
 ## 📌در دسترس بودن
 

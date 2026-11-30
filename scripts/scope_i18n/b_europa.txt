@@ -1,0 +1,232 @@
+@@ en
+title|Professional scope
+sub|roles I can take on
+form|Computer & Informatics Engineering + Business Administration
+years|16+ years
+intro|My dual background —**Computer & Informatics Engineering + Business Administration**— lets me turn business goals into technical decisions, and technical constraints into clear options for operations, product, customers and leadership.
+h_id|Core identity
+h_id_sub|experience backing the profile
+th_role|Role
+th_back|Backing
+h_exp|Natural expansion
+h_comp|Complementary scope
+n_roles|{n} roles
+h_mgmt|Management, administration and business
+n_mgmt|{n} roles in {m} areas
+note|The classification does not turn education or personal projects into work experience: the gaps for each role are detailed in the matrix.
+r_arch|Solution Architect
+d1|Modular, scalable system design with evolutionary judgment
+d2|Real legacy evolution (PHP 5.x→8.x, incremental refactoring without stopping operations)
+d3|Architecture, delivery and standards on real platforms (16+ years)
+d4|Agentic systems with LangGraph/MCP and n8n flows with guardrails
+r_advisor|Technical Advisor (technology, data and AI)
+r_dtc|Digital Transformation Consultant
+r_pops|Technical Product Operations
+r_teach|Technology Lecturer / Facilitator / Instructor
+r_sre|Application SRE
+r_tcc|Technical Sales Consultant
+l_matrix|See the full role matrix
+l_mgmt|Non-coding management
+@@ pt
+title|Alcance profissional
+sub|cargos que posso assumir
+form|Engenharia em Informática e Computação + Administração de Empresas
+years|+16 anos
+intro|Minha formação dupla —**Engenharia em Informática e Computação + Administração de Empresas**— permite traduzir objetivos de negócio em decisões técnicas, e restrições técnicas em opções claras para operações, produto, clientes e direção.
+h_id|Identidade principal
+h_id_sub|experiência que respalda o perfil
+th_role|Cargo
+th_back|Respaldo
+h_exp|Expansão natural
+h_comp|Alcance complementar
+n_roles|{n} cargos
+h_mgmt|Gestão, administração e negócios
+n_mgmt|{n} cargos em {m} áreas
+note|A classificação não transforma formação nem projetos próprios em experiência profissional: as lacunas de cada cargo estão detalhadas na matriz.
+r_arch|Arquiteto de Soluções
+d1|Desenho de sistemas modulares, escaláveis e com critério evolutivo
+d2|Evolução real de legado (PHP 5.x→8.x, refatoração incremental sem interromper a operação)
+d3|Arquitetura, execução e padrões em plataformas reais (+16 anos)
+d4|Sistemas agênticos com LangGraph/MCP e fluxos n8n com guardrails
+r_advisor|Assessor Técnico (tecnologia, dados e IA)
+r_dtc|Consultor de Transformação Digital
+r_pops|Product Operations Técnico
+r_teach|Docente / Facilitador / Instrutor de tecnologia
+r_sre|SRE de aplicações
+r_tcc|Consultor técnico-comercial
+l_matrix|Ver a matriz completa de cargos
+l_mgmt|Gestão sem programação
+@@ it
+title|Ambito professionale
+sub|ruoli che posso assumere
+form|Ingegneria Informatica + Amministrazione d'Impresa
+years|oltre 16 anni
+intro|La mia doppia formazione —**Ingegneria Informatica + Amministrazione d'Impresa**— mi permette di tradurre gli obiettivi di business in decisioni tecniche e i vincoli tecnici in opzioni chiare per operazioni, prodotto, clienti e direzione.
+h_id|Identità principale
+h_id_sub|esperienza a sostegno del profilo
+th_role|Ruolo
+th_back|A sostegno
+h_exp|Espansione naturale
+h_comp|Ambito complementare
+n_roles|{n} ruoli
+h_mgmt|Gestione, amministrazione e business
+n_mgmt|{n} ruoli in {m} aree
+note|La classificazione non trasforma la formazione o i progetti personali in esperienza lavorativa: le lacune di ogni ruolo sono descritte nella matrice.
+r_arch|Architetto di soluzioni
+d1|Progettazione di sistemi modulari, scalabili e con criterio evolutivo
+d2|Evoluzione reale del legacy (PHP 5.x→8.x, refactoring incrementale senza fermare l'operatività)
+d3|Architettura, realizzazione e standard su piattaforme reali (oltre 16 anni)
+d4|Sistemi agentici con LangGraph/MCP e flussi n8n con guardrail
+r_advisor|Consulente tecnico (tecnologia, dati e IA)
+r_dtc|Consulente di trasformazione digitale
+r_pops|Product Operations tecnico
+r_teach|Docente / Relatore / Istruttore di tecnologia
+r_sre|SRE applicativo
+r_tcc|Consulente tecnico-commerciale
+l_matrix|Vedi la matrice completa dei ruoli
+l_mgmt|Gestione senza programmazione
+@@ fr
+title|Périmètre professionnel
+sub|postes que je peux occuper
+form|Ingénierie informatique + Administration des entreprises
+years|plus de 16 ans
+intro|Ma double formation —**Ingénierie informatique + Administration des entreprises**— me permet de traduire les objectifs métier en décisions techniques, et les contraintes techniques en options claires pour les opérations, le produit, les clients et la direction.
+h_id|Identité principale
+h_id_sub|expérience qui étaye le profil
+th_role|Rôle
+th_back|Éléments d'appui
+h_exp|Extension naturelle
+h_comp|Périmètre complémentaire
+n_roles|{n} postes
+h_mgmt|Gestion, administration et affaires
+n_mgmt|{n} postes dans {m} domaines
+note|Le classement ne transforme ni la formation ni les projets personnels en expérience professionnelle : les écarts de chaque poste sont détaillés dans la matrice.
+r_arch|Architecte de solutions
+d1|Conception de systèmes modulaires, évolutifs et capables de monter en charge
+d2|Évolution réelle de l'existant (PHP 5.x→8.x, refactorisation incrémentale sans arrêter l'exploitation)
+d3|Architecture, réalisation et standards sur des plateformes réelles (plus de 16 ans)
+d4|Systèmes agentiques avec LangGraph/MCP et flux n8n avec garde-fous
+r_advisor|Conseiller technique (technologie, données et IA)
+r_dtc|Consultant en transformation numérique
+r_pops|Product Operations technique
+r_teach|Enseignant / Animateur / Formateur en technologie
+r_sre|SRE applicatif
+r_tcc|Consultant technico-commercial
+l_matrix|Voir la matrice complète des postes
+l_mgmt|Gestion sans programmation
+@@ de
+title|Berufliches Profil
+sub|Rollen, die ich übernehmen kann
+form|Informatik-Ingenieurwesen + Betriebswirtschaft
+years|über 16 Jahre
+intro|Meine Doppelausbildung —**Informatik-Ingenieurwesen + Betriebswirtschaft**— erlaubt mir, Geschäftsziele in technische Entscheidungen und technische Einschränkungen in verständliche Optionen für Betrieb, Produkt, Kunden und Führung zu übersetzen.
+h_id|Kernidentität
+h_id_sub|Erfahrung, die das Profil trägt
+th_role|Rolle
+th_back|Grundlage
+h_exp|Natürliche Erweiterung
+h_comp|Ergänzende Rollen
+n_roles|{n} Rollen
+h_mgmt|Management, Verwaltung und Business
+n_mgmt|{n} Rollen in {m} Bereichen
+note|Die Einstufung macht aus Ausbildung oder eigenen Projekten keine Berufserfahrung: Die Lücken jeder Rolle stehen in der Matrix.
+r_arch|Lösungsarchitekt
+d1|Entwurf modularer, skalierbarer Systeme mit Blick auf ihre Weiterentwicklung
+d2|Reale Modernisierung von Altsystemen (PHP 5.x→8.x, schrittweises Refactoring ohne Betriebsunterbrechung)
+d3|Architektur, Umsetzung und Standards auf echten Plattformen (über 16 Jahre)
+d4|Agentische Systeme mit LangGraph/MCP und n8n-Abläufe mit Leitplanken
+r_advisor|Technischer Berater (Technologie, Daten und KI)
+r_dtc|Berater für digitale Transformation
+r_pops|Technische Product Operations
+r_teach|Dozent / Referent / Trainer für Technologie
+r_sre|Application SRE
+r_tcc|Technischer Vertriebsberater
+l_matrix|Vollständige Rollenmatrix ansehen
+l_mgmt|Management ohne Programmierung
+@@ nl
+title|Professioneel bereik
+sub|functies die ik kan vervullen
+form|Informatica-ingenieur + Bedrijfskunde
+years|ruim 16 jaar
+intro|Mijn dubbele opleiding —**Informatica-ingenieur + Bedrijfskunde**— stelt me in staat bedrijfsdoelen te vertalen naar technische keuzes, en technische beperkingen naar heldere opties voor operatie, product, klanten en directie.
+h_id|Kernidentiteit
+h_id_sub|ervaring die het profiel onderbouwt
+th_role|Functie
+th_back|Onderbouwing
+h_exp|Natuurlijke uitbreiding
+h_comp|Aanvullend bereik
+n_roles|{n} functies
+h_mgmt|Management, administratie en business
+n_mgmt|{n} functies in {m} gebieden
+note|De indeling maakt van opleiding of eigen projecten geen werkervaring: de hiaten per functie staan in de matrix.
+r_arch|Oplossingsarchitect
+d1|Ontwerp van modulaire, schaalbare systemen met oog voor doorontwikkeling
+d2|Echte modernisering van legacy (PHP 5.x→8.x, stapsgewijze refactoring zonder de operatie te stoppen)
+d3|Architectuur, uitvoering en standaarden op echte platforms (ruim 16 jaar)
+d4|Agentische systemen met LangGraph/MCP en n8n-flows met vangrails
+r_advisor|Technisch adviseur (technologie, data en AI)
+r_dtc|Consultant digitale transformatie
+r_pops|Technische Product Operations
+r_teach|Docent / Trainer / Instructeur technologie
+r_sre|Application SRE
+r_tcc|Technisch-commercieel adviseur
+l_matrix|Bekijk de volledige functiematrix
+l_mgmt|Management zonder programmeren
+@@ id
+title|Cakupan profesional
+sub|jabatan yang dapat saya emban
+form|Teknik Informatika dan Komputer + Administrasi Bisnis
+years|16+ tahun
+intro|Latar ganda saya —**Teknik Informatika dan Komputer + Administrasi Bisnis**— memungkinkan saya menerjemahkan tujuan bisnis menjadi keputusan teknis, dan kendala teknis menjadi pilihan yang jelas bagi operasi, produk, pelanggan, dan pimpinan.
+h_id|Identitas utama
+h_id_sub|pengalaman yang mendukung profil
+th_role|Peran
+th_back|Dukungan
+h_exp|Perluasan alami
+h_comp|Cakupan pelengkap
+n_roles|{n} jabatan
+h_mgmt|Manajemen, administrasi, dan bisnis
+n_mgmt|{n} jabatan dalam {m} bidang
+note|Klasifikasi ini tidak mengubah pendidikan atau proyek pribadi menjadi pengalaman kerja: kesenjangan tiap jabatan dirinci dalam matriks.
+r_arch|Arsitek Solusi
+d1|Perancangan sistem modular dan skalabel dengan pertimbangan evolusi
+d2|Evolusi sistem lama secara nyata (PHP 5.x→8.x, refaktor bertahap tanpa menghentikan operasi)
+d3|Arsitektur, pelaksanaan, dan standar pada platform nyata (16+ tahun)
+d4|Sistem agentik dengan LangGraph/MCP dan alur n8n berpagar pengaman
+r_advisor|Penasihat Teknis (teknologi, data, dan AI)
+r_dtc|Konsultan Transformasi Digital
+r_pops|Product Operations Teknis
+r_teach|Pengajar / Pemateri / Instruktur teknologi
+r_sre|SRE aplikasi
+r_tcc|Konsultan teknis-komersial
+l_matrix|Lihat matriks jabatan lengkap
+l_mgmt|Manajemen tanpa pemrograman
+@@ tr
+title|Profesyonel kapsam
+sub|üstlenebileceğim görevler
+form|Bilgisayar ve Bilişim Mühendisliği + İşletme
+years|16+ yıl
+intro|Çift eğitimim —**Bilgisayar ve Bilişim Mühendisliği + İşletme**— iş hedeflerini teknik kararlara, teknik kısıtları ise operasyon, ürün, müşteriler ve yönetim için anlaşılır seçeneklere dönüştürmemi sağlar.
+h_id|Temel kimlik
+h_id_sub|profili destekleyen deneyim
+th_role|Rol
+th_back|Dayanak
+h_exp|Doğal genişleme
+h_comp|Tamamlayıcı kapsam
+n_roles|{n} görev
+h_mgmt|Yönetim, idare ve iş dünyası
+n_mgmt|{m} alanda {n} görev
+note|Sınıflama, eğitimi veya kişisel projeleri iş deneyimine dönüştürmez: her görevin eksikleri matriste ayrıntılıdır.
+r_arch|Çözüm Mimarı
+d1|Modüler, ölçeklenebilir ve evrime açık sistem tasarımı
+d2|Gerçek eski sistem dönüşümü (PHP 5.x→8.x, operasyonu kesmeden aşamalı yeniden düzenleme)
+d3|Gerçek platformlarda mimari, uygulama ve standartlar (16+ yıl)
+d4|LangGraph/MCP ile ajan tabanlı sistemler ve korumalı n8n akışları
+r_advisor|Teknik Danışman (teknoloji, veri ve YZ)
+r_dtc|Dijital Dönüşüm Danışmanı
+r_pops|Teknik Product Operations
+r_teach|Teknoloji öğretim elemanı / eğitmeni
+r_sre|Uygulama SRE
+r_tcc|Teknik satış danışmanı
+l_matrix|Tüm görev matrisini gör
+l_mgmt|Programlama dışı yönetim

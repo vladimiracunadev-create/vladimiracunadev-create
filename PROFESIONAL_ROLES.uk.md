@@ -34,6 +34,27 @@
 - **E7 — освіта:** 22 програма, 22 915 занять, траєкторії за ролями, лабораторії, посібники, офлайн-портали та контент у кількох форматах. Це підтверджує проєктування й виробництво навчання; формальне викладання та результати навчання потребують окремих доказів.
 - **E8 — фінанси та контроль:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, метрики та простежуваність. Це докази прикладних знань в артефактах, а не корпоративної фінансової відповідальності.
 
+<!-- TECH:START -->
+
+## 🎯 Основна спеціалізація
+
+| Роль | Підтвердження |
+|---|---|
+| Архітектор рішень | Проєктування модульних масштабованих систем з розрахунком на розвиток |
+| Legacy Modernization Architect | Реальне оновлення успадкованих систем (PHP 5.x→8.x, поступовий рефакторинг без зупинки роботи) |
+| Senior Full-Stack / Tech Lead | Архітектура, реалізація та стандарти на реальних платформах (16+ років) |
+| AI Automation Architect | Агентні системи на LangGraph/MCP і потоки n8n із запобіжниками |
+
+## ↗ Природне розширення
+
+**Технічний радник (технології, дані та ШІ)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Консультант із цифрової трансформації** · **Business / Functional Analyst** · **Технічний Product Operations** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Викладач / лектор / інструктор з технологій** · **Instructional Designer (EdTech)** · **Technical Mentor**
+
+## ⚙️ Додаткове охоплення
+
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · SRE застосунків · Automation Engineer · Техніко-комерційний консультант · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+
+<!-- TECH:END -->
+
 ## 1. Технологічне лідерство
 
 | Роль та еквіваленти | Мета та звичайні обов'язки | Прогр. | Досвід / звичайний рівень | Класифікація та відповідність | Докази | Прогалина та корисне доповнення |

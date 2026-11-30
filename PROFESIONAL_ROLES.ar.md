@@ -34,6 +34,27 @@
 - **E7 — التعليم:** 22 برنامجًا و22,915 درسًا ومسارات حسب الدور ومختبرات وأدلة ومنافذ دون اتصال ومحتوى متعدد الصيغ. يثبت هذا تصميم المحتوى التعليمي وإنتاجه؛ أما التدريس الرسمي ونتائج التعلم فتتطلب أدلة منفصلة.
 - **E8 — المالية والرقابة:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program) وFinOps والمقاييس وقابلية التتبع. هي أدلة على معرفة مطبّقة في المخرجات، وليست مسؤولية مالية مؤسسية.
 
+<!-- TECH:START -->
+
+## 🎯 الهوية الأساسية
+
+| الدور | ما يسنده |
+|---|---|
+| مهندس حلول | تصميم أنظمة معيارية قابلة للتوسع ومراعية لتطورها |
+| Legacy Modernization Architect | تحديث فعلي للأنظمة القديمة (PHP 5.x→8.x، إعادة هيكلة تدريجية دون إيقاف التشغيل) |
+| Senior Full-Stack / Tech Lead | البنية والتنفيذ والمعايير على منصات حقيقية (أكثر من 16 عاماً) |
+| AI Automation Architect | أنظمة وكلاء بـ LangGraph/MCP ومسارات n8n بضوابط أمان |
+
+## ↗ التوسع الطبيعي
+
+**مستشار تقني (التقنية والبيانات والذكاء الاصطناعي)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **مستشار التحول الرقمي** · **Business / Functional Analyst** · **عمليات المنتج التقنية** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **مدرّس / محاضر / مدرّب تقنيات** · **Instructional Designer (EdTech)** · **Technical Mentor**
+
+## ⚙️ النطاق التكميلي
+
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · مهندس موثوقية التطبيقات (SRE) · Automation Engineer · مستشار تقني تجاري · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+
+<!-- TECH:END -->
+
 ## 1. القيادة التقنية
 
 | الدور والمسميات المكافئة | الهدف والمسؤوليات المعتادة | برمجة | الخبرة / المستوى المعتاد | التصنيف والملاءمة | الأدلة | الفجوة والمكمّل المفيد |

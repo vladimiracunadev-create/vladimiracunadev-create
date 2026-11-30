@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vladimir_Acuña-0a66c2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29/)
 [![Email](https://img.shields.io/badge/Email-vladimir.acuna.dev-c14438?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vladimir.acuna.dev@gmail.com)
 
-[![Experiência](https://img.shields.io/badge/experi%C3%AAncia-%2B16%20anos-e67e22?style=for-the-badge)](#-escopo-profissional)
+[![Experiência](https://img.shields.io/badge/experi%C3%AAncia-%2B16%20anos-e67e22?style=for-the-badge)](#scope)
 [![Produtos](https://img.shields.io/badge/produtos-artefatos%20verific%C3%A1veis-007c83?style=for-the-badge)](docs/ECOSYSTEM.pt.md)
 [![Currículos](https://img.shields.io/badge/curr%C3%ADculos-22%20programas-3fb950?style=for-the-badge)](docs/ECOSYSTEM.pt.md#curricula)
 
@@ -34,8 +34,8 @@
 [🧩 Ecossistema](#-ecossistema-em-uma-visão) ·
 [🛠️ Stack tecnológico](#-stack-tecnológico) ·
 [⚡ Avalie-me em 10 minutos](docs/guides/TECH_LEAD.pt.md) ·
-[✅ Escopo profissional](#-escopo-profissional) ·
-[🧭 Gestão sem programação](#-gestão-administração-e-oportunidades-profissionais-sem-programação) ·
+[✅ Alcance profissional](#scope) ·
+[🧭 Gestão sem programação](docs/MANAGEMENT.pt.md) ·
 [📋 Matriz de cargos](PROFESIONAL_ROLES.pt.md) ·
 [📬 Contato](#-contato)
 
@@ -160,34 +160,15 @@ O trabalho prático do perfil vive em um documento próprio: software que se bai
 - **Do modelo para fora** — o domínio é desenhado primeiro; a interface é uma projeção.
 - **O que é externo é declarado** — os [65 forks](docs/ECOSYSTEM.pt.md#forks) de projetos de terceiros são descritos um a um e ficam fora de todos os números de obra própria deste perfil.
 
-## ✅ Escopo Profissional
+<a id="scope"></a>
 
-Minha formação dupla —**Engenharia em Informática e Computação + Administração de Empresas**— permite traduzir objetivos de negócio em decisões técnicas e restrições técnicas em opções claras para operações, produto, clientes e direção.
+## ✅ Alcance profissional
 
-### 🎯 Identidade Principal
+Minha formação dupla —**Engenharia em Informática e Computação + Administração de Empresas**— permite traduzir objetivos de negócio em decisões técnicas, e restrições técnicas em opções claras para operações, produto, clientes e direção.
 
-| Papel | Respaldo |
-|---|---|
-| **Arquiteto de Soluções** | Desenho de sistemas modulares, escaláveis e com critério evolutivo |
-| **Arquiteto de Modernização de Legado** | Evolução real de legado (PHP 5.x→8.x, refatoração incremental sem interromper operação) |
-| **Senior Full-Stack / Tech Lead** | Arquitetura, execução e padrões em plataformas reais (+16 anos) |
-| **Arquiteto de Automação com IA** | Sistemas agentic com LangGraph/MCP e fluxos n8n com guardrails |
+![✅ Alcance profissional](docs/img/scope.pt.4c951ef3.svg)
 
-### ↗ Expansão Natural
-
-**Assessor Técnico (tecnologia, dados e IA)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Consultor de Transformação Digital** · **Business / Functional Analyst** · **Product Operations Técnico** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Docente / Relator / Instrutor de tecnologia** · **Instructional Designer (EdTech)** · **Technical Mentor**
-
-### ⚙️ Escopo Complementar
-
-Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · SRE de aplicações · Automation Engineer · Consultor técnico-comercial · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
-
-## 🧭 Gestão, Administração e Oportunidades Profissionais sem Programação
-
-Cargos de gestão, administração e negócios em que a informática e a administração contribuem sem que programar seja a tarefa central, classificados com honestidade (competência transferível, possibilidade de candidatura ou objetivo futuro) e com a lacuna de cada um. Áreas cobertas:
-
-Direção tecnológica · Projetos · Administração · Estratégia · Análise empresarial · Produto e serviço · GRC e continuidade · Comercial · Finanças e controle · Qualidade · Educação · Logística · Dados e IA · Setor público
-
-👉 **[Ver a matriz completa de oportunidades](docs/MANAGEMENT.pt.md)**
+👉 **[Ver a matriz completa de cargos](PROFESIONAL_ROLES.pt.md)** · [Gestão sem programação](docs/MANAGEMENT.pt.md)
 
 ## 📌 Disponibilidade
 

@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vladimir_Acuña-0a66c2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29/)
 [![Email](https://img.shields.io/badge/Email-vladimir.acuna.dev-c14438?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vladimir.acuna.dev@gmail.com)
 
-[![Esperienza](https://img.shields.io/badge/esperienza-%2B16%20anni-e67e22?style=for-the-badge)](#-ambito-professionale)
+[![Esperienza](https://img.shields.io/badge/esperienza-%2B16%20anni-e67e22?style=for-the-badge)](#scope)
 [![Prodotti](https://img.shields.io/badge/prodotti-artefatti%20verificabili-007c83?style=for-the-badge)](docs/ECOSYSTEM.it.md)
 [![Curricula](https://img.shields.io/badge/curricula-22%20programmi-3fb950?style=for-the-badge)](docs/ECOSYSTEM.it.md#curricula)
 
@@ -34,8 +34,8 @@
 [🧩 Ecosistema](#-ecosistema-in-sintesi) ·
 [🛠️ Stack tecnologico](#-stack-tecnologico) ·
 [⚡ Valutami in 10 minuti](docs/guides/TECH_LEAD.it.md) ·
-[✅ Ambito professionale](#-ambito-professionale) ·
-[🧭 Gestione senza programmazione](#-gestione-amministrazione-e-opportunità-professionali-senza-programmazione) ·
+[✅ Ambito professionale](#scope) ·
+[🧭 Gestione senza programmazione](docs/MANAGEMENT.it.md) ·
 [📋 Matrice dei ruoli](PROFESIONAL_ROLES.it.md) ·
 [📬 Contatto](#-contatto)
 
@@ -160,34 +160,15 @@ Il lavoro pratico del profilo vive in un documento a parte: software da scaricar
 - **Dal modello verso l'esterno** — prima il dominio, poi l'interfaccia come proiezione.
 - **Ciò che è esterno viene dichiarato** — i [65 fork](docs/ECOSYSTEM.it.md#forks) di progetti di terzi sono descritti uno per uno e restano fuori da tutti i numeri di opera propria di questo profilo.
 
-## ✅ Ambito Professionale
+<a id="scope"></a>
 
-La mia formazione doppia —**Ingegneria Informatica e della Computazione + Amministrazione d'Impresa**— traduce obiettivi di business in decisioni tecniche e vincoli tecnici in opzioni chiare per operazioni, prodotto, clienti e direzione.
+## ✅ Ambito professionale
 
-### 🎯 Identità Principale
+La mia doppia formazione —**Ingegneria Informatica + Amministrazione d'Impresa**— mi permette di tradurre gli obiettivi di business in decisioni tecniche e i vincoli tecnici in opzioni chiare per operazioni, prodotto, clienti e direzione.
 
-| Ruolo | Evidenza |
-|---|---|
-| **Solution Architect** | Design di sistemi modulari, scalabili e con criterio evolutivo |
-| **Legacy Modernization Architect** | Evoluzione reale del legacy (PHP 5.x→8.x, refactoring incrementale senza fermare l'operazione) |
-| **Senior Full-Stack / Tech Lead** | Architettura, esecuzione e standard in piattaforme reali (+16 anni) |
-| **AI Automation Architect** | Sistemi agentic con LangGraph/MCP e flussi n8n con guardrail |
+![✅ Ambito professionale](docs/img/scope.it.a941f3f5.svg)
 
-### ↗ Espansione Naturale
-
-**Advisor Tecnico (tecnologia, dati e IA)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Consulente di Trasformazione Digitale** · **Business / Functional Analyst** · **Technical Product Operations** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Docente / Formatore / Istruttore tecnologico** · **Instructional Designer (EdTech)** · **Technical Mentor**
-
-### ⚙️ Ambito Complementare
-
-Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · Application SRE · Automation Engineer · Consulente tecnico-commerciale · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
-
-## 🧭 Gestione, Amministrazione e Opportunità Professionali senza Programmazione
-
-Ruoli di gestione, amministrazione e business in cui informatica e amministrazione contribuiscono senza che programmare sia il compito centrale, classificati con onestà (competenza trasferibile, possibilità di candidatura o obiettivo futuro) e con il divario di ciascuno. Aree coperte:
-
-Direzione tecnologica · Progetti · Amministrazione · Strategia · Business analysis · Prodotto e servizio · GRC e continuità · Commerciale · Finanza e controllo · Qualità · Educazione · Logistica · Dati e IA · Settore pubblico
-
-👉 **[Vedi la matrice completa delle opportunità](docs/MANAGEMENT.it.md)**
+👉 **[Vedi la matrice completa dei ruoli](PROFESIONAL_ROLES.it.md)** · [Gestione senza programmazione](docs/MANAGEMENT.it.md)
 
 ## 📌 Disponibilità
 

@@ -34,6 +34,27 @@
 - **E7 — 教育：** 22个课程项目、22,915节课、按角色划分的学习路径、实验、手册、离线门户和多格式内容。这证明了教学设计与内容生产能力；正式授课和学习成果需要另行提供证据。
 - **E8 — 财务与控制：** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program)、FinOps、指标和可追溯性。它们是成果物中体现的应用知识证据，而不是企业财务责任。
 
+<!-- TECH:START -->
+
+## 🎯 核心定位
+
+| 岗位 | 依据 |
+|---|---|
+| 解决方案架构师 | 设计模块化、可扩展且便于演进的系统 |
+| Legacy Modernization Architect | 遗留系统的真实演进（PHP 5.x→8.x，不中断运营的渐进式重构） |
+| Senior Full-Stack / Tech Lead | 在真实平台上负责架构、交付与规范（16 年以上） |
+| AI Automation Architect | 基于 LangGraph/MCP 的智能体系统与带护栏的 n8n 流程 |
+
+## ↗ 自然拓展
+
+**技术顾问（技术、数据与 AI）** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **数字化转型顾问** · **Business / Functional Analyst** · **技术型产品运营** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **技术课程教师 / 讲师 / 培训师** · **Instructional Designer (EdTech)** · **Technical Mentor**
+
+## ⚙️ 补充范围
+
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · 应用 SRE · Automation Engineer · 技术商务顾问 · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+
+<!-- TECH:END -->
+
 ## 1. 技术领导力
 
 | 岗位及对应名称 | 目标与常见职责 | 编程 | 经验 / 常见级别 | 分类与匹配度 | 证据 | 差距与有益补充 |

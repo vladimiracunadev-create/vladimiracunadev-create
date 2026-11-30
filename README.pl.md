@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vladimir_Acuña-0a66c2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29/)
 [![Email](https://img.shields.io/badge/Email-vladimir.acuna.dev-c14438?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vladimir.acuna.dev@gmail.com)
 
-[![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#zakres-działalności)
+[![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#scope)
 [![Products](https://img.shields.io/badge/products-verifiable%20artifacts-007c83?style=for-the-badge)](docs/ECOSYSTEM.pl.md)
 [![Curricula](https://img.shields.io/badge/curricula-22%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.pl.md#curricula)
 
@@ -34,8 +34,8 @@
 [🧩 Ecosystem](#ekosystem-w-odblasku) ·
 [🛠️ Stos technologiczny](#-stos-technologiczny) ·
 [⚡ Evaluate me in 10 minutes](docs/guides/TECH_LEAD.pl.md) ·
-[✅ Professional scope](#zakres-działalności) ·
-[🧭 Non-coding management](#zarządzanie-administracja-i-niekodujące-szanse-na-karierę) ·
+[✅ Zakres zawodowy](#scope) ·
+[🧭 Non-coding management](docs/MANAGEMENT.pl.md) ·
 [📋 Macierz stanowisk](PROFESIONAL_ROLES.pl.md) ·
 [📬 Contact](#kontakt)
 
@@ -161,34 +161,15 @@ Praktyczna część profilu mieści się w osobnym dokumencie: oprogramowanie do
 - **Wzór na zewnątrz**- domenę zaprojektowano najpierw; interfejs jest projekcją.
 - **Praca zewnętrzna jest deklarowana jako zewnętrzna** — [65 forków](docs/ECOSYSTEM.pl.md#forks) projektów osób trzecich opisano pojedynczo i pozostają poza wszystkimi liczbami własnych prac w tym profilu.
 
-## ✅Zakres działalności
+<a id="scope"></a>
 
-Moje podwójne tło...**Informatyka i informatyka + Administracja Biznesu**- pomaga mi przełożyć cele biznesowe na decyzje techniczne i ograniczenia techniczne na jasne opcje dla operacji, produktów, klientów i przywództwa.
+## ✅ Zakres zawodowy
 
-### 🎯Tożsamość podstawowa
+Moje podwójne wykształcenie —**Inżynieria informatyczna + Zarządzanie przedsiębiorstwem**— pozwala przekładać cele biznesowe na decyzje techniczne, a ograniczenia techniczne na zrozumiałe opcje dla operacji, produktu, klientów i kierownictwa.
 
-| Rola | Backing |
-|---|---|
-| **Architekt rozwiązania** | Modułowa, skalowalna konstrukcja systemu z oceną ewolucyjną |
-| **Architekt modernizacji dziedzictwa** | Prawdziwa ewolucja spuścizny (PHP 5.x → 8.x, przyrostowe przeróbki bez przerywania operacji) |
-| **Senior Full- Stack / Tech Lead** | Architektura, wykonanie i standardy na platformach rzeczywistych (+ 16 lat) |
-| **Architekt automatyzacji AI** | Systemy agentalne z LangGraph / MCP i n8n przepływają z poręczami |
+![✅ Zakres zawodowy](docs/img/scope.pl.aef80185.svg)
 
-### ↗ Naturalne rozszerzenie
-
-**Doradca Techniczny (technologia, dane i AI)** · **Inżynier orkiestracji AI** · **Systemy / Inżynier Rust** · **Inżynier mobilny (Flutter)** · **Inżynier rozwiązań** · **Techniczny budowniczy produktów** · **Trener techniczny** · **Cyfrowy konsultant transformacji** · **Business / Functional Analyst** · **Operacje techniczne dotyczące produktu** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Wykładowca / Trener / Instruktor technologii** · **Instructional Designer (EdTech)** · **Technical Mentor**
-
-### ⚙️Zakres uzupełniający
-
-Inżynier platformy / IDP·Devops / CI- CD·Inżynier chmur / AWS·Program SRE·Inżynier automatyki·Konsultant handlowy · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
-
-## 🧭Zarządzanie, Administracja i niekodujące szanse na karierę
-
-Role w zarządzaniu, administracji i biznesie, w których informatyka i administracja wnoszą wartość, a programowanie nie jest zadaniem centralnym – uczciwie sklasyfikowane (kompetencja przenośna, możliwość aplikowania lub cel na przyszłość) wraz z luką w każdym przypadku. Omówione obszary:
-
-Liderem technologicznym · Zarządzanie projektami · Administracja biznesowa · Strategia i zmiany · Analiza biznesowa · Produkt i usługi · Zarządzanie bezpieczeństwem cybernetycznym · Sprzedaż i sprzedaż · Kontrola finansów i zarządzania · Jakość · Edukacja · Logistyka i dostawcy · Zarządzanie danymi i ptasimi zwierzętami i ptasimi zwierzętami · Sektor publiczny
-
-👉 **[Zobacz pełną macierz możliwości](docs/MANAGEMENT.pl.md)**
+👉 **[Zobacz pełną macierz stanowisk](PROFESIONAL_ROLES.pl.md)** · [Zarządzanie bez programowania](docs/MANAGEMENT.pl.md)
 
 ## 📌Dostępność
 

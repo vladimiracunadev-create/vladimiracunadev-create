@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vladimir_Acuña-0a66c2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29/)
 [![Email](https://img.shields.io/badge/Email-vladimir.acuna.dev-c14438?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vladimir.acuna.dev@gmail.com)
 
-[![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#プロフェッショナルスコープ)
+[![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#scope)
 [![Products](https://img.shields.io/badge/products-verifiable%20artifacts-007c83?style=for-the-badge)](docs/ECOSYSTEM.ja.md)
 [![Curricula](https://img.shields.io/badge/curricula-22%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.ja.md#curricula)
 
@@ -34,8 +34,8 @@
 [🧩 Ecosystem](#地球の環境システム) ·
 [🛠️ 技術スタック](#-技術スタック) ·
 [⚡ Evaluate me in 10 minutes](docs/guides/TECH_LEAD.ja.md) ·
-[✅ Professional scope](#プロフェッショナルスコープ) ·
-[🧭 Non-coding management](#経営管理非コーディングのキャリア機会) ·
+[✅ 職務の対応範囲](#scope) ·
+[🧭 Non-coding management](docs/MANAGEMENT.ja.md) ·
 [📋 職種マトリクス](PROFESIONAL_ROLES.ja.md) ·
 [📬 Contact](#コンタクト)
 
@@ -161,34 +161,15 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 - **型式 出力**— ドメインは最初に設計され、インターフェイスは投影です。
 - **外部の作業は外部の作業として宣言されます** — サードパーティプロジェクトの[65件のフォーク](docs/ECOSYSTEM.ja.md#forks)は一つずつ説明し、このプロフィールの自作に関する数値には含めません。
 
-## ✅プロフェッショナルスコープ
+<a id="scope"></a>
 
-私のデュアル背景 —**コンピュータサイエンスとコンピューティング工学+経営管理**— 業務の遂行、製品、顧客、およびリーダーシップの明確な選択肢に、ビジネスの目標を技術的な決定と技術的な制約に翻訳するのに役立ちます。
+## ✅ 職務の対応範囲
 
-### 🎯コア・アイデンティティ
+二つの専門 —**コンピュータ・情報工学 + 経営学**— により、事業目標を技術的な判断に、技術的な制約を運用・プロダクト・顧客・経営層に分かりやすい選択肢に置き換えられます。
 
-| 役割・役割 | バックリング |
-|---|---|
-| **ソリューションアーキテクト** | モジュラー、拡張可能なシステム設計、進化的な判断 |
-| **レガシー・モダナイゼーション・アーキテクト** | 実質の遺産の進化(PHP 5.x→8.xの中断のない増分再ファクタリング) |
-| **シニアフルスタック/テックリード** | 実際のプラットフォームに関するアーキテクチャ、実行、および基準(+16年) |
-| **AIオートメーション設計** | LangGraph/MCP および n8n の流れが付いている無機系システムガードレール |
+![✅ 職務の対応範囲](docs/img/scope.ja.3ec3ee03.svg)
 
-### ↗ 自然な展開
-
-**技術アドバイザー（技術・データ・AI）** · **AI のオーケストレーション エンジニア** · **システム/錆エンジニア** · **モバイルエンジニア(Flutter)** · **ソリューションエンジニア** · **技術的なプロダクト ビルダー** · **テクニカルトレーナー** · **デジタル変革コンサルタント** · **事業・機能アナリスト** · **技術的なプロダクト操作** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **講師 / 研修トレーナー / テクノロジーインストラクター** · **Instructional Designer (EdTech)** · **Technical Mentor**
-
-### ⚙️補完スコープ
-
-プラットフォームエンジニア/ IDP·CI-CD のデベロッパー·クラウド/AWSエンジニア·アプリケーション SRE·オートメーションエンジニア·テクニカルコンサルタンスコンサルタント · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
-
-## 🧭経営・管理・非コーディングのキャリア機会
-
-情報技術と経営の素養が活きる、プログラミングが中心業務ではない経営・管理・ビジネス職。移転可能なスキル、応募の可能性、将来の目標として正直に分類し、それぞれのギャップも示しています。対象領域：
-
-テクノロジーのリーダーシップ · プロジェクト管理 · 経営管理 · 戦略・変更 · 業務分析 · 製品・サービス · サイバーセキュリティ管理 · 商用・販売 · 財務・管理管理 · 品質保証 · Education · 物流・サプライヤー · データとAIのガバナンス · 公共部門
-
-👉 **[機会マトリクス全体を見る](docs/MANAGEMENT.ja.md)**
+👉 **[職種マトリクス全体を見る](PROFESIONAL_ROLES.ja.md)** · [プログラミング以外の管理職](docs/MANAGEMENT.ja.md)
 
 ## 📌利用条件
 

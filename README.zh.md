@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vladimir_Acuña-0a66c2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29/)
 [![Email](https://img.shields.io/badge/Email-vladimir.acuna.dev-c14438?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vladimir.acuna.dev@gmail.com)
 
-[![经验](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#-专业范围)
+[![经验](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#scope)
 [![产品](https://img.shields.io/badge/products-verifiable%20artifacts-007c83?style=for-the-badge)](docs/ECOSYSTEM.zh.md)
 [![课程](https://img.shields.io/badge/curricula-22%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.zh.md#curricula)
 
@@ -34,8 +34,8 @@
 [🧩 生态系统](#-生态系统概览) ·
 [🛠️ 技术栈](#-技术栈) ·
 [⚡ 10 分钟评估我](docs/guides/TECH_LEAD.zh.md) ·
-[✅ 专业范围](#-专业范围) ·
-[🧭 无需编程的管理机会](#-管理行政与无需编程的职业机会) ·
+[✅ 专业范围](#scope) ·
+[🧭 无需编程的管理机会](docs/MANAGEMENT.zh.md) ·
 [📋 岗位矩阵](PROFESIONAL_ROLES.zh.md) ·
 [📬 联系方式](#-联系方式)
 
@@ -160,34 +160,15 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 - **Model outward** — 先设计 domain，interface 只是 projection。
 - **外部作品会明确标注** — 第三方项目的 [65 个 fork](docs/ECOSYSTEM.zh.md#forks) 逐一说明，并不计入本档案任何自有作品数字。
 
+<a id="scope"></a>
+
 ## ✅ 专业范围
 
-我的双重教育背景 —**信息与计算机工程 + 企业管理**— 使我能够把业务目标转化为技术决策，并把技术约束转化为面向运营、产品、客户和管理层的清晰选项。
+我的双重教育背景 —**计算机与信息工程 + 工商管理**— 使我能够把业务目标转化为技术决策，并把技术约束转化为运营、产品、客户和管理层都能理解的选项。
 
-### 🎯 核心身份
+![✅ 专业范围](docs/img/scope.zh.d23f0104.svg)
 
-| 角色 | 支撑 |
-|---|---|
-| **Solution Architect** | 模块化、可扩展、具备演进判断的系统设计 |
-| **Legacy Modernization Architect** | 真实 legacy 演进（PHP 5.x→8.x，无中断渐进重构） |
-| **Senior Full-Stack / Tech Lead** | 在真实平台上的架构、交付与标准（+16 年） |
-| **AI Automation Architect** | LangGraph/MCP agentic systems 与带 guardrails 的 n8n flows |
-
-### ↗ 自然扩展
-
-**技术顾问（技术、数据与 AI）** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Digital Transformation Consultant** · **Business / Functional Analyst** · **Technical Product Operations** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **讲师 / 培训师 / 技术讲师** · **Instructional Designer (EdTech)** · **Technical Mentor**
-
-### ⚙️ 补充范围
-
-Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · Application SRE · Automation Engineer · 技术-商业顾问 · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
-
-## 🧭 管理、行政与无需编程的职业机会
-
-管理、行政与业务岗位：信息技术与管理学背景可以贡献价值，而编程并非核心任务；诚实分类（可迁移能力、可申请机会或未来目标），并标明每项的差距。涵盖领域：
-
-技术管理 · 项目管理 · 企业行政 · 战略与变革 · 业务分析 · 产品与服务 · GRC 与连续性 · 商业与销售 · 财务与管理控制 · 质量 · 教育 · 物流与供应商 · 数据与 AI 治理 · 公共部门
-
-👉 **[查看完整机会矩阵](docs/MANAGEMENT.zh.md)**
+👉 **[查看完整岗位矩阵](PROFESIONAL_ROLES.zh.md)** · [无需编程的管理岗位](docs/MANAGEMENT.zh.md)
 
 ## 📌 可合作方向
 

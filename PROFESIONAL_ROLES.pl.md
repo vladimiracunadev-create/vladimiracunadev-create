@@ -34,6 +34,27 @@ Ta macierz poszerza pole zawodowe, nie przekształcając wykształcenia, projekt
 - **E7 — edukacja:** 22 programów, 22 915 zajęć, ścieżki według ról, laboratoria, podręczniki, portale offline i treści w wielu formatach. Dowodzi to projektowania i produkcji edukacyjnej; formalne nauczanie i efekty uczenia się wymagają odrębnych dowodów.
 - **E8 — finanse i kontrola:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, metryki i identyfikowalność. To dowody wiedzy zastosowanej w artefaktach, a nie korporacyjnej odpowiedzialności finansowej.
 
+<!-- TECH:START -->
+
+## 🎯 Główna tożsamość
+
+| Rola | Potwierdzenie |
+|---|---|
+| Architekt rozwiązań | Projektowanie modułowych, skalowalnych systemów z myślą o rozwoju |
+| Legacy Modernization Architect | Rzeczywista modernizacja starszych systemów (PHP 5.x→8.x, stopniowy refaktoring bez przerywania pracy) |
+| Senior Full-Stack / Tech Lead | Architektura, realizacja i standardy na rzeczywistych platformach (ponad 16 lat) |
+| AI Automation Architect | Systemy agentowe z LangGraph/MCP i przepływy n8n z zabezpieczeniami |
+
+## ↗ Naturalne rozszerzenie
+
+**Doradca techniczny (technologia, dane i AI)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Konsultant ds. transformacji cyfrowej** · **Business / Functional Analyst** · **Techniczne Product Operations** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Wykładowca / prelegent / instruktor technologii** · **Instructional Designer (EdTech)** · **Technical Mentor**
+
+## ⚙️ Zakres uzupełniający
+
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · SRE aplikacji · Automation Engineer · Konsultant techniczno-handlowy · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+
+<!-- TECH:END -->
+
 ## 1. Przywództwo technologiczne
 
 | Rola i odpowiedniki | Cel i zwykłe obowiązki | Prog. | Doświadczenie / zwykły poziom | Klasyfikacja i dopasowanie | Dowody | Luka i przydatne uzupełnienie |

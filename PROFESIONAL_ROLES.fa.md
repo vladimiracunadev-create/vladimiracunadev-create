@@ -34,6 +34,27 @@
 - **E7 — آموزش:** ۲۲ برنامه، ۲۲٬۹۱۵ کلاس، مسیرهای مبتنی بر نقش، آزمایشگاه‌ها، راهنماها، پورتال‌های آفلاین و محتوای چندقالبی. این موارد طراحی و تولید آموزشی را اثبات می‌کنند؛ تدریس رسمی و نتایج یادگیری به شواهد جداگانه نیاز دارند.
 - **E8 — مالی و کنترل:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program)، FinOps، سنجه‌ها و ردیابی‌پذیری. این‌ها شواهد دانش به‌کاررفته در دستاوردها هستند، نه مسئولیت مالی سازمانی.
 
+<!-- TECH:START -->
+
+## 🎯 هویت اصلی
+
+| نقش | پشتوانه |
+|---|---|
+| معمار راهکار | طراحی سامانه‌های ماژولار، مقیاس‌پذیر و آمادهٔ تکامل |
+| Legacy Modernization Architect | نوسازی واقعی سامانه‌های قدیمی (PHP 5.x→8.x، بازآرایی تدریجی بدون توقف عملیات) |
+| Senior Full-Stack / Tech Lead | معماری، اجرا و استانداردها در سکوهای واقعی (بیش از ۱۶ سال) |
+| AI Automation Architect | سامانه‌های عامل‌محور با LangGraph/MCP و جریان‌های n8n دارای حفاظ |
+
+## ↗ گسترش طبیعی
+
+**مشاور فنی (فناوری، داده و هوش مصنوعی)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **مشاور تحول دیجیتال** · **Business / Functional Analyst** · **عملیات محصول فنی** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **مدرس / سخنران / مربی فناوری** · **Instructional Designer (EdTech)** · **Technical Mentor**
+
+## ⚙️ گسترهٔ مکمل
+
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · مهندس پایایی برنامه‌ها (SRE) · Automation Engineer · مشاور فنی ـ تجاری · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+
+<!-- TECH:END -->
+
 ## 1. رهبری فناوری
 
 | نقش و معادل‌ها | هدف و مسئولیت‌های معمول | برنامه‌نویسی | تجربه / سطح معمول | طبقه‌بندی و تناسب | شواهد | شکاف و مکمل مفید |

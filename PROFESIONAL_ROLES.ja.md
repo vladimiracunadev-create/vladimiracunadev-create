@@ -34,6 +34,27 @@
 - **E7 — 教育:** 22プログラム、22,915クラス、役割別の学習パス、ラボ、マニュアル、オフラインポータル、マルチフォーマットのコンテンツ。教育設計と制作の裏付けにはなりますが、正式な授業や学習成果には別のエビデンスが必要です。
 - **E8 — 財務と統制:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program)、FinOps、指標、トレーサビリティ。成果物に表れた応用知識のエビデンスであり、企業の財務責任ではありません。
 
+<!-- TECH:START -->
+
+## 🎯 中核となる役割
+
+| 役割 | 裏付け |
+|---|---|
+| ソリューションアーキテクト | モジュール化され拡張でき、進化を見据えたシステム設計 |
+| Legacy Modernization Architect | レガシーの実際の刷新（PHP 5.x→8.x、運用を止めない段階的リファクタリング） |
+| Senior Full-Stack / Tech Lead | 実運用プラットフォームでの設計・実装・標準化（16年以上） |
+| AI Automation Architect | LangGraph/MCP のエージェント型システムとガードレール付き n8n フロー |
+
+## ↗ 自然な拡張
+
+**技術アドバイザー（技術・データ・AI）** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **DXコンサルタント** · **Business / Functional Analyst** · **テクニカル・プロダクトオペレーションズ** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **技術系の教員 / 講師 / インストラクター** · **Instructional Designer (EdTech)** · **Technical Mentor**
+
+## ⚙️ 補完的な範囲
+
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · アプリケーション SRE · Automation Engineer · 技術営業コンサルタント · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+
+<!-- TECH:END -->
+
 ## 1. テクノロジーリーダーシップ
 
 | 職種と同等の呼称 | 目的と一般的な責務 | プロ | 経験 / 一般的なレベル | 分類と適合度 | エビデンス | ギャップと有用な補完 |

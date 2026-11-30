@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vladimir_Acuña-0a66c2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29/)
 [![Email](https://img.shields.io/badge/Email-vladimir.acuna.dev-c14438?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vladimir.acuna.dev@gmail.com)
 
-[![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#-professional-scope)
+[![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#scope)
 [![Products](https://img.shields.io/badge/products-verifiable%20artifacts-007c83?style=for-the-badge)](docs/ECOSYSTEM.en.md)
 [![Curricula](https://img.shields.io/badge/curricula-22%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.en.md#curricula)
 
@@ -34,8 +34,8 @@
 [🧩 Ecosystem](#-ecosystem-at-a-glance) ·
 [🛠️ Technology stack](#-technology-stack) ·
 [⚡ Evaluate me in 10 minutes](docs/guides/TECH_LEAD.en.md) ·
-[✅ Professional scope](#-professional-scope) ·
-[🧭 Non-coding management](#-management-administration-and-non-coding-career-opportunities) ·
+[✅ Professional scope](#scope) ·
+[🧭 Non-coding management](docs/MANAGEMENT.en.md) ·
 [📋 Role matrix](PROFESIONAL_ROLES.en.md) ·
 [📬 Contact](#-contact)
 
@@ -161,34 +161,15 @@ The hands-on work of this profile lives in its own document: software you downlo
 - **Model outward** — the domain is designed first; the interface is a projection.
 - **External work is declared as external** — the [65 forks](docs/ECOSYSTEM.en.md#forks) of third-party projects are described one by one and stay out of every own-work figure in this profile.
 
-## ✅ Professional Scope
+<a id="scope"></a>
 
-My dual background —**Computer Science and Computing Engineering + Business Administration**— helps me translate business goals into technical decisions and technical constraints into clear options for operations, product, customers, and leadership.
+## ✅ Professional scope
 
-### 🎯 Core Identity
+My dual background —**Computer & Informatics Engineering + Business Administration**— lets me turn business goals into technical decisions, and technical constraints into clear options for operations, product, customers and leadership.
 
-| Role | Backing |
-|---|---|
-| **Solution Architect** | Modular, scalable system design with evolutionary judgment |
-| **Legacy Modernization Architect** | Real legacy evolution (PHP 5.x→8.x, incremental refactoring without interrupting operations) |
-| **Senior Full-Stack / Tech Lead** | Architecture, execution, and standards on real platforms (+16 years) |
-| **AI Automation Architect** | Agentic systems with LangGraph/MCP and n8n flows with guardrails |
+![✅ Professional scope](docs/img/scope.en.4bf31b4b.svg)
 
-### ↗ Natural Expansion
-
-**Technical Advisor (technology, data and AI)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Digital Transformation Consultant** · **Business / Functional Analyst** · **Technical Product Operations** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Teacher / Trainer / Technology Instructor** · **Instructional Designer (EdTech)** · **Technical Mentor**
-
-### ⚙️ Complementary Scope
-
-Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · Application SRE · Automation Engineer · Technical-commercial consultant · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
-
-## 🧭 Management, Administration, and Non-Coding Career Opportunities
-
-Management, administration and business roles where computing and administration contribute without programming being the central task, classified honestly (transferable skill, application possibility or future goal) with the gap for each. Areas covered:
-
-Technology leadership · Project management · Business administration · Strategy and change · Business analysis · Product and service · Cybersecurity management · Commercial and sales · Finance and management control · Quality · Education · Logistics and suppliers · Data and AI governance · Public sector
-
-👉 **[See the full opportunities matrix](docs/MANAGEMENT.en.md)**
+👉 **[See the full role matrix](PROFESIONAL_ROLES.en.md)** · [Non-coding management](docs/MANAGEMENT.en.md)
 
 ## 📌 Availability
 

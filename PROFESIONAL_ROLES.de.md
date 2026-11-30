@@ -34,6 +34,27 @@ Diese Matrix erweitert das berufliche Feld, ohne Ausbildung, persönliche Projek
 - **E7 — Bildung:** 22 Programme, 22.915 Lektionen, rollenbasierte Pfade, Labore, Handbücher, Offline-Portale und multiformatige Inhalte. Das belegt Konzeption und Produktion von Bildungsangeboten; formale Lehrtätigkeit und Lernergebnisse erfordern gesonderte Belege.
 - **E8 — Finanzen und Controlling:** [Finanzen und Bankwesen](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, Metriken und Nachvollziehbarkeit. Sie belegen angewandtes Wissen in Artefakten, keine finanzielle Verantwortung im Unternehmen.
 
+<!-- TECH:START -->
+
+## 🎯 Kernidentität
+
+| Rolle | Grundlage |
+|---|---|
+| Lösungsarchitekt | Entwurf modularer, skalierbarer Systeme mit Blick auf ihre Weiterentwicklung |
+| Legacy Modernization Architect | Reale Modernisierung von Altsystemen (PHP 5.x→8.x, schrittweises Refactoring ohne Betriebsunterbrechung) |
+| Senior Full-Stack / Tech Lead | Architektur, Umsetzung und Standards auf echten Plattformen (über 16 Jahre) |
+| AI Automation Architect | Agentische Systeme mit LangGraph/MCP und n8n-Abläufe mit Leitplanken |
+
+## ↗ Natürliche Erweiterung
+
+**Technischer Berater (Technologie, Daten und KI)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Berater für digitale Transformation** · **Business / Functional Analyst** · **Technische Product Operations** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Dozent / Referent / Trainer für Technologie** · **Instructional Designer (EdTech)** · **Technical Mentor**
+
+## ⚙️ Ergänzende Rollen
+
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · Application SRE · Automation Engineer · Technischer Vertriebsberater · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+
+<!-- TECH:END -->
+
 ## 1. Technologische Leitung
 
 | Rolle und Entsprechungen | Ziel und übliche Aufgaben | Prog. | Erfahrung / übliches Niveau | Einstufung und Kompatibilität | Belege | Lücke und nützliche Ergänzung |

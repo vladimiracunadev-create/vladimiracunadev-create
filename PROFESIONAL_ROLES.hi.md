@@ -34,6 +34,27 @@
 - **E7 — शिक्षा:** 22 कार्यक्रम, 22,915 कक्षाएँ, भूमिका-आधारित मार्ग, लैब, मैनुअल, ऑफ़लाइन पोर्टल और बहु-प्रारूप सामग्री। यह शैक्षिक डिज़ाइन और निर्माण को प्रमाणित करता है; औपचारिक शिक्षण और सीखने के परिणामों के लिए अलग प्रमाण चाहिए।
 - **E8 — वित्त और नियंत्रण:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, मीट्रिक और पता लगाने की क्षमता। ये कृतियों में लागू किए गए ज्ञान के प्रमाण हैं, कॉर्पोरेट वित्तीय ज़िम्मेदारी नहीं।
 
+<!-- TECH:START -->
+
+## 🎯 मुख्य पहचान
+
+| भूमिका | आधार |
+|---|---|
+| सॉल्यूशन आर्किटेक्ट | मॉड्यूलर, विस्तार योग्य और विकास को ध्यान में रखने वाली प्रणालियों का डिज़ाइन |
+| Legacy Modernization Architect | पुरानी प्रणालियों का वास्तविक आधुनिकीकरण (PHP 5.x→8.x, संचालन रोके बिना क्रमिक रीफ़ैक्टरिंग) |
+| Senior Full-Stack / Tech Lead | वास्तविक प्लेटफ़ॉर्म पर आर्किटेक्चर, क्रियान्वयन और मानक (16+ वर्ष) |
+| AI Automation Architect | LangGraph/MCP वाली एजेंट प्रणालियाँ और सुरक्षा-सीमाओं वाले n8n प्रवाह |
+
+## ↗ स्वाभाविक विस्तार
+
+**तकनीकी सलाहकार (प्रौद्योगिकी, डेटा और AI)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **डिजिटल परिवर्तन सलाहकार** · **Business / Functional Analyst** · **तकनीकी Product Operations** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **प्रौद्योगिकी शिक्षक / वक्ता / प्रशिक्षक** · **Instructional Designer (EdTech)** · **Technical Mentor**
+
+## ⚙️ पूरक दायरा
+
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · एप्लिकेशन SRE · Automation Engineer · तकनीकी-व्यावसायिक सलाहकार · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+
+<!-- TECH:END -->
+
 ## 1. प्रौद्योगिकी नेतृत्व
 
 | भूमिका और समकक्ष | उद्देश्य और सामान्य ज़िम्मेदारियाँ | प्रोग्रा. | अनुभव / सामान्य स्तर | वर्गीकरण और उपयुक्तता | प्रमाण | कमी और उपयोगी पूरक |

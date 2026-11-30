@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vladimir_Acuña-0a66c2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29/)
 [![Email](https://img.shields.io/badge/Email-vladimir.acuna.dev-c14438?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vladimir.acuna.dev@gmail.com)
 
-[![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#phạm-vi-chuyên-nghiệp)
+[![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#scope)
 [![Products](https://img.shields.io/badge/products-verifiable%20artifacts-007c83?style=for-the-badge)](docs/ECOSYSTEM.vi.md)
 [![Curricula](https://img.shields.io/badge/curricula-22%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.vi.md#curricula)
 
@@ -34,8 +34,8 @@
 [🧩 Ecosystem](#hệ-thống-sinh-thái-đang-hưng-thịnh) ·
 [🛠️ Ngăn xếp công nghệ](#-ngăn-xếp-công-nghệ) ·
 [⚡ Evaluate me in 10 minutes](docs/guides/TECH_LEAD.vi.md) ·
-[✅ Professional scope](#phạm-vi-chuyên-nghiệp) ·
-[🧭 Non-coding management](#quản-lý-quản-lý-và-không-kiểm-soát-sự-bất-tiện-của-các-nhà-kinh-doanh) ·
+[✅ Phạm vi nghề nghiệp](#scope) ·
+[🧭 Non-coding management](docs/MANAGEMENT.vi.md) ·
 [📋 Ma trận vị trí](PROFESIONAL_ROLES.vi.md) ·
 [📬 Contact](#liên-hệ)
 
@@ -161,34 +161,15 @@ Phần thực hành của hồ sơ nằm trong một tài liệu riêng: phần 
 - **Mô hình bên ngoài**— lĩnh vực được thiết kế trước; giao diện là một hình chiếu.
 - **Công việc bên ngoài được công bố là bên ngoài** — [65 fork](docs/ECOSYSTEM.vi.md#forks) của dự án bên thứ ba được mô tả từng cái một và nằm ngoài mọi con số sản phẩm tự thực hiện của hồ sơ này.
 
-## ✅Phạm vi chuyên nghiệp
+<a id="scope"></a>
 
-Cả hai nền tảng —**Khoa học máy tính và cơ chế tính và quản lý kinh doanh**— giúp tôi dịch mục tiêu kinh doanh thành các quyết định kỹ thuật và giới hạn kỹ thuật thành những lựa chọn rõ ràng cho các hoạt động, sản phẩm, khách hàng và lãnh đạo.
+## ✅ Phạm vi nghề nghiệp
 
-### 🎯Nhận diện lõi
+Nền tảng kép —**Kỹ sư Máy tính và Tin học + Quản trị kinh doanh**— giúp tôi chuyển mục tiêu kinh doanh thành quyết định kỹ thuật, và chuyển ràng buộc kỹ thuật thành những lựa chọn dễ hiểu cho vận hành, sản phẩm, khách hàng và lãnh đạo.
 
-| Nhiệm vụ | Lùi |
-|---|---|
-| **Kiến trúc giải quyết** | Một hệ thống có thể nhân rộng với sự phán đoán tiến hóa |
-| **Kiến trúc hiện đại hóa di sản** | Tiến hóa di sản thật (PHP 5. x x 8. x, tăng dần phục hồi mà không ngắt quãng) |
-| **Thượng cấp cao-Stack / Tech lead** | Kiến trúc, thực hiện và tiêu chuẩn trên nền tảng thật (+16 năm) |
-| **Kiến trúc tự động AI** | Hệ thống đặc vụ với LangGraph/MCP và n8n chảy với thanh quản bảo vệ |
+![✅ Phạm vi nghề nghiệp](docs/img/scope.vi.f8291bf9.svg)
 
-### ↗ Mở rộng tự nhiên
-
-**Cố vấn kỹ thuật (công nghệ, dữ liệu và AI)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Digital Transformation Consultant** · **Business / Functional Analyst** · **Technical Product Operations** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Giảng viên / Người đào tạo / Giảng viên công nghệ** · **Instructional Designer (EdTech)** · **Technical Mentor**
-
-### ⚙️Phạm vi khen ngợi
-
-Nền tảng:·DevOps / CI-CD·Mây / Kỹ sư AWS·Ứng dụng SRE·Kỹ sư tự động hóa·Cố vấn kỹ thuật- thương mại · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
-
-## 🧭Quản lý, quản lý và không kiểm soát sự bất tiện của các nhà kinh doanh
-
-Các vị trí quản lý, hành chính và kinh doanh mà tin học và quản trị đóng góp được mà lập trình không phải nhiệm vụ trung tâm, được phân loại trung thực (năng lực chuyển đổi được, khả năng ứng tuyển hoặc mục tiêu tương lai) kèm khoảng trống của từng vị trí. Các mảng được đề cập:
-
-Lãnh đạo công nghệ · Quản lý dự án · Bộ quản lý kinh doanh · Chiến thuật và thay đổi · Phân tích kinh doanh · Sản phẩm và dịch vụ · Quản lý an ninh mạng · Commercial and sales · Quản lý tài chính và quản lý · Chất lượng · Giáo dục · Hậu cần và cung cấp · Bộ quản lý dữ liệu và AI · Khu vực công cộng
-
-👉 **[Xem ma trận cơ hội đầy đủ](docs/MANAGEMENT.vi.md)**
+👉 **[Xem ma trận vị trí đầy đủ](PROFESIONAL_ROLES.vi.md)** · [Quản lý không lập trình](docs/MANAGEMENT.vi.md)
 
 ## 📌Tính khả năng
 

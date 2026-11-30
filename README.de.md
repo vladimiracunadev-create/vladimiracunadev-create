@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vladimir_Acuña-0a66c2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29/)
 [![Email](https://img.shields.io/badge/Email-vladimir.acuna.dev-c14438?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vladimir.acuna.dev@gmail.com)
 
-[![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#berufsumfang)
+[![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#scope)
 [![Products](https://img.shields.io/badge/products-verifiable%20artifacts-007c83?style=for-the-badge)](docs/ECOSYSTEM.de.md)
 [![Curricula](https://img.shields.io/badge/curricula-22%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.de.md#curricula)
 
@@ -34,8 +34,8 @@
 [🧩 Ecosystem](#ökosystem-auf-einen-blick) ·
 [🛠️ Technologie-Stack](#-technologie-stack) ·
 [⚡ Evaluate me in 10 minutes](docs/guides/TECH_LEAD.de.md) ·
-[✅ Professional scope](#berufsumfang) ·
-[🧭 Non-coding management](#management-administration-und-non-coding-karrieremöglichkeiten) ·
+[✅ Berufliches Profil](#scope) ·
+[🧭 Non-coding management](docs/MANAGEMENT.de.md) ·
 [📋 Rollenmatrix](PROFESIONAL_ROLES.de.md) ·
 [📬 Contact](#kontakt)
 
@@ -161,34 +161,15 @@ Die praktische Arbeit des Profils steht in einem eigenen Dokument: Software zum 
 - **Modell nach außen**- die Domäne wird zuerst entworfen; die Schnittstelle ist eine Projektion.
 - **Externe Arbeit wird als extern deklariert** — die [65 Forks](docs/ECOSYSTEM.de.md#forks) von Drittprojekten werden einzeln beschrieben und bleiben außerhalb aller Zahlen eigener Arbeit in diesem Profil.
 
-## ✅Berufsumfang
+<a id="scope"></a>
 
-Mein dualer Hintergrund -**Informatik und Computing Engineering + Business Administration**— hilft mir, Geschäftsziele in technische Entscheidungen und technische Einschränkungen in klare Optionen für Betrieb, Produkt, Kunden und Führung zu übersetzen.
+## ✅ Berufliches Profil
 
-### 🎯Kernidentität
+Meine Doppelausbildung —**Informatik-Ingenieurwesen + Betriebswirtschaft**— erlaubt mir, Geschäftsziele in technische Entscheidungen und technische Einschränkungen in verständliche Optionen für Betrieb, Produkt, Kunden und Führung zu übersetzen.
 
-| Rolle | Rückhalt |
-|---|---|
-| **Lösungsarchitekt** | Modulares, skalierbares Systemdesign mit evolutionärem Urteil |
-| **Legacy Modernisation Architekt** | Reale Legacy-Evolution (PHP 5.x → 8.x, inkrementelles Refactoring ohne Unterbrechung des Betriebs) |
-| **Senior Full-Stack / Tech Lead** | Architektur, Ausführung und Standards auf realen Plattformen (+16 Jahre) |
-| **AI Automation Architekt** | Agentische Systeme mit LangGraph/MCP und n8n fließt mit Leitplanken |
+![✅ Berufliches Profil](docs/img/scope.de.7caa707c.svg)
 
-### ↗ Natürliche Erweiterung
-
-**Technischer Berater (Technologie, Daten und KI)** · **AI Orchestration Engineer** · **Systeme / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technischer Produktbauer** · **Technischer Trainer** · **Digital Transformation Berater** · **Business / Funktionaler Analyst** · **Technische Produktoperationen** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Dozent / Trainer / Technologie-Instruktor** · **Instructional Designer (EdTech)** · **Technical Mentor**
-
-### ⚙️Ergänzender Anwendungsbereich
-
-Plattformingenieur / IDP·DevOps / CI-CD·Cloud / AWS Engineer·Antrag SRE·Automatisierungsingenieur·Technischer Berater · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
-
-## 🧭Management, Administration und Non-Coding Karrieremöglichkeiten
-
-Management-, Verwaltungs- und Business-Rollen, in denen Informatik und Betriebswirtschaft beitragen, ohne dass Programmieren die Kernaufgabe ist – ehrlich eingestuft (übertragbare Kompetenz, Bewerbungsmöglichkeit oder Zukunftsziel) und mit der jeweiligen Lücke. Abgedeckte Bereiche:
-
-Technologieführerschaft · Projektmanagement · Betriebswirtschaftslehre · Strategie und Wandel · Geschäftsanalyse · Produkt und Dienstleistung · Cybersecurity Management · Handels- und Verkaufsgeschäfte · Finanz- und Managementkontrolle · Qualität · Bildung · Logistik und Lieferanten · Data und AI Governance · Öffentlicher Sektor
-
-👉 **[Die vollständige Chancenmatrix ansehen](docs/MANAGEMENT.de.md)**
+👉 **[Vollständige Rollenmatrix ansehen](PROFESIONAL_ROLES.de.md)** · [Management ohne Programmierung](docs/MANAGEMENT.de.md)
 
 ## 📌Verfügbarkeit
 

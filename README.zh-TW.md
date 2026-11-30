@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vladimir_Acuña-0a66c2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29/)
 [![Email](https://img.shields.io/badge/Email-vladimir.acuna.dev-c14438?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vladimir.acuna.dev@gmail.com)
 
-[![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#專業範圍)
+[![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#scope)
 [![Products](https://img.shields.io/badge/products-verifiable%20artifacts-007c83?style=for-the-badge)](docs/ECOSYSTEM.zh-TW.md)
 [![Curricula](https://img.shields.io/badge/curricula-22%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.zh-TW.md#curricula)
 
@@ -34,8 +34,8 @@
 [🧩 Ecosystem](#生態系統一一) ·
 [🛠️ 技術堆疊](#-技術堆疊) ·
 [⚡ Evaluate me in 10 minutes](docs/guides/TECH_LEAD.zh-TW.md) ·
-[✅ Professional scope](#專業範圍) ·
-[🧭 Non-coding management](#管理行政和非編碼職業機會) ·
+[✅ 專業範圍](#scope) ·
+[🧭 Non-coding management](docs/MANAGEMENT.zh-TW.md) ·
 [📋 職位矩陣](PROFESIONAL_ROLES.zh-TW.md) ·
 [📬 Contact](#聯絡人)
 
@@ -161,34 +161,15 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 - **型號向外**——域名設計為先;介面為投影.
 - **對外工作被宣佈為對外工作** — 第三方專案的 [65 個 fork](docs/ECOSYSTEM.zh-TW.md#forks) 逐一說明，且不計入本檔案任何自有作品數字。
 
-## ✅專業範圍
+<a id="scope"></a>
 
-我的雙重背景**電腦科學與計算工程+工商管理**——幫助我把業務目標轉化為技術決定和技術制約轉化為明確的業務選擇,產品,客戶和領導權.
+## ✅ 專業範圍
 
-### 🎯核心身份
+我的雙重教育背景 —**計算機與資訊工程 + 工商管理**— 使我能夠把業務目標轉化為技術決策，並把技術約束轉化為運營、產品、客戶和管理層都能理解的選項。
 
-| 作用 | 備份 |
-|---|---|
-| **解決方案架構** | 具有進化判斷力的可縮放式系統設計 |
-| **遺產現代化建築師** | 真正的遺產演變(PHP 5.x 8.x,增量再造而不會中斷操作). |
-| **高階全層/技術鉛** | 實際平臺的架構、執行和標準(+16年) |
-| **AI 自動化建築師** | 具有LangGraph/MCP和有護欄的n8n流動的代理系統 |
+![✅ 專業範圍](docs/img/scope.zh-TW.359ec6b7.svg)
 
-### ↗ 自然延伸
-
-**技術顧問（技術、資料與 AI）** · **AI 管絃樂工程師** · **系統/粗糙工程師** · **移動工程師(Flutter)** · **解決方案工程師** · **技術產品構建器** · **技術培訓人員** · **數字轉換顧問** · **業務/職能分析員** · **技術產品業務** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **講師 / 培訓師 / 技術講師** · **Instructional Designer (EdTech)** · **Technical Mentor**
-
-### ⚙️補充範圍
-
-平臺工程師/境內流離失所者·開發/開發/開發/開發·雲/ AWS 工程師·應用程式 SRE·自動化工程師·技術商業諮詢人 · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
-
-## 🧭管理、行政和非編碼職業機會
-
-管理、行政與業務職務：資訊與管理背景能夠貢獻價值，而程式設計並非核心工作；誠實分類（可轉移能力、可應徵機會或未來目標），並標明每項的差距。涵蓋領域：
-
-技術領導 · 專案管理 · 工商管理 · 戰略和改革 · 業務分析 · 產品和服務 · 網路安全管理 · 商業和銷售 · 財務和管理控制 · 質量 · 學歷 · 後勤和供應商 · 資料和人工智慧治理 · 公共部門
-
-👉 **[查看完整機會矩陣](docs/MANAGEMENT.zh-TW.md)**
+👉 **[檢視完整崗位矩陣](PROFESIONAL_ROLES.zh-TW.md)** · [無需程式設計的管理崗位](docs/MANAGEMENT.zh-TW.md)
 
 ## 📌可用性
 

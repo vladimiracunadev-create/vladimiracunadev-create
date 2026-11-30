@@ -34,6 +34,27 @@
 - **E7 — образование:** 22 программа, 22 915 занятий, траектории по ролям, лаборатории, руководства, офлайн-порталы и контент в нескольких форматах. Это подтверждает проектирование и производство обучения; формальное преподавание и результаты обучения требуют отдельных свидетельств.
 - **E8 — финансы и контроль:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, метрики и трассируемость. Это свидетельства прикладных знаний в артефактах, а не корпоративной финансовой ответственности.
 
+<!-- TECH:START -->
+
+## 🎯 Основная специализация
+
+| Роль | Подтверждение |
+|---|---|
+| Архитектор решений | Проектирование модульных масштабируемых систем с расчётом на развитие |
+| Legacy Modernization Architect | Реальное обновление унаследованных систем (PHP 5.x→8.x, постепенный рефакторинг без остановки работы) |
+| Senior Full-Stack / Tech Lead | Архитектура, реализация и стандарты на реальных платформах (16+ лет) |
+| AI Automation Architect | Агентные системы на LangGraph/MCP и потоки n8n с защитными ограничениями |
+
+## ↗ Естественное расширение
+
+**Технический советник (технологии, данные и ИИ)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Консультант по цифровой трансформации** · **Business / Functional Analyst** · **Технический Product Operations** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Преподаватель / лектор / инструктор по технологиям** · **Instructional Designer (EdTech)** · **Technical Mentor**
+
+## ⚙️ Дополнительный охват
+
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · SRE приложений · Automation Engineer · Технико-коммерческий консультант · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+
+<!-- TECH:END -->
+
 ## 1. Технологическое лидерство
 
 | Роль и эквиваленты | Цель и обычные обязанности | Прогр. | Опыт / обычный уровень | Классификация и соответствие | Свидетельства | Пробел и полезное дополнение |

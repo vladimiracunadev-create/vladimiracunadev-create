@@ -34,6 +34,27 @@
 - **E7 — εκπαίδευση:** 22 προγράμματα, 22.915 μαθήματα, διαδρομές ανά ρόλο, εργαστήρια, εγχειρίδια, πύλες εκτός σύνδεσης και περιεχόμενο πολλών μορφών. Αυτό αποδεικνύει εκπαιδευτικό σχεδιασμό και παραγωγή· η τυπική διδασκαλία και τα μαθησιακά αποτελέσματα απαιτούν ξεχωριστά τεκμήρια.
 - **E8 — χρηματοοικονομικά και έλεγχος:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, μετρικές και ιχνηλασιμότητα. Είναι τεκμήρια εφαρμοσμένης γνώσης σε παραδοτέα, όχι εταιρική χρηματοοικονομική ευθύνη.
 
+<!-- TECH:START -->
+
+## 🎯 Βασική ταυτότητα
+
+| Ρόλος | Τεκμηρίωση |
+|---|---|
+| Αρχιτέκτονας λύσεων | Σχεδίαση αρθρωτών, κλιμακώσιμων συστημάτων με προοπτική εξέλιξης |
+| Legacy Modernization Architect | Πραγματική εξέλιξη παλαιών συστημάτων (PHP 5.x→8.x, σταδιακή αναδόμηση χωρίς διακοπή λειτουργίας) |
+| Senior Full-Stack / Tech Lead | Αρχιτεκτονική, υλοποίηση και πρότυπα σε πραγματικές πλατφόρμες (16+ χρόνια) |
+| AI Automation Architect | Συστήματα με πράκτορες σε LangGraph/MCP και ροές n8n με δικλίδες ασφαλείας |
+
+## ↗ Φυσική επέκταση
+
+**Τεχνικός σύμβουλος (τεχνολογία, δεδομένα και ΤΝ)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Σύμβουλος ψηφιακού μετασχηματισμού** · **Business / Functional Analyst** · **Τεχνικό Product Operations** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Διδάσκων / εισηγητής / εκπαιδευτής τεχνολογίας** · **Instructional Designer (EdTech)** · **Technical Mentor**
+
+## ⚙️ Συμπληρωματικό εύρος
+
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · SRE εφαρμογών · Automation Engineer · Τεχνικο-εμπορικός σύμβουλος · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+
+<!-- TECH:END -->
+
 ## 1. Τεχνολογική ηγεσία
 
 | Ρόλος και αντίστοιχα | Στόχος και συνήθεις αρμοδιότητες | Προγρ. | Εμπειρία / συνήθες επίπεδο | Ταξινόμηση και καταλληλότητα | Τεκμήρια | Κενό και χρήσιμο συμπλήρωμα |

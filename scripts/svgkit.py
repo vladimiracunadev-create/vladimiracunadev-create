@@ -182,6 +182,7 @@ class Lienzo:
         if self.rtl and (ancla != "middle" or re.search("[؀-ۿ]", s)):
             a += ' direction="rtl"'
             s = "‏" + re.sub(r"(?<!\w)/(?=\w)", "‎/", s)  # las rutas /api/... conservan su barra delante
+            s = re.sub(r"\d+\.x→\d+\.x", lambda m: "⁦" + m.group(0) + "⁩", s)  # «5.x→8.x» se lee de izquierda a derecha
         if maxw and ancho(self.lg, s, tam, negrita) > maxw:
             a += f' textLength="{maxw:.0f}" lengthAdjust="spacingAndGlyphs"'
         self.out.append(f'<text x="{x:.1f}" y="{y:.1f}"{a}>{esc(s)}</text>')

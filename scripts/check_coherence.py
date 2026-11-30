@@ -128,6 +128,17 @@ if ref and len(ref) > 3 and badge_prog:
         if f"{badge_prog.group(1)}{ref[3]}" not in digitos:
             err(f"{sv}: el título de currículos no muestra {badge_prog.group(1)} programas y {ref[3]} clases")
 
+# 6c) alcance profesional: cada idioma tiene su gráfico y los cargos de la matriz coinciden con él (si falla: python3 scripts/scope.py)
+for lg in [""] + LANGS:
+    p = f"PROFESIONAL_ROLES{'.' + lg if lg else ''}.md"
+    if not os.path.exists(p):
+        continue
+    cargos = sum(len(re.findall(r"^\| \*\*", b, re.M)) for b in re.split(r"\n## ", read(p)) if re.match(r"\d+\.", b))
+    sv = glob.glob(f"docs/img/scope.{lg or 'es'}.*.svg")
+    desc = re.search(r"<desc[^>]*>(.*?)</desc>", read(sv[0]), re.S) if len(sv) == 1 else None
+    if "<!-- TECH:START -->" not in read(p) or not desc or not re.search(rf"(?<!\d){cargos}(?!\d)", desc.group(1).split(" · ")[-1]):
+        err(f"{p}: el gráfico de alcance profesional falta o no muestra {cargos} cargos (ejecuta python3 scripts/scope.py)")
+
 # 7) forks: el total del encabezado, la suma de sus categorías y las filas deben coincidir con el contador de forks de terceros
 if ref and len(ref) > 5:
     PERS7 = str.maketrans("۰۱۲۳۴۵۶۷۸۹", "0123456789")

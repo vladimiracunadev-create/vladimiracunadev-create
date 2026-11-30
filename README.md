@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vladimir_Acuña-0a66c2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29/)
 [![Email](https://img.shields.io/badge/Email-vladimir.acuna.dev-c14438?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vladimir.acuna.dev@gmail.com)
 
-[![Experiencia](https://img.shields.io/badge/experiencia-%2B16%20años-e67e22?style=for-the-badge)](#-alcance-profesional)
+[![Experiencia](https://img.shields.io/badge/experiencia-%2B16%20años-e67e22?style=for-the-badge)](#scope)
 [![Productos](https://img.shields.io/badge/productos-artefactos%20verificables-007c83?style=for-the-badge)](docs/ECOSYSTEM.md)
 [![Currículos](https://img.shields.io/badge/currículos-22%20programas-3fb950?style=for-the-badge)](docs/ECOSYSTEM.md#curricula)
 
@@ -34,8 +34,8 @@
 [🧩 Ecosistema](#-el-ecosistema-de-un-vistazo) ·
 [🛠️ Stack tecnológico](#-stack-tecnológico) ·
 [⚡ Evalúame en 10 minutos](docs/guides/TECH_LEAD.md) ·
-[✅ Alcance profesional](#-alcance-profesional) ·
-[🧭 Gestión sin programación](#-gestión-administración-y-oportunidades-profesionales-sin-programación) ·
+[✅ Alcance profesional](#scope) ·
+[🧭 Gestión sin programación](docs/MANAGEMENT.md) ·
 [📋 Matriz de cargos](PROFESIONAL_ROLES.md) ·
 [📬 Contacto](#-contacto)
 
@@ -161,34 +161,15 @@ La obra práctica del perfil vive en un documento propio: software que se descar
 - **Del modelo hacia afuera** — el dominio se diseña primero; la interfaz es una proyección.
 - **Lo ajeno se declara ajeno** — los [65 forks](docs/ECOSYSTEM.md#forks) de proyectos de terceros se describen uno a uno y quedan fuera de todas las cifras de obra propia de este perfil.
 
+<a id="scope"></a>
+
 ## ✅ Alcance profesional
 
 Mi formación dual —**Ingeniería en Informática y Computación + Administración de Empresas**— me permite traducir objetivos de negocio en decisiones técnicas, y restricciones técnicas en opciones comprensibles para operaciones, producto, clientes y dirección.
 
-### 🎯 Identidad principal
+![✅ Alcance profesional](docs/img/scope.es.5d5228d9.svg)
 
-| Rol | Respaldo |
-|---|---|
-| **Arquitecto de Soluciones** | Diseño de sistemas modulares, escalables y con criterio evolutivo |
-| **Legacy Modernization Architect** | Evolución real de legado (PHP 5.x→8.x, refactor incremental sin cortar operación) |
-| **Senior Full-Stack / Tech Lead** | Arquitectura, ejecución y estándares en plataformas reales (+16 años) |
-| **AI Automation Architect** | Sistemas agénticos con LangGraph/MCP y flujos n8n con guardrails |
-
-### ↗ Expansión natural
-
-**Asesor Técnico (tecnología, datos e IA)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Consultor de Transformación Digital** · **Business / Functional Analyst** · **Product Operations Técnico** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Docente / Relator / Instructor de tecnología** · **Instructional Designer (EdTech)** · **Technical Mentor**
-
-### ⚙️ Alcance complementario
-
-Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · SRE de aplicaciones · Automation Engineer · Consultor técnico-comercial · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
-
-## 🧭 Gestión, administración y oportunidades profesionales sin programación
-
-Cargos de gestión, administración y negocio donde la informática y la administración aportan sin que programar sea la tarea central, clasificados con honestidad (competencia transferible, posibilidad de postulación u objetivo futuro) y con la brecha de cada uno. Áreas cubiertas:
-
-Análisis de negocio y procesos · Gestión de proyectos tecnológicos · Producto y servicio · Transformación digital · Operaciones TI y continuidad · Riesgo, controles y GRC · Preventa y desarrollo de negocios tecnológicos · Administración y operaciones empresariales · Control de gestión y evaluación · Calidad y mejora continua · Educación y formación · Datos e IA responsable · Sector público y modernización institucional · Dirección tecnológica o empresarial
-
-👉 **[Ver la matriz completa de oportunidades](docs/MANAGEMENT.md)**
+👉 **[Ver la matriz completa de cargos](PROFESIONAL_ROLES.md)** · [Gestión sin programación](docs/MANAGEMENT.md)
 
 ## 📌 Disponibilidad
 

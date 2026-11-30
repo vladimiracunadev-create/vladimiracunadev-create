@@ -34,6 +34,27 @@ Esta matriz amplia o campo profissional sem converter formação, projetos pesso
 - **E7 — educação:** 22 programas, 22.915 aulas, trilhas por papel, laboratórios, manuais, portais offline e conteúdo multiformato. Isso comprova design e produção educacional; a docência formal e os resultados de aprendizagem exigem evidência separada.
 - **E8 — finanças e controle:** [Finanças e Bancos](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, métricas e rastreabilidade. São evidência de conhecimento aplicado em artefatos, não responsabilidade financeira corporativa.
 
+<!-- TECH:START -->
+
+## 🎯 Identidade principal
+
+| Cargo | Respaldo |
+|---|---|
+| Arquiteto de Soluções | Desenho de sistemas modulares, escaláveis e com critério evolutivo |
+| Legacy Modernization Architect | Evolução real de legado (PHP 5.x→8.x, refatoração incremental sem interromper a operação) |
+| Senior Full-Stack / Tech Lead | Arquitetura, execução e padrões em plataformas reais (+16 anos) |
+| AI Automation Architect | Sistemas agênticos com LangGraph/MCP e fluxos n8n com guardrails |
+
+## ↗ Expansão natural
+
+**Assessor Técnico (tecnologia, dados e IA)** · **AI Orchestration Engineer** · **Systems / Rust Engineer** · **Mobile Engineer (Flutter)** · **Solutions Engineer** · **Technical Product Builder** · **Technical Trainer** · **Consultor de Transformação Digital** · **Business / Functional Analyst** · **Product Operations Técnico** · **AI Engineer (LLM / ML)** · **Data Engineer** · **DevSecOps / AppSec Engineer** · **QA Automation / Test Engineer** · **Technical Writer** · **Docente / Facilitador / Instrutor de tecnologia** · **Instructional Designer (EdTech)** · **Technical Mentor**
+
+## ⚙️ Alcance complementar
+
+Platform Engineer / IDP · DevOps / CI-CD · Cloud / AWS Engineer · SRE de aplicações · Automation Engineer · Consultor técnico-comercial · Backend / API Engineer · Fintech / Payments Engineer · Developer Advocate / DevRel
+
+<!-- TECH:END -->
+
 ## 1. Direção tecnológica
 
 | Cargo e equivalentes | Objetivo e responsabilidades habituais | Prog. | Experiência / nível habitual | Classificação e compatibilidade | Evidência | Lacuna e complemento útil |
