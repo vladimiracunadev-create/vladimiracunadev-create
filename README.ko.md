@@ -71,7 +71,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 - 📈 **옵션 정보** — `/health`, `/ready`, `/metrics`, 대쉬보드 및 추적성.
 - 📚 **Audience-aware 문서**- 채용자, 초급자, DevOps, 또는 보안, 저장소에 따라.
 - 📦 **제품 유통**— 다운로드 가능한 릴리즈, 체크섬, 그리고 증거를 구축; 상업/스토어 서명은 적용할 때 보류로 선언.
-- 🌍 **국제화** — 이 프로필은 22개 언어로 공개되며 포트폴리오는 154개의 공개 PDF(7개 계열 × 22개 언어)를 제공합니다 (ES · EN · PT · IT · FR · ZH · ZH-TW · JA · KO · TR · RU · VI · TH · DE · UK · PL · AR · FA · ID · NL · HI · EL).
+- 🌍 **국제화** — 이 프로필은 22개 언어로 공개되며 포트폴리오는 198개의 공개 PDF(9개 계열 × 22개 언어)를 제공합니다 (ES · EN · PT · IT · FR · ZH · ZH-TW · JA · KO · TR · RU · VI · TH · DE · UK · PL · AR · FA · ID · NL · HI · EL).
 - 🧭 **기술 정직**— 각 케이스 라벨`OPERATIONAL`, `DOCUMENTED/SCAFFOLD`, 또는`PLANNED`.
 
 ## ✅검증된 상태
@@ -84,7 +84,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 | 📦 **배포** | **192 릴리스**생태계의 전반**73개 소유의 공공 저장소** ·설치 및 artifacts`.exe` · `.msi` · `.dmg` · `.apk`checksums와 build proof; 적용 가능한 진행 상황을 위한 상용/스토어 서명 |
 | 🛡️ **공급망** | 코드QL·뚱 베어·팟캐스트·팟캐스트·뚱 베어·팟캐스트·TruffleHog의 특징·사이클론디X SBOM·팟캐스트 |
 | 📚 **커리큘럼** | **24,275 클래스**23개 프로그램 전반에 걸쳐 검증 가능[a workflow](.github/workflows/stats.yml)실제 저장소 구조 또는 저장소에 선언 된 검증 가능한 소스에서 - 손으로 작성하지 않음·각 프로그램은 편집 상태 및 제한을 선언합니다. |
-| 🌐 **포트폴리오** | PWA 설치· **22 개 언어** · **154 PDF의**생성물 : 파이프라인·CV 자료 API·축전기 인조 인간·등대 100 |
+| 🌐 **포트폴리오** | PWA 설치· **22 개 언어** · **198 PDF의**생성물 : 파이프라인·CV 자료 API·축전기 인조 인간·등대 100 |
 | 🔒 **텔레메트리** | forensic 제품 및 Empresa Operativa Chile의 Zero telemetry - 모든 빌드에서 확인 (안드로이드 없음)`INTERNET`(주) |
 | 🌐 **공개된 사이트** | **62 GitHub 페이지 사이트**—61 착륙, 제품, 프로그램, 또는 생태계 항해자 당 하나, 포트폴리오 플러스 - 각각 자체 저장소에서 배치·모든 62 HTTP로 확인`200` |
 

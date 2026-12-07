@@ -70,7 +70,7 @@ Ce n’est pas « un repo » : c’est un écosystème avec des standards commun
 - 📈 **Observabilité** — `/health`, `/ready`, `/metrics`, dashboards et traçabilité.
 - 📚 **Documentation par audience** — recruteur, débutant, DevOps ou sécurité selon le dépôt.
 - 📦 **Distribution comme produit** — releases téléchargeables, checksums et preuves de build ; signatures commerciales/store indiquées comme en cours quand applicable.
-- 🌍 **Internationalisation** — ce profil est publié en 22 langues et le portfolio propose 154 PDF publics (7 familles × 22 langues) (ES · EN · PT · IT · FR · ZH · ZH-TW · JA · KO · TR · RU · VI · TH · DE · UK · PL · AR · FA · ID · NL · HI · EL).
+- 🌍 **Internationalisation** — ce profil est publié en 22 langues et le portfolio propose 198 PDF publics (9 familles × 22 langues) (ES · EN · PT · IT · FR · ZH · ZH-TW · JA · KO · TR · RU · VI · TH · DE · UK · PL · AR · FA · ID · NL · HI · EL).
 - 🧭 **Honnêteté technique** — chaque cas marqué `OPÉRATIONNEL`, `DOCUMENTÉ/SCAFFOLD` ou `PLANIFIÉ`.
 
 ## ✅ État Vérifiable
@@ -83,7 +83,7 @@ Ce n’est pas « un repo » : c’est un écosystème avec des standards commun
 | 📦 **Distribution** | **192 releases** publiées dans un écosystème de **73 dépôts publics propres** · installateurs et artefacts `.exe` · `.msi` · `.dmg` · `.apk` avec checksums et preuves de build ; signatures commerciales/store en cours quand applicable |
 | 🛡️ **Chaîne d’approvisionnement** | CodeQL · Semgrep · Bandit · Trivy · Grype · Gitleaks · TruffleHog · SBOM CycloneDX · Scorecard |
 | 📚 **Cursus** | **24 275 classes** vérifiables dans 23 programmes, comptées par [un workflow](.github/workflows/stats.yml) depuis la structure réelle ou une source vérifiable déclarée dans le dépôt —pas écrites à la main— · chaque programme déclare son état éditorial et ses limites |
-| 🌐 **Portfolio** | PWA installable · **22 langues** · **154 PDF** par pipeline · CV Data API · Capacitor Android · Lighthouse 100 |
+| 🌐 **Portfolio** | PWA installable · **22 langues** · **198 PDF** par pipeline · CV Data API · Capacitor Android · Lighthouse 100 |
 | 🔒 **Télémétrie** | Zéro dans les produits forensiques et Empresa Operativa Chile — vérifié à chaque build (aucune permission Android `INTERNET`) |
 | 🌐 **Sites publiés** | **62 sites** GitHub Pages —61 landings, une par produit, programme ou navigateur de l'écosystème, plus le portfolio— chacun déployé depuis son propre dépôt · les 62 vérifiés avec réponse `200` |
 

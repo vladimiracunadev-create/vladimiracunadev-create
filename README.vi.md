@@ -71,7 +71,7 @@ Chọn trường hợp của bạn và đi thẳng đến nội dung cần:
 - 📈 **Khả năng quan sát** — `/health`, `/ready`, `/metrics`Bảng điều khiển, và khả năng truy tìm.
 - 📚 **Tài liệu hướng dẫn khán giả- ý thức**— Người tuyển dụng, người mới bắt đầu, người bị giam giữ, hay người bảo vệ, tùy thuộc vào kho tàng.
 - 📦 **Phân phối sản phẩm**— Những chương trình phát hành, kiểm tra và xây dựng bằng chứng; những ký hiệu thương mại/ hàng hóa được công bố là đang chờ khi được áp dụng.
-- 🌍 **Quốc tế hoá** — hồ sơ này được xuất bản bằng 22 ngôn ngữ và portfolio cung cấp 154 tệp PDF công khai (7 nhóm × 22 ngôn ngữ) (ES · EN · PT · IT · FR · ZH · ZH-TW · JA · KO · TR · RU · VI · TH · DE · UK · PL · AR · FA · ID · NL · HI · EL).
+- 🌍 **Quốc tế hoá** — hồ sơ này được xuất bản bằng 22 ngôn ngữ và portfolio cung cấp 198 tệp PDF công khai (9 nhóm × 22 ngôn ngữ) (ES · EN · PT · IT · FR · ZH · ZH-TW · JA · KO · TR · RU · VI · TH · DE · UK · PL · AR · FA · ID · NL · HI · EL).
 - 🧭 **Thành thật với kỹ thuật viên**- mọi trường hợp được dán nhãn`OPERATIONAL`, `DOCUMENTED/SCAFFOLD`, hoặc`PLANNED`.
 
 ## ✅Trạng thái có thể truy cập
@@ -84,7 +84,7 @@ Chọn trường hợp của bạn và đi thẳng đến nội dung cần:
 | 📦 **Phân phối** | **192 bản phát hành**xuyên qua hệ sinh thái của**73 thuộc quyền sở hữu các kho công cộng** ·Bộ cài đặt và tạo tác`.exe` · `.msi` · `.dmg` · `.apk`với việc kiểm tra tổng và tạo bằng chứng; thương mại/tore chữ ký trong tiến trình mà có thể ứng dụng |
 | 🛡️ **Chuỗi cung ứng** | CodeQL·Semgrep·Cướp·Trivy·Grype·Gitleaks·TruffleHog·CM SBOM CcconeDX·Điểm |
 | 📚 **Chương trình học** | **24.275 lớp**có thể kiểm tra trên 23 chương trình, được tính bằng[a workflow](.github/workflows/stats.yml)từ cơ cấu kho chứa thực sự hoặc một nguồn có thể xác nhận được tuyên bố trong kho - không phải bằng tay·Mỗi chương trình tuyên bố trạng thái và giới hạn của nó |
-| 🌐 **Portfolio** | PWA có thể cài đặt· **22 ngôn ngữ** · **154 PDFs**tạo bởi ống dẫn·Name·Bộ tạo tích hợp a- rô- bốt·Căn nhà sáng 100 |
+| 🌐 **Portfolio** | PWA có thể cài đặt· **22 ngôn ngữ** · **198 PDFs**tạo bởi ống dẫn·Name·Bộ tạo tích hợp a- rô- bốt·Căn nhà sáng 100 |
 | 🔒 **Telemetry** | Không có máy đo trong sản phẩm pháp y và Empresa Operativa Chile — được kiểm tra trong mỗi tòa nhà (không có người máy)`INTERNET`Cho phép |
 | 🌐 **Trang đã xuất bản** | **62 trang GitHub**-61 hạ cánh, mỗi sản phẩm, chương trình, hay hệ sinh thái, cộng với danh mục đầu tư - mỗi người triển khai từ kho riêng của mình·tất cả 62 được kiểm tra với HTTP`200` |
 

@@ -71,7 +71,7 @@ Bu “bir repo” değil: paylaşılan standartlarla bir ekosistemdir.
 - 📈 **Observability** — `/health`, `/ready`, `/metrics`, panolar ve izlenebilirlik.
 - 📚 **İzleyici-aware belgeleri**- işe alımcı, başlangıçta DevOps veya güvenlik, depolara bağlı olarak.
 - 📦 **Ürün dağıtım**- indirilebilir sürümler, çekler ve kanıtlar inşa; ticari / mağaza imzaları geçerli olduğunda beklemeye karar verdi.
-- 🌍 **Internationalization** — bu profil 22 dilde yayımlanıyor ve portfolyo 154 herkese açık PDF sunuyor (7 aile × 22 dil) (ES · EN · PT · IT · FR · ZH · ZH-TW · JA · KO · TR · RU · VI · TH · DE · UK · PL · AR · FA · ID · NL · HI · EL).
+- 🌍 **Internationalization** — bu profil 22 dilde yayımlanıyor ve portfolyo 198 herkese açık PDF sunuyor (9 aile × 22 dil) (ES · EN · PT · IT · FR · ZH · ZH-TW · JA · KO · TR · RU · VI · TH · DE · UK · PL · AR · FA · ID · NL · HI · EL).
 - 🧭 **Teknik dürüstlük**- Her vaka etiketli`OPERATIONAL`, `DOCUMENTED/SCAFFOLD`, ya da`PLANNED`.
 
 ## ✅Doğrulanabilir durum
@@ -84,7 +84,7 @@ Bu “bir repo” değil: paylaşılan standartlarla bir ekosistemdir.
 | 📦 **Dağıtım** | **192 releases** across an ecosystem of **73 owned public repositories** · installers and artifacts `.exe` · `.msi` · `.dmg` · `.apk` with checksums and build evidence; commercial/store signatures in progress where applicable |
 | 🛡️ **Tedarik zinciri** | KodQL·Semgrep·Bandit·Trivy·Grype·Gitleaks·TruffleHog·CycloneDX SBOM·Scorecard |
 | 📚 **Müfredatlar** | **24,275 classes** verifiable across 23 programs, counted by [a workflow](.github/workflows/stats.yml) from real repository structure or a verifiable source declared in the repository —not written by hand— · every program declares its editorial status and limitations |
-| 🌐 **Portföy** | Yükleme edilebilir PWA· **22 dil dili** · **154 PDFs**Boru hattı tarafından üretilen·CV Data API·Capacitor Android·Lighthouse 100 |
+| 🌐 **Portföy** | Yükleme edilebilir PWA· **22 dil dili** · **198 PDFs**Boru hattı tarafından üretilen·CV Data API·Capacitor Android·Lighthouse 100 |
 | 🔒 **Telemetri** | Adli ürünler ve Empresa Operativa Chile'de Sıfır telemetri - her binada doğrulandı (no Android`INTERNET`İzin) |
 | 🌐 **Yayınlanan siteler** | **62 GitHub Pages siteleri**-61 iniş, bir ürün, program veya ekosistem navigator, artı portföy - her biri kendi depolarından dağıtıldı·62 kişi HTTP ile doğrulandı`200` |
 

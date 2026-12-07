@@ -71,7 +71,7 @@ Ini bukan "satu repo": ini adalah ekosistem dengan standar bersama.
 - 📈 **Observasi** — `/health`, `/ready`, `/metrics`, dasbor, dan traceability.
 - 📚 **Dokumentasi audiencearenalitentment**- perekrut, pemula, DevOps, atau keamanan, tergantung pada repositori.
 - 📦 **Pemrograman distribusi**- bisa diunduh rilis, checksums, dan membuat bukti; tanda tangan komersial / store dideklarasikan sebagai tertunda ketika berlaku.
-- 🌍 **Internasionalisasi** — profil ini diterbitkan dalam 22 bahasa dan portofolio menyediakan 154 PDF publik (7 keluarga × 22 bahasa) (ES · EN · PT · IT · FR · ZH · ZH-TW · JA · KO · TR · RU · VI · TH · DE · UK · PL · AR · FA · ID · NL · HI · EL).
+- 🌍 **Internasionalisasi** — profil ini diterbitkan dalam 22 bahasa dan portofolio menyediakan 198 PDF publik (9 keluarga × 22 bahasa) (ES · EN · PT · IT · FR · ZH · ZH-TW · JA · KO · TR · RU · VI · TH · DE · UK · PL · AR · FA · ID · NL · HI · EL).
 - 🧭 **Kejujuran teknis**- setiap kasus berlabel`OPERATIONAL`, `DOCUMENTED/SCAFFOLD`, atau`PLANNED`.
 
 ## ✅Status Dapat Diverifikasi
@@ -84,7 +84,7 @@ Ini bukan "satu repo": ini adalah ekosistem dengan standar bersama.
 | 📦 **Distribusi** | **192 rilis**di seluruh ekosistem**73 repositori publik milik** ·installers dan artifak`.exe` · `.msi` · `.dmg` · `.apk`dengan jumlah dan bukti yang ada; tanda tangan komersial / toko dalam proses dimana dapat diterapkan |
 | 🛡️ **Rantai pasokan** | CodeQL·Semgrep·Bandit·Trivy·Grype·Gitleaks·TruffleHog·CycloneDX SBOM·Scorecard |
 | 📚 **Kurikulum** | **Kelas 24,275**diverifikasi di seluruh 23 program, dihitung oleh[a workflow](.github/workflows/stats.yml)dari struktur repositori nyata atau sumber yang dapat diverifikasi dideklarasikan dalam repositori - tidak ditulis dengan tangan -·setiap program mendeklarasikan status editorial dan keterbatasan |
-| 🌐 **Portofolio** | PWA yang dapat dipasang· **22 bahasa** · **154 PDFs**dihasilkan oleh pipeline·API Data CV·Capacitor Android·Lighthouse 100 |
+| 🌐 **Portofolio** | PWA yang dapat dipasang· **22 bahasa** · **198 PDFs**dihasilkan oleh pipeline·API Data CV·Capacitor Android·Lighthouse 100 |
 | 🔒 **Telemetri** | Zero telemetry in forensic products and Empresa operativa Chile - verified in every build (no Android`INTERNET`ijin) |
 | 🌐 **Situs yang dipublikasikan** | **62 Situs Halaman GitHub**- 61 pendaratan, satu per produk, program, atau navigator ekosistem, ditambah portofolio - masing-masing dikerahkan dari repositori sendiri·semua 62 diverifikasi dengan HTTP`200` |
 

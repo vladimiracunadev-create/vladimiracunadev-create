@@ -70,7 +70,7 @@ Não é “um repo”: é um ecossistema com padrões comuns.
 - 📈 **Observabilidade** — `/health`, `/ready`, `/metrics`, dashboards e rastreabilidade.
 - 📚 **Documentação por audiência** — recrutador, iniciante, DevOps ou segurança, conforme o repositório.
 - 📦 **Distribuição como produto** — releases baixáveis, checksums e evidência de build; assinaturas comerciais/de loja declaradas como pendentes quando aplicável.
-- 🌍 **Internacionalização** — este perfil é publicado em 22 idiomas e o portfólio oferece 154 PDFs públicos (7 famílias × 22 idiomas) (ES · EN · PT · IT · FR · ZH · ZH-TW · JA · KO · TR · RU · VI · TH · DE · UK · PL · AR · FA · ID · NL · HI · EL).
+- 🌍 **Internacionalização** — este perfil é publicado em 22 idiomas e o portfólio oferece 198 PDFs públicos (9 famílias × 22 idiomas) (ES · EN · PT · IT · FR · ZH · ZH-TW · JA · KO · TR · RU · VI · TH · DE · UK · PL · AR · FA · ID · NL · HI · EL).
 - 🧭 **Honestidade técnica** — cada caso marcado como `OPERACIONAL`, `DOCUMENTADO/SCAFFOLD` ou `PLANEJADO`.
 
 ## ✅ Estado Verificável
@@ -83,7 +83,7 @@ Não é “um repo”: é um ecossistema com padrões comuns.
 | 📦 **Distribuição** | **192 releases** publicadas em um ecossistema de **73 repositórios públicos próprios** · instaladores e artefatos `.exe` · `.msi` · `.dmg` · `.apk` com checksums e evidência de build; assinaturas comerciais/de loja em andamento quando aplicável |
 | 🛡️ **Cadeia de suprimentos** | CodeQL · Semgrep · Bandit · Trivy · Grype · Gitleaks · TruffleHog · SBOM CycloneDX · Scorecard |
 | 📚 **Currículos** | **24.275 aulas** verificáveis em 23 programas, contadas por [um workflow](.github/workflows/stats.yml) sobre estrutura real ou fonte verificável declarada no repositório —não escritas à mão— · cada programa declara seu estado editorial e seus limites |
-| 🌐 **Portfólio** | PWA instalável · **22 idiomas** · **154 PDFs** por pipeline · CV Data API · Capacitor Android · Lighthouse 100 |
+| 🌐 **Portfólio** | PWA instalável · **22 idiomas** · **198 PDFs** por pipeline · CV Data API · Capacitor Android · Lighthouse 100 |
 | 🔒 **Telemetria** | Zero nos produtos forenses e em Empresa Operativa Chile — verificada em cada build (sem permissão `INTERNET` no Android) |
 | 🌐 **Sites publicados** | **62 sites** no GitHub Pages —61 landings, uma por produto, programa ou navegador do ecossistema, mais o portfólio— todos implantados a partir do próprio repositório · os 62 verificados com resposta `200` |
 

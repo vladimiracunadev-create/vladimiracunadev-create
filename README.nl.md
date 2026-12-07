@@ -71,7 +71,7 @@ Dit is geen repo: het is een ecosysteem met gedeelde standaarden.
 - 📈 **Waarneming** — `/health`, `/ready`, `/metrics`, dashboards, en traceerbaarheid.
 - 📚 **Documentatie van het publiek**
 - 📦 **Productdistributie**
-- 🌍 **Internationalisering** — dit profiel is gepubliceerd in 22 talen en het portfolio biedt 154 openbare pdf's (7 families × 22 talen) (ES · EN · PT · IT · FR · ZH · ZH-TW · JA · KO · TR · RU · VI · TH · DE · UK · PL · AR · FA · ID · NL · HI · EL).
+- 🌍 **Internationalisering** — dit profiel is gepubliceerd in 22 talen en het portfolio biedt 198 openbare pdf's (9 families × 22 talen) (ES · EN · PT · IT · FR · ZH · ZH-TW · JA · KO · TR · RU · VI · TH · DE · UK · PL · AR · FA · ID · NL · HI · EL).
 - 🧭 **Technische eerlijkheid**`OPERATIONAL`, `DOCUMENTED/SCAFFOLD`, of`PLANNED`.
 
 ## ✅Verifieerbare status
@@ -84,7 +84,7 @@ Dit is geen repo: het is een ecosysteem met gedeelde standaarden.
 | 📦 **Distributie** | **192 releases**over een ecosysteem van**73 openbare registers in eigendom** ·installateurs en artefacten`.exe` · `.msi` · `.dmg` · `.apk`met controlesom en bouwbewijs; commerciële/store-handtekeningen, indien van toepassing |
 | 🛡️ **Toeleveringsketen** | CodeQL·Semgrep·Bandiet·Trivy·GrypeCity in New Jersey USA·Gitleaks·Truffelhog·CycloneDX SBOM·Scorecard |
 | 📚 **Curricula** | **24,275 klassen**controleerbare in 23 programma's, geteld door[a workflow](.github/workflows/stats.yml)van een echte repositorystructuur of een verifieerbare bron die in het repository is opgegeven .·elk programma verklaart zijn redactionele status en beperkingen |
-| 🌐 **Portfolio** | Installeerbare PWA· **22 talen** · **154 PDF's**door pijpleiding gegenereerd·CV Data API·Android-condensator·Vuurtoren 100 |
+| 🌐 **Portfolio** | Installeerbare PWA· **22 talen** · **198 PDF's**door pijpleiding gegenereerd·CV Data API·Android-condensator·Vuurtoren 100 |
 | 🔒 **Telemetrie** | Zero telemetrie in forensische producten en Empresa Operativa Chili `INTERNET`toestemming) |
 | 🌐 **Gepubliceerde sites** | **62 GitHub Pagina's sites**·alle 62 geverifieerd met HTTP`200` |
 

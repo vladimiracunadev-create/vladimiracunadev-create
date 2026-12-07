@@ -70,7 +70,7 @@ Non è “un repo”: è un ecosistema con standard comuni.
 - 📈 **Osservabilità** — `/health`, `/ready`, `/metrics`, dashboard e tracciabilità.
 - 📚 **Documentazione per pubblico** — recruiter, principiante, DevOps o sicurezza, secondo il repository.
 - 📦 **Distribuzione come prodotto** — release scaricabili, checksum e prove di build; firme commerciali/store dichiarate come in corso quando applicabile.
-- 🌍 **Internazionalizzazione** — questo profilo è pubblicato in 22 lingue e il portfolio offre 154 PDF pubblici (7 famiglie × 22 lingue) (ES · EN · PT · IT · FR · ZH · ZH-TW · JA · KO · TR · RU · VI · TH · DE · UK · PL · AR · FA · ID · NL · HI · EL).
+- 🌍 **Internazionalizzazione** — questo profilo è pubblicato in 22 lingue e il portfolio offre 198 PDF pubblici (9 famiglie × 22 lingue) (ES · EN · PT · IT · FR · ZH · ZH-TW · JA · KO · TR · RU · VI · TH · DE · UK · PL · AR · FA · ID · NL · HI · EL).
 - 🧭 **Onestà tecnica** — ogni caso marcato `OPERATIVO`, `DOCUMENTATO/SCAFFOLD` o `PIANIFICATO`.
 
 ## ✅ Stato Verificabile
@@ -83,7 +83,7 @@ Non è “un repo”: è un ecosistema con standard comuni.
 | 📦 **Distribuzione** | **192 release** pubblicate in un ecosistema di **73 repository pubblici propri** · installer e artefatti `.exe` · `.msi` · `.dmg` · `.apk` con checksum e prove di build; firme commerciali/store in corso quando applicabile |
 | 🛡️ **Catena di fornitura** | CodeQL · Semgrep · Bandit · Trivy · Grype · Gitleaks · TruffleHog · SBOM CycloneDX · Scorecard |
 | 📚 **Programmi di studio** | **24.275 classi** verificabili in 23 programmi, contate da [un workflow](.github/workflows/stats.yml) sulla struttura reale o su una fonte verificabile dichiarata nel repository —non scritte a mano— · ogni programma dichiara il proprio stato editoriale e i propri limiti |
-| 🌐 **Portfolio** | PWA installabile · **22 lingue** · **154 PDF** via pipeline · CV Data API · Capacitor Android · Lighthouse 100 |
+| 🌐 **Portfolio** | PWA installabile · **22 lingue** · **198 PDF** via pipeline · CV Data API · Capacitor Android · Lighthouse 100 |
 | 🔒 **Telemetria** | Zero nei prodotti forensi e in Empresa Operativa Chile — verificata in ogni build (senza permesso Android `INTERNET`) |
 | 🌐 **Siti pubblicati** | **62 siti** su GitHub Pages —61 landing, una per prodotto, programma o navigatore dell'ecosistema, più il portfolio— tutti distribuiti dal proprio repository · tutti verificati con risposta `200` |
 

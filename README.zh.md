@@ -70,7 +70,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 - 📈 **可观测性** — `/health`、`/ready`、`/metrics`、dashboard 和可追踪性。
 - 📚 **面向不同读者的文档** — 招聘方、初学者、DevOps 或安全人员，按仓库定位。
 - 📦 **产品级分发** — 可下载 release、checksum、build 证据；商业签名/商店发布在适用时标注为进行中。
-- 🌍 **国际化** — 本档案以 22 种语言发布，作品集提供 154 份公开 PDF（7 个系列 × 22 种语言） (ES · EN · PT · IT · FR · ZH · ZH-TW · JA · KO · TR · RU · VI · TH · DE · UK · PL · AR · FA · ID · NL · HI · EL).
+- 🌍 **国际化** — 本档案以 22 种语言发布，作品集提供 198 份公开 PDF（9 个系列 × 22 种语言） (ES · EN · PT · IT · FR · ZH · ZH-TW · JA · KO · TR · RU · VI · TH · DE · UK · PL · AR · FA · ID · NL · HI · EL).
 - 🧭 **技术诚实** — 每个案例标注为 `OPERATIONAL`、`DOCUMENTED/SCAFFOLD` 或 `PLANNED`。
 
 ## ✅ 可验证状态
@@ -83,7 +83,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 | 📦 **分发** | 在 **73 个自有公共仓库**生态中发布 **192 releases** · `.exe` · `.msi` · `.dmg` · `.apk` 安装器和制品，带 checksum 与 build 证据；适用时商业/商店签名标注为进行中 |
 | 🛡️ **供应链** | CodeQL · Semgrep · Bandit · Trivy · Grype · Gitleaks · TruffleHog · CycloneDX SBOM · Scorecard |
 | 📚 **课程体系** | **24,275 classes**，覆盖 23 个项目，由 [workflow](.github/workflows/stats.yml) 从真实仓库结构或仓库内声明的可验证来源统计 —不是手写数字— · 每个项目都声明其编辑状态和限制 |
-| 🌐 **作品集** | 可安装 PWA · **22 种语言** · pipeline 生成 **154 PDFs** · CV Data API · Capacitor Android · Lighthouse 100 |
+| 🌐 **作品集** | 可安装 PWA · **22 种语言** · pipeline 生成 **198 PDFs** · CV Data API · Capacitor Android · Lighthouse 100 |
 | 🔒 **遥测** | 取证产品和 Empresa Operativa Chile 中为零 — 每次 build 验证（Android 无 `INTERNET` 权限） |
 | 🌐 **已发布站点** | **62 个 GitHub Pages 站点** —61 个产品、项目或生态导航 landing 加主作品集— 每个都从自己的仓库部署 · 62 个均验证 HTTP `200` |
 

@@ -71,7 +71,7 @@ Nie jest to "jeden repo": jest to ekosystem o wspólnych standardach.
 - 📈 **Obserwacja** — `/health`, `/ready`, `/metrics`, deski rozdzielcze i identyfikowalność.
 - 📚 **Dokumentacja dotycząca wiedzy o użytkownikach**- rekruter, początkujący, DevOps lub bezpieczeństwo, w zależności od repozytorium.
 - 📦 **Dystrybucja produktów**- możliwość pobrania, sumy kontrolne i tworzenia dowodów; podpisy handlowe / sklepowe zadeklarowane jako oczekujące, w stosownych przypadkach.
-- 🌍 **Internacjonalizacja** — ten profil jest opublikowany w 22 językach, a portfolio oferuje 154 publiczne pliki PDF (7 rodzin × 22 języki) (ES · EN · PT · IT · FR · ZH · ZH-TW · JA · KO · TR · RU · VI · TH · DE · UK · PL · AR · FA · ID · NL · HI · EL).
+- 🌍 **Internacjonalizacja** — ten profil jest opublikowany w 22 językach, a portfolio oferuje 198 publiczne pliki PDF (9 rodzin × 22 języki) (ES · EN · PT · IT · FR · ZH · ZH-TW · JA · KO · TR · RU · VI · TH · DE · UK · PL · AR · FA · ID · NL · HI · EL).
 - 🧭 **Szczerość techniczna**- każda sprawa oznaczona`OPERATIONAL`, `DOCUMENTED/SCAFFOLD`lub`PLANNED`.
 
 ## ✅Stan weryfikowalny
@@ -84,7 +84,7 @@ Nie jest to "jeden repo": jest to ekosystem o wspólnych standardach.
 | 📦 **Dystrybucja** | **192 wydaleń**w całym ekosystemie**73 będące własnością repozytoriów publicznych** ·instalatorzy i artefakty`.exe` · `.msi` · `.dmg` · `.apk`z sumami kontrolnymi i dowodami na budowę; w stosownych przypadkach w toku podpisów handlowych / sklepowych |
 | 🛡️ **Łańcuch dostaw** | CodeQL·Semgrep·Bandyta·Trivy·Typ·Gitleaks·TruffleHog Przewodniczący·CycloneDX SBOM·Wyniki |
 | 📚 **Programy nauczania** | **24 275 klas**weryfikowalne w 23 programach, policzone przez[a workflow](.github/workflows/stats.yml)ze struktury repozytorium rzeczywistego lub źródła weryfikowalnego zadeklarowanego w repozytorium - nie napisane ręcznie -·Każdy program deklaruje swój status redakcyjny i ograniczenia |
-| 🌐 **Portfolio** | Instalowalne PWA· **22 języków** · **154 PDF**generowane przez rurociąg·API danych CV·Capacitor Android·Latarnia morska 100 |
+| 🌐 **Portfolio** | Instalowalne PWA· **22 języków** · **198 PDF**generowane przez rurociąg·API danych CV·Capacitor Android·Latarnia morska 100 |
 | 🔒 **Telemetria** | Zero telemetrii w wyrobach kryminalistycznych i Empresa Operativa Chile - zweryfikowane w każdej budowie (nie Android`INTERNET`(pozwolenie) |
 | 🌐 **Opublikowane witryny** | **62 GitHub Pages sites** —61 landings, one per product, program, or ecosystem navigator, plus the portfolio— each deployed from its own repository · all 62 verified with HTTP `200` |
 
