@@ -31,7 +31,7 @@
 - **E4 — โครงการ กระบวนการ และคุณภาพ:** แผนงาน, issue, ข้อกำหนด, การทดสอบ, ด่านตรวจสอบ, ตัวชี้วัด และเอกสารสำหรับกลุ่มผู้อ่านต่างๆ ที่กระจายอยู่ทั่วระบบนิเวศ
 - **E5 — ความปลอดภัยและความต่อเนื่อง:** ตระกูล RootCause, มาตรการควบคุม, SBOM, การวิเคราะห์ความเสี่ยง, ความยืดหยุ่น, เหตุการณ์ และหลักฐานที่ทำซ้ำได้
 - **E6 — ข้อมูลและ AI:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry), [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld), [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents), [Claude Skills Toolkit](https://github.com/vladimiracunadev-create/claude-skills-toolkit), [Codex Skills Toolkit](https://github.com/vladimiracunadev-create/codex-skills-toolkit), [Agentic Plugins Toolkit](https://github.com/vladimiracunadev-create/agentic-plugins-toolkit) และการตรวจสอบย้อนกลับ/ด่านตรวจสอบโดยมนุษย์
-- **E7 — การศึกษา:** 22 โปรแกรม, 23,884 คาบเรียน, เส้นทางการเรียนตามบทบาท, ห้องปฏิบัติการ, คู่มือ, พอร์ทัลออฟไลน์ และเนื้อหาหลายรูปแบบ สิ่งนี้พิสูจน์การออกแบบและการผลิตสื่อการเรียนรู้ ส่วนการสอนอย่างเป็นทางการและผลลัพธ์การเรียนรู้ต้องมีหลักฐานแยกต่างหาก
+- **E7 — การศึกษา:** 23 โปรแกรม, 24,275 คาบเรียน, เส้นทางการเรียนตามบทบาท, ห้องปฏิบัติการ, คู่มือ, พอร์ทัลออฟไลน์ และเนื้อหาหลายรูปแบบ สิ่งนี้พิสูจน์การออกแบบและการผลิตสื่อการเรียนรู้ ส่วนการสอนอย่างเป็นทางการและผลลัพธ์การเรียนรู้ต้องมีหลักฐานแยกต่างหาก
 - **E8 — การเงินและการควบคุม:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, ตัวชี้วัด และการตรวจสอบย้อนกลับ เป็นหลักฐานของความรู้ที่นำไปประยุกต์ในผลงาน ไม่ใช่ความรับผิดชอบด้านการเงินขององค์กร
 
 <!-- TECH:START -->

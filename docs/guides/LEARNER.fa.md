@@ -4,7 +4,7 @@
 
 ## در یک خط
 
-۲۲ برنامهٔ پی‌درپی به زبان اسپانیایی، با ۲۳٬۸۸۴ درس که یک گردش‌کار می‌شمارد؛ هر برنامه وضعیت تحریری و محدودیت‌هایش را اعلام می‌کند.
+۲۳ برنامهٔ پی‌درپی به زبان اسپانیایی، با ۲۴٬۲۷۵ درس که یک گردش‌کار می‌شمارد؛ هر برنامه وضعیت تحریری و محدودیت‌هایش را اعلام می‌کند.
 
 ## بر اساس هدف انتخاب کنید
 
@@ -19,6 +19,9 @@
 | کسب‌وکار و رهبری | [Business creation](https://github.com/vladimiracunadev-create/modern-business-creation-program) · [Marketing](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) · [Executive leadership](https://github.com/vladimiracunadev-create/executive-leadership-founder-program) |
 | آموزش دادن | [Pedagogy and learning sciences](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program) · [Chilean school path](https://github.com/vladimiracunadev-create/chilean-school-learning-path) |
 | توسعهٔ بازی | [GameDev](https://github.com/vladimiracunadev-create/modern-gamedev-program) |
+| اشتغال و گزینش نیرو | [گزینش نیرو](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
+| علم و اندازه‌گیری | [نجوم و هوافضا](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [روان‌سنجی](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
+| محیط ساخته‌شده و مهارت‌ها | [معماری](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [اپراتور ماشین‌آلات](https://github.com/vladimiracunadev-create/machine-operator-program) |
 
 نمی‌دانید از کجا شروع کنید؟ [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem) مثل قطب‌نما در میان ۳۰ مسیر در ۶ حوزه عمل می‌کند.
 

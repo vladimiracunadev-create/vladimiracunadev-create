@@ -4,7 +4,7 @@
 
 ## Одной строкой
 
-22 последовательная программа на испанском, 23 884 занятий, подсчитанных workflow; каждая объявляет свой редакционный статус и ограничения.
+23 последовательная программа на испанском, 24 275 занятий, подсчитанных workflow; каждая объявляет свой редакционный статус и ограничения.
 
 ## Выберите по цели
 
@@ -19,6 +19,9 @@
 | Бизнес и лидерство | [Business creation](https://github.com/vladimiracunadev-create/modern-business-creation-program) · [Marketing](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) · [Executive leadership](https://github.com/vladimiracunadev-create/executive-leadership-founder-program) |
 | Преподавание | [Pedagogy and learning sciences](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program) · [Chilean school path](https://github.com/vladimiracunadev-create/chilean-school-learning-path) |
 | Разработка игр | [GameDev](https://github.com/vladimiracunadev-create/modern-gamedev-program) |
+| Трудоустройство и подбор персонала | [Подбор персонала](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
+| Наука и измерение | [Астрономия и аэрокосмос](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [Психометрия](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
+| Построенная среда и профессии | [Архитектура](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [Оператор машин](https://github.com/vladimiracunadev-create/machine-operator-program) |
 
 Не знаете, с чего начать? [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem) служит компасом среди 30 маршрутов в 6 областях.
 

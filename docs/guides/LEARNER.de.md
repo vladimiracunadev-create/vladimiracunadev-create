@@ -4,7 +4,7 @@
 
 ## In einer Zeile
 
-22 aufeinander aufbauende Programme auf Spanisch, mit 23.884 per Workflow gezählten Lektionen; jedes nennt seinen redaktionellen Status und seine Grenzen.
+23 aufeinander aufbauende Programme auf Spanisch, mit 24.275 per Workflow gezählten Lektionen; jedes nennt seinen redaktionellen Status und seine Grenzen.
 
 ## Nach Ziel wählen
 
@@ -19,6 +19,9 @@
 | Business und Führung | [Business creation](https://github.com/vladimiracunadev-create/modern-business-creation-program) · [Marketing](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) · [Executive leadership](https://github.com/vladimiracunadev-create/executive-leadership-founder-program) |
 | Lehren | [Pedagogy and learning sciences](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program) · [Chilean school path](https://github.com/vladimiracunadev-create/chilean-school-learning-path) |
 | Spieleentwicklung | [GameDev](https://github.com/vladimiracunadev-create/modern-gamedev-program) |
+| Arbeit und Personalauswahl | [Personalauswahl](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
+| Wissenschaft und Messung | [Astronomie und Luft- und Raumfahrt](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [Psychometrie](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
+| Gebaute Umwelt und Handwerk | [Architektur](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [Maschinenführer](https://github.com/vladimiracunadev-create/machine-operator-program) |
 
 Unsicher, wohin? Das [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem) dient als Kompass durch 30 Lernpfade in 6 Bereichen.
 

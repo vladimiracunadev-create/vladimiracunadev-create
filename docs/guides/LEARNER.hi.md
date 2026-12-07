@@ -4,7 +4,7 @@
 
 ## एक पंक्ति में
 
-स्पेनिश में 22 क्रमबद्ध कार्यक्रम, जिनकी 23,884 कक्षाएँ एक वर्कफ़्लो गिनता है; हर कार्यक्रम अपनी संपादकीय स्थिति और सीमाएँ बताता है।
+स्पेनिश में 23 क्रमबद्ध कार्यक्रम, जिनकी 24,275 कक्षाएँ एक वर्कफ़्लो गिनता है; हर कार्यक्रम अपनी संपादकीय स्थिति और सीमाएँ बताता है।
 
 ## लक्ष्य के अनुसार चुनें
 
@@ -19,6 +19,9 @@
 | व्यवसाय और नेतृत्व | [Business creation](https://github.com/vladimiracunadev-create/modern-business-creation-program) · [Marketing](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) · [Executive leadership](https://github.com/vladimiracunadev-create/executive-leadership-founder-program) |
 | पढ़ाना | [Pedagogy and learning sciences](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program) · [Chilean school path](https://github.com/vladimiracunadev-create/chilean-school-learning-path) |
 | गेम डेवलपमेंट | [GameDev](https://github.com/vladimiracunadev-create/modern-gamedev-program) |
+| रोज़गार और कार्मिक चयन | [कार्मिक चयन](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
+| विज्ञान और मापन | [खगोल विज्ञान और एयरोस्पेस](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [मनोमिति](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
+| निर्मित परिवेश और व्यवसाय | [वास्तुकला](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [मशीन ऑपरेटर](https://github.com/vladimiracunadev-create/machine-operator-program) |
 
 कहाँ से शुरू करें, पता नहीं? [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem) 6 क्षेत्रों के 30 मार्गों के बीच दिशासूचक का काम करता है।
 

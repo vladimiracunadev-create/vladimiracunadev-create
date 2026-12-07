@@ -4,7 +4,7 @@
 
 ## Dalam satu baris
 
-22 program berurutan dalam bahasa Spanyol, dengan 23.884 kelas yang dihitung oleh workflow, masing-masing menyatakan status editorial dan batasannya.
+23 program berurutan dalam bahasa Spanyol, dengan 24.275 kelas yang dihitung oleh workflow, masing-masing menyatakan status editorial dan batasannya.
 
 ## Pilih sesuai tujuan
 
@@ -19,6 +19,9 @@
 | Bisnis dan kepemimpinan | [Business creation](https://github.com/vladimiracunadev-create/modern-business-creation-program) · [Marketing](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) · [Executive leadership](https://github.com/vladimiracunadev-create/executive-leadership-founder-program) |
 | Mengajar | [Pedagogy and learning sciences](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program) · [Chilean school path](https://github.com/vladimiracunadev-create/chilean-school-learning-path) |
 | Pengembangan gim | [GameDev](https://github.com/vladimiracunadev-create/modern-gamedev-program) |
+| Pekerjaan dan seleksi karyawan | [Seleksi karyawan](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
+| Sains dan pengukuran | [Astronomi dan kedirgantaraan](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [Psikometri](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
+| Lingkungan binaan dan keterampilan | [Arsitektur](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [Operator mesin](https://github.com/vladimiracunadev-create/machine-operator-program) |
 
 Bingung harus ke mana? [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem) berfungsi sebagai kompas di antara 30 jalur dalam 6 area.
 

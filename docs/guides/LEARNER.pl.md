@@ -4,7 +4,7 @@
 
 ## W jednym zdaniu
 
-22 sekwencyjnych programów po hiszpańsku, z 23 884 zajęciami liczonymi przez workflow; każdy deklaruje swój status redakcyjny i ograniczenia.
+23 sekwencyjnych programów po hiszpańsku, z 24 275 zajęciami liczonymi przez workflow; każdy deklaruje swój status redakcyjny i ograniczenia.
 
 ## Wybierz według celu
 
@@ -19,6 +19,9 @@
 | Biznes i przywództwo | [Business creation](https://github.com/vladimiracunadev-create/modern-business-creation-program) · [Marketing](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) · [Executive leadership](https://github.com/vladimiracunadev-create/executive-leadership-founder-program) |
 | Nauczanie | [Pedagogy and learning sciences](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program) · [Chilean school path](https://github.com/vladimiracunadev-create/chilean-school-learning-path) |
 | Tworzenie gier | [GameDev](https://github.com/vladimiracunadev-create/modern-gamedev-program) |
+| Praca i rekrutacja | [Dobór personelu](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
+| Nauka i pomiar | [Astronomia i lotnictwo kosmiczne](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [Psychometria](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
+| Środowisko zbudowane i zawody | [Architektura](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [Operator maszyn](https://github.com/vladimiracunadev-create/machine-operator-program) |
 
 Nie wiesz, od czego zacząć? [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem) działa jak kompas wśród 30 ścieżek w 6 obszarach.
 

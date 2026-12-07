@@ -31,7 +31,7 @@
 - **E4 — проекты, процессы и качество:** дорожные карты, issues, спецификации, тесты, гейты, метрики и документация для разных аудиторий по всей экосистеме.
 - **E5 — безопасность и непрерывность:** семейство RootCause, контроли, SBOM, анализ рисков, устойчивость, инциденты и воспроизводимые свидетельства.
 - **E6 — данные и ИИ:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry), [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld), [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents), [Claude Skills Toolkit](https://github.com/vladimiracunadev-create/claude-skills-toolkit), [Codex Skills Toolkit](https://github.com/vladimiracunadev-create/codex-skills-toolkit), [Agentic Plugins Toolkit](https://github.com/vladimiracunadev-create/agentic-plugins-toolkit) и трассируемость/человеческие гейты.
-- **E7 — образование:** 22 программа, 23 884 занятий, траектории по ролям, лаборатории, руководства, офлайн-порталы и контент в нескольких форматах. Это подтверждает проектирование и производство обучения; формальное преподавание и результаты обучения требуют отдельных свидетельств.
+- **E7 — образование:** 23 программа, 24 275 занятий, траектории по ролям, лаборатории, руководства, офлайн-порталы и контент в нескольких форматах. Это подтверждает проектирование и производство обучения; формальное преподавание и результаты обучения требуют отдельных свидетельств.
 - **E8 — финансы и контроль:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, метрики и трассируемость. Это свидетельства прикладных знаний в артефактах, а не корпоративной финансовой ответственности.
 
 <!-- TECH:START -->

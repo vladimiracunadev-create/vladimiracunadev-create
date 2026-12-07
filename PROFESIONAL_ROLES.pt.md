@@ -31,7 +31,7 @@ Esta matriz amplia o campo profissional sem converter formação, projetos pesso
 - **E4 — projetos, processos e qualidade:** roadmaps, issues, especificações, testes, gates, métricas e documentação por público distribuídos no ecossistema.
 - **E5 — segurança e continuidade:** família RootCause, controles, SBOM, análise de riscos, resiliência, incidentes e evidência reproduzível.
 - **E6 — dados e IA:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry), [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld), [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents), [Claude Skills Toolkit](https://github.com/vladimiracunadev-create/claude-skills-toolkit), [Codex Skills Toolkit](https://github.com/vladimiracunadev-create/codex-skills-toolkit), [Agentic Plugins Toolkit](https://github.com/vladimiracunadev-create/agentic-plugins-toolkit) e rastreabilidade/gates humanos.
-- **E7 — educação:** 22 programas, 23.884 aulas, trilhas por papel, laboratórios, manuais, portais offline e conteúdo multiformato. Isso comprova design e produção educacional; a docência formal e os resultados de aprendizagem exigem evidência separada.
+- **E7 — educação:** 23 programas, 24.275 aulas, trilhas por papel, laboratórios, manuais, portais offline e conteúdo multiformato. Isso comprova design e produção educacional; a docência formal e os resultados de aprendizagem exigem evidência separada.
 - **E8 — finanças e controle:** [Finanças e Bancos](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, métricas e rastreabilidade. São evidência de conhecimento aplicado em artefatos, não responsabilidade financeira corporativa.
 
 <!-- TECH:START -->

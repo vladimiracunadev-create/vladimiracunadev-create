@@ -4,7 +4,7 @@
 
 ## In één regel
 
-22 opeenvolgende programma's in het Spaans, met 23.884 lessen geteld door een workflow; elk vermeldt zijn redactionele status en zijn grenzen.
+23 opeenvolgende programma's in het Spaans, met 24.275 lessen geteld door een workflow; elk vermeldt zijn redactionele status en zijn grenzen.
 
 ## Kies op basis van je doel
 
@@ -19,6 +19,9 @@
 | Business en leiderschap | [Business creation](https://github.com/vladimiracunadev-create/modern-business-creation-program) · [Marketing](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) · [Executive leadership](https://github.com/vladimiracunadev-create/executive-leadership-founder-program) |
 | Lesgeven | [Pedagogy and learning sciences](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program) · [Chilean school path](https://github.com/vladimiracunadev-create/chilean-school-learning-path) |
 | Gameontwikkeling | [GameDev](https://github.com/vladimiracunadev-create/modern-gamedev-program) |
+| Werk en personeelsselectie | [Personeelsselectie](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
+| Wetenschap en meten | [Astronomie en lucht- en ruimtevaart](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [Psychometrie](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
+| Gebouwde omgeving en vakwerk | [Architectuur](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [Machinist](https://github.com/vladimiracunadev-create/machine-operator-program) |
 
 Weet je niet waar te beginnen? Het [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem) werkt als kompas over 30 paden in 6 gebieden.
 

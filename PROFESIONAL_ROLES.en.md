@@ -31,7 +31,7 @@ This matrix widens the professional field without turning education, personal pr
 - **E4 — projects, processes and quality:** roadmaps, issues, specifications, tests, gates, metrics and audience-specific documentation spread across the ecosystem.
 - **E5 — security and continuity:** RootCause family, controls, SBOM, risk analysis, resilience, incidents and reproducible evidence.
 - **E6 — data and AI:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry), [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld), [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents), [Claude Skills Toolkit](https://github.com/vladimiracunadev-create/claude-skills-toolkit), [Codex Skills Toolkit](https://github.com/vladimiracunadev-create/codex-skills-toolkit), [Agentic Plugins Toolkit](https://github.com/vladimiracunadev-create/agentic-plugins-toolkit) and traceability/human gates.
-- **E7 — education:** 22 programs, 23,884 classes, role-based paths, labs, manuals, offline portals and multi-format content. This proves educational design and production; formal teaching and learning outcomes require separate evidence.
+- **E7 — education:** 23 programs, 24,275 classes, role-based paths, labs, manuals, offline portals and multi-format content. This proves educational design and production; formal teaching and learning outcomes require separate evidence.
 - **E8 — finance and control:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, metrics and traceability. They are evidence of applied knowledge in artifacts, not corporate financial responsibility.
 
 <!-- TECH:START -->

@@ -4,7 +4,7 @@
 
 ## Trong một dòng
 
-22 chương trình tuần tự bằng tiếng Tây Ban Nha, với 23.884 bài học do workflow đếm, mỗi chương trình nêu trạng thái biên tập và giới hạn của mình.
+23 chương trình tuần tự bằng tiếng Tây Ban Nha, với 24.275 bài học do workflow đếm, mỗi chương trình nêu trạng thái biên tập và giới hạn của mình.
 
 ## Chọn theo mục tiêu
 
@@ -19,6 +19,9 @@
 | Kinh doanh và lãnh đạo | [Business creation](https://github.com/vladimiracunadev-create/modern-business-creation-program) · [Marketing](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) · [Executive leadership](https://github.com/vladimiracunadev-create/executive-leadership-founder-program) |
 | Giảng dạy | [Pedagogy and learning sciences](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program) · [Chilean school path](https://github.com/vladimiracunadev-create/chilean-school-learning-path) |
 | Phát triển game | [GameDev](https://github.com/vladimiracunadev-create/modern-gamedev-program) |
+| Việc làm và tuyển chọn nhân sự | [Tuyển chọn nhân sự](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
+| Khoa học và đo lường | [Thiên văn và hàng không vũ trụ](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [Đo lường tâm lý](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
+| Môi trường xây dựng và nghề | [Kiến trúc](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [Vận hành máy](https://github.com/vladimiracunadev-create/machine-operator-program) |
 
 Chưa biết đi đâu? [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem) đóng vai trò la bàn giữa 30 lộ trình trong 6 mảng.
 

@@ -4,7 +4,7 @@
 
 ## ในหนึ่งบรรทัด
 
-22 โปรแกรมต่อเนื่องเป็นภาษาสเปน มี 23,884 คลาสที่นับด้วยเวิร์กโฟลว์ แต่ละโปรแกรมระบุสถานะบรรณาธิการและข้อจำกัดของตน
+23 โปรแกรมต่อเนื่องเป็นภาษาสเปน มี 24,275 คลาสที่นับด้วยเวิร์กโฟลว์ แต่ละโปรแกรมระบุสถานะบรรณาธิการและข้อจำกัดของตน
 
 ## เลือกตามเป้าหมาย
 
@@ -19,6 +19,9 @@
 | ธุรกิจและความเป็นผู้นำ | [Business creation](https://github.com/vladimiracunadev-create/modern-business-creation-program) · [Marketing](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) · [Executive leadership](https://github.com/vladimiracunadev-create/executive-leadership-founder-program) |
 | การสอน | [Pedagogy and learning sciences](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program) · [Chilean school path](https://github.com/vladimiracunadev-create/chilean-school-learning-path) |
 | การพัฒนาเกม | [GameDev](https://github.com/vladimiracunadev-create/modern-gamedev-program) |
+| การจ้างงานและการคัดเลือกบุคลากร | [การคัดเลือกบุคลากร](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
+| วิทยาศาสตร์และการวัด | [ดาราศาสตร์และอวกาศยาน](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [จิตมิติ](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
+| สิ่งแวดล้อมสรรค์สร้างและอาชีพ | [สถาปัตยกรรม](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [ผู้ควบคุมเครื่องจักร](https://github.com/vladimiracunadev-create/machine-operator-program) |
 
 ไม่แน่ใจว่าจะไปทางไหน [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem)ทำหน้าที่เป็นเข็มทิศท่ามกล่าง 30 เส้นทางใน 6 ด้าน
 

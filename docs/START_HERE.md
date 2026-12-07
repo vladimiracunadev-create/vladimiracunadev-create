@@ -13,7 +13,7 @@ Elige tu caso y ve directo a lo que necesitas. Cada guía se lee en 1–2 minuto
 | 🛠️ **Liderazgo técnico, CTO o par** | Evaluar criterio y calidad de ingeniería en 10 minutos | [Evaluación técnica](guides/TECH_LEAD.md) |
 | 🏢 **Negocio, gestión o sector público** | Cargos sin programación y productos de gestión | [Negocio y gestión](guides/BUSINESS.md) |
 | 🤝 **Colaboración, open source o seguridad** | Contribuir, reportar una vulnerabilidad, licencias | [Colaboración](guides/COLLABORATOR.md) |
-| 🎓 **Aprender o enseñar** | Elegir entre los 22 programas según tu objetivo | [Aprendizaje](guides/LEARNER.md) |
+| 🎓 **Aprender o enseñar** | Elegir entre los 23 programas según tu objetivo | [Aprendizaje](guides/LEARNER.md) |
 | 🛰️ **Hackatón y trabajo en equipo** | Ver el último trabajo en equipo: AstroTrack · SPHEREx (NASA Space Apps 2026) | [Hackatón](HACKATHON.md) |
 
 ## ⏱️ Si solo tienes 60 segundos

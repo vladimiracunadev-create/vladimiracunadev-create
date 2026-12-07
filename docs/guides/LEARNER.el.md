@@ -4,7 +4,7 @@
 
 ## Σε μία γραμμή
 
-22 διαδοχικά προγράμματα στα ισπανικά, με 23.884 μαθήματα που μετρά ένα workflow, το καθένα με δηλωμένη εκδοτική κατάσταση και όρια.
+23 διαδοχικά προγράμματα στα ισπανικά, με 24.275 μαθήματα που μετρά ένα workflow, το καθένα με δηλωμένη εκδοτική κατάσταση και όρια.
 
 ## Επιλέξτε ανάλογα με τον στόχο
 
@@ -19,6 +19,9 @@
 | Επιχείρηση και ηγεσία | [Business creation](https://github.com/vladimiracunadev-create/modern-business-creation-program) · [Marketing](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) · [Executive leadership](https://github.com/vladimiracunadev-create/executive-leadership-founder-program) |
 | Διδασκαλία | [Pedagogy and learning sciences](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program) · [Chilean school path](https://github.com/vladimiracunadev-create/chilean-school-learning-path) |
 | Ανάπτυξη παιχνιδιών | [GameDev](https://github.com/vladimiracunadev-create/modern-gamedev-program) |
+| Εργασία και επιλογή προσωπικού | [Επιλογή προσωπικού](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
+| Επιστήμη και μέτρηση | [Αστρονομία και αεροδιαστημική](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [Ψυχομετρία](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
+| Δομημένο περιβάλλον και επαγγέλματα | [Αρχιτεκτονική](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [Χειριστής μηχανημάτων](https://github.com/vladimiracunadev-create/machine-operator-program) |
 
 Δεν ξέρετε από πού να ξεκινήσετε; Το [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem) λειτουργεί ως πυξίδα ανάμεσα σε 30 διαδρομές σε 6 τομείς.
 

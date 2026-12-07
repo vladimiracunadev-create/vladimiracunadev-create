@@ -4,7 +4,7 @@
 
 ## في سطر واحد
 
-22 برنامجًا متسلسلًا بالإسبانية، بـ23,884 درسًا يحصيها سير عمل آلي، وكلٌّ منها يعلن حالته التحريرية وحدوده.
+23 برنامجًا متسلسلًا بالإسبانية، بـ24,275 درسًا يحصيها سير عمل آلي، وكلٌّ منها يعلن حالته التحريرية وحدوده.
 
 ## اختر حسب الهدف
 
@@ -19,6 +19,9 @@
 | الأعمال والقيادة | [Business creation](https://github.com/vladimiracunadev-create/modern-business-creation-program) · [Marketing](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) · [Executive leadership](https://github.com/vladimiracunadev-create/executive-leadership-founder-program) |
 | التعليم | [Pedagogy and learning sciences](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program) · [Chilean school path](https://github.com/vladimiracunadev-create/chilean-school-learning-path) |
 | تطوير الألعاب | [GameDev](https://github.com/vladimiracunadev-create/modern-gamedev-program) |
+| التوظيف واختيار الأفراد | [اختيار الأفراد](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
+| العلوم والقياس | [الفلك والفضاء الجوي](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [القياس النفسي](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
+| البيئة المبنية والمهن | [العمارة](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [مشغّل الآلات](https://github.com/vladimiracunadev-create/machine-operator-program) |
 
 لا تعرف من أين تبدأ؟ يعمل [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem) كبوصلة بين 30 مسارًا في 6 مجالات.
 

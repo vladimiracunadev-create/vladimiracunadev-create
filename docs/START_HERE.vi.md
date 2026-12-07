@@ -13,7 +13,7 @@ Chọn trường hợp của bạn và đi thẳng đến nội dung cần. Mỗ
 | 🛠️ **Lãnh đạo kỹ thuật, CTO hoặc đồng nghiệp** | Đánh giá tư duy và chất lượng kỹ thuật trong 10 phút | [Đánh giá kỹ thuật](guides/TECH_LEAD.vi.md) |
 | 🏢 **Kinh doanh, quản lý hoặc khu vực công** | Vai trò không cần lập trình và sản phẩm hướng đến quản lý | [Kinh doanh và quản lý](guides/BUSINESS.vi.md) |
 | 🤝 **Cộng tác, mã nguồn mở hoặc bảo mật** | Đóng góp, báo cáo lỗ hổng, giấy phép | [Cộng tác và bảo mật](guides/COLLABORATOR.vi.md) |
-| 🎓 **Học hoặc dạy** | Chọn trong 22 chương trình theo mục tiêu | [Học hoặc dạy](guides/LEARNER.vi.md) |
+| 🎓 **Học hoặc dạy** | Chọn trong 23 chương trình theo mục tiêu | [Học hoặc dạy](guides/LEARNER.vi.md) |
 | 🛰️ **Hackathon và làm việc nhóm** | Xem dự án nhóm mới nhất: AstroTrack · SPHEREx (NASA Space Apps 2026) | [Hackathon](HACKATHON.vi.md) |
 
 ## ⏱️ Nếu bạn chỉ có 60 giây

@@ -4,7 +4,7 @@
 
 ## En una línea
 
-22 programas secuenciales en español, con 23.884 clases contadas por un workflow, cada uno con su estado editorial y sus límites declarados.
+23 programas secuenciales en español, con 24.275 clases contadas por un workflow, cada uno con su estado editorial y sus límites declarados.
 
 ## Elige según tu objetivo
 
@@ -19,6 +19,9 @@
 | Negocios y liderazgo | [Creación de empresas](https://github.com/vladimiracunadev-create/modern-business-creation-program) · [Marketing](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) · [Liderazgo ejecutivo](https://github.com/vladimiracunadev-create/executive-leadership-founder-program) |
 | Enseñar | [Pedagogía y ciencias del aprendizaje](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program) · [Ruta escolar chilena](https://github.com/vladimiracunadev-create/chilean-school-learning-path) |
 | Videojuegos | [GameDev](https://github.com/vladimiracunadev-create/modern-gamedev-program) |
+| Empleo y selección de personas | [Selección de personas](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
+| Ciencia y medición | [Astronomía y aeroespacial](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [Psicometría](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
+| Entorno construido y oficios | [Arquitectura](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [Operador de máquinas](https://github.com/vladimiracunadev-create/machine-operator-program) |
 
 ¿No sabes por dónde ir? El [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem) funciona como brújula entre 30 recorridos en 6 áreas.
 

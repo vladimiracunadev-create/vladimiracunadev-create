@@ -4,7 +4,7 @@
 
 ## 一言で
 
-スペイン語の連続した 22 のプログラム。ワークフローが数えた 23,884 クラスがあり、それぞれが編集状態と限界を明示しています。
+スペイン語の連続した 23 のプログラム。ワークフローが数えた 24,275 クラスがあり、それぞれが編集状態と限界を明示しています。
 
 ## 目的で選ぶ
 
@@ -19,6 +19,9 @@
 | ビジネスとリーダーシップ | [Business creation](https://github.com/vladimiracunadev-create/modern-business-creation-program) · [Marketing](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) · [Executive leadership](https://github.com/vladimiracunadev-create/executive-leadership-founder-program) |
 | 教える | [Pedagogy and learning sciences](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program) · [Chilean school path](https://github.com/vladimiracunadev-create/chilean-school-learning-path) |
 | ゲーム開発 | [GameDev](https://github.com/vladimiracunadev-create/modern-gamedev-program) |
+| 就職と人材選考 | [人材選考](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
+| 科学と測定 | [天文学と航空宇宙](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [心理測定学](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
+| 建築環境と技能職 | [建築学](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [機械オペレーター](https://github.com/vladimiracunadev-create/machine-operator-program) |
 
 どこから始めるか迷ったら？[Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem)が、6 つの領域にわたる 30 の学習パスのコンパスになります。
 

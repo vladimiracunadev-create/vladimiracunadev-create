@@ -4,7 +4,7 @@
 
 ## En une ligne
 
-22 programmes séquentiels en espagnol, avec 23 884 classes comptées par un workflow, chacun déclarant son état éditorial et ses limites.
+23 programmes séquentiels en espagnol, avec 24 275 classes comptées par un workflow, chacun déclarant son état éditorial et ses limites.
 
 ## Choisissez selon votre objectif
 
@@ -19,6 +19,9 @@
 | Business et leadership | [Business creation](https://github.com/vladimiracunadev-create/modern-business-creation-program) · [Marketing](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) · [Executive leadership](https://github.com/vladimiracunadev-create/executive-leadership-founder-program) |
 | Enseigner | [Pedagogy and learning sciences](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program) · [Chilean school path](https://github.com/vladimiracunadev-create/chilean-school-learning-path) |
 | Développement de jeux vidéo | [GameDev](https://github.com/vladimiracunadev-create/modern-gamedev-program) |
+| Emploi et recrutement | [Recrutement et sélection](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
+| Science et mesure | [Astronomie et aérospatial](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [Psychométrie](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
+| Environnement bâti et métiers | [Architecture](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [Conducteur d’engins](https://github.com/vladimiracunadev-create/machine-operator-program) |
 
 Pas sûr de la direction ? Le [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem) sert de boussole parmi 30 parcours dans 6 domaines.
 

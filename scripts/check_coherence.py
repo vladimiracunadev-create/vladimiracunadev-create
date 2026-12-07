@@ -234,6 +234,27 @@ for _svg in sorted(glob.glob("docs/img/ecosystem.*.svg")):
         if _hay != int(_m.group()):
             err(f"{_svg}: «{_t[0]}» lista {_hay}")
 
+# 11. La guía de aprendizaje nombra TODOS los programas, y ningún documento
+# conserva un total de programas o de clases distinto al de la tabla.
+_eco = read("docs/ECOSYSTEM.md")
+_tabla = _eco[_eco.index('<a id="curricula">'):_eco.index('<a id="science">')]
+_filas = re.findall(r"^\| \[.*?github\.com/vladimiracunadev-create/([a-z0-9.-]+)\)[^|]*\| *([\d.]+) *\|", _tabla, re.M)
+_total = sum(int(n.replace(".", "")) for _, n in _filas)
+for _g in glob.glob("docs/guides/LEARNER*.md"):
+    _txt = read(_g)
+    for _r, _ in _filas:
+        if f"/{_r})" not in _txt:
+            err(f"{_g}: falta el programa {_r}")
+for _d in ["PROFESIONAL_ROLES.md", "docs/MANAGEMENT.md", "docs/START_HERE.md",
+           "docs/guides/FREELANCE.md", "docs/guides/LEARNER.md"]:
+    _txt = read(_d)
+    for _n in re.findall(r"(\d+) programas", _txt):
+        if int(_n) > 10 and int(_n) != len(_filas):
+            err(f"{_d}: dice {_n} programas y la tabla tiene {len(_filas)}")
+    for _n in re.findall(r"(\d{2}\.\d{3}) clases", _txt):
+        if int(_n.replace(".", "")) > 20000 and int(_n.replace(".", "")) != _total:
+            err(f"{_d}: dice {_n} clases y la tabla suma {_total}")
+
 if errors:
     print(f"{len(errors)} problema(s):")
     for e in errors[:80]:

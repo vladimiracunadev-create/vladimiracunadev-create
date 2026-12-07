@@ -31,7 +31,7 @@ Bu matris, eğitimi, kişisel projeleri veya belgelenmiş bilgiyi kanıtlanmamı
 - **E4 — projeler, süreçler ve kalite:** yol haritaları, issue'lar, şartnameler, testler, geçitler, metrikler ve ekosisteme yayılmış kitleye özel dokümantasyon.
 - **E5 — güvenlik ve süreklilik:** RootCause ailesi, kontroller, SBOM, risk analizi, dayanıklılık, olaylar ve yeniden üretilebilir kanıt.
 - **E6 — veri ve yapay zekâ:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry), [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld), [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents), [Claude Skills Toolkit](https://github.com/vladimiracunadev-create/claude-skills-toolkit), [Codex Skills Toolkit](https://github.com/vladimiracunadev-create/codex-skills-toolkit), [Agentic Plugins Toolkit](https://github.com/vladimiracunadev-create/agentic-plugins-toolkit) ve izlenebilirlik/insan onay geçitleri.
-- **E7 — eğitim:** 22 program, 23.884 ders, role göre öğrenme yolları, laboratuvarlar, kılavuzlar, çevrimdışı portallar ve çok biçimli içerik. Bu, eğitim tasarımını ve üretimini kanıtlar; resmî öğretmenlik ve öğrenme sonuçları ayrı kanıt gerektirir.
+- **E7 — eğitim:** 23 program, 24.275 ders, role göre öğrenme yolları, laboratuvarlar, kılavuzlar, çevrimdışı portallar ve çok biçimli içerik. Bu, eğitim tasarımını ve üretimini kanıtlar; resmî öğretmenlik ve öğrenme sonuçları ayrı kanıt gerektirir.
 - **E8 — finans ve kontrol:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, metrikler ve izlenebilirlik. Bunlar çıktılarda uygulanmış bilginin kanıtıdır, kurumsal finansal sorumluluk değildir.
 
 <!-- TECH:START -->

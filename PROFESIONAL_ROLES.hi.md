@@ -31,7 +31,7 @@
 - **E4 — परियोजनाएँ, प्रक्रियाएँ और गुणवत्ता:** रोडमैप, issues, विनिर्देश, परीक्षण, गेट, मीट्रिक और पूरे इकोसिस्टम में फैला पाठक-वर्ग के अनुसार प्रलेखन।
 - **E5 — सुरक्षा और निरंतरता:** RootCause परिवार, नियंत्रण, SBOM, जोखिम विश्लेषण, सुदृढ़ता, घटनाएँ और पुनरुत्पादन योग्य प्रमाण।
 - **E6 — डेटा और AI:** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry), [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld), [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents), [Claude Skills Toolkit](https://github.com/vladimiracunadev-create/claude-skills-toolkit), [Codex Skills Toolkit](https://github.com/vladimiracunadev-create/codex-skills-toolkit), [Agentic Plugins Toolkit](https://github.com/vladimiracunadev-create/agentic-plugins-toolkit) और पता लगाने की क्षमता/मानवीय गेट।
-- **E7 — शिक्षा:** 22 कार्यक्रम, 23,884 कक्षाएँ, भूमिका-आधारित मार्ग, लैब, मैनुअल, ऑफ़लाइन पोर्टल और बहु-प्रारूप सामग्री। यह शैक्षिक डिज़ाइन और निर्माण को प्रमाणित करता है; औपचारिक शिक्षण और सीखने के परिणामों के लिए अलग प्रमाण चाहिए।
+- **E7 — शिक्षा:** 23 कार्यक्रम, 24,275 कक्षाएँ, भूमिका-आधारित मार्ग, लैब, मैनुअल, ऑफ़लाइन पोर्टल और बहु-प्रारूप सामग्री। यह शैक्षिक डिज़ाइन और निर्माण को प्रमाणित करता है; औपचारिक शिक्षण और सीखने के परिणामों के लिए अलग प्रमाण चाहिए।
 - **E8 — वित्त और नियंत्रण:** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), FinOps, मीट्रिक और पता लगाने की क्षमता। ये कृतियों में लागू किए गए ज्ञान के प्रमाण हैं, कॉर्पोरेट वित्तीय ज़िम्मेदारी नहीं।
 
 <!-- TECH:START -->

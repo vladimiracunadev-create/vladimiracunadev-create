@@ -4,7 +4,7 @@
 
 ## In one line
 
-22 sequential programs in Spanish, with 23,884 classes counted by a workflow, each declaring its editorial status and its limits.
+23 sequential programs in Spanish, with 24,275 classes counted by a workflow, each declaring its editorial status and its limits.
 
 ## Choose by goal
 
@@ -19,6 +19,9 @@
 | Business and leadership | [Business creation](https://github.com/vladimiracunadev-create/modern-business-creation-program) · [Marketing](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) · [Executive leadership](https://github.com/vladimiracunadev-create/executive-leadership-founder-program) |
 | Teaching | [Pedagogy and learning sciences](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program) · [Chilean school path](https://github.com/vladimiracunadev-create/chilean-school-learning-path) |
 | Game development | [GameDev](https://github.com/vladimiracunadev-create/modern-gamedev-program) |
+| Jobs and hiring | [Recruitment and selection](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
+| Science and measurement | [Astronomy and aerospace](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [Psychometrics](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
+| Built environment and trades | [Architecture](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [Machine operator](https://github.com/vladimiracunadev-create/machine-operator-program) |
 
 Not sure where to go? The [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem) works as a compass across 30 paths in 6 areas.
 

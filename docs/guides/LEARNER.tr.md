@@ -4,7 +4,7 @@
 
 ## Tek satırda
 
-İspanyolca 22 ardışık program; bir workflow ile sayılan 23.884 ders; her biri editoryal durumunu ve sınırlarını beyan eder.
+İspanyolca 23 ardışık program; bir workflow ile sayılan 24.275 ders; her biri editoryal durumunu ve sınırlarını beyan eder.
 
 ## Hedefe göre seçin
 
@@ -19,6 +19,9 @@
 | İş ve liderlik | [Business creation](https://github.com/vladimiracunadev-create/modern-business-creation-program) · [Marketing](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) · [Executive leadership](https://github.com/vladimiracunadev-create/executive-leadership-founder-program) |
 | Öğretmek | [Pedagogy and learning sciences](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program) · [Chilean school path](https://github.com/vladimiracunadev-create/chilean-school-learning-path) |
 | Oyun geliştirme | [GameDev](https://github.com/vladimiracunadev-create/modern-gamedev-program) |
+| İş ve personel seçimi | [Personel seçimi](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
+| Bilim ve ölçme | [Astronomi ve havacılık-uzay](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [Psikometri](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
+| Yapılı çevre ve meslekler | [Mimarlık](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [Makine operatörü](https://github.com/vladimiracunadev-create/machine-operator-program) |
 
 Nereye gideceğinizden emin değil misiniz? [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem) 6 alandaki 30 yol arasında pusula işlevi görür.
 

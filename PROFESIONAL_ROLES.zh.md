@@ -31,7 +31,7 @@
 - **E4 — 项目、流程与质量：** 路线图、issue、规格说明、测试、质量关卡、指标，以及分布在整个生态中的面向不同受众的文档。
 - **E5 — 安全与连续性：** RootCause 系列、控制措施、SBOM、风险分析、韧性、事件和可复现的证据。
 - **E6 — 数据与 AI：** [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry)、[LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld)、[Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents)、[Claude Skills Toolkit](https://github.com/vladimiracunadev-create/claude-skills-toolkit)、[Codex Skills Toolkit](https://github.com/vladimiracunadev-create/codex-skills-toolkit)、[Agentic Plugins Toolkit](https://github.com/vladimiracunadev-create/agentic-plugins-toolkit)，以及可追溯性和人工关卡。
-- **E7 — 教育：** 22个课程项目、23,884节课、按角色划分的学习路径、实验、手册、离线门户和多格式内容。这证明了教学设计与内容生产能力；正式授课和学习成果需要另行提供证据。
+- **E7 — 教育：** 23个课程项目、24,275节课、按角色划分的学习路径、实验、手册、离线门户和多格式内容。这证明了教学设计与内容生产能力；正式授课和学习成果需要另行提供证据。
 - **E8 — 财务与控制：** [Finance and Banking](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program)、FinOps、指标和可追溯性。它们是成果物中体现的应用知识证据，而不是企业财务责任。
 
 <!-- TECH:START -->
