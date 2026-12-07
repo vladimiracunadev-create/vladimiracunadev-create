@@ -27,3 +27,13 @@ Se ejecutan con `python -X utf8`. Requieren `gh` autenticado los dos primeros.
 ## Lo que ninguna herramienta comprueba
 
 La calidad de las traducciones, el diseño visual de los gráficos y si la prosa de cada fila sigue siendo cierta.
+
+## Especialistas
+
+| Límite | Agente | Skill | Medición |
+|---|---|---|---|
+| Errores antiguos y prosa | `auditor-veracidad-perfil` | `perfil-veracidad` | `audit_perfil.py` |
+| Calidad de traducciones | `revisor-traducciones` | `perfil-traducciones` | `audit_traducciones.py` |
+| Diseño de los gráficos | `revisor-graficos` | `perfil-graficos` | `visual_svg.py` |
+
+Agentes y skills viven en la carpeta `.claude` del autor, fuera de este repositorio.
