@@ -130,7 +130,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 ## 🗺️地球の環境システム
 
-![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.ja.88cbf5cf.svg)
+![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.ja.aab68448.svg)
 
 ## 🗂️ エコシステム：プロダクト、ラボ、応用AI、カリキュラム、科学計算
 

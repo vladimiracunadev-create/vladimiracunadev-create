@@ -129,7 +129,7 @@ Technologies détectées dans les dépôts publics (manifestes, dépendances, co
 
 ## 🗺️ L’Écosystème En Un Coup D’Œil
 
-![🧠 Jugement technique — architecture · modernisation · opération](docs/img/ecosystem.fr.f9ee5c7e.svg)
+![🧠 Jugement technique — architecture · modernisation · opération](docs/img/ecosystem.fr.22c79ebf.svg)
 
 ## 🗂️ Écosystème : produits, laboratoires, IA appliquée, cursus et calcul scientifique
 

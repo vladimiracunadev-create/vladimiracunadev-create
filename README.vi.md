@@ -130,7 +130,7 @@ Các công nghệ được phát hiện trong kho mã công khai (tệp manifest
 
 ## 🗺️Hệ thống sinh thái đang hưng thịnh
 
-![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.vi.93e18f1d.svg)
+![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.vi.577030c4.svg)
 
 ## 🗂️ Hệ sinh thái: sản phẩm, phòng thí nghiệm, AI ứng dụng, giáo trình và tính toán khoa học
 

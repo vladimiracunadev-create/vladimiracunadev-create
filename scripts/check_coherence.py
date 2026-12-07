@@ -217,6 +217,23 @@ for _svg in sorted(glob.glob("docs/img/ecosystem.*.svg")):
         if _n != _hay:
             err(f"{_svg}: una fila de forks dice {_n} y lista {_hay}")
 
+# 10. Productos, laboratorios, IA y ciencia: tantos nombres como dice el título.
+# Solo «RootCause ×10» vale por diez; los demás «×N» son cifras internas.
+for _svg in sorted(glob.glob("docs/img/ecosystem.*.svg")):
+    for _caja in read(_svg).split("</desc>")[-1].split("<rect")[1:]:
+        _t = re.findall(r"<text[^>]*>([^<]*)</text>", _caja)
+        if not _t or not _t[0].startswith(("\U0001F4E6", "\U0001F9EA", "\U0001F916", "\U0001F52C")):
+            continue
+        _m = re.search(r"\d+\s*$", _t[0])
+        if not _m:
+            continue
+        _hay = 0
+        for _p in (p for x in _t[1:] for p in x.split("·") if p.strip()):
+            _r = re.search(r"RootCause \D?×\D?(\d+)", _p)
+            _hay += int(_r.group(1)) if _r else 1
+        if _hay != int(_m.group()):
+            err(f"{_svg}: «{_t[0]}» lista {_hay}")
+
 if errors:
     print(f"{len(errors)} problema(s):")
     for e in errors[:80]:
