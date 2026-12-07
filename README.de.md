@@ -130,7 +130,7 @@ In den öffentlichen Repositories erkannte Technologien (Manifeste, Abhängigkei
 
 ## 🗺️Ökosystem auf einen Blick
 
-![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.de.6a0f8a35.svg)
+![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.de.29332dff.svg)
 
 ## 🗂️ Ökosystem: Produkte, Labore, angewandte KI, Lehrpläne und wissenschaftliches Rechnen
 

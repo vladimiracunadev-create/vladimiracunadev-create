@@ -195,6 +195,28 @@ else:
             err(f"{_cand[0]}: la leyenda <desc> dice {_nums[:len(SECS)]} y el README "
                 f"declara {_esperado} (edita el SVG y ejecuta python scripts/graphic_names.py)")
 
+# 9. Lo que cada caja del ecosistema LISTA debe cuadrar con lo que DICE.
+# El total del título puede estar bien y faltar nombres debajo: pasó con un
+# programa de 391 clases y con dos forks de seguridad, en los 22 idiomas.
+for _svg in sorted(glob.glob("docs/img/ecosystem.*.svg")):
+    _s = read(_svg).split("</desc>")[-1]
+    _t = re.findall(r"<text[^>]*>([^<]*)</text>", _s)
+    _tot = re.search(r"24\D?275", _s)
+    _clases = sum(int(re.sub(r"\D", "", x)) for t in _t for x in re.findall(r"\((\d[\d.,  ٬ ]*)\)", t))
+    _dice = [int(a + b) for a, b in re.findall(r"(\d+)[.,   ]?(\d{3}) [^<]*</text>", _s[_tot.start() - 5:_tot.end() + 40])] if _tot else []
+    if _dice and _clases != _dice[0]:
+        err(f"{_svg}: los programas listados suman {_clases} clases y el título dice {_dice[0]}")
+    _filas = []
+    for _x in _t:
+        _m = re.fullmatch(r"\W*(\d{1,3})", _x.strip())
+        if _m:
+            _filas.append([int(_m.group(1)), 0])
+        elif _filas:
+            _filas[-1][1] += len([p for p in _x.split("·") if p.strip()])
+    for _n, _hay in _filas:
+        if _n != _hay:
+            err(f"{_svg}: una fila de forks dice {_n} y lista {_hay}")
+
 if errors:
     print(f"{len(errors)} problema(s):")
     for e in errors[:80]:
