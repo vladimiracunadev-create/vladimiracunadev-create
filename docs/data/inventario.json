@@ -1,0 +1,2102 @@
+{
+ "1110767921": {
+  "cifras": {
+   "microapps": [
+    "14",
+    "13"
+   ]
+  },
+  "descripcion": "🧰 Suite local de 14 microapps web para diagnóstico, soporte, DevOps, aprendizaje y modernización PHP · dashboard único + Hub CLI · Docker o PHP CLI · servidor MCP de solo lectura para agentes de IA · hardening en 3 fases: CSRF, rate limiting y escaneo de cadena de suministro · PHP 8.6 + MySQL 8.4 LTS · v4.0.0 · todo en español 🛡️",
+  "fork": false,
+  "nombre": "devtools-learning-suite",
+  "releases": 2,
+  "skills": 1,
+  "titulo": "Microsistemas",
+  "ultima_release": "v4.0.0",
+  "ultimo_push": "2026-12-07",
+  "version": "4.0.0",
+  "web": "https://vladimiracunadev-create.github.io/devtools-learning-suite/"
+ },
+ "1113369155": {
+  "cifras": {
+   "casos": [
+    "19",
+    "20"
+   ],
+   "motores": [
+    "18"
+   ],
+   "releases": [
+    "16"
+   ]
+  },
+  "descripcion": "🤖 Laboratorio políglota de integración con n8n + Docker: 19 casos Origen→n8n→Receptor sobre 18+ motores de BD (SQL, NoSQL, grafos, vectorial, series temporales, streaming). Guardrails de resiliencia (idempotencia, circuit breaker, DLQ). Automatización de publicaciones en redes sociales. ⚙️",
+  "fork": false,
+  "nombre": "social-bot-scheduler",
+  "releases": 8,
+  "skills": 0,
+  "titulo": "🚀 Social Bot Scheduler",
+  "ultima_release": "v4.9.1",
+  "ultimo_push": "2026-12-04",
+  "version": "4.12.0",
+  "web": "https://vladimiracunadev-create.github.io/social-bot-scheduler/"
+ },
+ "1116458456": {
+  "cifras": {
+   "labs": [
+    "12",
+    "9"
+   ]
+  },
+  "descripcion": "🐳 Docker Labs · Laboratorio personal de contenedores con Docker/Compose en múltiples stacks: PHP, Node.js, Python, bases de datos y herramientas DevOps. 🧪",
+  "fork": false,
+  "nombre": "docker-labs",
+  "releases": 7,
+  "skills": 0,
+  "titulo": "Docker Labs",
+  "ultima_release": "v1.5.0",
+  "ultimo_push": "2026-12-03",
+  "version": "1.5.0",
+  "web": "https://vladimiracunadev-create.github.io/docker-labs/"
+ },
+ "1116523291": {
+  "cifras": {
+   "casos": [
+    "11"
+   ]
+  },
+  "descripcion": "☁️ Proyectos AWS · Laboratorio de aprendizaje caso a caso: S3, Amplify, CI/CD, CloudFront y más. Proyectos personales en constante evolución. 🚀",
+  "fork": false,
+  "nombre": "proyectos-aws",
+  "releases": 0,
+  "skills": 0,
+  "titulo": "GitHub Actions Journey — Proyectos AWS",
+  "ultima_release": "",
+  "ultimo_push": "2026-11-02",
+  "version": "5.0.0",
+  "web": ""
+ },
+ "1120647662": {
+  "cifras": {},
+  "descripcion": "🧠 MCP + Ollama Local · FastAPI web con chat, tools MCP (sandbox) e historial SQLite. LLMs locales con tool calling sin enviar datos a la nube. 🔒",
+  "fork": false,
+  "nombre": "mcp-ollama-local",
+  "releases": 0,
+  "skills": 0,
+  "titulo": "🧠 MCP Ollama Local",
+  "ultima_release": "",
+  "ultimo_push": "2026-11-30",
+  "version": "0.2.0",
+  "web": ""
+ },
+ "1132789630": {
+  "cifras": {
+   "backends": [
+    "25"
+   ],
+   "casos": [
+    "25"
+   ]
+  },
+  "descripcion": "🤖 25 casos de uso empresariales con LangGraph + FastAPI. 25/25 backends operativos (01-25, cobertura 100%): streaming NDJSON, DEMO/LIVE, OAuth2 opt-in, observabilidad LangSmith, /metrics, 8 capas de seguridad, cadena de custodia SHA-256. Python 3.11 · Docker · pytest · uv opcional. v4.15.0",
+  "fork": false,
+  "nombre": "langgraph-realworld",
+  "releases": 0,
+  "skills": 3,
+  "titulo": "🤖 LangGraph Realworld",
+  "ultima_release": "",
+  "ultimo_push": "2026-10-12",
+  "version": "",
+  "web": ""
+ },
+ "1140018839": {
+  "cifras": {
+   "clases": [
+    "232",
+    "480",
+    "8841"
+   ],
+   "partes": [
+    "9",
+    "40"
+   ],
+   "recorridos": [
+    "30"
+   ],
+   "releases": [
+    "11"
+   ],
+   "rutas": [
+    "22"
+   ]
+  },
+  "descripcion": "💼 Portafolio profesional · SPA en 22 idiomas · 154 PDFs generados por pipeline Python · PWA instalable · CV Data API JSON · software y herramientas por disciplina · Capacitor Android",
+  "fork": false,
+  "nombre": "vladimiracunadev-create.github.io",
+  "releases": 6,
+  "skills": 10,
+  "titulo": "🚀 Vladimir Acuña | Portafolio Profesional",
+  "ultima_release": "v2.5.0",
+  "ultimo_push": "2026-12-07",
+  "version": "",
+  "web": "https://vladimiracunadev-create.github.io/"
+ },
+ "1183680689": {
+  "cifras": {},
+  "descripcion": "🔍 RootCause — software forense de ciberseguridad para Windows (Rust). Toda distorsión anómala de recursos (CPU, disco, red, procesos, autoarranque, servicios) puede ser el primer indicio de una amenaza: la detecta, correlaciona y explica la causa raíz con evidencia. Complementa al antivirus/EDR. Telemetría: cero.",
+  "fork": false,
+  "nombre": "rootcause-windows-inspector",
+  "releases": 16,
+  "skills": 0,
+  "titulo": "1. Verificar entorno (Rust, WPR, Inno Setup)",
+  "ultima_release": "v0.19.0",
+  "ultimo_push": "2026-12-07",
+  "version": "",
+  "web": "https://vladimiracunadev-create.github.io/rootcause-windows-inspector/"
+ },
+ "1186757884": {
+  "cifras": {},
+  "descripcion": "🎨 ChofyAI Studio · Launcher local de IA creativa. Orquesta 5 herramientas: Qwen3-TTS, whisper.cpp, FaceFusion, AceForge y ComfyUI. Validado en macOS Apple Silicon; soporte experimental Windows + CUDA. Tauri 2 + Rust + React. v0.5.1 operativo (5/5 inferencia real).",
+  "fork": false,
+  "nombre": "chofyai-studio",
+  "releases": 0,
+  "skills": 0,
+  "titulo": "🎨 ChofyAI Studio",
+  "ultima_release": "",
+  "ultimo_push": "2026-08-28",
+  "version": "0.5.1",
+  "web": "https://vladimiracunadev-create.github.io/chofyai-studio/"
+ },
+ "1186795178": {
+  "cifras": {
+   "bloques": [
+    "10",
+    "4"
+   ],
+   "tests": [
+    "850"
+   ]
+  },
+  "descripcion": "🗄️ Base de datos embebida en Rust · archivo único .db + WAL con recuperación y CRC · SQL relacional, transacciones, API HTTP/JSON, admin y modelador web · Windows, Linux y macOS 🐧🍎🪟",
+  "fork": false,
+  "nombre": "gabysql",
+  "releases": 3,
+  "skills": 0,
+  "titulo": "Abrir sesión",
+  "ultima_release": "desktop-v0.1.0",
+  "ultimo_push": "2026-10-12",
+  "version": "",
+  "web": "https://github.com/vladimiracunadev-create/gabysql/blob/main/INSTALL.md"
+ },
+ "1188987889": {
+  "cifras": {
+   "casos": [
+    "20"
+   ]
+  },
+  "descripcion": "🧪 Laboratorio Docker-first con 20 problemas reales en 7 stacks · rendimiento, observabilidad, resiliencia, concurrencia y modernización · hubs operativos en PHP, Python, Node.js, Java, .NET, Go y Rust",
+  "fork": false,
+  "nombre": "problem-driven-systems-lab",
+  "releases": 0,
+  "skills": 0,
+  "titulo": "🧪 Problem-Driven Systems Lab",
+  "ultima_release": "",
+  "ultimo_push": "2026-10-26",
+  "version": "",
+  "web": "https://vladimiracunadev-create.github.io/problem-driven-systems-lab/"
+ },
+ "1198612575": {
+  "cifras": {},
+  "descripcion": "🎯 Unikernel Control Center v1 · Suite profesional para operar servicios Unikraft en Windows con backend WSL2. Control total vía Dashboard Node.js y Launcher WinForms en localhost. Demostrando arquitectura de alto rendimiento y orquestación unikernel. ⚡",
+  "fork": false,
+  "nombre": "unikernel-labs",
+  "releases": 2,
+  "skills": 0,
+  "titulo": "🪂 unikernel-labs",
+  "ultima_release": "v2.0.0",
+  "ultimo_push": "2026-07-09",
+  "version": "2.0.0",
+  "web": "https://github.com/vladimiracunadev-create/unikernel-labs"
+ },
+ "1205052519": {
+  "cifras": {
+   "clases": [
+    "232",
+    "35",
+    "49",
+    "50",
+    "75",
+    "19"
+   ],
+   "diagramas": [
+    "483"
+   ],
+   "partes": [
+    "9"
+   ],
+   "términos": [
+    "1421"
+   ]
+  },
+  "descripcion": "🎓 Curso de ciencia de datos en español: 232 clases con notebooks, desde Python y machine learning hasta deep learning, LLMs, causalidad, MLOps e ingeniería de datos. Incluye guías PDF, laboratorio local y apps para Windows y Android.",
+  "fork": false,
+  "nombre": "python-data-science-program",
+  "releases": 6,
+  "skills": 0,
+  "titulo": "🧭 Python Data Science Program",
+  "ultima_release": "v3.12.0",
+  "ultimo_push": "2026-12-03",
+  "version": "3.12.0",
+  "web": "https://vladimiracunadev-create.github.io/python-data-science-program/"
+ },
+ "1218484910": {
+  "cifras": {
+   "casos": [
+    "27",
+    "5",
+    "8"
+   ],
+   "tests": [
+    "150"
+   ]
+  },
+  "descripcion": "🤖 Automa · Orquestador local de procesos para PC. Flows declarativos JSON · SQLite · Scheduler · OCR/visión · UI dry-run · Python. ⚙️",
+  "fork": false,
+  "nombre": "automa-pc",
+  "releases": 3,
+  "skills": 0,
+  "titulo": "🤖 Automa",
+  "ultima_release": "v0.3.0",
+  "ultimo_push": "2026-08-27",
+  "version": "0.3.0",
+  "web": "https://vladimiracunadev-create.github.io/automa-pc/"
+ },
+ "1244109118": {
+  "cifras": {
+   "fuentes": [
+    "12"
+   ],
+   "skills": [
+    "22",
+    "23",
+    "14"
+   ],
+   "tests": [
+    "87"
+   ]
+  },
+  "descripcion": "🧰 Caja de herramientas agentic para Claude Code · 22 skills: 15 ejecutables en Python stdlib + 7 de criterio · 🔒 seguridad en 12 capas · ₿ custodia Bitcoin en 14 etapas · 🧪 testing de producto · 🚀 runbooks de git · 🧭 coherencia docs↔repo · zero-deps · cada skill declara lo que NO hace · skills, no agentes · 87 tests 🐧🍎🪟",
+  "fork": false,
+  "nombre": "claude-skills-toolkit",
+  "releases": 1,
+  "skills": 22,
+  "titulo": "🧰 claude-skills-toolkit",
+  "ultima_release": "v0.2.0",
+  "ultimo_push": "2026-11-03",
+  "version": "0.2.0",
+  "web": "https://github.com/vladimiracunadev-create/claude-skills-toolkit#-catálogo"
+ },
+ "1291302852": {
+  "cifras": {
+   "casos": [
+    "12"
+   ]
+  },
+  "descripcion": "🐳 WSL Container Center · Levanta y controla contenedores en Windows con wslc, el motor de contenedores nativo de WSL — 12 casos reales portados de docker-labs, panel de control + launcher. Sin Docker Desktop. ⚡",
+  "fork": false,
+  "nombre": "wsl-labs",
+  "releases": 8,
+  "skills": 0,
+  "titulo": "🐳 wsl-labs — WSL Container Center",
+  "ultima_release": "v0.4.1",
+  "ultimo_push": "2026-08-20",
+  "version": "0.4.1",
+  "web": "https://github.com/vladimiracunadev-create/wsl-labs"
+ },
+ "1296986119": {
+  "cifras": {},
+  "descripcion": "🧬 Human Genome Labs v1.0 · Plataforma científica evolutiva y reproducible para genética molecular y genómica · Núcleo TypeScript: secuencias, traducción, ORF, variantes y G-cuádruplex · Contratos ScientificResult · FASTA/GFF3/VCF · Módulos con madurez y evidencia explícitas · CLI + lab web PWA + juego 🔬",
+  "fork": false,
+  "nombre": "human-genome-labs",
+  "releases": 1,
+  "skills": 0,
+  "titulo": "🧬 Human Genome Labs",
+  "ultima_release": "v1.0.0",
+  "ultimo_push": "2026-09-07",
+  "version": "1.0.0",
+  "web": "https://vladimiracunadev-create.github.io/human-genome-labs/"
+ },
+ "1298622374": {
+  "cifras": {
+   "clases": [
+    "381"
+   ],
+   "diagramas": [
+    "404"
+   ],
+   "laboratorios": [
+    "11"
+   ],
+   "obras": [
+    "839"
+   ],
+   "partes": [
+    "22"
+   ]
+  },
+  "descripcion": "🛡️ Programa de Ciberseguridad Moderna · 381 clases, 22 partes · fundamentos → Red Team, Blue Team/DFIR, cloud/DevSecOps, IA, Game Security, CWE/CVE/CVSS e ingeniería social · casos reales mensuales de CVE y CISA KEV con fichas, laboratorios y detecciones · Python + Pages + app offline · 🐧🍎🪟",
+  "fork": false,
+  "nombre": "modern-cybersecurity-program",
+  "releases": 4,
+  "skills": 0,
+  "titulo": "🛡️ Programa de Ciberseguridad Moderna",
+  "ultima_release": "v1.3.0",
+  "ultimo_push": "2026-12-02",
+  "version": "",
+  "web": "https://vladimiracunadev-create.github.io/modern-cybersecurity-program/"
+ },
+ "1298640353": {
+  "cifras": {},
+  "descripcion": "🦏 Rhino Suite · Suite ofimática web y de escritorio construida desde cero — editor de documentos con modelo estructurado, motores Rust/WASM + motor TypeScript compatible, API Go, intercambio DOCX/ODT y monorepo evolutivo por fases 📝",
+  "fork": false,
+  "nombre": "rhino-suite",
+  "releases": 0,
+  "skills": 0,
+  "titulo": "🦏 Rhino Suite",
+  "ultima_release": "",
+  "ultimo_push": "2026-08-27",
+  "version": "0.7.0",
+  "web": ""
+ },
+ "1298734404": {
+  "cifras": {
+   "clases": [
+    "451",
+    "11"
+   ],
+   "módulos": [
+    "41"
+   ]
+  },
+  "descripcion": "🕹️ machine-operator-program · 41 módulos formativos, uno por máquina · 451 clases · 502 h 15 min de aprendizaje · Sistemas, mandos, física, seguridad y simulación con fuentes por clase · Markdown + Python 📚",
+  "fork": false,
+  "nombre": "machine-operator-program",
+  "releases": 0,
+  "skills": 0,
+  "titulo": "🎮 Programa de Operación y Simulación de Máquinas",
+  "ultima_release": "",
+  "ultimo_push": "2026-10-26",
+  "version": "0.1.0",
+  "web": "https://github.com/vladimiracunadev-create/machine-operator-program#readme"
+ },
+ "1299895296": {
+  "cifras": {
+   "clases": [
+    "352"
+   ],
+   "laboratorios": [
+    "10"
+   ],
+   "obras": [
+    "207",
+    "153"
+   ],
+   "partes": [
+    "22"
+   ],
+   "recorridos": [
+    "13"
+   ],
+   "términos": [
+    "2800"
+   ]
+  },
+  "descripcion": "🎮 El programa de desarrollo de videojuegos más completo en español — 352 clases en 22 partes, de fundamentos a nivel profesional. 2D/3D, física, shaders, IA, audio, multijugador, VR/AR, optimización y producción; más especialización en ingeniería: sistemas de gameplay, backend, IA generativa y motores. Godot · Unity · Unreal. 🕹️",
+  "fork": false,
+  "nombre": "modern-gamedev-program",
+  "releases": 1,
+  "skills": 0,
+  "titulo": "🎮 Programa de Desarrollo de Videojuegos Moderno",
+  "ultima_release": "v2.0.0",
+  "ultimo_push": "2026-09-22",
+  "version": "",
+  "web": "https://vladimiracunadev-create.github.io/modern-gamedev-program/"
+ },
+ "1302056869": {
+  "cifras": {
+   "tests": [
+    "139",
+    "20"
+   ]
+  },
+  "descripcion": "📱 RootCause Mobile v0.8.0 — sensor forense de diagnóstico para Android e iOS (Flutter). Compara cada app consigo misma para detectar consumo anómalo, señala stalkerware activo y distingue permisos concedidos de los solo pedidos. Evidencia PDF, 5 idiomas. Sin permiso INTERNET: telemetría cero, verificada en cada build. 🛡️",
+  "fork": false,
+  "nombre": "rootcause-mobile-inspector",
+  "releases": 10,
+  "skills": 0,
+  "titulo": "RootCause Mobile Inspector",
+  "ultima_release": "v0.8.0",
+  "ultimo_push": "2026-12-07",
+  "version": "0.8.0",
+  "web": "https://vladimiracunadev-create.github.io/rootcause-mobile-inspector/"
+ },
+ "1304481316": {
+  "cifras": {
+   "clases": [
+    "176",
+    "136"
+   ],
+   "obras": [
+    "41"
+   ],
+   "partes": [
+    "12"
+   ],
+   "programas": [
+    "1632",
+    "2722"
+   ],
+   "términos": [
+    "424"
+   ]
+  },
+  "descripcion": "🌐 Polyglot Programming Labs v1.1.0 · Programación comparada en español: 176 clases, 1360 implementaciones verificadas en CI en 10 lenguajes (Python, JS, TS, Java, C#, Go, Rust, C, SQL, PHP), 1632 programas en los lenguajes que siguen vivos (COBOL, Fortran, Ada, RPG, MUMPS…), 2722 primos y 60 fichas. Android, .exe y 4094 páginas en PDF.",
+  "fork": false,
+  "nombre": "polyglot-programming-labs",
+  "releases": 3,
+  "skills": 0,
+  "titulo": "🌐 Polyglot Programming Labs",
+  "ultima_release": "v1.1.0",
+  "ultimo_push": "2026-08-24",
+  "version": "1.1.0",
+  "web": "https://vladimiracunadev-create.github.io/polyglot-programming-labs/"
+ },
+ "1314167520": {
+  "cifras": {
+   "clases": [
+    "31"
+   ],
+   "fuentes": [
+    "19"
+   ],
+   "horas": [
+    "214"
+   ],
+   "módulos": [
+    "7"
+   ],
+   "notebooks": [
+    "93"
+   ],
+   "obras": [
+    "113"
+   ]
+  },
+  "descripcion": "🧠 Neural Network Training Labs · 31 clases en 7 módulos · ≈214 horas · 93 notebooks · preguntas, mapas visuales, prácticas y evaluación con datos públicos reales · PyTorch",
+  "fork": false,
+  "nombre": "neural-network-training-labs",
+  "releases": 0,
+  "skills": 0,
+  "titulo": "🧠 Neural Network Training Labs",
+  "ultima_release": "",
+  "ultimo_push": "2026-09-10",
+  "version": "1.0.0",
+  "web": "https://vladimiracunadev-create.github.io/neural-network-training-labs/"
+ },
+ "1314326819": {
+  "cifras": {
+   "lecciones": [
+    "24"
+   ]
+  },
+  "descripcion": "🎻 Mi Aventura con el Violín · App educativa para aprender violín desde los 10 años · 24 lecciones en 6 mundos, afinador cromático, metrónomo y práctica guiada · Tauri 2 + React + TypeScript · Windows, Android, Linux, macOS, iOS y PWA · Sin publicidad, sin cuentas, offline · v1.0.0, instaladores firmados en Releases 🎶",
+  "fork": false,
+  "nombre": "violin-adventure",
+  "releases": 5,
+  "skills": 0,
+  "titulo": "🎻 Mi Aventura con el Violín",
+  "ultima_release": "v1.3.0",
+  "ultimo_push": "2026-08-27",
+  "version": "1.3.0",
+  "web": "https://vladimiracunadev-create.github.io/violin-adventure/"
+ },
+ "1315598131": {
+  "cifras": {
+   "bloques": [
+    "9"
+   ],
+   "clases": [
+    "66"
+   ],
+   "laboratorios": [
+    "8"
+   ],
+   "pruebas": [
+    "572",
+    "18"
+   ],
+   "prácticas": [
+    "91"
+   ],
+   "rutas": [
+    "33",
+    "13"
+   ]
+  },
+  "descripcion": "⛓️ Ruta práctica en español: 66 clases, 91 prácticas y 572 pruebas · Bitcoin, Ethereum, Solidity, tokenización, custodia, forensics, seguridad (EIP-7702), criptografía aplicada y cultura del ecosistema · Web y apps offline para Windows y Android 🌐🪟📱 · v0.17.1",
+  "fork": false,
+  "nombre": "blockchain-learning-path",
+  "releases": 19,
+  "skills": 0,
+  "titulo": "⛓️ Blockchain Learning Path",
+  "ultima_release": "v0.17.1",
+  "ultimo_push": "2026-12-07",
+  "version": "0.17.1",
+  "web": "https://vladimiracunadev-create.github.io/blockchain-learning-path/"
+ },
+ "1316653474": {
+  "cifras": {
+   "agentes": [
+    "09",
+    "13"
+   ],
+   "casos": [
+    "25",
+    "36"
+   ],
+   "clases": [
+    "184",
+    "171",
+    "360",
+    "232",
+    "288",
+    "340"
+   ],
+   "laboratorios": [
+    "184"
+   ],
+   "motores": [
+    "148",
+    "30",
+    "180"
+   ],
+   "notebooks": [
+    "708",
+    "156",
+    "1080",
+    "93"
+   ],
+   "papers": [
+    "148"
+   ],
+   "partes": [
+    "15",
+    "14",
+    "18"
+   ],
+   "recorridos": [
+    "184"
+   ],
+   "rutas": [
+    "31"
+   ],
+   "skills": [
+    "14"
+   ]
+  },
+  "descripcion": "🧠 Programa evolutivo de inteligencia artificial · v0.17.0 · 184 clases en 15 partes · 708 notebooks · 148 papers fundacionales · de la IA simbólica a LLM, RAG, agentes, seguridad y frontera · apps Windows/Android + PWA offline · Python 🐧🍎🪟",
+  "fork": false,
+  "nombre": "artificial-intelligence-evolution-program",
+  "releases": 13,
+  "skills": 0,
+  "titulo": "🧠 Artificial Intelligence Evolution Program",
+  "ultima_release": "v0.19.0",
+  "ultimo_push": "2026-12-03",
+  "version": "0.19.0",
+  "web": "https://vladimiracunadev-create.github.io/artificial-intelligence-evolution-program/"
+ },
+ "1318719636": {
+  "cifras": {
+   "clases": [
+    "288",
+    "12",
+    "27",
+    "28"
+   ],
+   "diagramas": [
+    "291"
+   ],
+   "fuentes": [
+    "1032",
+    "607",
+    "30"
+   ],
+   "horas": [
+    "1288"
+   ],
+   "laboratorios": [
+    "288"
+   ],
+   "labs": [
+    "288"
+   ],
+   "lecciones": [
+    "288"
+   ],
+   "obras": [
+    "1032"
+   ],
+   "partes": [
+    "24"
+   ]
+  },
+  "descripcion": "☁️ Multi-Cloud Engineering Program v2.2.0 · 288 clases en 24 partes · 1.288 horas · El programa de ingeniería multi-cloud más completo en español: AWS, Azure, GCP, Kubernetes, Terraform, SRE, FinOps y arquitectura de sistemas · Manual PDF de 2.884 páginas, 288 labs con evidencia JSON y 1.032 fuentes trazadas. 🌩️",
+  "fork": false,
+  "nombre": "multi-cloud-engineering-program",
+  "releases": 3,
+  "skills": 0,
+  "titulo": "☁️ Multi-Cloud Engineering Program",
+  "ultima_release": "v2.2.0",
+  "ultimo_push": "2026-11-01",
+  "version": "2.2.0",
+  "web": "https://vladimiracunadev-create.github.io/multi-cloud-engineering-program/"
+ },
+ "1322397606": {
+  "cifras": {},
+  "descripcion": "🔍 Universal Code Scanner v1.1.0 — Lector Flutter de códigos QR y de barras que interpreta antes de actuar: 16 señales de riesgo locales por URL, confirmación explícita, historial e inventario cifrados con AES-256-GCM. Estado de escaneo siempre visible y tono propio de lectura. Android · iOS · macOS · PWA. Telemetría cero. 🔐",
+  "fork": false,
+  "nombre": "universal-code-scanner",
+  "releases": 2,
+  "skills": 0,
+  "titulo": "Universal Code Scanner",
+  "ultima_release": "v1.1.0",
+  "ultimo_push": "2026-10-01",
+  "version": "1.1.0",
+  "web": "https://vladimiracunadev-create.github.io/universal-code-scanner/"
+ },
+ "1323493394": {
+  "cifras": {
+   "diagramas": [
+    "8"
+   ],
+   "tests": [
+    "160"
+   ]
+  },
+  "descripcion": "🌐 RootCause Web Inspector v0.2.0 — sensor forense del navegador: cookies, sesiones de correo, extensiones, descargas, permisos y páginas que simulan una ventana real (Browser-in-the-Browser). Panel local en 127.0.0.1, extensión MV3, CERO dependencias y cero telemetría verificada en CI.",
+  "fork": false,
+  "nombre": "rootcause-web-inspector",
+  "releases": 0,
+  "skills": 0,
+  "titulo": "RootCause Web Inspector",
+  "ultima_release": "",
+  "ultimo_push": "2026-12-07",
+  "version": "0.2.0",
+  "web": "https://vladimiracunadev-create.github.io/rootcause-web-inspector/"
+ },
+ "1324527220": {
+  "cifras": {
+   "casos": [
+    "36",
+    "19",
+    "15",
+    "21"
+   ]
+  },
+  "descripcion": "🛡️ Laboratorio de aislamiento en Linux: ejecuta código, archivos y modelos de negocio ajenos bajo políticas declaradas, y emite evidencia firmada de qué controles se aplicaron de verdad en tu equipo. 36 casos en dos familias — sandboxes técnicos y mercado de capitales con dinero simulado. Experimental y educativo, no un producto de seguridad.",
+  "fork": false,
+  "nombre": "sandbox-labs",
+  "releases": 0,
+  "skills": 0,
+  "titulo": "sandbox-labs",
+  "ultima_release": "",
+  "ultimo_push": "2026-11-30",
+  "version": "0.7.0",
+  "web": "https://vladimiracunadev-create.github.io/sandbox-labs/"
+ },
+ "1324654132": {
+  "cifras": {
+   "casos": [
+    "27"
+   ],
+   "clases": [
+    "356"
+   ],
+   "fuentes": [
+    "4"
+   ],
+   "horas": [
+    "534"
+   ],
+   "laboratorios": [
+    "152"
+   ],
+   "partes": [
+    "23"
+   ],
+   "pruebas": [
+    "298",
+    "529"
+   ]
+  },
+  "descripcion": "🏦 Programa abierto de 356 clases · Finanzas y banca, riesgo, custodia de activos digitales, segregación patrimonial, conciliación Ledger↔Bank↔Exchange↔Blockchain, treasury, liquidez, trading, control interno y gobernanza · 27 casos · 298 pruebas",
+  "fork": false,
+  "nombre": "finance-and-banking-evolution-program",
+  "releases": 3,
+  "skills": 0,
+  "titulo": "🏦 Finance & Banking Evolution Program",
+  "ultima_release": "v2.2.1",
+  "ultimo_push": "2026-12-07",
+  "version": "2.4.0",
+  "web": "https://vladimiracunadev-create.github.io/finance-and-banking-evolution-program/"
+ },
+ "1333335851": {
+  "cifras": {
+   "casos": [
+    "24"
+   ],
+   "clases": [
+    "288",
+    "12"
+   ],
+   "horas": [
+    "720"
+   ],
+   "laboratorios": [
+    "96"
+   ],
+   "labs": [
+    "96"
+   ],
+   "obras": [
+    "229"
+   ],
+   "partes": [
+    "24"
+   ],
+   "pruebas": [
+    "42"
+   ]
+  },
+  "descripcion": "👔 Programa ejecutivo público de 288 clases en 24 partes · 720 h · De asumir tu primer resultado a dirigir una empresa y crear la tuya: liderazgo, equipos, talento, operaciones, KPI/OKR, finanzas, ventas, marketing, producto, estrategia, riesgo, IA, directorio, M&A y founder track Chile · 24 casos, 96 labs y 39 plantillas 📈",
+  "fork": false,
+  "nombre": "executive-leadership-founder-program",
+  "releases": 0,
+  "skills": 0,
+  "titulo": "👔 Executive Leadership & Founder Program",
+  "ultima_release": "",
+  "ultimo_push": "2026-11-25",
+  "version": "2.3.0",
+  "web": "https://vladimiracunadev-create.github.io/executive-leadership-founder-program/"
+ },
+ "1333351871": {
+  "cifras": {
+   "clases": [
+    "336",
+    "56",
+    "42",
+    "28",
+    "112",
+    "38"
+   ],
+   "diagramas": [
+    "360",
+    "24"
+   ],
+   "fuentes": [
+    "134",
+    "1"
+   ],
+   "horas": [
+    "42",
+    "72",
+    "40"
+   ],
+   "partes": [
+    "24"
+   ],
+   "pdf": [
+    "24"
+   ],
+   "pruebas": [
+    "106"
+   ],
+   "términos": [
+    "1251",
+    "1250"
+   ]
+  },
+  "descripcion": "🏛️ Crear y operar una empresa real en Chile: 336 clases en 24 partes y 6 etapas — de la idea a la validación, la SpA, el SII, la operación, la crisis y la salida. 360 diagramas, glosario de 1.251 términos, fuentes oficiales explicadas y manual de 1.548 páginas en PDF.",
+  "fork": false,
+  "nombre": "modern-business-creation-program",
+  "releases": 0,
+  "skills": 0,
+  "titulo": "🏛️ Modern Business Creation Program",
+  "ultima_release": "",
+  "ultimo_push": "2026-12-03",
+  "version": "1.2.0",
+  "web": "https://vladimiracunadev-create.github.io/modern-business-creation-program/"
+ },
+ "1333370287": {
+  "cifras": {
+   "clases": [
+    "360",
+    "20"
+   ],
+   "laboratorios": [
+    "360"
+   ],
+   "motores": [
+    "18"
+   ],
+   "notebooks": [
+    "1080"
+   ],
+   "obras": [
+    "350"
+   ],
+   "partes": [
+    "18"
+   ],
+   "pruebas": [
+    "114"
+   ],
+   "rutas": [
+    "12"
+   ],
+   "términos": [
+    "489"
+   ]
+  },
+  "descripcion": "🧮 Matemática computacional en español · 18 partes · 360 clases en 5 etapas: de contar con los dedos a reproducir un paper · 360 demostraciones deterministas verificadas en CI · sin dependencias para aprender · 1080 notebooks · 489 términos de glosario · manual completo en PDF",
+  "fork": false,
+  "nombre": "computational-mathematics-program",
+  "releases": 0,
+  "skills": 0,
+  "titulo": "🧮 Computational Mathematics Program",
+  "ultima_release": "",
+  "ultimo_push": "2026-12-04",
+  "version": "0.2.0",
+  "web": "https://vladimiracunadev-create.github.io/computational-mathematics-program/"
+ },
+ "1333649808": {
+  "cifras": {
+   "agentes": [
+    "31",
+    "10"
+   ],
+   "casos": [
+    "3"
+   ]
+  },
+  "descripcion": "🤖 31 agentes operativos para Claude Code o ejecución humana: 21 de ingeniería, formación, publicación, seguridad, contenidos, datos y empleo + 10 de control financiero de solo lectura · contrato único, gates humanos y evidencia verificable · 93 evals deterministas · Python 3.11+ sin dependencias 🐧🍎🪟",
+  "fork": false,
+  "nombre": "operational-ai-agents",
+  "releases": 0,
+  "skills": 0,
+  "titulo": "🤖 operational-ai-agents",
+  "ultima_release": "",
+  "ultimo_push": "2026-11-30",
+  "version": "0.3.0",
+  "web": "https://vladimiracunadev-create.github.io/operational-ai-agents/"
+ },
+ "1334542279": {
+  "cifras": {
+   "casos": [
+    "4"
+   ],
+   "clases": [
+    "70"
+   ],
+   "horas": [
+    "6"
+   ],
+   "laboratorios": [
+    "17"
+   ],
+   "partes": [
+    "17"
+   ],
+   "pruebas": [
+    "217",
+    "230"
+   ],
+   "rutas": [
+    "12"
+   ],
+   "términos": [
+    "76"
+   ]
+  },
+  "descripcion": "Empresa Operativa Chile v1.7.1 · Web/PWA, Windows y Android · Academia: 70 clases + PDF completo · motor CL 2026 multijurisdiccional · 217 pruebas · local-first",
+  "fork": false,
+  "nombre": "empresa-operativa-chile",
+  "releases": 7,
+  "skills": 0,
+  "titulo": "🏢 Empresa Operativa Chile",
+  "ultima_release": "v1.8.0",
+  "ultimo_push": "2026-12-07",
+  "version": "1.8.0",
+  "web": "https://vladimiracunadev-create.github.io/empresa-operativa-chile/"
+ },
+ "1334734332": {
+  "cifras": {},
+  "descripcion": "🍎 RootCause macOS Inspector v0.1.0 — sensor forense de ciberseguridad para macOS (Rust): persistencia launchd, Gatekeeper, SIP, FileVault, XProtect, permisos TCC, procesos con firma y vecinos de red. Compara cada superficie con un estado bueno conocido y explica qué cambió, con evidencia. Telemetría: cero. Hermano de Windows, Web y Mobile. 🛡️",
+  "fork": false,
+  "nombre": "rootcause-macos-inspector",
+  "releases": 1,
+  "skills": 0,
+  "titulo": "1. Verificar el entorno (Rust y utilidades de macOS)",
+  "ultima_release": "v0.1.0",
+  "ultimo_push": "2026-12-07",
+  "version": "",
+  "web": "https://vladimiracunadev-create.github.io/rootcause-macos-inspector/"
+ },
+ "1337633939": {
+  "cifras": {
+   "agentes": [
+    "10"
+   ],
+   "plugins": [
+    "6"
+   ],
+   "pruebas": [
+    "55"
+   ]
+  },
+  "descripcion": "🧩 Agentes, skills, servidor MCP, políticas con gates humanos y evals deterministas empaquetados por misión para Claude Code, OpenAI/Codex, Copilot, Gemini y cualquier host MCP · 🧭 repositorios · 🏗️ legacy · 🎓 formación · 🚀 producto · 🗂️ portafolio · 🩺 incidentes · 69 vistas sin drift · Zero-deps 🐧🍎🪟",
+  "fork": false,
+  "nombre": "agentic-plugins-toolkit",
+  "releases": 0,
+  "skills": 6,
+  "titulo": "🧩 agentic-plugins-toolkit",
+  "ultima_release": "",
+  "ultimo_push": "2026-11-01",
+  "version": "0.2.0",
+  "web": "https://vladimiracunadev-create.github.io/agentic-plugins-toolkit/"
+ },
+ "1337757943": {
+  "cifras": {
+   "lecciones": [
+    "24"
+   ]
+  },
+  "descripcion": "🎸 Mi Aventura con la Guitarra · App educativa para aprender guitarra desde los 10 años · 24 lecciones en 6 mundos, afinador de 6 cuerdas, metrónomo sin deriva y 11 notas grabadas de guitarra real · Tauri 2 + React + TypeScript · Windows, Android, Linux, macOS, iOS y PWA · Sin publicidad, sin cuentas, offline · v1.0.0 con instaladores en Releases 🎶",
+  "fork": false,
+  "nombre": "guitarra-adventure",
+  "releases": 1,
+  "skills": 0,
+  "titulo": "🎸 Mi Aventura con la Guitarra",
+  "ultima_release": "v1.0.0",
+  "ultimo_push": "2026-08-27",
+  "version": "1.0.0",
+  "web": "https://vladimiracunadev-create.github.io/guitarra-adventure/"
+ },
+ "1338988614": {
+  "cifras": {
+   "casos": [
+    "24"
+   ],
+   "clases": [
+    "336",
+    "14"
+   ],
+   "horas": [
+    "1256"
+   ],
+   "laboratorios": [
+    "48"
+   ],
+   "labs": [
+    "48"
+   ],
+   "obras": [
+    "97",
+    "103",
+    "110"
+   ],
+   "partes": [
+    "24"
+   ],
+   "pruebas": [
+    "96"
+   ],
+   "rutas": [
+    "17"
+   ]
+  },
+  "descripcion": "📈 Programa integral de marketing, ventas y growth · v1.6.0 · 336 clases en 24 partes · 1.348 conceptos, 1.012 métricas y 97 obras · marketing, ventas, RevOps, analítica e IA comercial · portal offline en Python · 🐧🍎🪟",
+  "fork": false,
+  "nombre": "marketing-sales-growth-evolution-program",
+  "releases": 1,
+  "skills": 0,
+  "titulo": "📈 Marketing, Sales & Growth Evolution Program",
+  "ultima_release": "v1.0.0",
+  "ultimo_push": "2026-11-25",
+  "version": "1.6.0",
+  "web": "https://vladimiracunadev-create.github.io/marketing-sales-growth-evolution-program/"
+ },
+ "1338996195": {
+  "cifras": {
+   "casos": [
+    "25",
+    "8"
+   ],
+   "clases": [
+    "300",
+    "12",
+    "216"
+   ],
+   "fuentes": [
+    "116"
+   ],
+   "horas": [
+    "750"
+   ],
+   "laboratorios": [
+    "10"
+   ],
+   "obras": [
+    "489",
+    "451"
+   ],
+   "partes": [
+    "25",
+    "18"
+   ],
+   "pruebas": [
+    "38"
+   ],
+   "rutas": [
+    "14"
+   ],
+   "términos": [
+    "1097"
+   ]
+  },
+  "descripcion": "🎓 Pedagogía, Docencia y Ciencias del Aprendizaje v2.0.0 · 300 clases en 25 partes · El programa de formación pedagógica más completo en español: aprendizaje, didáctica, inclusión, currículum, evaluación, convivencia, IA educativa y liderazgo · Evidencia declarada por clase, 14 rutas por rol, 60 actividades de aula y portal offline 🇨🇱",
+  "fork": false,
+  "nombre": "education-pedagogy-learning-sciences-program",
+  "releases": 1,
+  "skills": 0,
+  "titulo": "🎓 Programa de Pedagogía, Docencia y Ciencias del Aprendizaje",
+  "ultima_release": "v2.0.0",
+  "ultimo_push": "2026-10-13",
+  "version": "2.1.0",
+  "web": "https://vladimiracunadev-create.github.io/education-pedagogy-learning-sciences-program/"
+ },
+ "1339222641": {
+  "cifras": {
+   "casos": [
+    "397",
+    "20",
+    "4"
+   ],
+   "clases": [
+    "149"
+   ],
+   "construidas": [
+    "70"
+   ],
+   "fuentes": [
+    "210"
+   ],
+   "horas": [
+    "180"
+   ],
+   "módulos": [
+    "13"
+   ],
+   "partes": [
+    "12"
+   ]
+  },
+  "descripcion": "🧪 Laboratorio de clases comparadas: el mismo contrato ejecutable, sin adaptadores, contra Express, FastAPI, Spring Boot, ASP.NET, Django, Rails, Laravel, React, Vue, Svelte y más. 149 clases en 12 partes (70 construidas, 397 casos verificados en CI) · 210 fuentes con ISBN/DOI · seguridad, datos, interfaz",
+  "fork": false,
+  "nombre": "framework-ecosystems-labs",
+  "releases": 0,
+  "skills": 0,
+  "titulo": "Framework Ecosystems Labs",
+  "ultima_release": "",
+  "ultimo_push": "2026-10-05",
+  "version": "0.12.0",
+  "web": "https://vladimiracunadev-create.github.io/framework-ecosystems-labs/"
+ },
+ "1339250948": {
+  "cifras": {
+   "clases": [
+    "74"
+   ],
+   "fuentes": [
+    "120"
+   ],
+   "horas": [
+    "230"
+   ],
+   "motores": [
+    "27"
+   ],
+   "partes": [
+    "15"
+   ],
+   "pruebas": [
+    "150"
+   ],
+   "términos": [
+    "306"
+   ]
+  },
+  "descripcion": "🗄️ Programa abierto de ingeniería de bases de datos · 74 clases en 15 partes · 230 h · Del modelado conceptual a la arquitectura distribuida, la operación y la recuperación para IA · 120 fuentes con ISBN, DOI o norma citadas clase a clase y verificadas en CI · Glosario de 306 términos · El mismo caso resuelto en 27 motores 📚",
+  "fork": false,
+  "nombre": "database-systems-labs",
+  "releases": 0,
+  "skills": 0,
+  "titulo": "🗄️ Database Systems Labs",
+  "ultima_release": "",
+  "ultimo_push": "2026-11-01",
+  "version": "3.0.0",
+  "web": "https://vladimiracunadev-create.github.io/database-systems-labs/"
+ },
+ "1340131988": {
+  "cifras": {
+   "clases": [
+    "40",
+    "200"
+   ],
+   "escalas": [
+    "81"
+   ],
+   "instrumentos": [
+    "5"
+   ],
+   "partes": [
+    "20"
+   ],
+   "tests": [
+    "57"
+   ],
+   "ítems": [
+    "344",
+    "68"
+   ]
+  },
+  "descripcion": "🧠 psychometrics-and-assessment-program · 🧪 5 instrumentos · 📝 344 ítems · 📐 81 escalas · ⚙️ scoring auditable · 🎓 currículo: 40 clases (5 escritas) · ⚖️ licencias trazables · 🐍 Python 3.11–3.13 · ✅ 57 tests",
+  "fork": false,
+  "nombre": "psychometrics-and-assessment-program",
+  "releases": 0,
+  "skills": 0,
+  "titulo": "🧠 Psychometrics and Assessment Program",
+  "ultima_release": "",
+  "ultimo_push": "2026-11-13",
+  "version": "0.1.0",
+  "web": "https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program#readme"
+ },
+ "1341173083": {
+  "cifras": {},
+  "descripcion": "₿ RootCause Bitcoin Defense v0.3.0 — defensa watch-only y laboratorio forense UTXO: inputs, outputs, fees, change, procedencia, grafo de transacciones y reconciliación contable en regtest. App local, cero dependencias, nunca pide semillas ni usa fondos reales. Verificado en CI. 🛡️",
+  "fork": false,
+  "nombre": "rootcause-bitcoin-defense",
+  "releases": 2,
+  "skills": 2,
+  "titulo": "RootCause Bitcoin Defense",
+  "ultima_release": "v0.3.0",
+  "ultimo_push": "2026-12-07",
+  "version": "0.3.0",
+  "web": "https://vladimiracunadev-create.github.io/rootcause-bitcoin-defense/"
+ },
+ "1341209737": {
+  "cifras": {},
+  "descripcion": "⛓️ Laboratorio profesional watch-only de blockchain forensics y root cause analysis para Bitcoin, Ethereum y Polygon: TX, direcciones, reconciliación, grafos, timelines e informes con evidencia verificable. CLI + API local, cero dependencias, nunca claves privadas. 🛡️",
+  "fork": false,
+  "nombre": "rootcause-blockchain-security",
+  "releases": 1,
+  "skills": 0,
+  "titulo": "RootCause Blockchain Security",
+  "ultima_release": "v0.1.0",
+  "ultimo_push": "2026-12-07",
+  "version": "0.3.0",
+  "web": "https://vladimiracunadev-create.github.io/rootcause-blockchain-security/"
+ },
+ "1342343733": {
+  "cifras": {
+   "pruebas": [
+    "107",
+    "163"
+   ]
+  },
+  "descripcion": "📱 Inspector local de QR y códigos de barras · 26 señales de riesgo, 107 pruebas y evidencia redactada · cámara, imágenes y PDF · Flutter/Dart · sin cuentas ni telemetría · APK Android v0.2.0 publicado",
+  "fork": false,
+  "nombre": "rootcause-qr-inspector",
+  "releases": 6,
+  "skills": 0,
+  "titulo": "RootCause QR Inspector",
+  "ultima_release": "v0.2.0",
+  "ultimo_push": "2026-12-01",
+  "version": "0.2.0",
+  "web": "https://vladimiracunadev-create.github.io/rootcause-qr-inspector/"
+ },
+ "1344348395": {
+  "cifras": {
+   "clases": [
+    "24"
+   ],
+   "pruebas": [
+    "29"
+   ]
+  },
+  "descripcion": "🧣 Pañuelo al Viento · Academia interactiva de cueca desde los 10 años · 24 clases, Dojo con huellas y espejo, Pañuelo Lab, Escenario guiado y progreso por habilidades · Flutter local-first · Android + Windows · v0.2.0 💃",
+  "fork": false,
+  "nombre": "panuelo-al-viento-cueca-app",
+  "releases": 2,
+  "skills": 0,
+  "titulo": "🧣 Pañuelo al Viento",
+  "ultima_release": "v0.2.0",
+  "ultimo_push": "2026-09-08",
+  "version": "0.2.0",
+  "web": "https://vladimiracunadev-create.github.io/panuelo-al-viento-cueca-app/"
+ },
+ "1345692057": {
+  "descripcion": "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains · Apache 2.0",
+  "fork": true,
+  "nombre": "Anthropic-Cybersecurity-Skills"
+ },
+ "1346630860": {
+  "cifras": {
+   "pruebas": [
+    "89"
+   ],
+   "tests": [
+    "89"
+   ]
+  },
+  "descripcion": "🎙️ Un video, una lista o un CANAL COMPLETO de YouTube → texto con marcas de tiempo. Whisper 100% local: sin API, sin cuenta, sin telemetría. Asistente de 4 etapas en escritorio Windows + panel local en 127.0.0.1 + CLI, con la misma cola. MD, PDF, TXT, SRT, VTT, JSON, MP3, OGG. FFmpeg incluido. Modo oscuro. 89 tests. 🇪🇸",
+  "fork": false,
+  "nombre": "video-transcript-studio",
+  "releases": 1,
+  "skills": 0,
+  "titulo": "Video Transcript Studio",
+  "ultima_release": "v0.2.0",
+  "ultimo_push": "2026-08-27",
+  "version": "0.2.0",
+  "web": "https://vladimiracunadev-create.github.io/video-transcript-studio/"
+ },
+ "1346648743": {
+  "cifras": {},
+  "descripcion": "🛡️ RootCause Server v0.2.0 — plano de control en Rust que defiende servidores y la red que los rodea: superficie expuesta, ráfagas de autenticación, acceso concedido tras la ráfaga, integridad de archivos críticos y silencio del sensor. 18 reglas con evidencia y runbook — nunca ejecuta nada. Consola local sin dependencias web. 🐧🍎🪟",
+  "fork": false,
+  "nombre": "rootcause-server",
+  "releases": 0,
+  "skills": 0,
+  "titulo": "RootCause Server",
+  "ultima_release": "",
+  "ultimo_push": "2026-12-07",
+  "version": "0.2.0",
+  "web": "https://vladimiracunadev-create.github.io/rootcause-server/"
+ },
+ "1352727569": {
+  "descripcion": "AI-powered virtual executive team — a single coherent executive persona backed by 8 specialist Claude agents (FastAPI + Next.js).",
+  "fork": true,
+  "nombre": "OpenExecutive"
+ },
+ "1352953328": {
+  "cifras": {
+   "pruebas": [
+    "20"
+   ]
+  },
+  "descripcion": "🧭 Commerce OS v0.3.0 · demo conceptual guiada en 6 pestañas: catálogo, stock, CRM, pedidos, pagos mock y trazabilidad · Web, Windows y Android · Sin dinero ni SII real",
+  "fork": false,
+  "nombre": "commerce-operating-system",
+  "releases": 3,
+  "skills": 0,
+  "titulo": "Commerce Operating System",
+  "ultima_release": "v0.3.0",
+  "ultimo_push": "2026-10-01",
+  "version": "0.3.0",
+  "web": "https://vladimiracunadev-create.github.io/commerce-operating-system/"
+ },
+ "1353147924": {
+  "cifras": {
+   "casos": [
+    "47",
+    "21"
+   ],
+   "pruebas": [
+    "29"
+   ]
+  },
+  "descripcion": "📄 Lector de PDF local, Android-first y de solo lectura · v0.3.3 · lectura continua sin parpadeo, áreas seguras, miniaturas acotadas e historial reabrible · 🤖 Android 7+ · 🪟 Windows · 🌐 Web · 🔒 cero cuentas, permisos sensibles y telemetría · APK firmado",
+  "fork": false,
+  "nombre": "pdf-reader-windows-android",
+  "releases": 7,
+  "skills": 0,
+  "titulo": "PDF Reader",
+  "ultima_release": "v0.3.4",
+  "ultimo_push": "2026-12-04",
+  "version": "0.3.4",
+  "web": "https://vladimiracunadev-create.github.io/pdf-reader-windows-android/"
+ },
+ "1360663246": {
+  "cifras": {
+   "recorridos": [
+    "28"
+   ]
+  },
+  "descripcion": "💳 Laboratorio educativo para entender pagos de punta a punta · 28 familias en DEMO determinista · estados, idempotencia, ledger balanceado, conciliación, fallos y 4 adapters · Python 3.11+, local y sin mover dinero",
+  "fork": false,
+  "nombre": "universal-payments-engineering-lab",
+  "releases": 0,
+  "skills": 0,
+  "titulo": "💳 Universal Payments Engineering Lab",
+  "ultima_release": "",
+  "ultimo_push": "2026-12-07",
+  "version": "0.1.0",
+  "web": "https://vladimiracunadev-create.github.io/universal-payments-engineering-lab/"
+ },
+ "1360677827": {
+  "cifras": {},
+  "descripcion": "🏭 Convierte PDF, Word, web, Git, JSON y CSV en datos limpios, deduplicados y trazables para pretraining, fine-tuning, RAG y evaluación de modelos. Pipeline local-first con linaje hasta la fuente y controles de calidad y privacidad. CLI, interfaz local, app Windows y APK Android offline básico.",
+  "fork": false,
+  "nombre": "ai-dataset-foundry",
+  "releases": 1,
+  "skills": 0,
+  "titulo": "🏭 AI Dataset Foundry",
+  "ultima_release": "v0.2.0",
+  "ultimo_push": "2026-11-09",
+  "version": "0.2.0",
+  "web": "https://vladimiracunadev-create.github.io/ai-dataset-foundry/"
+ },
+ "1360829413": {
+  "cifras": {},
+  "descripcion": "🧪 Prototipo Electron local-first para explorar AWS desde Windows · 15 integraciones de inventario de solo lectura sobre 16 áreas + 20 tutoriales · identidad con AWS CLI v2 y STS, sin copiar credenciales · implementación en desarrollo, no acceso universal 🪟",
+  "fork": false,
+  "nombre": "aws-desktop-studio",
+  "releases": 1,
+  "skills": 1,
+  "titulo": "",
+  "ultima_release": "v0.1.1",
+  "ultimo_push": "2026-12-07",
+  "version": "0.1.1",
+  "web": "https://vladimiracunadev-create.github.io/aws-desktop-studio/"
+ },
+ "1361637288": {
+  "cifras": {
+   "fuentes": [
+    "12"
+   ],
+   "skills": [
+    "19",
+    "14",
+    "15"
+   ]
+  },
+  "descripcion": "🧰 codex-skills-toolkit · ⚡ 19 Agent Skills para Codex · 🔒 seguridad y supply chain · 🧪 preflight y flujos funcionales · 🧯 resiliencia y estado · 🚦 evidencia de release · 🐍 Python-first · pnpm · Cross-platform 🐧🍎🪟",
+  "fork": false,
+  "nombre": "codex-skills-toolkit",
+  "releases": 1,
+  "skills": 19,
+  "titulo": "🧰 codex-skills-toolkit",
+  "ultima_release": "v0.1.0",
+  "ultimo_push": "2026-09-25",
+  "version": "0.1.0",
+  "web": "https://vladimiracunadev-create.github.io/codex-skills-toolkit/"
+ },
+ "1361702715": {
+  "cifras": {
+   "labs": [
+    "12"
+   ]
+  },
+  "descripcion": "🧰 qemu-kvm-labs · ⚡ 12 labs de virtualización real · QEMU, KVM, libvirt, cloud-init y vm-manager · Linux + WSL2 🐧🪟",
+  "fork": false,
+  "nombre": "qemu-kvm-labs",
+  "releases": 0,
+  "skills": 0,
+  "titulo": "QEMU KVM Labs",
+  "ultima_release": "",
+  "ultimo_push": "2026-09-08",
+  "version": "1.0.0",
+  "web": "https://vladimiracunadev-create.github.io/qemu-kvm-labs/"
+ },
+ "1362069151": {
+  "cifras": {},
+  "descripcion": "🕹️ decentraland-social-arcade · 🎮 Experiencia 3D social nativa de Decentraland · 1 MVP y arquitectura multijuego · SDK7 + ECS + TypeScript · documentación en español · sin pagos ni telemetría",
+  "fork": false,
+  "nombre": "decentraland-social-arcade",
+  "releases": 0,
+  "skills": 0,
+  "titulo": "🕹️ Decentraland Social Arcade",
+  "ultima_release": "",
+  "ultimo_push": "2026-11-09",
+  "version": "",
+  "web": "https://github.com/vladimiracunadev-create/decentraland-social-arcade#readme"
+ },
+ "1364502931": {
+  "descripcion": "Free and Open Source Enterprise Resource Planning (ERP)",
+  "fork": true,
+  "nombre": "erpnext"
+ },
+ "1383977224": {
+  "descripcion": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+  "fork": true,
+  "nombre": "security-audit-skill"
+ },
+ "1386017314": {
+  "cifras": {
+   "clases": [
+    "15795",
+    "1392",
+    "969",
+    "466",
+    "691",
+    "721"
+   ],
+   "instrumentos": [
+    "13"
+   ],
+   "pruebas": [
+    "80"
+   ],
+   "recorridos": [
+    "6"
+   ]
+  },
+  "descripcion": "🎓 Currículum escolar chileno abierto: 15.795 clases + 4.156 integraciones; 4.152 OA oficiales de 1° básico a 4° medio, 27 electivos HC, 35 especialidades TP, EPJA (1.392 clases) y Religión optativa (969 clases: Católica, Evangélica, Ortodoxa y Bahá'í; sin revisión religiosa ni humana). Guías y portal en GitHub Pages.",
+  "fork": false,
+  "nombre": "chilean-school-learning-path",
+  "releases": 0,
+  "skills": 4,
+  "titulo": "🇨🇱 Trayectoria Escolar Chile",
+  "ultima_release": "",
+  "ultimo_push": "2026-12-02",
+  "version": "1.0.0",
+  "web": "https://vladimiracunadev-create.github.io/chilean-school-learning-path/"
+ },
+ "1386516722": {
+  "cifras": {
+   "clases": [
+    "840",
+    "830",
+    "30",
+    "20",
+    "680",
+    "10"
+   ],
+   "fuentes": [
+    "640",
+    "59"
+   ],
+   "horas": [
+    "48"
+   ],
+   "partes": [
+    "84"
+   ],
+   "rutas": [
+    "35",
+    "21",
+    "23",
+    "34"
+   ]
+  },
+  "descripcion": "🏛️ Programa abierto de arquitectura y entorno construido en español · 840 clases en 84 partes, 60 sesiones, 35 rutas, vivienda propia, seguros, riesgo de desastres y evaluación de inmuebles con fuentes oficiales",
+  "fork": false,
+  "nombre": "architecture-built-environment-learning-program",
+  "releases": 1,
+  "skills": 0,
+  "titulo": "🏛️ Programa Integral de Arquitectura, Construcción y Entorno Habitado",
+  "ultima_release": "v2026.10.0",
+  "ultimo_push": "2026-10-30",
+  "version": "",
+  "web": "https://vladimiracunadev-create.github.io/architecture-built-environment-learning-program/"
+ },
+ "1398691201": {
+  "cifras": {
+   "casos": [
+    "16",
+    "32"
+   ],
+   "clases": [
+    "612",
+    "180"
+   ],
+   "horas": [
+    "2754"
+   ],
+   "partes": [
+    "51"
+   ],
+   "rutas": [
+    "47"
+   ]
+  },
+  "descripcion": "🧭 Currículo abierto en español para aprender ingeniería de software de los fundamentos a la operación, la arquitectura y la IA con agentes · 612 clases desarrolladas en 51 partes, 47 rutas por rol y 16 casos de estudio de plataformas reales · práctica reproducible, figuras y fuentes verificadas · Python + Pages",
+  "fork": false,
+  "nombre": "modern-software-engineering-program",
+  "releases": 4,
+  "skills": 0,
+  "titulo": "🧭 Programa de Ingeniería de Software Moderna",
+  "ultima_release": "v0.2.0",
+  "ultimo_push": "2026-12-04",
+  "version": "0.1.0",
+  "web": "https://vladimiracunadev-create.github.io/modern-software-engineering-program/"
+ },
+ "1406590569": {
+  "cifras": {
+   "recorridos": [
+    "30"
+   ],
+   "rutas": [
+    "12",
+    "14",
+    "17"
+   ]
+  },
+  "descripcion": "🧭 Brújula curricular federada para aprender durante toda la vida · 30 recorridos reales en 6 áreas · programas, laboratorios y apps conectados con mapas visuales, evidencia verificable y un portal offline accesible",
+  "fork": false,
+  "nombre": "lifelong-learning-ecosystem",
+  "releases": 0,
+  "skills": 0,
+  "titulo": "🧭 Lifelong Learning Ecosystem",
+  "ultima_release": "",
+  "ultimo_push": "2026-12-07",
+  "version": "0.1.0",
+  "web": "https://vladimiracunadev-create.github.io/lifelong-learning-ecosystem/"
+ },
+ "1412504600": {
+  "descripcion": "Raptor turns Claude Code into a general-purpose AI offensive/defensive security agent. By using Claude.md and creating rules, sub-agents, and skills, and orchestrating security tool usage, we configure the agent for adversarial thinking, and perform research or attack/defense operations.",
+  "fork": true,
+  "nombre": "raptor"
+ },
+ "1412507019": {
+  "descripcion": "Agentic QE Fleet is an open-source AI-powered QA/QE platform designed for use with Coding Agents (works best with Claude Code) featuring specialized agents and skills to support testing activities for a product at any stage of the SDLC. Free to use, fork, build, and contribute. Based on the Agentic QE Framework created by Dragan Spiridonov.",
+  "fork": true,
+  "nombre": "agentic-qe"
+ },
+ "1415770325": {
+  "descripcion": "A community-maintained Python framework for creating mathematical animations. ",
+  "fork": true,
+  "nombre": "manim"
+ },
+ "1416060276": {
+  "descripcion": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+  "fork": true,
+  "nombre": "rea"
+ },
+ "1433486154": {
+  "descripcion": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
+  "fork": true,
+  "nombre": "DeepInfer"
+ },
+ "1435195351": {
+  "descripcion": "Sample source code games Atari 2600",
+  "fork": true,
+  "nombre": "asm-atari-2600"
+ },
+ "1437199057": {
+  "descripcion": "The open source coding agent.",
+  "fork": true,
+  "nombre": "opencode"
+ },
+ "1437626075": {
+  "descripcion": "AAS Core is the local, agent-first control plane for complete catalog discovery, agent-owned selection, stack validation, and planning, backed by 2,750+ agentic skills. Includes CLI, local MCP, catalog, plugins, and Workbench.",
+  "fork": true,
+  "nombre": "agentic-awesome-skills"
+ },
+ "1438883694": {
+  "descripcion": "SiteOne Crawler is a cross-platform website crawler and analyzer for SEO, security, accessibility, and performance optimization—ideal for developers, DevOps, QA engineers, and consultants. Supports Windows, macOS, and Linux (x64 and arm64).",
+  "fork": true,
+  "nombre": "siteone-crawler"
+ },
+ "1439534256": {
+  "descripcion": "Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Bring any AG-UI agent.",
+  "fork": true,
+  "nombre": "OpenBot"
+ },
+ "1439555916": {
+  "descripcion": "Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
+  "fork": true,
+  "nombre": "Claude-Code-Game-Studios"
+ },
+ "1439739404": {
+  "descripcion": "🎓 Path to a free self-taught education in Computer Science!",
+  "fork": true,
+  "nombre": "computer-science"
+ },
+ "1439740759": {
+  "descripcion": "🧮  Path to a free self-taught education in Mathematics!",
+  "fork": true,
+  "nombre": "math"
+ },
+ "1440093931": {
+  "descripcion": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
+  "fork": true,
+  "nombre": "treg"
+ },
+ "1440122469": {
+  "descripcion": "Mautic: Open Source Marketing Automation Software.",
+  "fork": true,
+  "nombre": "mautic"
+ },
+ "1440215578": {
+  "descripcion": "Harness Open Source is an end-to-end developer platform with Source Control Management, CI/CD Pipelines, Hosted Developer Environments, and Artifact Registries.",
+  "fork": true,
+  "nombre": "harness"
+ },
+ "1440393100": {
+  "descripcion": "Odoo. Open Source Apps To Grow Your Business.",
+  "fork": true,
+  "nombre": "odoo"
+ },
+ "1440860560": {
+  "descripcion": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
+  "fork": true,
+  "nombre": "Cybersecurity-Projects"
+ },
+ "1442203513": {
+  "descripcion": "Orca is the place for working with a fleet of agents (e.g. Grok Bot, Claude Code). Run any coding agent with your own subscription. Available on desktop, mobile and remote runtime.",
+  "fork": true,
+  "nombre": "orca"
+ },
+ "1442441412": {
+  "descripcion": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+  "fork": true,
+  "nombre": "heretic"
+ },
+ "1442447658": {
+  "descripcion": "Agentic RL Training at Scale",
+  "fork": true,
+  "nombre": "prime-rl"
+ },
+ "1442448829": {
+  "descripcion": "Open-source framework for the research and development of foundation models.",
+  "fork": true,
+  "nombre": "marin"
+ },
+ "1442449768": {
+  "descripcion": "PyTorch building blocks for the OLMo ecosystem",
+  "fork": true,
+  "nombre": "Olmo-core"
+ },
+ "1443707670": {
+  "descripcion": "An agent organization structured as a company — 15+ departments, 125+ skills, each independently installable, citing the standards and regulators that settle the question. Runs in Claude Code and ChatGPT.",
+  "fork": true,
+  "nombre": "headcount"
+ },
+ "1443708192": {
+  "descripcion": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 45 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+  "fork": true,
+  "nombre": "diagram-design"
+ },
+ "1443708657": {
+  "descripcion": "Comp AI CRM is an open source, CRM designed for AI agents. Agentic-first CRM.",
+  "fork": true,
+  "nombre": "crm"
+ },
+ "1443709044": {
+  "descripcion": "A MCP for Claude Desktop / Claude Code / Windsurf / Cursor to build n8n workflows for you ",
+  "fork": true,
+  "nombre": "n8n-mcp"
+ },
+ "1443710130": {
+  "descripcion": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
+  "fork": true,
+  "nombre": "SkillSpector"
+ },
+ "1443746359": {
+  "descripcion": "Open-source skills for designing and reviewing software with AI agents",
+  "fork": true,
+  "nombre": "elephant-goldfish-model"
+ },
+ "1446972009": {
+  "descripcion": "Computer use CLI for AI agents",
+  "fork": true,
+  "nombre": "agent-desktop"
+ },
+ "1447054744": {
+  "descripcion": "Craft Anything: understand how any software works, and craft your own.",
+  "fork": true,
+  "nombre": "craft-anything"
+ },
+ "1447207123": {
+  "cifras": {
+   "bloques": [
+    "133",
+    "8",
+    "15",
+    "17",
+    "11",
+    "19"
+   ],
+   "casos": [
+    "69"
+   ],
+   "clases": [
+    "2077",
+    "160",
+    "237",
+    "272",
+    "222",
+    "257"
+   ],
+   "módulos": [
+    "8",
+    "192"
+   ],
+   "pdf": [
+    "47"
+   ],
+   "programas": [
+    "24"
+   ],
+   "rutas": [
+    "24",
+    "12"
+   ],
+   "simuladores": [
+    "23"
+   ],
+   "términos": [
+    "8702"
+   ]
+  },
+  "descripcion": "🌌 Programa integral en español · 2.077 clases · 12 áreas · 133 bloques · 24 rutas profesionales · 10 talleres de misión · 23 simuladores del Sistema Solar con datos de NASA/JPL (2027–2050) · apps Windows y Android · PDF · licencias diferenciadas",
+  "fork": false,
+  "nombre": "astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program",
+  "releases": 2,
+  "skills": 7,
+  "titulo": "🌌 Programa Integral de Astronomía, Astrofísica, Ciencias Espaciales e Ingeniería Aeroespacial",
+  "ultima_release": "v0.2.0",
+  "ultimo_push": "2026-11-14",
+  "version": "0.2.0",
+  "web": "https://vladimiracunadev-create.github.io/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program/"
+ },
+ "1448413767": {
+  "descripcion": "An open-source AI coding agent that lives in your terminal.",
+  "fork": true,
+  "nombre": "qwen-code"
+ },
+ "1448416795": {
+  "descripcion": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
+  "fork": true,
+  "nombre": "goose"
+ },
+ "1448417455": {
+  "descripcion": "🙌 OpenHands: AI-Driven Development",
+  "fork": true,
+  "nombre": "OpenHands"
+ },
+ "1448418869": {
+  "descripcion": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
+  "fork": true,
+  "nombre": "cline"
+ },
+ "1448419946": {
+  "descripcion": "DeepSeek Harness: Everything is a Plugin.",
+  "fork": true,
+  "nombre": "deepseek-harness"
+ },
+ "1448420812": {
+  "descripcion": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+  "fork": true,
+  "nombre": "pi"
+ },
+ "1448421788": {
+  "descripcion": "Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.  Supports Claude Code, Codex & 35+ coding agents.",
+  "fork": true,
+  "nombre": "agent-orchestrator"
+ },
+ "1448422605": {
+  "descripcion": "A kanban board for coordinating multiple AI coding agents, with isolated git worktrees and independent reviewer agents.",
+  "fork": true,
+  "nombre": "kander"
+ },
+ "1448423539": {
+  "descripcion": "The batteries-included agent harness.",
+  "fork": true,
+  "nombre": "deepagents"
+ },
+ "1448424059": {
+  "descripcion": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
+  "fork": true,
+  "nombre": "crewAI"
+ },
+ "1448424871": {
+  "descripcion": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.",
+  "fork": true,
+  "nombre": "agent-framework"
+ },
+ "1448425342": {
+  "descripcion": "Open-source Python library for AI browser agents, plus Browser Use Cloud: stealth browsers and a hosted agent API.",
+  "fork": true,
+  "nombre": "browser-use"
+ },
+ "1448552077": {
+  "descripcion": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+  "fork": true,
+  "nombre": "blender-skills"
+ },
+ "1449837057": {
+  "descripcion": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+  "fork": true,
+  "nombre": "claude-plugins-official"
+ },
+ "1449837976": {
+  "descripcion": "Comprehensive multi-agent code review for Claude Code",
+  "fork": true,
+  "nombre": "claude-review-all"
+ },
+ "1450714494": {
+  "descripcion": "The agent that grows with you",
+  "fork": true,
+  "nombre": "hermes-agent"
+ },
+ "1450767485": {
+  "descripcion": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
+  "fork": true,
+  "nombre": "traccar"
+ },
+ "1455832977": {
+  "cifras": {
+   "casos": [
+    "162"
+   ],
+   "pruebas": [
+    "162"
+   ]
+  },
+  "descripcion": "🔌 Gateway autoalojado en FastAPI para conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio y más. 13 servicios y 69 operaciones, OAuth cifrado, webhooks firmados y escrituras con aprobación e idempotencia: consultar nunca autoriza enviar.",
+  "fork": false,
+  "nombre": "universal-api-orchestrator",
+  "releases": 0,
+  "skills": 0,
+  "titulo": "Universal API Orchestrator · v0.3.0",
+  "ultima_release": "",
+  "ultimo_push": "2026-12-01",
+  "version": "0.3.0",
+  "web": "https://github.com/vladimiracunadev-create/universal-api-orchestrator#readme"
+ },
+ "1457825978": {
+  "descripcion": "Astronomical FITS image analysis tool for detecting asteroids, comets, satellites, moving objects, and transients in astrophotography data.",
+  "fork": true,
+  "nombre": "SpacePixels"
+ },
+ "1458805655": {
+  "cifras": {
+   "pruebas": [
+    "46"
+   ],
+   "releases": [
+    "7"
+   ]
+  },
+  "descripcion": "🛰️ AstroTrack · SPHEREx · descargas oficiales v0.4.2 · instaladores Windows, macOS, Linux y Android + PWA para iPhone · 7 releases con sumas SHA-256 · Tauri 2 + Capacitor + GitHub Actions · datos NASA/IPAC IRSA · NASA Space Apps 2026 · 🐧🍎🪟",
+  "fork": false,
+  "nombre": "spherex-releases",
+  "releases": 7,
+  "skills": 0,
+  "titulo": "spherex-releases",
+  "ultima_release": "v0.4.2",
+  "ultimo_push": "2026-11-15",
+  "version": "0.4.2",
+  "web": "https://vladimiracunadev-create.github.io/spherex-releases/"
+ },
+ "1458926068": {
+  "descripcion": "This repository contains all the work developed on the NASA Hackaton 2026",
+  "fork": true,
+  "nombre": "SPHEREX"
+ },
+ "1462138166": {
+  "descripcion": "Ghidra is a software reverse engineering (SRE) framework",
+  "fork": true,
+  "nombre": "ghidra"
+ },
+ "1465971195": {
+  "descripcion": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+  "fork": true,
+  "nombre": "n8n"
+ },
+ "1465971975": {
+  "descripcion": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+  "fork": true,
+  "nombre": "nod"
+ },
+ "1468918598": {
+  "descripcion": "ARTEX - AI autonomous penetration testing system (English translation; upstream: Autumn-27/ARTEX, AGPL-3.0)",
+  "fork": true,
+  "nombre": "ARTEX"
+ },
+ "1469190786": {
+  "descripcion": "ScopeSentry-Cyberspace mapping, subdomain enumeration, port scanning, sensitive information discovery, vulnerability scanning, distributed nodes",
+  "fork": true,
+  "nombre": "ScopeSentry"
+ },
+ "1469566963": {
+  "descripcion": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+  "fork": true,
+  "nombre": "freellmapi"
+ },
+ "1470894251": {
+  "cifras": {
+   "agentes": [
+    "2",
+    "5"
+   ],
+   "clases": [
+    "10",
+    "887"
+   ],
+   "fuentes": [
+    "15",
+    "4"
+   ],
+   "skills": [
+    "4"
+   ],
+   "ítems": [
+    "16386"
+   ]
+  },
+  "descripcion": "📚 Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+",
+  "fork": false,
+  "nombre": "learning-path-datasets",
+  "releases": 0,
+  "skills": 5,
+  "titulo": "📚 learning-path-datasets",
+  "ultima_release": "",
+  "ultimo_push": "2026-11-26",
+  "version": "0.2.0",
+  "web": ""
+ },
+ "1472416911": {
+  "descripcion": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+  "fork": true,
+  "nombre": "open-code-review"
+ },
+ "1473346628": {
+  "cifras": {
+   "clases": [
+    "8"
+   ],
+   "módulos": [
+    "26"
+   ],
+   "pruebas": [
+    "772"
+   ]
+  },
+  "descripcion": "🧪 Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos.",
+  "fork": false,
+  "nombre": "applied-data-analysis-and-assessment-lab",
+  "releases": 12,
+  "skills": 0,
+  "titulo": "Applied Data Analysis and Assessment Lab",
+  "ultima_release": "v0.10.0",
+  "ultimo_push": "2026-11-28",
+  "version": "0.11.0",
+  "web": "https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab/blob/main/docs/cuadernos.md"
+ },
+ "1473584186": {
+  "descripcion": "https://arxiv.org/abs/2606.28344. The end of web parsing. The beginning of scalable pixel-native search. link: https://pixelrag.ai/",
+  "fork": true,
+  "nombre": "PixelRAG"
+ },
+ "1474494809": {
+  "descripcion": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.",
+  "fork": true,
+  "nombre": "fast-anything"
+ },
+ "1474529505": {
+  "descripcion": "Apache JMeter open-source load testing tool for analyzing and measuring the performance of a variety of services",
+  "fork": true,
+  "nombre": "jmeter"
+ },
+ "1474532478": {
+  "descripcion": "Free universal database tool and SQL client",
+  "fork": true,
+  "nombre": "dbeaver"
+ },
+ "1480857484": {
+  "descripcion": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
+  "fork": true,
+  "nombre": "codex-security"
+ },
+ "1480993330": {
+  "descripcion": "CVE cache of the official CVE List in CVE JSON 5 format",
+  "fork": true,
+  "nombre": "cvelistV5"
+ },
+ "1483805314": {
+  "cifras": {
+   "bloques": [
+    "32"
+   ],
+   "clases": [
+    "391"
+   ],
+   "obras": [
+    "1000"
+   ],
+   "rutas": [
+    "25"
+   ]
+  },
+  "descripcion": "🎯 Programa abierto en español sobre selección de personas · 391 clases en 32 bloques y 8 etapas, con guía y mapa por bloque, 25 rutas por situación y rol, glosario y PDF · CV, entrevistas, evaluaciones, concursos públicos, derechos laborales en Chile, negociación, incorporación, diseño de selección e IA · sin revisión experta independiente",
+  "fork": false,
+  "nombre": "professional-recruitment-learning-path",
+  "releases": 0,
+  "skills": 1,
+  "titulo": "🎯 Professional Recruitment Learning Path",
+  "ultima_release": "",
+  "ultimo_push": "2026-12-07",
+  "version": "0.3.0",
+  "web": "https://vladimiracunadev-create.github.io/professional-recruitment-learning-path/"
+ },
+ "1487208550": {
+  "cifras": {
+   "pruebas": [
+    "31"
+   ]
+  },
+  "descripcion": "🧪 Sensor forense local para Chromebook: extensión Manifest V3 que mide presión de CPU, RAM y capacidad de discos, y declara en pantalla cada superficie que NO puede inspeccionar. Export JSON con huella SHA-256, panel ES/EN, 31 pruebas, cero dependencias y telemetría cero verificada en CI. No es un antivirus 🔒",
+  "fork": false,
+  "nombre": "rootcause-chromeos-inspector",
+  "releases": 1,
+  "skills": 0,
+  "titulo": "RootCause ChromeOS Inspector",
+  "ultima_release": "v0.1.0",
+  "ultimo_push": "2026-12-07",
+  "version": "0.1.0",
+  "web": "https://vladimiracunadev-create.github.io/rootcause-chromeos-inspector/"
+ },
+ "1487213856": {
+  "cifras": {
+   "pruebas": [
+    "37"
+   ]
+  },
+  "descripcion": "🐧 Sensor de diagnóstico de estación Linux en solo lectura que publica también lo que NO pudo mirar · v0.1.0 · 5 superficies, 3 reglas y 37 pruebas · veredicto unknown en vez de «normal» cuando no vio lo suficiente · evidencia JSON con contrato versionado · CLI + GUI Tk · sin red, sin privilegios ni dependencias · alfa, prerelease 🛡️",
+  "fork": false,
+  "nombre": "rootcause-linux-inspector",
+  "releases": 1,
+  "skills": 0,
+  "titulo": "RootCause Linux Inspector",
+  "ultima_release": "v0.1.0",
+  "ultimo_push": "2026-12-07",
+  "version": "0.1.0",
+  "web": "https://vladimiracunadev-create.github.io/rootcause-linux-inspector/"
+ },
+ "1487214541": {
+  "cifras": {},
+  "descripcion": "🗂️ Explorador de archivos de escritorio para Chromebook con Linux (Crostini) · v0.1.0 · interfaz estilo Windows 11: pestañas, barra de comandos, ruta por segmentos, 3 vistas y panel de detalles · Tauri 2 + Rust, sin Electron · nunca sobrescribe ni borra en permanente · .deb con checksum verificado en CI · validación en Chromebook pendiente 🪟🐧",
+  "fork": false,
+  "nombre": "chromeos-file-explorer",
+  "releases": 2,
+  "skills": 0,
+  "titulo": "ChromeOS File Explorer",
+  "ultima_release": "v0.1.1",
+  "ultimo_push": "2026-12-07",
+  "version": "0.1.1",
+  "web": "https://vladimiracunadev-create.github.io/chromeos-file-explorer/"
+ }
+}
