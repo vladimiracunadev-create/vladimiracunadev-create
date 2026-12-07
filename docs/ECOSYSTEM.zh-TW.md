@@ -17,6 +17,7 @@
 | [🔍 **RootCause Windows**](https://github.com/vladimiracunadev-create/rootcause-windows-inspector) | 網路安全法證:每一次異常的資源扭曲,都可能是威脅的第一個跡象. 先診斷,後干預 | 鏽🦀 ·ETW/WPR 電子資料交換系統 | **0.19.0 維基百科中的相關條目: 維基百科** · **16次釋出** · **5個版本**: 圖形介面·可移植·國家學習水平·電殼·VS 程式碼· [landing](https://vladimiracunadev-create.github.io/rootcause-windows-inspector/) |
 | [📱 **RootCause Mobile**](https://github.com/vladimiracunadev-create/rootcause-mobile-inspector) | 移動兄弟:一個法證感測器,將每個應用程式與自己進行比較,標出跟蹤器的旗子,並將所授予的許可與僅要求的許可分開。 | 小蝶 , 蝶 , 蝶 , 蝶 , 蝶 , 蝶·科特林語Name·輕取 | **以0.8.0計** ·可核查的Android APK·5種語言· **零遙測** · [landing](https://vladimiracunadev-create.github.io/rootcause-mobile-inspector/) |
 | [🍎 **RootCause macOS**](https://github.com/vladimiracunadev-create/rootcause-macos-inspector) | macOS 版 :`launchd`持續、守門、SIP、FileVault、XProtect、TCC許可權、簽名程序和網路鄰居——每個表面都對照已知的良好狀態檢查 | 鏽🦀 ·macOS 13+ 常規 | **單位:千分之一** ·首次釋出·阿帕奇-2.0 維基月球線上解說-阿帕奇-2.0· [landing](https://vladimiracunadev-create.github.io/rootcause-macos-inspector/) |
+| [🐧 **RootCause Linux**](https://github.com/vladimiracunadev-create/rootcause-linux-inspector) | Linux 工作站唯讀、單次快照（snapshot）診斷感測器：CPU、記憶體、根磁碟、可見行程數與網路計數器 · **3 條規則**：`cpu-pressure`、`memory-pressure`、`storage-pressure` · 宣告式涵蓋範圍：明確說明哪些面**無法**檢查 · **不**偵測持續化、檔案完整性或核心面 | 標準 Python · Tk · 零依賴 | **v0.1.0** · **alpha** 狀態：發布皆為 *prerelease* · **37 項測試** · CI 全綠，**6 個 job** · JSON 證據，附版本化契約 `schema_version 0.1` · CLI + GUI · 零網路 · 零權限 · 實機驗證待完成 · 無原生安裝包（沒有 `.deb`、AppImage 或二進位） · 產物未簽章 |
 | [🖥️ **RootCause Server**](https://github.com/vladimiracunadev-create/rootcause-server) | 伺服器兄弟關係:將沒有單一日誌所看到的東西聯絡起來——曝光的表面、訪問的嘗試、給予同一地址的會話、關鍵檔案完整性和感測器的沉默——並將其變成一個可操作的句子 | 鏽🦀 ·視窗·連結·macOS 系統 | **以0.2.0計** · **18 第 條**證據和記錄·從未單獨執行動作·本地控制檯, 不含網路依賴性· **目前尚未釋出** · [landing](https://vladimiracunadev-create.github.io/rootcause-server/) |
 | [🌐 **RootCause Web**](https://github.com/vladimiracunadev-create/rootcause-web-inspector) | 瀏覽器法證感測器: cookie, 電子郵件會話, 擴充套件, 下載, 許可權, 以及模模擬實視窗的頁面 | Java 指令碼·MV3 擴充套件 | **以0.2.0計** ·目前尚未釋出·面板開口`127.0.0.1` ·零依賴關係·在 CI 中驗證的零遙測· [landing](https://vladimiracunadev-create.github.io/rootcause-web-inspector/) |
 | [₿ **RootCause Bitcoin Defense**](https://github.com/vladimiracunadev-create/rootcause-bitcoin-defense) | 僅監視Bitcoin監管的辯護:盤點每把鑰匙的來源,用公佈的警告進行交叉核對,用證據解釋根源 | Java 指令碼·視窗應用程式·本地面板 | **維基月球0.3.0** · **2次釋出** ·零依賴關係·永遠不要要求種子·已核實的 CI· [landing](https://vladimiracunadev-create.github.io/rootcause-bitcoin-defense/) |
@@ -76,7 +77,7 @@
 
 ## 📚完成技術課程
 
-西班牙語序列程式,每個儲存器都宣告狀態和範圍. 22個方案加起來是:**22 915個班級**,計算為[a workflow](../.github/workflows/stats.yml),從真正的暫存器結構或暫存器中宣告的可核查源;徽章每週重新整理一次,不由手寫.
+西班牙語序列程式,每個儲存器都宣告狀態和範圍. 22個方案加起來是:**23 884個班級**,計算為[a workflow](../.github/workflows/stats.yml),從真正的暫存器結構或暫存器中宣告的可核查源;徽章每週重新整理一次,不由手寫.
 
 🧭 [**Lifelong Learning Ecosystem**](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem)是一個聯邦指南針,透過視覺地圖和影象圖連線6個地區的30個真實路徑[accessible offline portal](https://vladimiracunadev-create.github.io/lifelong-learning-ecosystem/);不計為附加程式。
 
@@ -89,7 +90,7 @@
 | [📈 **Marketing, Sales, and Growth**](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) | 336 | 24個部分,包括業務定義、計量單、可核查的參考書目和智利的監管背景· **千分之一.6.0 千分之一.** ·1.29M字數·17個基於角色的路徑· [site](https://vladimiracunadev-create.github.io/marketing-sales-growth-evolution-program/) |
 | [🏢 **Business Creation**](https://github.com/vladimiracunadev-create/modern-business-creation-program) | 336 | 在智利建立和經營一家真正的公司:從想法到成立、稅務當局、業務、危機和退出·360 個圖表·1 251個任期詞彙表·1 548頁手冊· [site](https://vladimiracunadev-create.github.io/modern-business-creation-program/) |
 | [🏛️ **Architecture and Built Environment**](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) | 840 | 84個編·60屆綜合會議·35道路徑·可追蹤來源·下行、離線閱讀器和 GitHub Pages· [site](https://vladimiracunadev-create.github.io/architecture-built-environment-learning-program/) |
-| [🇨🇱 **Chilean School Learning Path**](https://github.com/vladimiracunadev-create/chilean-school-learning-path) | 14,826 | 1至12年級· **4 156次綜合跨課程經驗** · **4 152個學習目標** ·聯剛特派團的訊息來源·尚未提出待決提案和尚未進行專門人力審查· [site](https://vladimiracunadev-create.github.io/chilean-school-learning-path/) |
+| [🇨🇱 **Chilean School Learning Path**](https://github.com/vladimiracunadev-create/chilean-school-learning-path) | 15,795 | 1至12年級· **4 156次綜合跨課程經驗** · **4 152個學習目標** ·聯剛特派團的訊息來源·尚未提出待決提案和尚未進行專門人力審查· [site](https://vladimiracunadev-create.github.io/chilean-school-learning-path/) |
 | [🧭 **Modern Software Engineering**](https://github.com/vladimiracunadev-create/modern-software-engineering-program) | 612 | 51個部分和8個階段·基礎 → 產品、建築、安全、DevOps、SRE、SPEC、AI和多代理系統·資料庫宣佈的編輯地位· [site](https://vladimiracunadev-create.github.io/modern-software-engineering-program/) |
 | [🎓 **Pedagogy and Learning Sciences**](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program) | 300 | 從一個人如何學習到如何培訓教師·25個部分· **每一類都宣告其證據狀態和限度** ·早期識字、比較方法、具體教育需要、共處、文化多樣性和國際證據·1 097個定期詞彙表、325個圖表和60個活動課堂庫·按角色分列的14個職業道路·LMS 可出口· **維基百科中的相關條目: 維基語錄連結:名人名言 - 分類** · [site](https://vladimiracunadev-create.github.io/education-pedagogy-learning-sciences-program/) |
 | [☁️ **Multi-Cloud**](https://github.com/vladimiracunadev-create/multi-cloud-engineering-program) | 288 | 自動取款機·阿蘇雷·GCP 常規·庫伯涅斯·地表·塞爾維亞·財務操作· **1 288小時** ·288個有JSON證據的實驗室·1 032個來源·2 884頁PDF手冊· [site](https://vladimiracunadev-create.github.io/multi-cloud-engineering-program/) |
@@ -115,7 +116,7 @@
 
 <a id="forks"></a>
 
-## 🍴 第三方專案的 fork (65)
+## 🍴 第三方專案的 fork (67)
 
 這些是保存在本帳號中的他人專案 fork。**它們不是我的原創作品**：功勞屬於原作者，不計入本檔案的任何數字，每則說明僅概述原專案自身的聲明，並不代表我提供支援、稽核或具備正式環境經驗。說明依據原專案 · 2026-11-09。
 
@@ -161,7 +162,7 @@
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | 原生整合 AI 的工作流自動化平臺：視覺化構建或自定義程式碼，400 多個整合 |
 | [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | 分析 Python、Node 或 Ruby 應用程式的效能，藉助編碼代理移植緩慢函式，並證明行為一致 |
 
-### 🛡️ 資安與軟體分析 (13)
+### 🛡️ 資安與軟體分析 (15)
 
 | Fork | 原專案 | 語言 | 簡介 |
 |---|---|---|---|
@@ -178,6 +179,8 @@
 | [**ScopeSentry**](https://github.com/vladimiracunadev-create/ScopeSentry) | [Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry) | Go | 網路空間測繪：子域名列舉、埠掃描、敏感資訊發現、漏洞掃描和分散式節點 |
 | [**open-code-review**](https://github.com/vladimiracunadev-create/open-code-review) | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | 混合式程式碼審查（阿里巴巴）：確定性流水線加上 LLM 代理，提供精確到行的評論 |
 | [**jmeter**](https://github.com/vladimiracunadev-create/jmeter) | [apache/jmeter](https://github.com/apache/jmeter) | Java | Apache JMeter：服務的負載測試與效能量測 |
+| [**codex-security**](https://github.com/vladimiracunadev-create/codex-security) | [openai/codex-security](https://github.com/openai/codex-security) | TypeScript | OpenAI 的 CLI 與 TypeScript SDK，用於發現、驗證與修補安全漏洞 |
+| [**cvelistV5**](https://github.com/vladimiracunadev-create/cvelistV5) | [CVEProject/cvelistV5](https://github.com/CVEProject/cvelistV5) | JSON | 官方 CVE 清單的快取，採用 CVE JSON 5 格式 |
 
 ### 🧠 AI 模型與基礎設施 (7)
 

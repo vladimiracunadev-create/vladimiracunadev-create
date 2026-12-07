@@ -15,14 +15,14 @@
 [![Curricula](https://img.shields.io/badge/curricula-22%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.tr.md#curricula)
 
 <!-- STATS:START -->
-[![Public repos](https://img.shields.io/badge/public%20repos-69-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Published releases](https://img.shields.io/badge/published%20releases-178-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![Public repos](https://img.shields.io/badge/public%20repos-73-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![Published releases](https://img.shields.io/badge/published%20releases-194-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ecosystem)
-[![Classes](https://img.shields.io/badge/curriculum%20classes-22915-3fb950?style=for-the-badge)](docs/ECOSYSTEM.tr.md#curricula)
-[![Forks received](https://img.shields.io/badge/forks%20received-3-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Third-party forks](https://img.shields.io/badge/third-party%20forks-65-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.tr.md#forks)
-[![Commits](https://img.shields.io/badge/commits-5144-238636?style=for-the-badge&logo=git)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![PRs](https://img.shields.io/badge/PRs-128-1f6feb?style=for-the-badge&logo=github)](https://github.com/pulls?q=author%3Avladimiracunadev-create+type%3Apr)
+[![Classes](https://img.shields.io/badge/curriculum%20classes-23884-3fb950?style=for-the-badge)](docs/ECOSYSTEM.tr.md#curricula)
+[![Forks received](https://img.shields.io/badge/forks%20received-4-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![Third-party forks](https://img.shields.io/badge/third-party%20forks-67-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.tr.md#forks)
+[![Commits](https://img.shields.io/badge/commits-5541-238636?style=for-the-badge&logo=git)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![PRs](https://img.shields.io/badge/PRs-150-1f6feb?style=for-the-badge&logo=github)](https://github.com/pulls?q=author%3Avladimiracunadev-create+type%3Apr)
 [![Issues](https://img.shields.io/badge/issues-14-d29922?style=for-the-badge&logo=github)](https://github.com/issues?q=author%3Avladimiracunadev-create+type%3Aissue)
 <!-- STATS:END -->
 
@@ -81,12 +81,12 @@ Bu “bir repo” değil: paylaşılan standartlarla bir ekosistemdir.
 | 🧪 **Test kapsamı** | GabySQL**850 test testleri**+ söndürücü**503.8M sorguları**(0 Panik)·Empresa Operativa Chile**230 Test testleri** ·Automa**150 pytest** ·multi-OS CI |
 | 🤖 **Production-grade agents** | LangGraph RealWorld **25/25 operational backends** (cases 01–25, 100% coverage) · Operational AI Agents **23 agents** with **69 deterministic evals** |
 | 🔗 **Polyglot integration** | **20 cases** sender→n8n→receiver —**19 operational**, individually audited with Docker— · **18+ DB engines** · **20+ containers** · 11 patterns |
-| 📦 **Distribution** | **178 releases** across an ecosystem of **69 owned public repositories** · installers and artifacts `.exe` · `.msi` · `.dmg` · `.apk` with checksums and build evidence; commercial/store signatures in progress where applicable |
+| 📦 **Distribution** | **194 releases** across an ecosystem of **73 owned public repositories** · installers and artifacts `.exe` · `.msi` · `.dmg` · `.apk` with checksums and build evidence; commercial/store signatures in progress where applicable |
 | 🛡️ **Tedarik zinciri** | KodQL·Semgrep·Bandit·Trivy·Grype·Gitleaks·TruffleHog·CycloneDX SBOM·Scorecard |
-| 📚 **Curricula** | **22,915 classes** verifiable across 22 programs, counted by [a workflow](.github/workflows/stats.yml) from real repository structure or a verifiable source declared in the repository —not written by hand— · every program declares its editorial status and limitations |
+| 📚 **Curricula** | **23,884 classes** verifiable across 22 programs, counted by [a workflow](.github/workflows/stats.yml) from real repository structure or a verifiable source declared in the repository —not written by hand— · every program declares its editorial status and limitations |
 | 🌐 **Portföy Portföyü** | Yükleme edilebilir PWA· **22 dil dili** · **154 PDFs**Boru hattı tarafından üretilen·CV Data API·Capacitor Android·Lighthouse 100 |
 | 🔒 **Telemetri** | Adli ürünler ve Empresa Operativa Chile'de Sıfır telemetri - her binada doğrulandı (no Android`INTERNET`İzin) |
-| 🌐 **Yayınlanmış siteleri** | **58 GitHub Pages siteleri**-57 iniş, bir ürün, program veya ekosistem navigator, artı portföy - her biri kendi depolarından dağıtıldı·58 kişi HTTP ile doğrulandı`200` |
+| 🌐 **Yayınlanmış siteleri** | **60 GitHub Pages siteleri**-59 iniş, bir ürün, program veya ekosistem navigator, artı portföy - her biri kendi depolarından dağıtıldı·60 kişi HTTP ile doğrulandı`200` |
 
 <a id="stack"></a>
 
@@ -136,12 +136,12 @@ Herkese açık depolarda tespit edilen teknolojiler (manifestolar, bağımlılı
 
 Profilin uygulamalı işleri ayrı bir belgede yer alır: indirilip kurulan yazılımlar, mühendislik laboratuvarları, uygulamalı yapay zekâ, eksiksiz teknik müfredatlar ve bilimsel hesaplama ile hesaptaki üçüncü taraf projelerin her bir fork'unun açıklaması.
 
-- 📦 [**Gerçek Dağıtım ile Ürünler**](docs/ECOSYSTEM.tr.md#products) (24)
+- 📦 [**Gerçek Dağıtım ile Ürünler**](docs/ECOSYSTEM.tr.md#products) (25)
 - 🧪 [**Mühendislik Laboratuvarları**](docs/ECOSYSTEM.tr.md#labs) (12)
 - 🤖 [**Uygulamalı yapay zekâ**](docs/ECOSYSTEM.tr.md#ai) (7)
 - 📚 [**Eksiksiz teknik müfredatlar**](docs/ECOSYSTEM.tr.md#curricula) (22)
 - 🔬 [**Bilimsel Bilgi**](docs/ECOSYSTEM.tr.md#science) (1)
-- 🍴 [**Üçüncü taraf projelerin fork'ları**](docs/ECOSYSTEM.tr.md#forks) (65)
+- 🍴 [**Üçüncü taraf projelerin fork'ları**](docs/ECOSYSTEM.tr.md#forks) (67)
 
 👉 **[Ekosistemin tamamını gör](docs/ECOSYSTEM.tr.md)** · [🍴 Üçüncü taraf projelerin fork'ları](docs/ECOSYSTEM.tr.md#forks)
 
@@ -155,7 +155,7 @@ Profilin uygulamalı işleri ayrı bir belgede yer alır: indirilip kurulan yaz�
 - **Dürüst statü hakkında**– bir repo yeniden adlandırılmıştı (`Multisimulador` → `machine-operator-program`Henüz mevcut olmayan umut verici yazılımlardan kaçınmak.
 - **İşaretler sinyalleridir, kanıt değil**Her bir repo da aynı zamanda ilan eder**Ne yapmaz**.
 - **Model outward** — the domain is designed first; the interface is a projection.
-- **Dış çalışma dışsal olarak ilan edilir** — üçüncü taraf projelerin [65 fork'u](docs/ECOSYSTEM.tr.md#forks) tek tek açıklanır ve bu profildeki tüm kendi eser rakamlarının dışında kalır.
+- **Dış çalışma dışsal olarak ilan edilir** — üçüncü taraf projelerin [67 fork'u](docs/ECOSYSTEM.tr.md#forks) tek tek açıklanır ve bu profildeki tüm kendi eser rakamlarının dışında kalır.
 
 <a id="hackathon"></a>
 
@@ -207,6 +207,6 @@ Profilin uygulamalı işleri ayrı bir belgede yer alır: indirilip kurulan yaz�
 [🛡️ Security](SECURITY.tr.md) ·
 [⚖️ Code of Conduct](CODE_OF_CONDUCT.tr.md)
 
-<sub>README, herkese açık depoların doğrulanabilir durumuyla eşitlenmiştir —rakamlar ve değişiklikler API üzerinden okunur— · son doğrulama: <!-- VERIFIED:START -->2026-11-30<!-- VERIFIED:END -->.</sub>
+<sub>README, herkese açık depoların doğrulanabilir durumuyla eşitlenmiştir —rakamlar ve değişiklikler API üzerinden okunur— · son doğrulama: <!-- VERIFIED:START -->2026-12-07<!-- VERIFIED:END -->.</sub>
 
 </div>

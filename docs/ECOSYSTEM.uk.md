@@ -17,6 +17,7 @@
 | [🔍 **RootCause Windows**](https://github.com/vladimiracunadev-create/rootcause-windows-inspector) | З питань кібербезпеки: кожен аномальний ресурс спотворення може бути першим ознакою загрози. Діагностика спочатку, переплетені пізніше | РУШ🦀 ·ETW/WPR | **в0.19.0** · **16 релізів** · **5 видань**: Інтерфейс·Портфоліо·КЛІ·ЕнергоШелл·Код ВС· [landing](https://vladimiracunadev-create.github.io/rootcause-windows-inspector/) |
 | [📱 **RootCause Mobile**](https://github.com/vladimiracunadev-create/rootcause-mobile-inspector) | Мобільний зв'язок: судовий датчик, який порівняє кожну програму проти себе, прапори стебел, і окремі надані дозволи від затребаних | льодяник·Котлін·Сплав | **в0.8.0** ·версифікований Android APK·5 мов· **нульова телеметрія** · [landing](https://vladimiracunadev-create.github.io/rootcause-mobile-inspector/) |
 | [🍎 **RootCause macOS**](https://github.com/vladimiracunadev-create/rootcause-macos-inspector) | Видання macOS:`launchd`наполегливість, воротар, SIP, FileVault, XProtect, TCC дозволи, підписані процеси, а також мережеві сусіди — кожна поверхня, що перевіряється на відомий стан | РУШ🦀 ·ОСОБА 13+ | **v0.1.0** ·перший опублікований реліз·Ø2,0 мм· [landing](https://vladimiracunadev-create.github.io/rootcause-macos-inspector/) |
+| [🐧 **RootCause Linux**](https://github.com/vladimiracunadev-create/rootcause-linux-inspector) | Діагностичний сенсор робочої станції Linux: лише читання та одноразовий знімок (snapshot) — CPU, RAM, кореневий диск, кількість видимих процесів і сітьові лічильники · **3 правила**: `cpu-pressure`, `memory-pressure`, `storage-pressure` · заявлене покриття: прямо вказує, які поверхні перевірити **не** вдалося · **не** виявляє persistence, цілісність файлів чи поверхню ядра | Стандартний Python · Tk · нуль залежностей | **v0.1.0** · стан **альфа**: релізи публікуються як *prerelease* · **37 тестів** · зелений CI із **6 job** · JSON-доказ із версіонованим контрактом `schema_version 0.1` · CLI + GUI · нуль мережі · нуль привілеїв · перевірка на фізичних машинах очікується · немає нативних пакетів (ні `.deb`, ні AppImage, ні бінарника) · артефакти не підписані |
 | [🖥️ **RootCause Server**](https://github.com/vladimiracunadev-create/rootcause-server) | Серверний дроб: що не відображається один з одним, не видається поверхні, доступ-привід лопається, сеанс, надана цій же адресі, критичній цілісності файлів і сенсорної тиші, і перетворює його в одну послідовну вирок | РУШ🦀 ·укр·Електронний·ОБМЕЖЕНЬ | **до 1 2 3 4 5+** · **18 правил**з доказами та книжкою·не виконує дії на власній·локальна консоль без залежностей· **немає опублікованого релізу** · [landing](https://vladimiracunadev-create.github.io/rootcause-server/) |
 | [🌐 **RootCause Web**](https://github.com/vladimiracunadev-create/rootcause-web-inspector) | Браузера длясенсора: файли cookie, електронні сесії, розширення, завантаження, дозволи та сторінки, які імітують реальне вікно | Електронний документ·Розширення MV3 | **до 1 2 3 4 5+** ·немає опублікованого релізу·панель на`127.0.0.1` ·нульові залежності·нульова телеметрія перевірена на CI· [landing](https://vladimiracunadev-create.github.io/rootcause-web-inspector/) |
 | [₿ **RootCause Bitcoin Defense**](https://github.com/vladimiracunadev-create/rootcause-bitcoin-defense) | Переглядайте захист для Bitcoin утримується: запас кожного ключа, перехресні його з опублікованими попередженнями, і пояснюється першопричиною з доказами | Електронний документ·Додаток для Windows·локальна панель | **v0.3.0** · **2 релізи** ·нульові залежності·ніколи не просить насіння·перевірено на CI· [landing](https://vladimiracunadev-create.github.io/rootcause-bitcoin-defense/) |
@@ -76,7 +77,7 @@
 
 ## 📚Повний технічний навчальний план
 
-Напрями діяльності іспанської мови, з статусом та сферою, що засвідчує кожну репозиторію. 22 програми додано**22915 класи**, підрахунок[a workflow](../.github/workflows/stats.yml)з реальної структури репозиторій або в'єтнамського джерела, заявленого в репозиторію; значок освіжає щотижневий і не письмовий вручну.
+Напрями діяльності іспанської мови, з статусом та сферою, що засвідчує кожну репозиторію. 22 програми додано**23884 класи**, підрахунок[a workflow](../.github/workflows/stats.yml)з реальної структури репозиторій або в'єтнамського джерела, заявленого в репозиторію; значок освіжає щотижневий і не письмовий вручну.
 
 🧭 [**Lifelong Learning Ecosystem**](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem)- це федований компас, що поєднує 30 реальних шляхів через 6 зон через візуальні карти та[accessible offline portal](https://vladimiracunadev-create.github.io/lifelong-learning-ecosystem/); не підраховано як додаткова програма.
 
@@ -89,7 +90,7 @@
 | [📈 **Marketing, Sales, and Growth**](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) | 336 | 24 частини з оперативними визначеннями, міркуваннями, врізною бібліографії, та регулятивним контекстом Чиліан· **в1.6.0** ·1.29М слів·17 шляхів на основі ролі· [site](https://vladimiracunadev-create.github.io/marketing-sales-growth-evolution-program/) |
 | [🏢 **Business Creation**](https://github.com/vladimiracunadev-create/modern-business-creation-program) | 336 | Створіть і встановіть реальну компанію в Чилі: від ідеї до некорпорації, податкового органу, операцій, кризи та виходу·360 діаграм·1,251-терміновий глянцевий·1,548-сторінок керівництво· [site](https://vladimiracunadev-create.github.io/modern-business-creation-program/) |
 | [🏛️ **Architecture and Built Environment**](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) | 840 | 84 частини·60 інтегративних сеансів·35 доріжки·простежуються джерела·Відобразити, офлайн зчитувач, і GitHub Сторінки· [site](https://vladimiracunadev-create.github.io/architecture-built-environment-learning-program/) |
-| [🇨🇱 **Chilean School Learning Path**](https://github.com/vladimiracunadev-create/chilean-school-learning-path) | 14,826 | 1–12 рр.· **4,156 інтегрованих міжкурсників** · **4,152 цілі навчання** ·Джерела МІНЕДУ·не зажадає пропозицій та спеціалізованих рецензентів, які ще не завадили· [site](https://vladimiracunadev-create.github.io/chilean-school-learning-path/) |
+| [🇨🇱 **Chilean School Learning Path**](https://github.com/vladimiracunadev-create/chilean-school-learning-path) | 15,795 | 1–12 рр.· **4,156 інтегрованих міжкурсників** · **4,152 цілі навчання** ·Джерела МІНЕДУ·не зажадає пропозицій та спеціалізованих рецензентів, які ще не завадили· [site](https://vladimiracunadev-create.github.io/chilean-school-learning-path/) |
 | [🧭 **Modern Software Engineering**](https://github.com/vladimiracunadev-create/modern-software-engineering-program) | 612 | 51 частин і 8 етапів·Основи → продукт, архітектура, безпека, DevOps, SRE, SPEC, AI та багатоагентні системи·Редакційне становище, заявлене репозиторією· [site](https://vladimiracunadev-create.github.io/modern-software-engineering-program/) |
 | [🎓 **Pedagogy and Learning Sciences**](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program) | 300 | Як навчається людина, як навчаються викладачам·25 частин· **Кожен клас визначає стан доказів та ліміти** ·ранніх термінів, порівняльні методи, специфічні навчальні потреби, коексистенція, культурне різноманіття та міжнародні докази·1,097-терміновий глянцевий, 325 діаграми, і 60-активний класний банк·14 кар'єрних шляхів за роль·LMS-експортативний· **v2.1.0** · [site](https://vladimiracunadev-create.github.io/education-pedagogy-learning-sciences-program/) |
 | [☁️ **Multi-Cloud**](https://github.com/vladimiracunadev-create/multi-cloud-engineering-program) | 288 | АВС·верстка·ГП·Кубернети·Тераса·СКЛАД·фінолепс· **1 999 час** ·288 лабораторій з доказами JSON·1,032 простежованих джерел·2,884-сторінок PDF керівництво· [site](https://vladimiracunadev-create.github.io/multi-cloud-engineering-program/) |
@@ -115,7 +116,7 @@
 
 <a id="forks"></a>
 
-## 🍴 Форки сторонніх проєктів (65)
+## 🍴 Форки сторонніх проєктів (67)
 
 Це форки чужих проєктів, що зберігаються в цьому акаунті. **Це не моя власна робота**: заслуга належить їхнім першоавторам, вони не входять до жодної цифри цього профілю, а кожен опис переказує те, що заявляє вихідний проєкт, і не передбачає підтримки, аудиту чи власного виробничого досвіду. Описи за вихідним проєктом · 2026-11-09.
 
@@ -161,7 +162,7 @@
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | Платформа автоматизації робочих процесів із вбудованим ШІ: візуальне створення або власний код, понад 400 інтеграцій |
 | [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | Профілює застосунки на Python, Node чи Ruby, переносить повільні функції за допомогою кодового агента й доводить, що поведінка не змінилася |
 
-### 🛡️ Безпека та аналіз ПЗ (13)
+### 🛡️ Безпека та аналіз ПЗ (15)
 
 | Форк | Вихідний проєкт | Мова | Що це |
 |---|---|---|---|
@@ -178,6 +179,8 @@
 | [**ScopeSentry**](https://github.com/vladimiracunadev-create/ScopeSentry) | [Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry) | Go | Картографування кіберпростору: перебір піддоменів, сканування портів, пошук чутливої інформації, сканування вразливостей і розподілені вузли |
 | [**open-code-review**](https://github.com/vladimiracunadev-create/open-code-review) | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | Гібридне рев’ю коду (Alibaba): детерміновані конвеєри та LLM-агент, з точними порядковими коментарями |
 | [**jmeter**](https://github.com/vladimiracunadev-create/jmeter) | [apache/jmeter](https://github.com/apache/jmeter) | Java | Apache JMeter: навантажувальне тестування та вимірювання продуктивності сервісів |
+| [**codex-security**](https://github.com/vladimiracunadev-create/codex-security) | [openai/codex-security](https://github.com/openai/codex-security) | TypeScript | CLI та TypeScript SDK від OpenAI для пошуку, перевірки та усунення уразливостей |
+| [**cvelistV5**](https://github.com/vladimiracunadev-create/cvelistV5) | [CVEProject/cvelistV5](https://github.com/CVEProject/cvelistV5) | JSON | Кеш офіційного списку CVE у форматі CVE JSON 5 |
 
 ### 🧠 Моделі ШІ та інфраструктура (7)
 

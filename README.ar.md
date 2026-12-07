@@ -15,14 +15,14 @@
 [![Curricula](https://img.shields.io/badge/curricula-22%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.ar.md#curricula)
 
 <!-- STATS:START -->
-[![Public repos](https://img.shields.io/badge/public%20repos-69-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Published releases](https://img.shields.io/badge/published%20releases-178-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![Public repos](https://img.shields.io/badge/public%20repos-73-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![Published releases](https://img.shields.io/badge/published%20releases-194-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ecosystem)
-[![Classes](https://img.shields.io/badge/curriculum%20classes-22915-3fb950?style=for-the-badge)](docs/ECOSYSTEM.ar.md#curricula)
-[![Forks received](https://img.shields.io/badge/forks%20received-3-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Third-party forks](https://img.shields.io/badge/third-party%20forks-65-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.ar.md#forks)
-[![Commits](https://img.shields.io/badge/commits-5144-238636?style=for-the-badge&logo=git)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![PRs](https://img.shields.io/badge/PRs-128-1f6feb?style=for-the-badge&logo=github)](https://github.com/pulls?q=author%3Avladimiracunadev-create+type%3Apr)
+[![Classes](https://img.shields.io/badge/curriculum%20classes-23884-3fb950?style=for-the-badge)](docs/ECOSYSTEM.ar.md#curricula)
+[![Forks received](https://img.shields.io/badge/forks%20received-4-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![Third-party forks](https://img.shields.io/badge/third-party%20forks-67-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.ar.md#forks)
+[![Commits](https://img.shields.io/badge/commits-5541-238636?style=for-the-badge&logo=git)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![PRs](https://img.shields.io/badge/PRs-150-1f6feb?style=for-the-badge&logo=github)](https://github.com/pulls?q=author%3Avladimiracunadev-create+type%3Apr)
 [![Issues](https://img.shields.io/badge/issues-14-d29922?style=for-the-badge&logo=github)](https://github.com/issues?q=author%3Avladimiracunadev-create+type%3Aissue)
 <!-- STATS:END -->
 
@@ -81,12 +81,12 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 | 🧪 **التغطية بالاختبارات** | GabySQL**850 اختبارا**"و تذمر"**503.8M queries**(0 ذعر)·Empresa Operativa Chile**230 اختبارا** ·Automa**150 باوند** ·منظمة العفو الدولية المتعددة الأطراف |
 | 🤖 **Production-grade agents** | LangGraph RealWorld **25/25 operational backends** (cases 01–25, 100% coverage) · Operational AI Agents **23 agents** with **69 deterministic evals** |
 | 🔗 **الاندماج في المجتمع المحلي** | **20 حالة**مرسل**19 تشغيلية**"مراجعة بشكل فردي مع "دوكر· **18+ محركات ثنائي الفينيل متعدد البروم** · **20+ حاويات** ·11 نمطا |
-| 📦 **التوزيع** | **178 بلاغا**عبر نظام إيكولوجي**69 مستودعاً عمومياً** ·المثبتات والقطع الأثرية`.exe` · `.msi` · `.dmg` · `.apk`مع إجراء فحصات وإثباتات؛ وتوقيعات تجارية/موقعة جارية حيثما ينطبق ذلك |
+| 📦 **التوزيع** | **194 بلاغا**عبر نظام إيكولوجي**73 مستودعاً عمومياً** ·المثبتات والقطع الأثرية`.exe` · `.msi` · `.dmg` · `.apk`مع إجراء فحصات وإثباتات؛ وتوقيعات تجارية/موقعة جارية حيثما ينطبق ذلك |
 | 🛡️ **سلسلة الإمداد** | CodeQL·Semgrep·Bandit·Trivy·Grype·Gitleaks·TruffleHog·CycloneDX SBOM·بطاقة الإسكوار |
-| 📚 **المناهج** | **22,915 فصلا**يمكن التحقق منها عبر 22 برنامجاً، حسب ما يُحسب[a workflow](.github/workflows/stats.yml)من هيكل المستودع الحقيقي أو مصدر قابل للتحقق معلن في المستودع - غير مكتوب باليد -·كل برنامج يعلن عن مركزه التحريري ومحدوديةه |
+| 📚 **المناهج** | **23,884 فصلا**يمكن التحقق منها عبر 22 برنامجاً، حسب ما يُحسب[a workflow](.github/workflows/stats.yml)من هيكل المستودع الحقيقي أو مصدر قابل للتحقق معلن في المستودع - غير مكتوب باليد -·كل برنامج يعلن عن مركزه التحريري ومحدوديةه |
 | 🌐 **Portfolio** | PWA غير القابلة للتركيب· **22 لغات** · **154 PDFs**منشأ خط أنابيب·CV Data API·Capacitor Android·Lighthouse 100 |
 | 🔒 **التلف** | عدم إجراء أي قياس عن بعد في منتجات الطب الشرعي والإمبريسا أوبيراتيفا شيلي - تحقق من كل بناء (لا أندرويد)`INTERNET`إذن) |
-| 🌐 **المواقع المنشورة** | **58 موقعاً لصفحة جيب**- 57 هبوطاً، واحد لكل منتج أو برنامج أو ملاح للنظم الإيكولوجية، بالإضافة إلى حافظة كل منها من مستودعها الخاص·جميع الـ 58 تم التحقق منها`200` |
+| 🌐 **المواقع المنشورة** | **60 موقعاً لصفحة جيب**- 59 هبوطاً، واحد لكل منتج أو برنامج أو ملاح للنظم الإيكولوجية، بالإضافة إلى حافظة كل منها من مستودعها الخاص·جميع الـ 60 تم التحقق منها`200` |
 
 <a id="stack"></a>
 
@@ -136,12 +136,12 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 العمل التطبيقي لهذا الملف الشخصي موجود في وثيقة مستقلة: برمجيات تُنزَّل وتُثبَّت، ومختبرات هندسية، وذكاء اصطناعي تطبيقي، ومناهج تقنية كاملة، وحوسبة علمية، إضافةً إلى وصف كل fork لمشاريع الأطراف الثالثة الموجودة في الحساب.
 
-- 📦 [**المنتجات ذات التوزيع الحقيقي**](docs/ECOSYSTEM.ar.md#products) (24)
+- 📦 [**المنتجات ذات التوزيع الحقيقي**](docs/ECOSYSTEM.ar.md#products) (25)
 - 🧪 [**المختبرات الهندسية**](docs/ECOSYSTEM.ar.md#labs) (12)
 - 🤖 [**الذكاء الاصطناعي التطبيقي**](docs/ECOSYSTEM.ar.md#ai) (7)
 - 📚 [**المناهج التقنية الكاملة**](docs/ECOSYSTEM.ar.md#curricula) (22)
 - 🔬 [**الحوسبة العلمية**](docs/ECOSYSTEM.ar.md#science) (1)
-- 🍴 [**forks لمشاريع أطراف ثالثة**](docs/ECOSYSTEM.ar.md#forks) (65)
+- 🍴 [**forks لمشاريع أطراف ثالثة**](docs/ECOSYSTEM.ar.md#forks) (67)
 
 👉 **[عرض المنظومة كاملة](docs/ECOSYSTEM.ar.md)** · [🍴 forks لمشاريع أطراف ثالثة](docs/ECOSYSTEM.ar.md#forks)
 
@@ -155,7 +155,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 - **الصدق بشأن المركز**- أعيد تسمية إعادة واحدة )أ(`Multisimulador` → `machine-operator-program`() تجنب البرمجيات الواعدة التي لا توجد بعد.
 - **(بادجز) هي إشارات، وليس دليلاً**- كل مذكرة أيضا تعلن**ما لا يفعله**.
 - **النموذج الخارجي**- تم تصميم المجال أولا؛ والواجهة هي إسقاط.
-- **يُعلن عن العمل الخارجي كعمل خارجي** — توصف [65 fork](docs/ECOSYSTEM.ar.md#forks) لمشاريع الأطراف الثالثة واحداً واحداً وتبقى خارج جميع أرقام الأعمال الخاصة في هذا الملف.
+- **يُعلن عن العمل الخارجي كعمل خارجي** — توصف [67 fork](docs/ECOSYSTEM.ar.md#forks) لمشاريع الأطراف الثالثة واحداً واحداً وتبقى خارج جميع أرقام الأعمال الخاصة في هذا الملف.
 
 <a id="hackathon"></a>
 
@@ -207,6 +207,6 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 [🛡️ Security](SECURITY.ar.md) ·
 [⚖️ Code of Conduct](CODE_OF_CONDUCT.ar.md)
 
-<sub>README متزامن مع الحالة القابلة للتحقق للمستودعات العامة —الأرقام والتغييرات تُقرأ عبر واجهة API— · آخر تحقق: <!-- VERIFIED:START -->2026-11-30<!-- VERIFIED:END -->.</sub>
+<sub>README متزامن مع الحالة القابلة للتحقق للمستودعات العامة —الأرقام والتغييرات تُقرأ عبر واجهة API— · آخر تحقق: <!-- VERIFIED:START -->2026-12-07<!-- VERIFIED:END -->.</sub>
 
 </div>

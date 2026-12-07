@@ -15,14 +15,14 @@
 [![Curricula](https://img.shields.io/badge/curricula-22%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.de.md#curricula)
 
 <!-- STATS:START -->
-[![Public repos](https://img.shields.io/badge/public%20repos-69-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Published releases](https://img.shields.io/badge/published%20releases-178-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![Public repos](https://img.shields.io/badge/public%20repos-73-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![Published releases](https://img.shields.io/badge/published%20releases-194-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ecosystem)
-[![Classes](https://img.shields.io/badge/curriculum%20classes-22915-3fb950?style=for-the-badge)](docs/ECOSYSTEM.de.md#curricula)
-[![Forks received](https://img.shields.io/badge/forks%20received-3-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Third-party forks](https://img.shields.io/badge/third-party%20forks-65-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.de.md#forks)
-[![Commits](https://img.shields.io/badge/commits-5144-238636?style=for-the-badge&logo=git)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![PRs](https://img.shields.io/badge/PRs-128-1f6feb?style=for-the-badge&logo=github)](https://github.com/pulls?q=author%3Avladimiracunadev-create+type%3Apr)
+[![Classes](https://img.shields.io/badge/curriculum%20classes-23884-3fb950?style=for-the-badge)](docs/ECOSYSTEM.de.md#curricula)
+[![Forks received](https://img.shields.io/badge/forks%20received-4-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![Third-party forks](https://img.shields.io/badge/third-party%20forks-67-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.de.md#forks)
+[![Commits](https://img.shields.io/badge/commits-5541-238636?style=for-the-badge&logo=git)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![PRs](https://img.shields.io/badge/PRs-150-1f6feb?style=for-the-badge&logo=github)](https://github.com/pulls?q=author%3Avladimiracunadev-create+type%3Apr)
 [![Issues](https://img.shields.io/badge/issues-14-d29922?style=for-the-badge&logo=github)](https://github.com/issues?q=author%3Avladimiracunadev-create+type%3Aissue)
 <!-- STATS:END -->
 
@@ -81,12 +81,12 @@ Dies ist kein „One Repo: Es ist ein Ökosystem mit gemeinsamen Standards.
 | 🧪 **Testabdeckung** | GabySQL**850 Prüfungen**+ Fuzzing over**503,8 Mio. Abfragen**(0 Paniken)·Empresa Operativa Chile**230 Prüfungen** ·Automa**150 pytest** ·Mehrfach-OS-KI |
 | 🤖 **Mittel zur Herstellung** | LangGraph RealWorld**25/25 operative Backends**(Fälle 01-25, 100% Abdeckung)·Operationelle KI-Agenten**23 Agenten**mit**69 deterministische Evals** |
 | 🔗 **Polyglotte** | **20 Fälle**Sender → n8n → Empfänger —**19 Einsatzkräfte**, einzeln mit Docker auditiert -· **18+ DB-Motoren** · **20+ Container** ·11 Muster |
-| 📦 **Verteilung** | **178 Releases**In einem Ökosystem von**69 im Eigentum stehende öffentliche Datenspeicher** ·Installateure und Artefakte`.exe` · `.msi` · `.dmg` · `.apk`mit Prüfsummen und Baunachweisen; ggf. laufende Signaturen von Geschäfts-/Ladengeschäften |
+| 📦 **Verteilung** | **194 Releases**In einem Ökosystem von**73 im Eigentum stehende öffentliche Datenspeicher** ·Installateure und Artefakte`.exe` · `.msi` · `.dmg` · `.apk`mit Prüfsummen und Baunachweisen; ggf. laufende Signaturen von Geschäfts-/Ladengeschäften |
 | 🛡️ **Lieferkette** | CodeQL·Semgrep·Bandit·Triviolett·Grype·Gitleaks·TrüffelHog·CycloneDX SBOM·Scorecard |
-| 📚 **Curricula** | **22.915 Klassen**über 22 Programme nachprüfbar, gezählt nach[a workflow](.github/workflows/stats.yml)aus einer realen Repository-Struktur oder einer überprüfbaren Quelle, die im Repository deklariert ist – nicht von Hand geschrieben –·Jedes Programm erklärt seinen redaktionellen Status und seine Einschränkungen |
+| 📚 **Curricula** | **23.884 Klassen**über 22 Programme nachprüfbar, gezählt nach[a workflow](.github/workflows/stats.yml)aus einer realen Repository-Struktur oder einer überprüfbaren Quelle, die im Repository deklariert ist – nicht von Hand geschrieben –·Jedes Programm erklärt seinen redaktionellen Status und seine Einschränkungen |
 | 🌐 **Portfolio** | Installierbare PWA· **22 Sprachen** · **154 PDFs**erzeugt durch Pipeline·CV Daten-API·Kondensator Android·Lighthouse 100 |
 | 🔒 **Telemetrie** | Null Telemetrie in forensischen Produkten und Empresa Operativa Chile - in jedem Build verifiziert (kein Android)`INTERNET`Erlaubnis |
-| 🌐 **Veröffentlichte Websites** | **58 GitHub Seiten**57 Landungen, eine pro Produkt, Programm oder Ökosystem-Navigator, plus das Portfolio - jede aus ihrem eigenen Repository bereitgestellt·alle 58 verifiziert mit HTTP`200` |
+| 🌐 **Veröffentlichte Websites** | **60 GitHub Seiten**59 Landungen, eine pro Produkt, Programm oder Ökosystem-Navigator, plus das Portfolio - jede aus ihrem eigenen Repository bereitgestellt·alle 60 verifiziert mit HTTP`200` |
 
 <a id="stack"></a>
 
@@ -136,12 +136,12 @@ In den öffentlichen Repositories erkannte Technologien (Manifeste, Abhängigkei
 
 Die praktische Arbeit des Profils steht in einem eigenen Dokument: Software zum Herunterladen und Installieren, Engineering-Labore, angewandte KI, vollständige technische Lehrpläne und wissenschaftliches Rechnen – dazu die Beschreibung jedes Forks von Drittprojekten im Konto.
 
-- 📦 [**Produkte mit realer Distribution**](docs/ECOSYSTEM.de.md#products) (24)
+- 📦 [**Produkte mit realer Distribution**](docs/ECOSYSTEM.de.md#products) (25)
 - 🧪 [**Technische Laboratorien**](docs/ECOSYSTEM.de.md#labs) (12)
 - 🤖 [**Angewandte KI**](docs/ECOSYSTEM.de.md#ai) (7)
 - 📚 [**Komplette technische Lehrpläne**](docs/ECOSYSTEM.de.md#curricula) (22)
 - 🔬 [**Wissenschaftliche Datenverarbeitung**](docs/ECOSYSTEM.de.md#science) (1)
-- 🍴 [**Forks von Drittprojekten**](docs/ECOSYSTEM.de.md#forks) (65)
+- 🍴 [**Forks von Drittprojekten**](docs/ECOSYSTEM.de.md#forks) (67)
 
 👉 **[Das vollständige Ökosystem ansehen](docs/ECOSYSTEM.de.md)** · [🍴 Forks von Drittprojekten](docs/ECOSYSTEM.de.md#forks)
 
@@ -155,7 +155,7 @@ Die praktische Arbeit des Profils steht in einem eigenen Dokument: Software zum 
 - **Ehrlichkeit über Status**Ein Repo wurde umbenannt ()`Multisimulador` → `machine-operator-program`) vielversprechende Software zu vermeiden, die noch nicht existiert.
 - **Abzeichen sind Signale, keine Beweise**Jedes Repo erklärt auch**Was er nicht tut**.
 - **Modell nach außen**- die Domäne wird zuerst entworfen; die Schnittstelle ist eine Projektion.
-- **Externe Arbeit wird als extern deklariert** — die [65 Forks](docs/ECOSYSTEM.de.md#forks) von Drittprojekten werden einzeln beschrieben und bleiben außerhalb aller Zahlen eigener Arbeit in diesem Profil.
+- **Externe Arbeit wird als extern deklariert** — die [67 Forks](docs/ECOSYSTEM.de.md#forks) von Drittprojekten werden einzeln beschrieben und bleiben außerhalb aller Zahlen eigener Arbeit in diesem Profil.
 
 <a id="hackathon"></a>
 
@@ -207,6 +207,6 @@ Meine Doppelausbildung —**Informatik-Ingenieurwesen + Betriebswirtschaft**— 
 [🛡️ Security](SECURITY.de.md) ·
 [⚖️ Code of Conduct](CODE_OF_CONDUCT.de.md)
 
-<sub>README synchronisiert mit dem überprüfbaren Zustand der öffentlichen Repositories —Zahlen und Änderungen werden über die API gelesen— · letzte Überprüfung: <!-- VERIFIED:START -->2026-11-30<!-- VERIFIED:END -->.</sub>
+<sub>README synchronisiert mit dem überprüfbaren Zustand der öffentlichen Repositories —Zahlen und Änderungen werden über die API gelesen— · letzte Überprüfung: <!-- VERIFIED:START -->2026-12-07<!-- VERIFIED:END -->.</sub>
 
 </div>

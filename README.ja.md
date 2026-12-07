@@ -15,14 +15,14 @@
 [![Curricula](https://img.shields.io/badge/curricula-22%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.ja.md#curricula)
 
 <!-- STATS:START -->
-[![Public repos](https://img.shields.io/badge/public%20repos-69-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Published releases](https://img.shields.io/badge/published%20releases-178-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![Public repos](https://img.shields.io/badge/public%20repos-73-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![Published releases](https://img.shields.io/badge/published%20releases-194-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ecosystem)
-[![Classes](https://img.shields.io/badge/curriculum%20classes-22915-3fb950?style=for-the-badge)](docs/ECOSYSTEM.ja.md#curricula)
-[![Forks received](https://img.shields.io/badge/forks%20received-3-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Third-party forks](https://img.shields.io/badge/third-party%20forks-65-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.ja.md#forks)
-[![Commits](https://img.shields.io/badge/commits-5144-238636?style=for-the-badge&logo=git)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![PRs](https://img.shields.io/badge/PRs-128-1f6feb?style=for-the-badge&logo=github)](https://github.com/pulls?q=author%3Avladimiracunadev-create+type%3Apr)
+[![Classes](https://img.shields.io/badge/curriculum%20classes-23884-3fb950?style=for-the-badge)](docs/ECOSYSTEM.ja.md#curricula)
+[![Forks received](https://img.shields.io/badge/forks%20received-4-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![Third-party forks](https://img.shields.io/badge/third-party%20forks-67-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.ja.md#forks)
+[![Commits](https://img.shields.io/badge/commits-5541-238636?style=for-the-badge&logo=git)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![PRs](https://img.shields.io/badge/PRs-150-1f6feb?style=for-the-badge&logo=github)](https://github.com/pulls?q=author%3Avladimiracunadev-create+type%3Apr)
 [![Issues](https://img.shields.io/badge/issues-14-d29922?style=for-the-badge&logo=github)](https://github.com/issues?q=author%3Avladimiracunadev-create+type%3Aissue)
 <!-- STATS:END -->
 
@@ -81,12 +81,12 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 | 🧪 **試験カバレッジ** | ガビーSQL**850 件のテスト**+ 上でのしゃべり**503.8M のクエリ**(0 パンク)·Empresa Operativa チリ**230 件のテスト** ·オートマチック**150 ピテスト** ·マルチOS CI |
 | 🤖 **生産等級の代理店** | LangGraph リアルワールド**25/25 操作バックエンド**(ケース 01–25、100% のカバレッジ)·運用AIエージェント**23 代理店**とりあえず**69 の決定的な楕円** |
 | 🔗 **Polyglotの統合** | **20件**sender→n8n→receiver — の**19 業務**, 個別にドッカーで監査· **18 + DBエンジン** · **20以上のコンテナ** ·11パターン |
-| 📦 **流通販売** | **178 リリース**生態系全体**69 所有の公共リポジトリ** ·インストーラーとアーティファクト`.exe` · `.msi` · `.dmg` · `.apk`チェックサムと証拠をビルドする; 商業/ストアのシグネチャは、該当する進行中の |
+| 📦 **流通販売** | **194 リリース**生態系全体**73 所有の公共リポジトリ** ·インストーラーとアーティファクト`.exe` · `.msi` · `.dmg` · `.apk`チェックサムと証拠をビルドする; 商業/ストアのシグネチャは、該当する進行中の |
 | 🛡️ **サプライチェーン** | コードQL·セルムレプ·バンドイト·トリビー·グリペ·ジトルク·トラッフルホッグ·CycloneDX SBOM(サイクロンDX SBOM)·スコアカード |
-| 📚 **カリキュラム** | **22,915 クラス**22プログラム全体で検証可能、カウント[a workflow](.github/workflows/stats.yml)リポジトリ構造やリポジトリで宣言された検証可能なソースから、手書きではなく、·すべてのプログラムが編集者の状態と制限を宣言します |
+| 📚 **カリキュラム** | **23,884 クラス**22プログラム全体で検証可能、カウント[a workflow](.github/workflows/stats.yml)リポジトリ構造やリポジトリで宣言された検証可能なソースから、手書きではなく、·すべてのプログラムが編集者の状態と制限を宣言します |
 | 🌐 **ポートフォリオ** | インストール可能なPWA· **22 の言語** · **PDF154枚**パイプラインによって生成される·CVデータAPI·コンデンサーのアンドロイド·灯台 100 |
 | 🔒 **テレメトリー** | フォレンジック製品とエンドレスバ・オペラティバ・チリのゼロテレメトリー — あらゆるビルドで検証 (Android なし)`INTERNET`許可) |
-| 🌐 **公開サイト** | **58 GitHub ページサイト**—57 のランディング、製品、プログラム、またはエコシステム・ナビゲーター、およびポートフォリオごとに1つ、それぞれが独自のリポジトリから展開·全て 58 検証済み HTTP で検証済み`200` |
+| 🌐 **公開サイト** | **60 GitHub ページサイト**—59 のランディング、製品、プログラム、またはエコシステム・ナビゲーター、およびポートフォリオごとに1つ、それぞれが独自のリポジトリから展開·全て 60 検証済み HTTP で検証済み`200` |
 
 <a id="stack"></a>
 
@@ -136,12 +136,12 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 このプロフィールの実践的な成果は独立したドキュメントにまとめています。ダウンロードしてインストールできるソフトウェア、エンジニアリングラボ、応用AI、完全な技術カリキュラム、科学計算に加え、アカウント内にあるサードパーティプロジェクトの各フォークの説明も含みます。
 
-- 📦 [**実質の配分を用いるプロダクト**](docs/ECOSYSTEM.ja.md#products) (24)
+- 📦 [**実質の配分を用いるプロダクト**](docs/ECOSYSTEM.ja.md#products) (25)
 - 🧪 [**エンジニアリング研究所**](docs/ECOSYSTEM.ja.md#labs) (12)
 - 🤖 [**応用AI**](docs/ECOSYSTEM.ja.md#ai) (7)
 - 📚 [**完全な技術的なカリキュラム**](docs/ECOSYSTEM.ja.md#curricula) (22)
 - 🔬 [**科学コンピューティング**](docs/ECOSYSTEM.ja.md#science) (1)
-- 🍴 [**サードパーティプロジェクトのフォーク**](docs/ECOSYSTEM.ja.md#forks) (65)
+- 🍴 [**サードパーティプロジェクトのフォーク**](docs/ECOSYSTEM.ja.md#forks) (67)
 
 👉 **[エコシステム全体を見る](docs/ECOSYSTEM.ja.md)** · [🍴 サードパーティプロジェクトのフォーク](docs/ECOSYSTEM.ja.md#forks)
 
@@ -155,7 +155,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 - **ステータスに関する正直**— 1つのリポジトリの名前を変更しました()`Multisimulador` → `machine-operator-program`) 未だに存在しない有望なソフトウェアを避けるため。
 - **バッジは、証拠ではなく、信号です**— 各リポジトリも宣言します**何をしない**.
 - **型式 出力**— ドメインは最初に設計され、インターフェイスは投影です。
-- **外部の作業は外部の作業として宣言されます** — サードパーティプロジェクトの[65件のフォーク](docs/ECOSYSTEM.ja.md#forks)は一つずつ説明し、このプロフィールの自作に関する数値には含めません。
+- **外部の作業は外部の作業として宣言されます** — サードパーティプロジェクトの[67件のフォーク](docs/ECOSYSTEM.ja.md#forks)は一つずつ説明し、このプロフィールの自作に関する数値には含めません。
 
 <a id="hackathon"></a>
 
@@ -207,6 +207,6 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 [🛡️ Security](SECURITY.ja.md) ·
 [⚖️ Code of Conduct](CODE_OF_CONDUCT.ja.md)
 
-<sub>README は公開リポジトリの検証可能な状態と同期しています —数値と変更は API 経由で取得— · 最終確認: <!-- VERIFIED:START -->2026-11-30<!-- VERIFIED:END -->。</sub>
+<sub>README は公開リポジトリの検証可能な状態と同期しています —数値と変更は API 経由で取得— · 最終確認: <!-- VERIFIED:START -->2026-12-07<!-- VERIFIED:END -->。</sub>
 
 </div>

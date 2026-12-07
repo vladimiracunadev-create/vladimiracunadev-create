@@ -17,6 +17,7 @@
 | [🔍 **RootCause Windows**](https://github.com/vladimiracunadev-create/rootcause-windows-inspector) | サイバーセキュリティフォレンジック: あらゆる異常リソースの歪みは、脅威の最初の兆候かもしれません。 診断 最初に、後で介入 | コース🦀 ·ETW/WPRの特長 | **...............................................................................................................................................................................................................................................................** · **16 リリース** · **5 エディション**: GUI の·ポータブル·おすすめ·パワーシェル·VSコード· [landing](https://vladimiracunadev-create.github.io/rootcause-windows-inspector/) |
 | [📱 **RootCause Mobile**](https://github.com/vladimiracunadev-create/rootcause-mobile-inspector) | モバイル・シブル:各アプリを単独と比較するフォレンジックセンサー、ストークウェアのフラグ、および与えられた権限を単に要求したものから分離する | フラッタ·コルテリン·Swift の | **..0 の .** ·検証可能なAndroid APK·5 の言語· **ゼロテレメトリー** · [landing](https://vladimiracunadev-create.github.io/rootcause-mobile-inspector/) |
 | [🍎 **RootCause macOS**](https://github.com/vladimiracunadev-create/rootcause-macos-inspector) | macOS edition: `launchd` persistence, Gatekeeper, SIP, FileVault, XProtect, TCC permissions, signed processes, and network neighbors — every surface checked against a known-good state | Rust 🦀 · macOS 13+ | **v0.1.0** · first published release · Apache-2.0 · [landing](https://vladimiracunadev-create.github.io/rootcause-macos-inspector/) |
+| [🐧 **RootCause Linux**](https://github.com/vladimiracunadev-create/rootcause-linux-inspector) | Linux ワークステーション向けの読み取り専用・単発スナップショット診断センサー:CPU、RAM、ルートディスク、可視プロセス数、ネットワークカウンター · **3 つのルール**:`cpu-pressure`、`memory-pressure`、`storage-pressure` · 宣言されたカバレッジ:検査**できなかった**面を明示する · 永続化、ファイル完全性、カーネル面は検出**しない** | 標準 Python · Tk · 依存ゼロ | **v0.1.0** · **アルファ**段階:リリースは *prerelease* として公開 · **37 テスト** · **6 ジョブ**の CI がグリーン · バージョン付き契約 `schema_version 0.1` の JSON 証跡 · CLI + GUI · ネットワークゼロ · 権限ゼロ · 実機での検証は未実施 · ネイティブパッケージなし(`.deb`、AppImage、バイナリのいずれもなし) · 成果物の署名なし |
 | [🖥️ **RootCause Server**](https://github.com/vladimiracunadev-create/rootcause-server) | サーバのシブル:単一のログが一緒に見ていないもの、露出された表面、アクセスアテンプトバースト、同じアドレス、重要なファイル完全性、センサーのサイレンスに付与されたセッションを相関し、それを1つの実用的な文に変える | コース🦀 ·ウィンドウズ·リリース·マックオース | **.2.0 の** · **18 ルール**証拠とランブック·自らの行動を決して実行しない·ウェブ依存関係のないローカルコンソール· **公開されていないリリースはまだありません** · [landing](https://vladimiracunadev-create.github.io/rootcause-server/) |
 | [🌐 **RootCause Web**](https://github.com/vladimiracunadev-create/rootcause-web-inspector) | ブラウザのフォレンジックセンサー:クッキー、メールセッション、拡張機能、ダウンロード、パーミッション、および実際のウィンドウを模倣するページ | コンテンツ·MV3 拡張子 | **.2.0 の** ·公開されていないリリースはまだありません·パネル`127.0.0.1` ·ゼロ依存関係·CIで検証されたゼロテレメトリー· [landing](https://vladimiracunadev-create.github.io/rootcause-web-inspector/) |
 | [₿ **RootCause Bitcoin Defense**](https://github.com/vladimiracunadev-create/rootcause-bitcoin-defense) | ビットコインの保管のための時計だけ防衛:各キーの起源を発明し、公開された警告でそれをクロスチェックし、証拠と根本的な原因を説明します | コンテンツ·Windowsアプリ·ローカル パネル | **.3.0 の** · **2 リリース** ·ゼロ依存関係·種子を要求しない·CIで検証· [landing](https://vladimiracunadev-create.github.io/rootcause-bitcoin-defense/) |
@@ -76,7 +77,7 @@
 
 ## 📚完全な技術的なカリキュラム
 
-スペイン語のシーケンシャルプログラム、各リポジトリで宣言されたステータスとスコープ。 22プログラムが最大で追加**22,915 クラス**, カウント[a workflow](../.github/workflows/stats.yml)リポジトリ構造やリポジトリで宣言された検証可能なソースから、バッジは週1回更新され、手元では書かれていません。
+スペイン語のシーケンシャルプログラム、各リポジトリで宣言されたステータスとスコープ。 22プログラムが最大で追加**23,884 クラス**, カウント[a workflow](../.github/workflows/stats.yml)リポジトリ構造やリポジトリで宣言された検証可能なソースから、バッジは週1回更新され、手元では書かれていません。
 
 🧭 [**Lifelong Learning Ecosystem**](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem)ビジュアルマップと6つの領域を横断して30の実パスを接続するフェデレーションコンパスです。[accessible offline portal](https://vladimiracunadev-create.github.io/lifelong-learning-ecosystem/); 追加プログラムとしてカウントされません。
 
@@ -89,7 +90,7 @@
 | [📈 **Marketing, Sales, and Growth**](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) | 336 | 運用定義、測定シート、検証可能なバイブリグラフィー、チリ規制のコンテキストを持つ24部品· **..6.0 の v1.6.0** ·1.29M の言葉·17 のロールベースのパス· [site](https://vladimiracunadev-create.github.io/marketing-sales-growth-evolution-program/) |
 | [🏢 **Business Creation**](https://github.com/vladimiracunadev-create/modern-business-creation-program) | 336 | チリの会社を創出し、運営する: 設立、税務当局、運用、危機、出退社を考え、·360 の図·1,251 用語集·1,548ページマニュアル· [site](https://vladimiracunadev-create.github.io/modern-business-creation-program/) |
 | [🏛️ **Architecture and Built Environment**](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) | 840 | 84 パーツ·60の統合セッション·35 パス·トレーサブルなソース·マークダウン、オフラインリーダー、GitHubページ· [site](https://vladimiracunadev-create.github.io/architecture-built-environment-learning-program/) |
-| [🇨🇱 **Chilean School Learning Path**](https://github.com/vladimiracunadev-create/chilean-school-learning-path) | 14,826 | グレード 1～12· **4,156 統合されたクロスカリキュラムの経験** · **4,152 学習目的** ·MINEDUC ソース·未完成の提案や専門的ヒューマンレビューはまだ終わらない· [site](https://vladimiracunadev-create.github.io/chilean-school-learning-path/) |
+| [🇨🇱 **Chilean School Learning Path**](https://github.com/vladimiracunadev-create/chilean-school-learning-path) | 15,795 | グレード 1～12· **4,156 統合されたクロスカリキュラムの経験** · **4,152 学習目的** ·MINEDUC ソース·未完成の提案や専門的ヒューマンレビューはまだ終わらない· [site](https://vladimiracunadev-create.github.io/chilean-school-learning-path/) |
 | [🧭 **Modern Software Engineering**](https://github.com/vladimiracunadev-create/modern-software-engineering-program) | 612 | 51 部・8 段·基礎 → 製品・アーキテクチャ・セキュリティ・デベロッパー・SRE・SPEC・AI・マルチエージェント・システム·リポジトリによって宣言される編集状態· [site](https://vladimiracunadev-create.github.io/modern-software-engineering-program/) |
 | [🎓 **Pedagogy and Learning Sciences**](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program) | 300 | 教師が訓練される方法を学ぶ人から·25 部· **各クラスは、証拠状態と限界を宣言します。** ·初期のリテラシー、比較方法、特定の教育ニーズ、共存性、文化的多様性、および国際的証拠·1,097 用語集、325 図、60 アクティビティの教室銀行·役割による14のキャリアパス·LMS エクスポート可能· **.1.0 の** · [site](https://vladimiracunadev-create.github.io/education-pedagogy-learning-sciences-program/) |
 | [☁️ **Multi-Cloud**](https://github.com/vladimiracunadev-create/multi-cloud-engineering-program) | 288 | AWS の·リファレンス·ギガシー·クーベルネ·テラフォーム·プレステージ·フィンオプス· **1,288時間** ·JSON 証拠による 288 件のラボ·1,032 個のトレースされたソース·2,884ページ PDFマニュアル· [site](https://vladimiracunadev-create.github.io/multi-cloud-engineering-program/) |
@@ -115,7 +116,7 @@
 
 <a id="forks"></a>
 
-## 🍴 サードパーティプロジェクトのフォーク (65)
+## 🍴 サードパーティプロジェクトのフォーク (67)
 
 このアカウントに保管している他者のプロジェクトのフォークです。**自作ではありません**。功績は元の作者にあり、このプロフィールのどの数値にも含めません。各説明は元プロジェクトが自ら宣言している内容の要約であり、サポート、監査、自身の本番運用経験を意味するものではありません。説明は元プロジェクトに基づく · 2026-11-09。
 
@@ -161,7 +162,7 @@
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | AI をネイティブに備えたワークフロー自動化プラットフォーム：ビジュアル構築または独自コード、400 以上の連携 |
 | [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | Python・Node・Ruby アプリをプロファイルし、遅い関数をコーディングエージェントで移植して、挙動が同じことを証明 |
 
-### 🛡️ セキュリティとソフトウェア解析 (13)
+### 🛡️ セキュリティとソフトウェア解析 (15)
 
 | フォーク | 元プロジェクト | 言語 | 概要 |
 |---|---|---|---|
@@ -178,6 +179,8 @@
 | [**ScopeSentry**](https://github.com/vladimiracunadev-create/ScopeSentry) | [Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry) | Go | サイバー空間のマッピング：サブドメイン列挙、ポートスキャン、機密情報の発見、脆弱性スキャン、分散ノード |
 | [**open-code-review**](https://github.com/vladimiracunadev-create/open-code-review) | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | ハイブリッド型コードレビュー（Alibaba）：決定的パイプラインと LLM エージェントによる行単位の的確なコメント |
 | [**jmeter**](https://github.com/vladimiracunadev-create/jmeter) | [apache/jmeter](https://github.com/apache/jmeter) | Java | Apache JMeter：サービスの負荷テストと性能測定 |
+| [**codex-security**](https://github.com/vladimiracunadev-create/codex-security) | [openai/codex-security](https://github.com/openai/codex-security) | TypeScript | 脆弱性の発見・検証・修正を行う OpenAI の CLI と TypeScript SDK |
+| [**cvelistV5**](https://github.com/vladimiracunadev-create/cvelistV5) | [CVEProject/cvelistV5](https://github.com/CVEProject/cvelistV5) | JSON | CVE JSON 5 形式による公式 CVE リストのキャッシュ |
 
 ### 🧠 AIモデルとインフラ (7)
 

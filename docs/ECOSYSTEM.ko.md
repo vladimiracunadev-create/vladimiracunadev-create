@@ -17,6 +17,7 @@
 | [🔍 **RootCause Windows**](https://github.com/vladimiracunadev-create/rootcause-windows-inspector) | Cybersecurity forensics: every anomalous resource distortion may be the first sign of a threat. Diagnose first, intervene later | Rust 🦀 · ETW/WPR | **v0.19.0** · **16 releases** · **5 editions**: GUI · Portable · CLI · PowerShell · VS Code · [landing](https://vladimiracunadev-create.github.io/rootcause-windows-inspector/) |
 | [📱 **RootCause Mobile**](https://github.com/vladimiracunadev-create/rootcause-mobile-inspector) | 모바일 사이블링: 자체에 대한 각 응용 프로그램을 비교하는 법의 센서, 플래그 스토커웨어, 그리고 별도의 권한은 단지 요청한 것들 | 팟캐스트·팟캐스트·퀵메뉴 | **0.0.0 다운로드** ·APK를 다운로드·5 개 언어· **0개의 telemetry** · [landing](https://vladimiracunadev-create.github.io/rootcause-mobile-inspector/) |
 | [🍎 **RootCause macOS**](https://github.com/vladimiracunadev-create/rootcause-macos-inspector) | macOS 판:`launchd`지속, Gatekeeper, SIP, FileVault, XProtect, TCC 권한, 서명 프로세스 및 네트워크 이웃 - 알려진 좋은 상태에 대해 모든 표면 검사 | 뚱 베어🦀 ·맥 OS 13+ | **₢ 킹** ·첫 번째 출판된 출시·아파치 2.0· [landing](https://vladimiracunadev-create.github.io/rootcause-macos-inspector/) |
+| [🐧 **RootCause Linux**](https://github.com/vladimiracunadev-create/rootcause-linux-inspector) | Linux 워크스테이션용 읽기 전용 단발 스냅샷 진단 센서: CPU, RAM, 루트 디스크, 보이는 프로세스 수, 네트워크 카운터 · **3개 규칙**: `cpu-pressure`, `memory-pressure`, `storage-pressure` · 선언된 커버리지: 검사할 수 **없었던** 표면을 명시 · 지속성, 파일 무결성, 커널 표면은 탐지하지 **않음** | 표준 Python · Tk · 의존성 제로 | **v0.1.0** · **알파** 상태: 릴리스는 *prerelease* 로 공개 · **37개 테스트** · **6개 job** 으로 CI 그린 · 버전이 지정된 계약 `schema_version 0.1` 의 JSON 증거 · CLI + GUI · 네트워크 제로 · 권한 제로 · 실물 장비 검증 대기 · 네이티브 패키지 없음(`.deb`, AppImage, 바이너리 모두 없음) · 아티팩트 서명 없음 |
 | [🖥️ **RootCause Server**](https://github.com/vladimiracunadev-create/rootcause-server) | 서버 sibling: 단일 로그가 함께 볼 수 없는 상관관계 - 노출된 표면, 액세스 권한 파열, 동일한 주소, 중요 파일 무결성 및 센서 침묵에 부여된 세션, 그리고 하나의 행동 가능한 문장으로 전환 | 뚱 베어🦀 ·윈도우·리눅스·맥 OS | **v0.2.0의** · **18 규칙**증거와 runbook으로·자신의 행동을 결코 실행하지·웹 의존성없이 로컬 콘솔· **아직 공개되지 않음** · [landing](https://vladimiracunadev-create.github.io/rootcause-server/) |
 | [🌐 **RootCause Web**](https://github.com/vladimiracunadev-create/rootcause-web-inspector) | Browser forensic sensor: cookies, email sessions, extensions, downloads, permissions, and pages that imitate a real window | JavaScript · MV3 extension | **v0.2.0** · no published release yet · panel on `127.0.0.1` · zero dependencies · zero telemetry verified in CI · [landing](https://vladimiracunadev-create.github.io/rootcause-web-inspector/) |
 | [₿ **RootCause Bitcoin Defense**](https://github.com/vladimiracunadev-create/rootcause-bitcoin-defense) | Watch-only defense for Bitcoin custody: inventories the origin of each key, cross-checks it with published warnings, and explains root cause with evidence | JavaScript · Windows app · local panel | **v0.3.0** · **2 releases** · zero dependencies · never asks for seeds · verified in CI · [landing](https://vladimiracunadev-create.github.io/rootcause-bitcoin-defense/) |
@@ -76,7 +77,7 @@
 
 ## 📚완전한 기술 교육과정
 
-스페인어의 순차적 프로그램, 상태 및 범위는 각 저장소에 의해 선언. 22개의 프로그램 추가**22,915 클래스**, 으로 계산[a workflow](../.github/workflows/stats.yml)실제 저장소 구조 또는 저장소에 선언 된 검증 가능한 소스에서; 배지는 매주 새로 고침하고 손으로 작성되지 않습니다.
+스페인어의 순차적 프로그램, 상태 및 범위는 각 저장소에 의해 선언. 22개의 프로그램 추가**23,884 클래스**, 으로 계산[a workflow](../.github/workflows/stats.yml)실제 저장소 구조 또는 저장소에 선언 된 검증 가능한 소스에서; 배지는 매주 새로 고침하고 손으로 작성되지 않습니다.
 
 🧭 [**Lifelong Learning Ecosystem**](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem) is a federated compass connecting 30 real paths across 6 areas through visual maps and an [accessible offline portal](https://vladimiracunadev-create.github.io/lifelong-learning-ecosystem/); it is not counted as an additional program.
 
@@ -89,7 +90,7 @@
 | [📈 **Marketing, Sales, and Growth**](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) | 336 | 운영 정의, 측정 시트, 검증 가능한 생물학적, 칠레 규제 상황에 24 부품· **0.0.0.0 다운로드** ·1.29M 단어·17개의 역할 기반 경로· [site](https://vladimiracunadev-create.github.io/marketing-sales-growth-evolution-program/) |
 | [🏢 **Business Creation**](https://github.com/vladimiracunadev-create/modern-business-creation-program) | 336 | 칠레에서 실제 회사를 만들고 운영합니다. 설립, 세금 기관, 운영, 위기 및 출구에 대한 아이디어에서·360도·1,251 용어 광택·1,548 페이지 설명서· [site](https://vladimiracunadev-create.github.io/modern-business-creation-program/) |
 | [🏛️ **Architecture and Built Environment**](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) | 840 | 84 부품·60개의 통합 세션·35 경로·추적 가능한 소스·Markdown, 오프라인 리더, GitHub 페이지· [site](https://vladimiracunadev-create.github.io/architecture-built-environment-learning-program/) |
-| [🇨🇱 **Chilean School Learning Path**](https://github.com/vladimiracunadev-create/chilean-school-learning-path) | 14,826 | 학년 1-12· **4,156 통합 크로스 컬리어** · **4,152 학습 목표** ·MINEDUC 소스·공개 제안 및 전문 인적 검토는 여전히 종료· [site](https://vladimiracunadev-create.github.io/chilean-school-learning-path/) |
+| [🇨🇱 **Chilean School Learning Path**](https://github.com/vladimiracunadev-create/chilean-school-learning-path) | 15,795 | 학년 1-12· **4,156 통합 크로스 컬리어** · **4,152 학습 목표** ·MINEDUC 소스·공개 제안 및 전문 인적 검토는 여전히 종료· [site](https://vladimiracunadev-create.github.io/chilean-school-learning-path/) |
 | [🧭 **Modern Software Engineering**](https://github.com/vladimiracunadev-create/modern-software-engineering-program) | 612 | 51 부품 및 8 단계·기초 → 제품, 건축, 안전, DevOps, SRE, SPEC, AI 및 다중 시약 체계·repository에 의해 선언 된 편집 상태· [site](https://vladimiracunadev-create.github.io/modern-software-engineering-program/) |
 | [🎓 **Pedagogy and Learning Sciences**](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program) | 300 | 선생님이 훈련하는 방법을 배우는 방법·25 부품· **각 클래스는 증거 국가와 한계를 선언합니다.** ·초기의 문학, 비교 방법, 특정 교육 요구, 협동, 문화 다양성, 국제 증거·1,097-term 광택, 325 다이어그램 및 60-activity 교실 은행·14 역할에 의한 경력 경로·LMS 호환· **₢ 킹** · [site](https://vladimiracunadev-create.github.io/education-pedagogy-learning-sciences-program/) |
 | [☁️ **Multi-Cloud**](https://github.com/vladimiracunadev-create/multi-cloud-engineering-program) | 288 | AWS 지원·는·GCP(주)·쿠버네티스·의 특징·₢ 킹·핀 핑· **1,288 시간** ·288 JSON 증거와 실험실·1,032 추적 소스·2,884 페이지 PDF 설명서· [site](https://vladimiracunadev-create.github.io/multi-cloud-engineering-program/) |
@@ -115,7 +116,7 @@
 
 <a id="forks"></a>
 
-## 🍴 제3자 프로젝트의 포크 (65)
+## 🍴 제3자 프로젝트의 포크 (67)
 
 이 계정에 보관된 타인 프로젝트의 포크입니다. **제 자체 작업물이 아닙니다**. 공로는 원저자에게 있으며, 이 프로필의 어떤 수치에도 포함되지 않고, 각 설명은 원 프로젝트가 스스로 밝힌 내용을 요약한 것으로 지원, 감사 또는 제 운영 경험을 뜻하지 않습니다. 설명은 원 프로젝트 기준 · 2026-11-09.
 
@@ -161,7 +162,7 @@
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | AI를 기본 탑재한 워크플로 자동화 플랫폼: 시각적 구성 또는 자체 코드, 400개 이상의 연동 |
 | [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | Python·Node·Ruby 애플리케이션을 프로파일링하고, 느린 함수를 코딩 에이전트로 이식한 뒤 동작이 같음을 증명 |
 
-### 🛡️ 보안 및 소프트웨어 분석 (13)
+### 🛡️ 보안 및 소프트웨어 분석 (15)
 
 | 포크 | 원 프로젝트 | 언어 | 설명 |
 |---|---|---|---|
@@ -178,6 +179,8 @@
 | [**ScopeSentry**](https://github.com/vladimiracunadev-create/ScopeSentry) | [Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry) | Go | 사이버 공간 매핑: 서브도메인 열거, 포트 스캔, 민감 정보 탐지, 취약점 스캔, 분산 노드 |
 | [**open-code-review**](https://github.com/vladimiracunadev-create/open-code-review) | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | 하이브리드 코드 리뷰(Alibaba): 결정적 파이프라인과 LLM 에이전트, 줄 단위의 정확한 코멘트 |
 | [**jmeter**](https://github.com/vladimiracunadev-create/jmeter) | [apache/jmeter](https://github.com/apache/jmeter) | Java | Apache JMeter: 서비스 부하 테스트와 성능 측정 |
+| [**codex-security**](https://github.com/vladimiracunadev-create/codex-security) | [openai/codex-security](https://github.com/openai/codex-security) | TypeScript | 보안 취약점을 찾고 검증하고 수정하는 OpenAI의 CLI와 TypeScript SDK |
+| [**cvelistV5**](https://github.com/vladimiracunadev-create/cvelistV5) | [CVEProject/cvelistV5](https://github.com/CVEProject/cvelistV5) | JSON | CVE JSON 5 형식의 공식 CVE 목록 캐시 |
 
 ### 🧠 AI 모델과 인프라 (7)
 

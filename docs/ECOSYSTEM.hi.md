@@ -17,6 +17,7 @@
 | [🔍 **RootCause Windows**](https://github.com/vladimiracunadev-create/rootcause-windows-inspector) | साइबर सुरक्षा फोरेंसिक: हर सर्वसम्मतिपूर्ण संसाधन विरूपण एक खतरे का पहला संकेत हो सकता है। पहले निदान, बाद में हस्तक्षेप | रुस्ट🦀 ·EETW/WPR | **v0.19.0** · **16 रिलीज़** · **5 संस्करण**A-GUI·पोर्टेबल·सी एल आई·पावरशेल·वीएस कोड· [landing](https://vladimiracunadev-create.github.io/rootcause-windows-inspector/) |
 | [📱 **RootCause Mobile**](https://github.com/vladimiracunadev-create/rootcause-mobile-inspector) | मोबाइल भाई-बहन: एक फोरेंसिक सेंसर जो प्रत्येक ऐप को अपने खिलाफ तुलना करता है, झंडे के तारेवेयर, और अलग-अलग अनुमतियों को केवल अनुरोधित लोगों से अलग करता है। | फ्लुटर·कोट्टलिन·स्विफ्ट | **v0.8.0** ·Android APK·5 भाषाओं· **शून्य टेलीमेट्री** · [landing](https://vladimiracunadev-create.github.io/rootcause-mobile-inspector/) |
 | [🍎 **RootCause macOS**](https://github.com/vladimiracunadev-create/rootcause-macos-inspector) | MacOS संस्करण:`launchd`दृढ़ता, गेटकीपर, एसआईपी, फ़ाइलवॉल्ट, एक्सप्रोटेक्ट, टीसीसी अनुमतियां, हस्ताक्षरित प्रक्रियाएं और नेटवर्क पड़ोसी - प्रत्येक सतह को एक ज्ञात-अच्छा राज्य के खिलाफ जांच की जाती है | रुस्ट🦀 ·MacOS 13+ | **v0.1.0** ·प्रथम प्रकाशित रिलीज़·अपाचे-2.0· [landing](https://vladimiracunadev-create.github.io/rootcause-macos-inspector/) |
+| [🐧 **RootCause Linux**](https://github.com/vladimiracunadev-create/rootcause-linux-inspector) | Linux वर्कस्टेशन का केवल-पढ़ने वाला, एक-बार का स्नैपशॉट डायग्नोस्टिक सेंसर: CPU, RAM, रूट डिस्क, दिखने वाली प्रक्रियाओं की गिनती और नेटवर्क काउंटर · **3 नियम**: `cpu-pressure`, `memory-pressure`, `storage-pressure` · घोषित कवरेज: स्पष्ट बताता है कि किन सतहों की जाँच **नहीं** कर सका · persistence, फ़ाइल अखंडता या कर्नेल सतह का पता **नहीं** लगाता | मानक Python · Tk · शून्य निर्भरता | **v0.1.0** · **अल्फा** स्थिति: रिलीज़ *prerelease* के रूप में प्रकाशित · **37 परीक्षण** · **6 job** के साथ हरी CI · संस्करणित अनुबंध `schema_version 0.1` वाला JSON प्रमाण · CLI + GUI · शून्य नेटवर्क · शून्य विशेषाधिकार · भौतिक मशीनों पर सत्यापन लंबित · कोई नेटिव पैकेज नहीं (`.deb`, AppImage या बाइनरी नहीं) · आर्टिफ़ैक्ट पर हस्ताक्षर नहीं |
 | [🖥️ **RootCause Server**](https://github.com/vladimiracunadev-create/rootcause-server) | The server sibling: correlates what no single log sees together — exposed surface, access-attempt bursts, a session granted to that same address, critical file integrity, and sensor silence — and turns it into one actionable sentence | Rust 🦀 · Windows · Linux · macOS | **v0.2.0** · **18 rules** with evidence and runbook · never executes actions on its own · local console without web dependencies · **no published release yet** · [landing](https://vladimiracunadev-create.github.io/rootcause-server/) |
 | [🌐 **RootCause Web**](https://github.com/vladimiracunadev-create/rootcause-web-inspector) | ब्राउज़र फोरेंसिक सेंसर: कुकीज़, ईमेल सत्र, एक्सटेंशन, डाउनलोड, अनुमतियां और पृष्ठ जो वास्तविक विंडो की नकल करते हैं | जावास्क्रिप्ट·MV3 एक्सटेंशन | **v0.2.0** ·अभी तक कोई प्रकाशित रिलीज़ नहीं·पैनल पर`127.0.0.1` ·शून्य निर्भरता·CI में सत्यापित शून्य टेलीमेट्री· [landing](https://vladimiracunadev-create.github.io/rootcause-web-inspector/) |
 | [₿ **RootCause Bitcoin Defense**](https://github.com/vladimiracunadev-create/rootcause-bitcoin-defense) | Watch-only defense for Bitcoin custody: inventories the origin of each key, cross-checks it with published warnings, and explains root cause with evidence | JavaScript · Windows app · local panel | **v0.3.0** · **2 releases** · zero dependencies · never asks for seeds · verified in CI · [landing](https://vladimiracunadev-create.github.io/rootcause-bitcoin-defense/) |
@@ -76,7 +77,7 @@
 
 ## 📚तकनीकी पाठ्यक्रम
 
-स्पेनिश में अनुक्रमिक कार्यक्रम, प्रत्येक भंडार द्वारा घोषित स्थिति और दायरे के साथ। 22 कार्यक्रम में शामिल हो गए**22,915 कक्षा**, द्वारा गिना[a workflow](../.github/workflows/stats.yml)वास्तविक भंडार संरचना या एक सत्यापन योग्य स्रोत से जो भंडार में घोषित किया गया है; बैज साप्ताहिक ताज़ा करता है और हाथ से नहीं लिखा जाता है।
+स्पेनिश में अनुक्रमिक कार्यक्रम, प्रत्येक भंडार द्वारा घोषित स्थिति और दायरे के साथ। 22 कार्यक्रम में शामिल हो गए**23,884 कक्षा**, द्वारा गिना[a workflow](../.github/workflows/stats.yml)वास्तविक भंडार संरचना या एक सत्यापन योग्य स्रोत से जो भंडार में घोषित किया गया है; बैज साप्ताहिक ताज़ा करता है और हाथ से नहीं लिखा जाता है।
 
 🧭 [**Lifelong Learning Ecosystem**](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem)दृश्य मानचित्रों और एक के माध्यम से 6 क्षेत्रों में 30 वास्तविक पथों को जोड़ने वाला एक federated कम्पास है[accessible offline portal](https://vladimiracunadev-create.github.io/lifelong-learning-ecosystem/)इसे अतिरिक्त प्रोग्राम के रूप में नहीं गिना जाता है।
 
@@ -89,7 +90,7 @@
 | [📈 **Marketing, Sales, and Growth**](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) | 336 | परिचालन परिभाषाओं, माप पत्रों, सत्यापन योग्य ग्रंथ सूची और चिली नियामक संदर्भ के साथ 24 भागों· **v1.6.0** ·1.29M शब्द·17 भूमिका-आधारित पथ· [site](https://vladimiracunadev-create.github.io/marketing-sales-growth-evolution-program/) |
 | [🏢 **Business Creation**](https://github.com/vladimiracunadev-create/modern-business-creation-program) | 336 | चिली में एक वास्तविक कंपनी बनाएं और संचालित करें: विचार से लेकर निगमन, कर प्राधिकरण, संचालन, संकट और निकास तक·360 आरेख·1,251-term शब्दावली·1,548-पृष्ठ मैनुअल· [site](https://vladimiracunadev-create.github.io/modern-business-creation-program/) |
 | [🏛️ **Architecture and Built Environment**](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) | 840 | 84 भाग·60 एकीकृत सत्र·35 पथ·पता लगाने योग्य सूत्र·Markdown, ऑफ़लाइन रीडर, और गिटहब पेज· [site](https://vladimiracunadev-create.github.io/architecture-built-environment-learning-program/) |
-| [🇨🇱 **Chilean School Learning Path**](https://github.com/vladimiracunadev-create/chilean-school-learning-path) | 14,826 | ग्रेड 1-12· **4,156 एकीकृत क्रॉस-करिकुलर अनुभवों** · **4,152 सीखने के उद्देश्य** ·Mineduc सूत्र·कोई लंबित प्रस्ताव और विशेष मानव समीक्षा अभी भी लंबित· [site](https://vladimiracunadev-create.github.io/chilean-school-learning-path/) |
+| [🇨🇱 **Chilean School Learning Path**](https://github.com/vladimiracunadev-create/chilean-school-learning-path) | 15,795 | ग्रेड 1-12· **4,156 एकीकृत क्रॉस-करिकुलर अनुभवों** · **4,152 सीखने के उद्देश्य** ·Mineduc सूत्र·कोई लंबित प्रस्ताव और विशेष मानव समीक्षा अभी भी लंबित· [site](https://vladimiracunadev-create.github.io/chilean-school-learning-path/) |
 | [🧭 **Modern Software Engineering**](https://github.com/vladimiracunadev-create/modern-software-engineering-program) | 612 | 51 भाग और 8 चरण·नींव → उत्पाद, वास्तुकला, सुरक्षा, देवोप्स, SRE, युक्ति, एआई और बहु-एजेंट सिस्टम·संपादकीय स्थिति को रिपोज़िटरी द्वारा घोषित किया गया· [site](https://vladimiracunadev-create.github.io/modern-software-engineering-program/) |
 | [🎓 **Pedagogy and Learning Sciences**](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program) | 300 | From how a person learns to how teachers are trained · 25 parts · **each class declares its evidence state and limits** · early literacy, comparative methods, specific educational needs, coexistence, cultural diversity, and international evidence · 1,097-term glossary, 325 diagrams, and a 60-activity classroom bank · 14 career paths by role · LMS-exportable · **v2.1.0** · [site](https://vladimiracunadev-create.github.io/education-pedagogy-learning-sciences-program/) |
 | [☁️ **Multi-Cloud**](https://github.com/vladimiracunadev-create/multi-cloud-engineering-program) | 288 | AWS·नीला·जीसीपी·कुबेरनेट्स·टेरेफॉर्म·SRE·फिनोप· **1,288 घंटे** ·JSON सबूत के साथ 288 लैब्स·1,032 ट्रेस स्रोत·2,884-page PDF मैनुअल· [site](https://vladimiracunadev-create.github.io/multi-cloud-engineering-program/) |
@@ -115,7 +116,7 @@
 
 <a id="forks"></a>
 
-## 🍴 तृतीय-पक्ष प्रोजेक्ट्स के fork (65)
+## 🍴 तृतीय-पक्ष प्रोजेक्ट्स के fork (67)
 
 ये दूसरों के प्रोजेक्ट्स के fork हैं जो इस खाते में रखे गए हैं। **ये मेरा अपना कार्य नहीं हैं**: श्रेय उनके मूल लेखकों का है, ये इस प्रोफ़ाइल की किसी भी संख्या में नहीं गिने जाते, और हर विवरण केवल वही सारांशित करता है जो मूल प्रोजेक्ट स्वयं घोषित करता है; इसका अर्थ मेरी ओर से सपोर्ट, ऑडिट या प्रोडक्शन अनुभव नहीं है। विवरण मूल प्रोजेक्ट के अनुसार · 2026-11-09।
 
@@ -161,7 +162,7 @@
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | नेटिव AI वाला वर्कफ़्लो ऑटोमेशन प्लेटफ़ॉर्म: विज़ुअल निर्माण या अपना कोड, 400 से अधिक इंटीग्रेशन |
 | [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | Python, Node या Ruby ऐप्स की प्रोफ़ाइलिंग करता है, धीमे फ़ंक्शन कोडिंग एजेंट से पोर्ट करता है और सिद्ध करता है कि व्यवहार वही है |
 
-### 🛡️ सुरक्षा और सॉफ़्टवेयर विश्लेषण (13)
+### 🛡️ सुरक्षा और सॉफ़्टवेयर विश्लेषण (15)
 
 | Fork | मूल प्रोजेक्ट | भाषा | यह क्या है |
 |---|---|---|---|
@@ -178,6 +179,8 @@
 | [**ScopeSentry**](https://github.com/vladimiracunadev-create/ScopeSentry) | [Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry) | Go | साइबरस्पेस मैपिंग: सबडोमेन गणना, पोर्ट स्कैनिंग, संवेदनशील जानकारी की खोज, भेद्यता स्कैनिंग और वितरित नोड |
 | [**open-code-review**](https://github.com/vladimiracunadev-create/open-code-review) | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | हाइब्रिड कोड रिव्यू (Alibaba): नियतात्मक पाइपलाइन और LLM एजेंट, पंक्ति-स्तर की सटीक टिप्पणियों के साथ |
 | [**jmeter**](https://github.com/vladimiracunadev-create/jmeter) | [apache/jmeter](https://github.com/apache/jmeter) | Java | Apache JMeter: सेवाओं का लोड परीक्षण और प्रदर्शन मापन |
+| [**codex-security**](https://github.com/vladimiracunadev-create/codex-security) | [openai/codex-security](https://github.com/openai/codex-security) | TypeScript | सुरक्षा कमजोरियाँ खोजने, सत्यापित करने और ठीक करने के लिए OpenAI का CLI और TypeScript SDK |
+| [**cvelistV5**](https://github.com/vladimiracunadev-create/cvelistV5) | [CVEProject/cvelistV5](https://github.com/CVEProject/cvelistV5) | JSON | CVE JSON 5 प्रारूप में आधिकारिक CVE सूची का कैश |
 
 ### 🧠 AI मॉडल और इन्फ्रास्ट्रक्चर (7)
 

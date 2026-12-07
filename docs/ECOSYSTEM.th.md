@@ -17,6 +17,7 @@
 | [🔍 **RootCause Windows**](https://github.com/vladimiracunadev-create/rootcause-windows-inspector) | นิติเวชไซเบอร์ การบิดเบือนของทรัพยากร ผิดปกติทุกรูปแบบ อาจเป็นสัญญาณแรกของภัยคุกคาม วินิจฉัยก่อน, แทรกแซงภายหลัง | แปรงทาสี🦀 ·ESW/ WPR | **v0.19. 0** · **16 ออกจําหน่าย** · **5 ฉบับ**ส่วนติดต่อผู้ใช้·ย้ายได้·CLI·เชลล์พลังงาน·รหัส VS· [landing](https://vladimiracunadev-create.github.io/rootcause-windows-inspector/) |
 | [📱 **RootCause Mobile**](https://github.com/vladimiracunadev-create/rootcause-mobile-inspector) | พี่น้องมือถือ: เซ็นเซอร์นิติเวชที่เปรียบเทียบโปรแกรมแต่ละกับตัวเอง, เว็บแท็กแวร์ธง, และแยกสิทธิ์ที่ได้รับจากเพียงหนึ่งที่ต้องการ | แปรงทาสี·ค็อตลิน·ไว | **v0. 0** ·แอนดรอยด์ APK ที่สามารถตรวจสอบได้·5 ภาษา· **ศูนย์โทรศัพท์** · [landing](https://vladimiracunadev-create.github.io/rootcause-mobile-inspector/) |
 | [🍎 **RootCause macOS**](https://github.com/vladimiracunadev-create/rootcause-macos-inspector) | พิมพ์ MacOS:`launchd`ความพยายาม, ผู้รักษาประตู, SIP, fileVlod, XCL, สิทธิ์ในการใช้ TCC, โพรเซสที่ลงนาม, และเพื่อนบ้านของเครือข่าย — ทุกพื้นผิวตรวจสอบกับรัฐที่ดีที่รู้จักกัน | แปรงทาสี🦀 ·MacOS 13+ | **v0. 0** ·ออกครั้งแรก·Apache-2.0· [landing](https://vladimiracunadev-create.github.io/rootcause-macos-inspector/) |
+| [🐧 **RootCause Linux**](https://github.com/vladimiracunadev-create/rootcause-linux-inspector) | เซ็นเซอร์วินิจฉัยเครื่องเวิร์กสเตชัน Linux แบบอ่านเท่านั้นและเก็บภาพครั้งเดียว (snapshot): CPU, RAM, ดิสก์ราก, จำนวนโปรเซสที่มองเห็น และตัวนับเครือข่าย · **3 กฎ**: `cpu-pressure`, `memory-pressure`, `storage-pressure` · ขอบเขตที่ประกาศไว้: ระบุชัดว่าพื้นผิวใดที่**ไม่**สามารถตรวจได้ · **ไม่**ตรวจจับ persistence, ความสมบูรณ์ของไฟล์ หรือพื้นผิวเคอร์เนล | Python มาตรฐาน · Tk · ไม่มี dependency | **v0.1.0** · สถานะ **อัลฟา**: เผยแพร่รีลีสเป็น *prerelease* · **37 การทดสอบ** · CI เขียวด้วย **6 job** · หลักฐาน JSON พร้อมสัญญาแบบมีเวอร์ชัน `schema_version 0.1` · CLI + GUI · ไม่มีเครือข่าย · ไม่มีสิทธิพิเศษ · ยังไม่ได้ตรวจสอบบนเครื่องจริง · ไม่มีแพ็กเกจเนทีฟ (ไม่มี `.deb`, AppImage หรือไบนารี) · ไม่มีการเซ็นอาร์ติแฟกต์ |
 | [🖥️ **RootCause Server**](https://github.com/vladimiracunadev-create/rootcause-server) | พี่เซิฟเวอร์: เชื่อมสัมพันธ์กันในสิ่งที่ไม่มีบันทึกเดียวเห็นด้วยกัน — ผิวที่เปิดเผย, การระเบิดของเครื่องช่วยหายใจ, การแบ่งเวลาให้ที่อยู่เดิม, ความสมบูรณ์ของไฟล์ที่สําคัญ, และความเงียบของเซ็นเซอร์ — และเปลี่ยนให้เป็นประโยคเดียวที่สามารถทํางานได้ | แปรงทาสี🦀 ·หน้าต่าง·ลินุกซ์·มากอส | **v0.0.** · **18 กฎ**ด้วยหลักฐานและสมุด·ไม่ประมวลผลการกระทําด้วยตัวมันเอง·คอนโซลภายในโดยไม่ขึ้นต่อกันบนเว็บ· **ยังไม่มีการเผยแพร่** · [landing](https://vladimiracunadev-create.github.io/rootcause-server/) |
 | [🌐 **RootCause Web**](https://github.com/vladimiracunadev-create/rootcause-web-inspector) | เซ็นเซอร์พิสูจน์หลักฐานของเบราว์เซอร์: คุกกี้, วาระงานอีเมล, ส่วนขยาย, ดาวน์โหลด, สิทธิ์การใช้งาน, และหน้าที่เลียนแบบหน้าต่างจริง | จาวาสคริปต์·ส่วนขยาย MV3 | **v0.0.** ·ยังไม่มีการเผยแพร่·แผงควบคุม`127.0.0.1` ·ไม่ขึ้นกับสิ่งใด·ตรวจความถูกต้องของโทรศัพท์เป็นศูนย์ใน CI· [landing](https://vladimiracunadev-create.github.io/rootcause-web-inspector/) |
 | [₿ **RootCause Bitcoin Defense**](https://github.com/vladimiracunadev-create/rootcause-bitcoin-defense) | การป้องกันเฉพาะสําหรับบิตคอยควบคุม: ประดิษฐ์ที่มาของแต่ละคีย์, cross-ตรวจสอบด้วย แจ้งเตือนที่ตีพิมพ์และอธิบายสาเหตุรากกับหลักฐาน | จาวาสคริปต์·แอพพลิเคชันของวินโดวส์·แถบพาเนลภายใน | **v0.3. 0** · **2 เผยแพร่** ·ไม่ขึ้นกับสิ่งใด·ไม่เคยขอเมล็ด·ยืนยันใน CI· [landing](https://vladimiracunadev-create.github.io/rootcause-bitcoin-defense/) |
@@ -76,7 +77,7 @@
 
 ## 📚หลักสูตรเทคนิคฉบับสมบูรณ์
 
-รายการ ที่ มี การ จัด ใน ภาษา สเปน ซึ่ง มี สถานะ และ ขอบ เขต ที่ แต่ ละ ห้อง เก็บ ของ ได้ ประกาศ. 22 โครงการรวมกันเป็น**22,915 คลาสเรียน พ.ศ.**นับจํานวน[a workflow](../.github/workflows/stats.yml)จากโครงสร้างคลังสินค้าที่แท้จริง หรือแหล่งที่ตรวจสอบได้ เปิดใช้งานในคลังสินค้า; ตรารีเฟรชรายสัปดาห์และไม่ได้เขียนด้วยมือ
+รายการ ที่ มี การ จัด ใน ภาษา สเปน ซึ่ง มี สถานะ และ ขอบ เขต ที่ แต่ ละ ห้อง เก็บ ของ ได้ ประกาศ. 22 โครงการรวมกันเป็น**23,884 คลาสเรียน พ.ศ.**นับจํานวน[a workflow](../.github/workflows/stats.yml)จากโครงสร้างคลังสินค้าที่แท้จริง หรือแหล่งที่ตรวจสอบได้ เปิดใช้งานในคลังสินค้า; ตรารีเฟรชรายสัปดาห์และไม่ได้เขียนด้วยมือ
 
 🧭 [**Lifelong Learning Ecosystem**](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem)เป็นเข็มทิศที่ดูดซึม เชื่อมต่อ 30 เส้นทางจริงผ่านพื้นที่ 6 ผ่านแผนที่และ[accessible offline portal](https://vladimiracunadev-create.github.io/lifelong-learning-ecosystem/);; ไม่ ได้ ถือ ว่า เป็น รายการ อื่น ๆ.
 
@@ -89,7 +90,7 @@
 | [📈 **Marketing, Sales, and Growth**](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) | 336 | 24 ส่วนที่มีนิยามการทํางาน, แผ่นวัด, ชีวประวัติแบบวัดได้, และบริบทควบคุมชิลี· **v1.6. 0** ·1. 29M คํา·เส้นทางบนบทบาท 17· [site](https://vladimiracunadev-create.github.io/marketing-sales-growth-evolution-program/) |
 | [🏢 **Business Creation**](https://github.com/vladimiracunadev-create/modern-business-creation-program) | 336 | สร้างและดําเนินกิจการจริงในชิลี : จากความคิดไปในทางการเข้าครอบครอง, อํานาจภาษี, การดําเนินงาน, วิกฤตการณ์และออก·แผนภูมิ 360·อภิธานศัพท์ 1,2111 ระยะเวลา·คู่มือ 1,548 หน้า· [site](https://vladimiracunadev-create.github.io/modern-business-creation-program/) |
 | [🏛️ **Architecture and Built Environment**](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) | 840 | 84 ส่วน·วาระงานของส่วนท้าย 60·35 เส้นทาง·แหล่งข้อมูลที่แกะรอยได้·พิมพ์แบบ Countดาวน์, โปรแกรมอ่านแบบออฟไลน์, และหน้าแบบ GitHub· [site](https://vladimiracunadev-create.github.io/architecture-built-environment-learning-program/) |
-| [🇨🇱 **Chilean School Learning Path**](https://github.com/vladimiracunadev-create/chilean-school-learning-path) | 14,826 | คะแนน 1–12· **4,156 ผนวกประสบการณ์การข้ามห้อง** · **4,152 วัตถุประสงค์การเรียนรู้** ·แหล่ง ที่ มา ของ ความ สําเร็จ·ไม่มีการเสนองานและวิจารณ์มนุษย์เป็นพิเศษ ที่ยังคงอยู่· [site](https://vladimiracunadev-create.github.io/chilean-school-learning-path/) |
+| [🇨🇱 **Chilean School Learning Path**](https://github.com/vladimiracunadev-create/chilean-school-learning-path) | 15,795 | คะแนน 1–12· **4,156 ผนวกประสบการณ์การข้ามห้อง** · **4,152 วัตถุประสงค์การเรียนรู้** ·แหล่ง ที่ มา ของ ความ สําเร็จ·ไม่มีการเสนองานและวิจารณ์มนุษย์เป็นพิเศษ ที่ยังคงอยู่· [site](https://vladimiracunadev-create.github.io/chilean-school-learning-path/) |
 | [🧭 **Modern Software Engineering**](https://github.com/vladimiracunadev-create/modern-software-engineering-program) | 612 | 51 ส่วน และ 8 ขั้น ตอน·ฐานราก → ผลิตภัณฑ์ สถาปัตยกรรม ความปลอดภัย เดวิสส์ เอสรี เอสพีซี ไอ และระบบหลาย ๆ หน่วยงาน·สถานะส่วนแก้ไขข้อความประกาศโดยคลังเก็บ· [site](https://vladimiracunadev-create.github.io/modern-software-engineering-program/) |
 | [🎓 **Pedagogy and Learning Sciences**](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program) | 300 | จากวิธีที่คนเรียนรู้ ถึงวิธีสอนครู·25 ส่วน· **แต่ ละ ชั้น ประกาศ สภาพ และ ขีด จํากัด ของ หลัก ฐาน** ·การ อ่าน หนังสือ, วิธี การ ที่ ไม่ มี การ ควบคุม ใน ตอน แรก, ความ ต้องการ ทาง การ ศึกษา เฉพาะ อย่าง, การ อยู่ ร่วม กัน, ความ หลาก หลาย ทาง วัฒนธรรม, และ หลัก ฐาน จาก นานา ชาติ·1,097 แว่นขยาย 325 แผนภาพ และธนาคารห้องเรียน 60 มาตรา·14 เส้นทางอาชีพตามบทบาท·นําเข้าได้โดย LMM· **v2.1.0** · [site](https://vladimiracunadev-create.github.io/education-pedagogy-learning-sciences-program/) |
 | [☁️ **Multi-Cloud**](https://github.com/vladimiracunadev-create/multi-cloud-engineering-program) | 288 | ขนาด AWS·เสน่ห์·เข้ารหัสแบบ GCP·คูแบร์เน็ตส์·เทอร์ราฟอร์ม·ครี·ฟอสเฟต· **1,288 ชั่วโมง** ·288 ห้องแล็ปพร้อมหลักฐาน Json·1,032 แกะรอยแหล่ง·ขนาด 2,884 หน้าคู่มือ PDF· [site](https://vladimiracunadev-create.github.io/multi-cloud-engineering-program/) |
@@ -115,7 +116,7 @@
 
 <a id="forks"></a>
 
-## 🍴 Fork ของโปรเจกต์บุคคลที่สาม (65)
+## 🍴 Fork ของโปรเจกต์บุคคลที่สาม (67)
 
 นี่คือ fork ของโปรเจกต์ของผู้อื่นที่เก็บไว้ในบัญชีนี้ **ไม่ใช่ผลงานของผมเอง**: เครดิตเป็นของผู้เขียนต้นฉบับ ไม่นับรวมในตัวเลขใดของโปรไฟล์นี้ และแต่ละคำอธิบายสรุปสิ่งที่โปรเจกต์ต้นฉบับระบุไว้เอง โดยไม่ได้หมายถึงการสนับสนุน การตรวจสอบ หรือประสบการณ์การใช้งานจริงของผม คำอธิบายอ้างอิงโปรเจกต์ต้นฉบับ · 2026-11-09
 
@@ -161,7 +162,7 @@
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | แพลตฟอร์มอัตโนมัติเวิร์กโฟลว์ที่มี AI ในตัว: สร้างด้วยภาพหรือเขียนโค้ดเอง มีการเชื่อมต่อมากกว่า 400 รายการ |
 | [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | วิเคราะห์ประสิทธิภาพแอป Python, Node หรือ Ruby ย้ายฟังก์ชันที่ช้าด้วยเอเจนต์เขียนโค้ด และพิสูจน์ว่าทำงานเหมือนเดิม |
 
-### 🛡️ ความปลอดภัยและการวิเคราะห์ซอฟต์แวร์ (13)
+### 🛡️ ความปลอดภัยและการวิเคราะห์ซอฟต์แวร์ (15)
 
 | Fork | โปรเจกต์ต้นฉบับ | ภาษา | คืออะไร |
 |---|---|---|---|
@@ -178,6 +179,8 @@
 | [**ScopeSentry**](https://github.com/vladimiracunadev-create/ScopeSentry) | [Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry) | Go | การทำแผนที่ไซเบอร์สเปซ: การไล่หาซับโดเมน การสแกนพอร์ต การค้นหาข้อมูลอ่อนไหว การสแกนช่องโหว่ และโหนดแบบกระจาย |
 | [**open-code-review**](https://github.com/vladimiracunadev-create/open-code-review) | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | รีวิวโค้ดแบบผสม (Alibaba): ไปป์ไลน์แบบกำหนดแน่นอนร่วมกับเอเจนต์ LLM พร้อมความเห็นแม่นยำระดับบรรทัด |
 | [**jmeter**](https://github.com/vladimiracunadev-create/jmeter) | [apache/jmeter](https://github.com/apache/jmeter) | Java | Apache JMeter: ทดสอบภาระและวัดประสิทธิภาพของบริการ |
+| [**codex-security**](https://github.com/vladimiracunadev-create/codex-security) | [openai/codex-security](https://github.com/openai/codex-security) | TypeScript | CLI และ TypeScript SDK ของ OpenAI สำหรับค้นหา ตรวจสอบ และแก้ไขช่องโหว่ความปลอดภัย |
+| [**cvelistV5**](https://github.com/vladimiracunadev-create/cvelistV5) | [CVEProject/cvelistV5](https://github.com/CVEProject/cvelistV5) | JSON | แคชของรายการ CVE อย่างเป็นทางการในรูปแบบ CVE JSON 5 |
 
 ### 🧠 โมเดล AI และโครงสร้างพื้นฐาน (7)
 

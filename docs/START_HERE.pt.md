@@ -20,7 +20,7 @@ Escolha o seu caso e vá direto ao que precisa. Cada guia leva 1–2 minutos par
 
 - **Quem:** Engenheiro em Informática e Computação e Administrador de Empresas, mais de 16 anos construindo e operando software.
 - **O que faço:** arquitetura de soluções, modernização de sistemas legados, automação e IA aplicada, além de sua entrega e operação.
-- **Evidência:** 69 repositórios públicos próprios, 178 releases, testes e CI nos produtos, e cada repositório declara também o que **não** faz.
+- **Evidência:** 73 repositórios públicos próprios, 194 releases, testes e CI nos produtos, e cada repositório declara também o que **não** faz.
 - **Modalidade:** remoto ou híbrido, conforme a tarefa ou o projeto.
 - **Contato:** [vladimir.acuna.dev@gmail.com](mailto:vladimir.acuna.dev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29/) · [Portfólio](https://vladimiracunadev-create.github.io/)
 

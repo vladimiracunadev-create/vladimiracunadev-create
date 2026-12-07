@@ -15,14 +15,14 @@
 [![Curricula](https://img.shields.io/badge/curricula-22%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.uk.md#curricula)
 
 <!-- STATS:START -->
-[![Public repos](https://img.shields.io/badge/public%20repos-69-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Published releases](https://img.shields.io/badge/published%20releases-178-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![Public repos](https://img.shields.io/badge/public%20repos-73-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![Published releases](https://img.shields.io/badge/published%20releases-194-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ecosystem)
-[![Classes](https://img.shields.io/badge/curriculum%20classes-22915-3fb950?style=for-the-badge)](docs/ECOSYSTEM.uk.md#curricula)
-[![Forks received](https://img.shields.io/badge/forks%20received-3-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Third-party forks](https://img.shields.io/badge/third-party%20forks-65-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.uk.md#forks)
-[![Commits](https://img.shields.io/badge/commits-5144-238636?style=for-the-badge&logo=git)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![PRs](https://img.shields.io/badge/PRs-128-1f6feb?style=for-the-badge&logo=github)](https://github.com/pulls?q=author%3Avladimiracunadev-create+type%3Apr)
+[![Classes](https://img.shields.io/badge/curriculum%20classes-23884-3fb950?style=for-the-badge)](docs/ECOSYSTEM.uk.md#curricula)
+[![Forks received](https://img.shields.io/badge/forks%20received-4-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![Third-party forks](https://img.shields.io/badge/third-party%20forks-67-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.uk.md#forks)
+[![Commits](https://img.shields.io/badge/commits-5541-238636?style=for-the-badge&logo=git)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![PRs](https://img.shields.io/badge/PRs-150-1f6feb?style=for-the-badge&logo=github)](https://github.com/pulls?q=author%3Avladimiracunadev-create+type%3Apr)
 [![Issues](https://img.shields.io/badge/issues-14-d29922?style=for-the-badge&logo=github)](https://github.com/issues?q=author%3Avladimiracunadev-create+type%3Aissue)
 <!-- STATS:END -->
 
@@ -81,12 +81,12 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 | 🧪 **Тестове покриття** | ДЖИС**850 тести**+ знезадувається над**503.8M запитів**(0 каструлі)·Оператив Чилі**230 тести** ·Автоматика**150 пітест** ·мульти-OS CI |
 | 🤖 **Продукція-градусний агент** | Універсальні інженерні рішення**25/25 оперативних запобіжників**(кейси 01–25, 100% покриття)·Операційні агенти AI**23 агентів**з**69 детермінативних ОВД** |
 | 🔗 **Інтеграція поліглоту** | **20 випадків**Надсилання на сайті: http://n8n→receiver**19 операцій**, індивідуально аудитовані Docker-· **18+ ДБ-двигуни** · **20+ контейнерів** ·11 візерунки |
-| 📦 **Розсилка** | **178 релізи**через екосистему**69 державних репозиторіїв** ·монтажники та артефакти`.exe` · `.msi` · `.dmg` · `.apk`з контрольними та будівельними доказами; комерційні / зберігати підписи в процесі, де це можливо |
+| 📦 **Розсилка** | **194 релізи**через екосистему**73 державних репозиторіїв** ·монтажники та артефакти`.exe` · `.msi` · `.dmg` · `.apk`з контрольними та будівельними доказами; комерційні / зберігати підписи в процесі, де це можливо |
 | 🛡️ **Мережа поставок** | КодQL·Семгреп·бензо·Триває·Гріпе·ГІДЛІКИ·Трьох·ЦП-Р·укр |
-| 📚 **Культура** | **22915 класи**в порівнянні з 22 програм, підраховані[a workflow](.github/workflows/stats.yml)з реальної репозиторійної структури або в'єтнамського джерела, заявленого в репозиторію, не письмово вручну -·Кожна програма оголошує про своє редакційне становище та обмеження |
+| 📚 **Культура** | **23884 класи**в порівнянні з 22 програм, підраховані[a workflow](.github/workflows/stats.yml)з реальної репозиторійної структури або в'єтнамського джерела, заявленого в репозиторію, не письмово вручну -·Кожна програма оголошує про своє редакційне становище та обмеження |
 | 🌐 **Портфоліо** | Установлений PWA· **22 мов** · **154 PDF-файлів**генерується трубопроводом·API даних CV·конденсатор Android·Маяк 100 |
 | 🔒 **Телеметрія** | Телеметрія Zero в судових продуктах і Empresa Operativa Chile — перевірена в кожній збудові (без Android`INTERNET`дозвіл |
-| 🌐 **Оприлюднено сайт** | **58 GitHub Веб-сайти**—57 посадок, один за продукт, програму, або екосистемний навігатор, плюс портфель — кожен розгорнутий з власної репозиторій·всі 58 перевірені з HTTP`200` |
+| 🌐 **Оприлюднено сайт** | **60 GitHub Веб-сайти**—59 посадок, один за продукт, програму, або екосистемний навігатор, плюс портфель — кожен розгорнутий з власної репозиторій·всі 60 перевірені з HTTP`200` |
 
 <a id="stack"></a>
 
@@ -136,12 +136,12 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 Практична робота профілю винесена в окремий документ: програми, які завантажують і встановлюють, інженерні лабораторії, прикладний ШІ, повні технічні навчальні програми та наукові обчислення, а також опис кожного форку сторонніх проєктів в акаунті.
 
-- 📦 [**Продукція з реальним розподілом**](docs/ECOSYSTEM.uk.md#products) (24)
+- 📦 [**Продукція з реальним розподілом**](docs/ECOSYSTEM.uk.md#products) (25)
 - 🧪 [**Інженерні лабораторії**](docs/ECOSYSTEM.uk.md#labs) (12)
 - 🤖 [**Прикладна AI**](docs/ECOSYSTEM.uk.md#ai) (7)
 - 📚 [**Повний технічний навчальний план**](docs/ECOSYSTEM.uk.md#curricula) (22)
 - 🔬 [**Науковий склад**](docs/ECOSYSTEM.uk.md#science) (1)
-- 🍴 [**Форки сторонніх проєктів**](docs/ECOSYSTEM.uk.md#forks) (65)
+- 🍴 [**Форки сторонніх проєктів**](docs/ECOSYSTEM.uk.md#forks) (67)
 
 👉 **[Переглянути всю екосистему](docs/ECOSYSTEM.uk.md)** · [🍴 Форки сторонніх проєктів](docs/ECOSYSTEM.uk.md#forks)
 
@@ -155,7 +155,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 - **Хонсти про статус**— одна репо була перейменована (`Multisimulador` → `machine-operator-program`) щоб уникнути перспективних програм, які ще не існує.
 - **Значки сигнальні, не докази**— кожен репо також проголошує**що це не робить**.
 - **Модель поза**— домен розроблений першим; інтерфейс – проекція.
-- **Зовнішня робота продекларована як зовнішнім** — [65 форків](docs/ECOSYSTEM.uk.md#forks) сторонніх проєктів описано поодинці, і вони не входять до жодної цифри власних робіт цього профілю.
+- **Зовнішня робота продекларована як зовнішнім** — [67 форків](docs/ECOSYSTEM.uk.md#forks) сторонніх проєктів описано поодинці, і вони не входять до жодної цифри власних робіт цього профілю.
 
 <a id="hackathon"></a>
 
@@ -207,6 +207,6 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 [🛡️ Security](SECURITY.uk.md) ·
 [⚖️ Code of Conduct](CODE_OF_CONDUCT.uk.md)
 
-<sub>README синхронізовано з перевірюваним станом публічних репозиторіїв —цифри та зміни зчитуються через API— · остання перевірка: <!-- VERIFIED:START -->2026-11-30<!-- VERIFIED:END -->.</sub>
+<sub>README синхронізовано з перевірюваним станом публічних репозиторіїв —цифри та зміни зчитуються через API— · остання перевірка: <!-- VERIFIED:START -->2026-12-07<!-- VERIFIED:END -->.</sub>
 
 </div>

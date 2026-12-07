@@ -15,14 +15,14 @@
 [![Curricula](https://img.shields.io/badge/curricula-22%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.ru.md#curricula)
 
 <!-- STATS:START -->
-[![Public repos](https://img.shields.io/badge/public%20repos-69-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Published releases](https://img.shields.io/badge/published%20releases-178-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![Public repos](https://img.shields.io/badge/public%20repos-73-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![Published releases](https://img.shields.io/badge/published%20releases-194-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ecosystem)
-[![Classes](https://img.shields.io/badge/curriculum%20classes-22915-3fb950?style=for-the-badge)](docs/ECOSYSTEM.ru.md#curricula)
-[![Forks received](https://img.shields.io/badge/forks%20received-3-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Third-party forks](https://img.shields.io/badge/third-party%20forks-65-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.ru.md#forks)
-[![Commits](https://img.shields.io/badge/commits-5144-238636?style=for-the-badge&logo=git)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![PRs](https://img.shields.io/badge/PRs-128-1f6feb?style=for-the-badge&logo=github)](https://github.com/pulls?q=author%3Avladimiracunadev-create+type%3Apr)
+[![Classes](https://img.shields.io/badge/curriculum%20classes-23884-3fb950?style=for-the-badge)](docs/ECOSYSTEM.ru.md#curricula)
+[![Forks received](https://img.shields.io/badge/forks%20received-4-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![Third-party forks](https://img.shields.io/badge/third-party%20forks-67-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.ru.md#forks)
+[![Commits](https://img.shields.io/badge/commits-5541-238636?style=for-the-badge&logo=git)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![PRs](https://img.shields.io/badge/PRs-150-1f6feb?style=for-the-badge&logo=github)](https://github.com/pulls?q=author%3Avladimiracunadev-create+type%3Apr)
 [![Issues](https://img.shields.io/badge/issues-14-d29922?style=for-the-badge&logo=github)](https://github.com/issues?q=author%3Avladimiracunadev-create+type%3Aissue)
 <!-- STATS:END -->
 
@@ -81,12 +81,12 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 | 🧪 **Покрытие за счет испытаний** | ГабискВиЛ**850 тестов**+ Поверх**503.8M запросы**(0 паников)·Empresa Operativa Чили**230 тестов** ·автоматика**150 пиастров** ·Multi-OS CI |
 | 🤖 **Агенты производственного класса** | Обсуждение RealWorld**25/25 операционные бэкэнды**(случаи 01-25, 100% охват)·Операционные агенты AI**23 Агенты**с**69 детерминированных эвалов** |
 | 🔗 **Интеграция Polyglot** | **20 случаев**Для отправителя →n8n → получателя —**19 Операционная**Проверка с помощью Docker —· **18+ ДБ мотор** · **20+ контейнеров** ·11 шаблонов |
-| 📦 **Распределение** | **178 выпуск**В рамках экосистемы**69 публичных хранилища** ·установщики и артефакты`.exe` · `.msi` · `.dmg` · `.apk`с контрольными суммами и сбором доказательств; коммерческие / магазинные подписи в процессе, где это применимо |
+| 📦 **Распределение** | **194 выпуск**В рамках экосистемы**73 публичных хранилища** ·установщики и артефакты`.exe` · `.msi` · `.dmg` · `.apk`с контрольными суммами и сбором доказательств; коммерческие / магазинные подписи в процессе, где это применимо |
 | 🛡️ **Сеть поставок** | Код QL·Семгреп·бандит·Тривиус·Грип·Гитлак·Трюффлехог·CycloneDX SBOM·Счет |
-| 📚 **Учебные планы** | **22 915 классов**Проверяется по 22 программе, подсчитанной[a workflow](.github/workflows/stats.yml)от реальной структуры хранилища или проверяемого источника, объявленного в хранилище, не написанного от руки,·Каждая программа заявляет о своем редакционном статусе и ограничениях. |
+| 📚 **Учебные планы** | **23 884 классов**Проверяется по 22 программе, подсчитанной[a workflow](.github/workflows/stats.yml)от реальной структуры хранилища или проверяемого источника, объявленного в хранилище, не написанного от руки,·Каждая программа заявляет о своем редакционном статусе и ограничениях. |
 | 🌐 **Портфолио** | Установка PWA· **22 языков** · **154 PDF-файлов**Создан трубопроводом·API данных CV·Конденсатор Android·Маяк 100 |
 | 🔒 **телеметрия** | Нулевая телеметрия в судебных продуктах и Empresa Operativa Chile — проверена на каждой сборке (без Android)`INTERNET`разрешение |
-| 🌐 **Опубликованные сайты** | **58 страниц GitHub**57 посадок, по одной на продукт, программу или навигатор экосистемы, плюс портфель — каждая развернута из собственного хранилища·Все 58 проверены HTTP`200` |
+| 🌐 **Опубликованные сайты** | **60 страниц GitHub**59 посадок, по одной на продукт, программу или навигатор экосистемы, плюс портфель — каждая развернута из собственного хранилища·Все 60 проверены HTTP`200` |
 
 <a id="stack"></a>
 
@@ -136,12 +136,12 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 Практическая работа профиля вынесена в отдельный документ: программы, которые скачивают и устанавливают, инженерные лаборатории, прикладной ИИ, полные технические учебные программы и научные вычисления, а также описание каждого форка сторонних проектов в аккаунте.
 
-- 📦 [**Продукты с реальным распределением**](docs/ECOSYSTEM.ru.md#products) (24)
+- 📦 [**Продукты с реальным распределением**](docs/ECOSYSTEM.ru.md#products) (25)
 - 🧪 [**Инженерные лаборатории**](docs/ECOSYSTEM.ru.md#labs) (12)
 - 🤖 [**Прикладной ИИ**](docs/ECOSYSTEM.ru.md#ai) (7)
 - 📚 [**Полная техническая программа**](docs/ECOSYSTEM.ru.md#curricula) (22)
 - 🔬 [**Научные вычисления**](docs/ECOSYSTEM.ru.md#science) (1)
-- 🍴 [**Форки сторонних проектов**](docs/ECOSYSTEM.ru.md#forks) (65)
+- 🍴 [**Форки сторонних проектов**](docs/ECOSYSTEM.ru.md#forks) (67)
 
 👉 **[Смотреть всю экосистему](docs/ECOSYSTEM.ru.md)** · [🍴 Форки сторонних проектов](docs/ECOSYSTEM.ru.md#forks)
 
@@ -155,7 +155,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 - **Честность в отношении статуса**- одно репо было переименовано (`Multisimulador` → `machine-operator-program`) избегать перспективного программного обеспечения, которое еще не существует.
 - **Значки - это сигналы, а не доказательства.**Каждый репо также заявляет**Что не делает**.
 - **Модель наружу**— домен проектируется первым, интерфейс — проекцией.
-- **Внешняя работа объявляется внешней** — [65 форков](docs/ECOSYSTEM.ru.md#forks) сторонних проектов описаны по одному и не входят ни в одну цифру собственных работ этого профиля.
+- **Внешняя работа объявляется внешней** — [67 форков](docs/ECOSYSTEM.ru.md#forks) сторонних проектов описаны по одному и не входят ни в одну цифру собственных работ этого профиля.
 
 <a id="hackathon"></a>
 
@@ -207,6 +207,6 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 [🛡️ Security](SECURITY.ru.md) ·
 [⚖️ Code of Conduct](CODE_OF_CONDUCT.ru.md)
 
-<sub>README синхронизирован с проверяемым состоянием публичных репозиториев —цифры и изменения читаются через API— · последняя проверка: <!-- VERIFIED:START -->2026-11-30<!-- VERIFIED:END -->.</sub>
+<sub>README синхронизирован с проверяемым состоянием публичных репозиториев —цифры и изменения читаются через API— · последняя проверка: <!-- VERIFIED:START -->2026-12-07<!-- VERIFIED:END -->.</sub>
 
 </div>

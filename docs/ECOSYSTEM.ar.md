@@ -17,6 +17,7 @@
 | [🔍 **RootCause Windows**](https://github.com/vladimiracunadev-create/rootcause-windows-inspector) | Cybersecurity forensics: every anomalous resource distortion may be the first sign of a threat. دياغنوس أولا، تتدخل لاحقا | Rust🦀 ·ETW/WPR | **v0.19.0** · **16 عملية إطلاق** · **5 طبعات**: GUI·محمول·CLI·Power Shell·VS Code· [landing](https://vladimiracunadev-create.github.io/rootcause-windows-inspector/) |
 | [📱 **RootCause Mobile**](https://github.com/vladimiracunadev-create/rootcause-mobile-inspector) | الأخت المتنقلة: جهاز استشعار شرعي يقارن كل طلب ضد نفسه، وجهاز تعقب الأعلام، وفصلها عن الطلبات فقط | Flutter·كوتلين·Swift | **v0.8.0** ·يمكن التحقق من أندروك·5 لغات· **صفر من القياس عن بعد** · [landing](https://vladimiracunadev-create.github.io/rootcause-mobile-inspector/) |
 | [🍎 **RootCause macOS**](https://github.com/vladimiracunadev-create/rootcause-macos-inspector) | طبعة ماكوس:`launchd`الثبات، محفظة البوابة، برنامج SIP، الفيل فيو، البرمجيات الإلكترونية، الرخص من قبل لجنة التجارة الدولية، العمليات الموقعة، وجيران الشبكات - كل سطح متحقق من دولة معروفة | Rust🦀 ·ماجستير في الخدمات 13+ | **v0.1.0** ·أول إصدار منشور·Apache-2.0· [landing](https://vladimiracunadev-create.github.io/rootcause-macos-inspector/) |
+| [🐧 **RootCause Linux**](https://github.com/vladimiracunadev-create/rootcause-linux-inspector) | مستشعر تشخيص لمحطة عمل Linux، للقراءة فقط وبالتقاط لحظي (snapshot): المعالج، الذاكرة، القرص الجذر، عدد العمليات المرئية وعدّادات الشبكة · **3 قواعد**: `cpu-pressure`، `memory-pressure`، `storage-pressure` · تغطية معلنة: يذكر صراحةً الأسطح التي **لم** يستطع فحصها · **لا** يكشف الثبات ولا سلامة الملفات ولا سطح النواة | Python قياسي · Tk · صفر تبعيات | **v0.1.0** · حالة **ألفا**: تُنشر الإصدارات كـ *prerelease* · **37 اختبارًا** · CI أخضر بـ **6 مهام** · دليل JSON بعقد مُصدَّر `schema_version 0.1` · CLI + GUI · صفر شبكة · صفر صلاحيات · التحقق على أجهزة فعلية ما زال معلقًا · لا حزم أصلية (لا `.deb` ولا AppImage ولا ملف تنفيذي) · لا توقيع للمخرجات |
 | [🖥️ **RootCause Server**](https://github.com/vladimiracunadev-create/rootcause-server) | يربط ما لا يراه أحد من قطع الأشجار معا - طلقات سطحية مكشوفة، وفتحات محاولات الوصول، وجلسة مُنحت لهذا العنوان نفسه، وسلامة الملفات الحيوية، وصمت أجهزة الاستشعار - ويحوله إلى جملة قابلة للتنفيذ | Rust🦀 ·النوافذ·لينكس·ماكسو | **v0.2.0** · **18 قاعدة**مع الأدلة والكتب·لا تنفذ أبداً الأعمال لوحدها·التآمر المحلي بدون معالين على الشبكة· **لم تصدر بعد** · [landing](https://vladimiracunadev-create.github.io/rootcause-server/) |
 | [🌐 **RootCause Web**](https://github.com/vladimiracunadev-create/rootcause-web-inspector) | جهاز استشعار الطب الشرعي للزجاج: الكوكيز، جلسات البريد الإلكتروني، الإرشادات، التنزيلات، التصاريح، الصفحات التي تقلل من النافذة الحقيقية | JavaScript·إمتداد MV3 | **v0.2.0** ·لم تصدر بعد·حلقة نقاش`127.0.0.1` ·عدم وجود أي معالين·لم يتم التحقق من أي قياس عن بعد في مركز التحقيقات الجنائية· [landing](https://vladimiracunadev-create.github.io/rootcause-web-inspector/) |
 | [₿ **RootCause Bitcoin Defense**](https://github.com/vladimiracunadev-create/rootcause-bitcoin-defense) | (د) الدفاع عن (بيتكوين) فقط: جرد مصدر كل مفتاح، وفحصه بالتحذيرات المنشورة، وشرح السبب الجذري بالأدلة | JavaScript·تطبيق النوافذ·حلقة نقاش محلية | **v0.3.0** · **2 - الإطلاقات** ·عدم وجود أي معالين·لا تطلب أبداً البذور·تم التحقق منها في مركز التحقيقات الجنائية· [landing](https://vladimiracunadev-create.github.io/rootcause-bitcoin-defense/) |
@@ -76,7 +77,7 @@
 
 ## 📚المناهج التقنية الكاملة
 
-برامج مستقلة باللغة الإسبانية، مع إعلان مركز كل مستودع ونطاقه. الـ 22 برنامج يضاف إلى**22,915 فصلا**"أعدّها"[a workflow](../.github/workflows/stats.yml)من هيكل المستودع الحقيقي أو مصدر قابل للتحقق معلن في المستودع؛ وتعيد الشارة أسبوعياً ولا تكتب باليد.
+برامج مستقلة باللغة الإسبانية، مع إعلان مركز كل مستودع ونطاقه. الـ 22 برنامج يضاف إلى**23,884 فصلا**"أعدّها"[a workflow](../.github/workflows/stats.yml)من هيكل المستودع الحقيقي أو مصدر قابل للتحقق معلن في المستودع؛ وتعيد الشارة أسبوعياً ولا تكتب باليد.
 
 🧭 [**Lifelong Learning Ecosystem**](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem)هو بوصلة اتحادية تربط 30 طريقا حقيقيا عبر 6 مناطق من خلال خرائط بصرية و[accessible offline portal](https://vladimiracunadev-create.github.io/lifelong-learning-ecosystem/); It is not counted as an additional program.
 
@@ -89,7 +90,7 @@
 | [📈 **Marketing, Sales, and Growth**](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) | 336 | 24 جزءاً منها مع التعاريف التشغيلية، وصحائف القياس، وبيبليوغرافيا يمكن التحقق منها، والسياق التنظيمي الشيلي· **v1.6.0** ·١-٢٩ كلمات·17 مساراً قائماً على الدور· [site](https://vladimiracunadev-create.github.io/marketing-sales-growth-evolution-program/) |
 | [🏢 **Business Creation**](https://github.com/vladimiracunadev-create/modern-business-creation-program) | 336 | إنشاء وتشغيل شركة حقيقية في شيلي: من مرحلة التفكير إلى مرحلة التأسيس، والسلطة الضريبية، والعمليات، والأزمات، والخروج·360 رسما بيانيا·مسرد قصير الأجل قدره 251 1·دليل 548 1 صفحة· [site](https://vladimiracunadev-create.github.io/modern-business-creation-program/) |
 | [🏛️ **Architecture and Built Environment**](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) | 840 | 84 قطعة·60 دورة تكاملية·35 مسارا·المصادر القابلة للتعقب·مُعدّل، قارئ خارج الخط، وصحائف (جيت هوب)· [site](https://vladimiracunadev-create.github.io/architecture-built-environment-learning-program/) |
-| [🇨🇱 **Chilean School Learning Path**](https://github.com/vladimiracunadev-create/chilean-school-learning-path) | 14,826 | الرتب ١-١٢· **156 4 تجربة متكاملة شاملة لعدة مناهج** · **152 4 هدفاً من أهداف التعلم** ·مصادر وزارة التعليم·لم يُبت بعد في المقترحات واستعراضات بشرية متخصصة· [site](https://vladimiracunadev-create.github.io/chilean-school-learning-path/) |
+| [🇨🇱 **Chilean School Learning Path**](https://github.com/vladimiracunadev-create/chilean-school-learning-path) | 15,795 | الرتب ١-١٢· **156 4 تجربة متكاملة شاملة لعدة مناهج** · **152 4 هدفاً من أهداف التعلم** ·مصادر وزارة التعليم·لم يُبت بعد في المقترحات واستعراضات بشرية متخصصة· [site](https://vladimiracunadev-create.github.io/chilean-school-learning-path/) |
 | [🧭 **Modern Software Engineering**](https://github.com/vladimiracunadev-create/modern-software-engineering-program) | 612 | 51 جزءا و 8 مراحل·:: المؤسسات → المنتج، والهيكل، والأمن، والأجهزة المعنية بالأجهزة، والبرمجيات، والصناعات، والصناعات، والصناعات، والصناعات، والصناعات، والنظم المتعددة العناصر·مركز التحرير الذي أعلنته الجهة الوديعة· [site](https://vladimiracunadev-create.github.io/modern-software-engineering-program/) |
 | [🎓 **Pedagogy and Learning Sciences**](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program) | 300 | من كيفية تعلم الشخص كيف يتم تدريب المعلمين·25 جزءا· **كل صنف يعلن أن الأدلة في حالة الحد** ·الإلمام المبكر، والأساليب المقارنة، والاحتياجات التعليمية المحددة، والتعايش، والتنوع الثقافي، والأدلة الدولية·097 1 مسرداً محدد المدة، 325 رسماً بيانياً، وبنك صف للنشاط 60·14 مسارا وظيفيا حسب الدور·LMS-exportable· **v2.1.0** · [site](https://vladimiracunadev-create.github.io/education-pedagogy-learning-sciences-program/) |
 | [☁️ **Multi-Cloud**](https://github.com/vladimiracunadev-create/multi-cloud-engineering-program) | 288 | AWS·Azure·GCP·Kubernetes·Terraform·SRE·FinOps· **288 1 ساعة** ·288 مختبراً مع أدلة من شركة JSON·032 1 مصدراً متعقباً·884 2 صفحة دليل PDF· [site](https://vladimiracunadev-create.github.io/multi-cloud-engineering-program/) |
@@ -115,7 +116,7 @@
 
 <a id="forks"></a>
 
-## 🍴 forks لمشاريع أطراف ثالثة (65)
+## 🍴 forks لمشاريع أطراف ثالثة (67)
 
 هذه forks لمشاريع يملكها آخرون محفوظة في هذا الحساب. **ليست عملاً خاصاً بي**: الفضل لمؤلفيها الأصليين، ولا تدخل في أي رقم في هذا الملف، ويلخّص كل وصف ما يعلنه المشروع الأصلي نفسه دون أن يعني ذلك دعماً أو تدقيقاً أو خبرة إنتاجية خاصة بي. الأوصاف وفق المشروع الأصلي · 2026-11-09.
 
@@ -161,7 +162,7 @@
 | [**n8n**](https://github.com/vladimiracunadev-create/n8n) | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | منصة لأتمتة سير العمل بذكاء اصطناعي مدمج: بناء مرئي أو بشيفرة خاصة، وأكثر من 400 تكامل |
 | [**fast-anything**](https://github.com/vladimiracunadev-create/fast-anything) | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | يحلّل أداء تطبيقات Python أو Node أو Ruby وينقل الدوال البطيئة بمساعدة وكيل برمجة ويثبت أن سلوكها لم يتغير |
 
-### 🛡️ الأمن وتحليل البرمجيات (13)
+### 🛡️ الأمن وتحليل البرمجيات (15)
 
 | Fork | المشروع الأصلي | اللغة | ما هو |
 |---|---|---|---|
@@ -178,6 +179,8 @@
 | [**ScopeSentry**](https://github.com/vladimiracunadev-create/ScopeSentry) | [Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry) | Go | رسم خريطة الفضاء السيبراني: تعداد النطاقات الفرعية، فحص المنافذ، اكتشاف المعلومات الحساسة، فحص الثغرات، وعقد موزعة |
 | [**open-code-review**](https://github.com/vladimiracunadev-create/open-code-review) | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | مراجعة شيفرة هجينة (Alibaba): مسارات حتمية مع وكيل LLM وتعليقات دقيقة على مستوى السطر |
 | [**jmeter**](https://github.com/vladimiracunadev-create/jmeter) | [apache/jmeter](https://github.com/apache/jmeter) | Java | Apache JMeter: اختبارات التحميل وقياس أداء الخدمات |
+| [**codex-security**](https://github.com/vladimiracunadev-create/codex-security) | [openai/codex-security](https://github.com/openai/codex-security) | TypeScript | واجهة سطر أوامر وحزمة TypeScript من OpenAI لاكتشاف الثغرات الأمنية والتحقق منها وإصلاحها |
+| [**cvelistV5**](https://github.com/vladimiracunadev-create/cvelistV5) | [CVEProject/cvelistV5](https://github.com/CVEProject/cvelistV5) | JSON | ذاكرة مؤقتة لقائمة CVE الرسمية بتنسيق CVE JSON 5 |
 
 ### 🧠 نماذج الذكاء الاصطناعي والبنية التحتية (7)
 
