@@ -56,9 +56,30 @@ CAPS = {"manifest": 70, "workflow": 40, "docker": 40, "iac": 40, "extra": 1}
 
 def recoger(repo):
     f = os.path.join(OUT, repo + ".json")
-    if os.path.exists(f):
-        return repo, "en caché"
+    # El caché no puede ser eterno. Guardamos el pushed_at con el que se recogió
+    # el repositorio y lo comparamos con el actual: si el repo recibió commits
+    # después, la entrada está ciega a todo lo que llegó entremedio. Pasó de
+    # verdad —el módulo analytics/metabase/ de social-bot-scheduler existía en
+    # el repo y el perfil no lo veía, porque la entrada era de siete días antes—
+    # y el síntoma es engañoso: la tecnología sale «declarada por el autor» en
+    # vez de respaldada por evidencia, que es exactamente lo que el perfil no
+    # debe hacer. La consulta de cabecera cuesta una llamada por repo; el árbol
+    # completo, que es lo caro, solo se vuelve a pedir si el repo cambió.
     info = json.loads(gh([f"repos/{U}/{repo}"]) or "{}")
+    empujado = info.get("pushed_at")
+    if os.path.exists(f):
+        try:
+            previo = json.load(open(f, encoding="utf-8")).get("pushed_at")
+        except Exception:
+            previo = None
+        if previo and empujado and previo == empujado:
+            return repo, "en caché"
+        if previo is None:
+            # Entrada de un formato anterior, sin sello: se vuelve a recoger una
+            # vez para que quede con sello y el control funcione en adelante.
+            pass
+        elif not empujado:
+            return repo, "en caché (sin respuesta de la API)"
     rama = info.get("default_branch", "main")
     arbol = json.loads(gh([f"repos/{U}/{repo}/git/trees/{rama}?recursive=1"]) or "{}")
     rutas = [t["path"] for t in arbol.get("tree", []) if t["type"] == "blob" and not SKIP.search(t["path"])]
@@ -77,7 +98,8 @@ def recoger(repo):
             if t is not None:
                 files[p] = (k, t)
     json.dump({"repo": repo, "platform": "github", "branch": rama, "description": info.get("description"), "paths": rutas,
-               "truncated": arbol.get("truncated", False), "languages": langs, "files": files},
+               "truncated": arbol.get("truncated", False), "languages": langs, "files": files,
+               "pushed_at": empujado},
               open(f, "w", encoding="utf-8"), ensure_ascii=False)
     return repo, f"{len(rutas)} rutas, {len(files)} archivos"
 

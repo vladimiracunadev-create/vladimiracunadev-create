@@ -93,7 +93,7 @@ Ce n’est pas « un repo » : c’est un écosystème avec des standards commun
 
 Technologies détectées dans les dépôts publics (manifestes, dépendances, conteneurs et code), regroupées par domaine. Apparaître dans un dépôt —laboratoires et cursus compris— est une preuve d'usage, pas une affirmation d'années d'expérience en production.
 
-![🛠️ Stack technologique](docs/img/stack.fr.0957bdec.svg)
+![🛠️ Stack technologique](docs/img/stack.fr.d8c36efa.svg)
 
 👉 **[D'où vient le Stack technologique](docs/STACK_SOURCES.fr.md)**
 

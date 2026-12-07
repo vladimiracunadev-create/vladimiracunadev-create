@@ -94,7 +94,7 @@ Chọn trường hợp của bạn và đi thẳng đến nội dung cần:
 
 Các công nghệ được phát hiện trong kho mã công khai (tệp manifest, phụ thuộc, container và mã nguồn), nhóm theo lĩnh vực. Xuất hiện trong một kho mã — kể cả phòng thí nghiệm và giáo trình — là bằng chứng về việc sử dụng, không phải tuyên bố về nhiều năm kinh nghiệm vận hành thực tế.
 
-![🛠️ Ngăn xếp công nghệ](docs/img/stack.vi.684a0013.svg)
+![🛠️ Ngăn xếp công nghệ](docs/img/stack.vi.5b86335a.svg)
 
 👉 **[Stack công nghệ đến từ đâu](docs/STACK_SOURCES.vi.md)**
 

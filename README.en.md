@@ -94,7 +94,7 @@ This is not “one repo”: it is an ecosystem with shared standards.
 
 Technologies detected in the public repositories (manifests, dependencies, containers and code), grouped by area. Appearing in a repository —labs and curricula included— is evidence of use, not a claim of years of production experience.
 
-![🛠️ Technology stack](docs/img/stack.en.49b8a8a2.svg)
+![🛠️ Technology stack](docs/img/stack.en.9a5efcc8.svg)
 
 👉 **[Where the Technology Stack comes from](docs/STACK_SOURCES.en.md)**
 

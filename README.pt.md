@@ -93,7 +93,7 @@ Não é “um repo”: é um ecossistema com padrões comuns.
 
 Tecnologias detectadas nos repositórios públicos (manifestos, dependências, contêineres e código), agrupadas por área. Aparecer em um repositório —incluindo laboratórios e currículos— é evidência de uso, não uma afirmação de anos de experiência em produção.
 
-![🛠️ Stack tecnológico](docs/img/stack.pt.54637efa.svg)
+![🛠️ Stack tecnológico](docs/img/stack.pt.bf8f1646.svg)
 
 👉 **[De onde sai o Stack tecnológico](docs/STACK_SOURCES.pt.md)**
 

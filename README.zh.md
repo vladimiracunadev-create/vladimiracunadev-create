@@ -93,7 +93,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 在公开仓库中检测到的技术（清单文件、依赖、容器与代码），按领域分组。出现在某个仓库中——包括实验室和课程——是使用的证据，而不是多年生产经验的声明。
 
-![🛠️ 技术栈](docs/img/stack.zh.0dc7ef0a.svg)
+![🛠️ 技术栈](docs/img/stack.zh.cf71822a.svg)
 
 👉 **[技术栈的来源](docs/STACK_SOURCES.zh.md)**
 

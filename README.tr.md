@@ -94,7 +94,7 @@ Bu “bir repo” değil: paylaşılan standartlarla bir ekosistemdir.
 
 Herkese açık depolarda tespit edilen teknolojiler (manifestolar, bağımlılıklar, konteynerler ve kod), alanlara göre gruplanmıştır. Bir depoda yer almak —laboratuvarlar ve müfredatlar dahil— kullanım kanıtıdır, yıllarca üretim deneyimi iddiası değildir.
 
-![🛠️ Teknoloji yığını](docs/img/stack.tr.3e69b179.svg)
+![🛠️ Teknoloji yığını](docs/img/stack.tr.7466967e.svg)
 
 👉 **[Teknoloji Stack'i nereden geliyor](docs/STACK_SOURCES.tr.md)**
 

@@ -112,6 +112,11 @@ rule("GabySQL (Rust)")
 # --- BI ---
 rule("Power BI (.pbix ×3)", path=r"\.pbix$|(^|/)powerbi/")
 rule("DAX", path=r"\.dax$")
+# Metabase: modulo de BI de solo lectura de social-bot-scheduler. La senal es su
+# propio compose y su carpeta; no vale el nombre en el README, que lo menciona
+# tambien al comparar herramientas.
+rule("Metabase", path=r"(^|/)analytics/metabase/|compose\.metabase\.ya?ml$",
+     dock=ci(r"image:\s*['\"]?metabase/metabase"))
 rule("Excel", path=r"(?i)\.xlsx?$", dep=dw("openpyxl", "xlsxwriter"))
 rule("Star schema", readme=ci(r"star schema|esquema en estrella"))
 # --- nube / devops ---
@@ -128,6 +133,28 @@ rule("Linux", docker=ci(r"FROM\s+[^\s]*(ubuntu|debian|alpine|fedora|centos|rocky
 rule("Nginx", docker=ci(r"nginx"), path=ci(r"nginx(\.conf)?"))
 rule("Make", path=r"(^|/)Makefile$")
 rule("Inno Setup", path=r"\.iss$")
+
+# Tecnologias de los repositorios incorporados el 07-12-2026. Cada una lleva su
+# regla: sin ella el pipeline las marcaria «declaradas por el autor» en vez de
+# respaldadas por evidencia, y el perfil no declara lo que no puede demostrar.
+# Tk solo aparece en el README de rootcause-linux-inspector (es stdlib de
+# Python, no hay dependencia que declarar en un manifiesto).
+rule("Tk / Tkinter", readme=r"(?i)tkinter|(?<![A-Za-z])Tk(?![A-Za-z])")
+# node:test es el runner de la biblioteca estandar de Node: se ve en el script
+# del manifiesto y en el workflow, nunca como dependencia instalada.
+rule("node:test", dep=r"node:test|node\s+--test", wf=r"node:test|node\s+--test")
+# Empaquetado Debian de chromeos-file-explorer: lo construye el workflow.
+rule("dpkg / .deb", wf=r"dpkg-deb|debian:bookworm|\.deb\b",
+     path=r"(^|/)debian/(control|rules)$|\.deb$")
+# Extension de navegador Manifest V3: la senal fiable es el manifiesto de la
+# propia extension. No vale buscar «MV3» en el README: la familia RootCause se
+# referencia entre si y las ediciones Linux y macOS, que no son extensiones,
+# salian acreditadas por mencionar a su hermana Web. Tampoco vale un
+# manifest.json suelto: una PWA tambien lo tiene (eso ya lo cubre «Web / PWA»,
+# y por eso blockchain-security, con .webmanifest, no entra aqui).
+rule("Browser extension (MV3)",
+     path=r"(^|/)(extension|ext|browser-extension)/manifest\.json$",
+     dep=r'"manifest_version"\s*:\s*3')
 rule("FinOps", readme=ci(r"finops"), path=ci(r"finops"))
 rule("CI/CD", wf=r".", path=r"(^|/)\.gitlab-ci\.yml$")
 # --- servicios AWS ---

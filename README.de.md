@@ -94,7 +94,7 @@ Dies ist kein „One Repo: Es ist ein Ökosystem mit gemeinsamen Standards.
 
 In den öffentlichen Repositories erkannte Technologien (Manifeste, Abhängigkeiten, Container und Code), nach Bereichen gruppiert. Das Auftauchen in einem Repository – auch in Laboren und Lehrplänen – ist ein Nutzungsnachweis, keine Behauptung jahrelanger Produktionserfahrung.
 
-![🛠️ Technologie-Stack](docs/img/stack.de.03059c23.svg)
+![🛠️ Technologie-Stack](docs/img/stack.de.1c0e6fc2.svg)
 
 👉 **[Woher der Technologie-Stack kommt](docs/STACK_SOURCES.de.md)**
 

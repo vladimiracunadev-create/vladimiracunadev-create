@@ -94,7 +94,7 @@ Ini bukan "satu repo": ini adalah ekosistem dengan standar bersama.
 
 Teknologi yang terdeteksi di repositori publik (manifes, dependensi, kontainer, dan kode), dikelompokkan per area. Muncul di sebuah repositori —termasuk laboratorium dan kurikulum— adalah bukti penggunaan, bukan klaim pengalaman produksi bertahun-tahun.
 
-![🛠️ Tumpukan teknologi](docs/img/stack.id.b9485dfc.svg)
+![🛠️ Tumpukan teknologi](docs/img/stack.id.edafc074.svg)
 
 👉 **[Dari mana Stack teknologi berasal](docs/STACK_SOURCES.id.md)**
 

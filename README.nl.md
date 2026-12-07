@@ -94,7 +94,7 @@ Dit is geen repo: het is een ecosysteem met gedeelde standaarden.
 
 Technologieën die in de openbare repositories zijn aangetroffen (manifesten, afhankelijkheden, containers en code), gegroepeerd per gebied. Voorkomen in een repository —inclusief labs en curricula— is bewijs van gebruik, geen claim van jarenlange productie-ervaring.
 
-![🛠️ Technologiestack](docs/img/stack.nl.4b2ebfaf.svg)
+![🛠️ Technologiestack](docs/img/stack.nl.ffb016e6.svg)
 
 👉 **[Waar de Technologiestack vandaan komt](docs/STACK_SOURCES.nl.md)**
 

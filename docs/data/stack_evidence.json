@@ -49,6 +49,14 @@
      "archivos": []
     },
     {
+     "repo": "python-data-science-program",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "artificial-intelligence-evolution-program",
      "plataforma": "github",
      "evidencia": [
@@ -66,14 +74,6 @@
     },
     {
      "repo": "langgraph-realworld",
-     "plataforma": "github",
-     "evidencia": [
-      "lang"
-     ],
-     "archivos": []
-    },
-    {
-     "repo": "python-data-science-program",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -105,14 +105,6 @@
      "archivos": []
     },
     {
-     "repo": "psychometrics-and-assessment-program",
-     "plataforma": "github",
-     "evidencia": [
-      "lang"
-     ],
-     "archivos": []
-    },
-    {
      "repo": "modern-cybersecurity-program",
      "plataforma": "github",
      "evidencia": [
@@ -121,7 +113,23 @@
      "archivos": []
     },
     {
+     "repo": "psychometrics-and-assessment-program",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "computational-mathematics-program",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "social-bot-scheduler",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -138,14 +146,6 @@
     },
     {
      "repo": "problem-driven-systems-lab",
-     "plataforma": "github",
-     "evidencia": [
-      "lang"
-     ],
-     "archivos": []
-    },
-    {
-     "repo": "social-bot-scheduler",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -209,6 +209,14 @@
      "archivos": []
     },
     {
+     "repo": "modern-business-creation-program",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "universal-payments-engineering-lab",
      "plataforma": "github",
      "evidencia": [
@@ -218,14 +226,6 @@
     },
     {
      "repo": "framework-ecosystems-labs",
-     "plataforma": "github",
-     "evidencia": [
-      "lang"
-     ],
-     "archivos": []
-    },
-    {
-     "repo": "modern-business-creation-program",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -369,6 +369,14 @@
      "archivos": []
     },
     {
+     "repo": "professional-recruitment-learning-path",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "mcp-ollama-local",
      "plataforma": "github",
      "evidencia": [
@@ -394,14 +402,6 @@
     },
     {
      "repo": "pdf-reader-windows-android",
-     "plataforma": "github",
-     "evidencia": [
-      "lang"
-     ],
-     "archivos": []
-    },
-    {
-     "repo": "professional-recruitment-learning-path",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -531,14 +531,6 @@
      "archivos": []
     },
     {
-     "repo": "python-data-science-program",
-     "plataforma": "github",
-     "evidencia": [
-      "lang"
-     ],
-     "archivos": []
-    },
-    {
      "repo": "devtools-learning-suite",
      "plataforma": "github",
      "evidencia": [
@@ -580,6 +572,14 @@
     },
     {
      "repo": "rootcause-bitcoin-defense",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "python-data-science-program",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -771,6 +771,14 @@
      "archivos": []
     },
     {
+     "repo": "chilean-school-learning-path",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "marketing-sales-growth-evolution-program",
      "plataforma": "github",
      "evidencia": [
@@ -780,14 +788,6 @@
     },
     {
      "repo": "modern-gamedev-program",
-     "plataforma": "github",
-     "evidencia": [
-      "lang"
-     ],
-     "archivos": []
-    },
-    {
-     "repo": "chilean-school-learning-path",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -1984,6 +1984,14 @@
      "archivos": []
     },
     {
+     "repo": "social-bot-scheduler",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "claude-skills-toolkit",
      "plataforma": "github",
      "evidencia": [
@@ -2033,14 +2041,6 @@
     },
     {
      "repo": "panuelo-al-viento-cueca-app",
-     "plataforma": "github",
-     "evidencia": [
-      "lang"
-     ],
-     "archivos": []
-    },
-    {
-     "repo": "social-bot-scheduler",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -2205,7 +2205,7 @@
      "archivos": []
     },
     {
-     "repo": "social-bot-scheduler",
+     "repo": "operational-ai-agents",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -2213,7 +2213,7 @@
      "archivos": []
     },
     {
-     "repo": "operational-ai-agents",
+     "repo": "social-bot-scheduler",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -3002,7 +3002,7 @@
       "path"
      ],
      "archivos": [
-      "cases/14-nextjs-to-supabase/supabase/init.sql"
+      "analytics/dbt/macros/safe_timestamp.sql"
      ]
     }
    ]
@@ -3772,7 +3772,7 @@
       "manifest"
      ],
      "archivos": [
-      "requirements.txt"
+      "pyproject.toml"
      ]
     },
     {
@@ -3847,7 +3847,7 @@
       "manifest"
      ],
      "archivos": [
-      "requirements.txt"
+      "pyproject.toml"
      ]
     },
     {
@@ -4172,7 +4172,7 @@
       "manifest"
      ],
      "archivos": [
-      "requirements.txt"
+      "pyproject.toml"
      ]
     },
     {
@@ -4317,7 +4317,7 @@
       "manifest"
      ],
      "archivos": [
-      "requirements.txt"
+      "pyproject.toml"
      ]
     }
    ]
@@ -4362,7 +4362,7 @@
       "manifest"
      ],
      "archivos": [
-      "requirements.txt"
+      "pyproject.toml"
      ]
     }
    ]
@@ -4387,7 +4387,17 @@
       "manifest"
      ],
      "archivos": [
-      "requirements.txt"
+      "pyproject.toml"
+     ]
+    },
+    {
+     "repo": "social-bot-scheduler",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "analytics/streamlit/requirements.txt"
      ]
     }
    ]
@@ -4517,7 +4527,7 @@
       "manifest"
      ],
      "archivos": [
-      "requirements.txt"
+      "pyproject.toml"
      ]
     }
    ]
@@ -4572,7 +4582,7 @@
       "manifest"
      ],
      "archivos": [
-      "requirements.txt"
+      "pyproject.toml"
      ]
     }
    ]
@@ -4597,7 +4607,7 @@
       "manifest"
      ],
      "archivos": [
-      "requirements.txt"
+      "pyproject.toml"
      ]
     }
    ]
@@ -4612,7 +4622,7 @@
       "manifest"
      ],
      "archivos": [
-      "requirements.txt"
+      "pyproject.toml"
      ]
     }
    ]
@@ -4637,7 +4647,7 @@
       "manifest"
      ],
      "archivos": [
-      "requirements.txt"
+      "pyproject.toml"
      ]
     }
    ]
@@ -4662,7 +4672,7 @@
       "manifest"
      ],
      "archivos": [
-      "requirements.txt"
+      "pyproject.toml"
      ]
     }
    ]
@@ -4862,7 +4872,7 @@
       "manifest"
      ],
      "archivos": [
-      "requirements.txt"
+      "pyproject.toml"
      ]
     },
     {
@@ -4944,7 +4954,7 @@
       "path"
      ],
      "archivos": [
-      "requirements.txt",
+      "pyproject.toml",
       "classes/parte-0-prerrequisitos/001-instalacion-de-python-3-12-y-entornos-virtuales-venv-uv-conda/notebook.ipynb"
      ]
     },
@@ -4990,7 +5000,17 @@
       "manifest"
      ],
      "archivos": [
-      "requirements.txt"
+      "pyproject.toml"
+     ]
+    },
+    {
+     "repo": "social-bot-scheduler",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "analytics/streamlit/requirements.txt"
      ]
     }
    ]
@@ -5045,7 +5065,7 @@
       "manifest"
      ],
      "archivos": [
-      "requirements.txt"
+      "pyproject.toml"
      ]
     },
     {
@@ -5293,6 +5313,190 @@
      ],
      "archivos": [
       "pyproject.toml"
+     ]
+    }
+   ]
+  },
+  "Tk / Tkinter": {
+   "bloque": 1,
+   "repos": [
+    {
+     "repo": "artificial-intelligence-evolution-program",
+     "plataforma": "github",
+     "evidencia": [
+      "readme"
+     ],
+     "archivos": [
+      "README.md"
+     ]
+    },
+    {
+     "repo": "rootcause-linux-inspector",
+     "plataforma": "github",
+     "evidencia": [
+      "readme"
+     ],
+     "archivos": [
+      "README.md"
+     ]
+    }
+   ]
+  },
+  "node:test": {
+   "bloque": 1,
+   "repos": [
+    {
+     "repo": "devtools-learning-suite",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest",
+      "workflow"
+     ],
+     "archivos": [
+      "apps/SystemArchitectStudio/package.json",
+      ".github/workflows/ci.yml"
+     ]
+    },
+    {
+     "repo": "empresa-operativa-chile",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest",
+      "workflow"
+     ],
+     "archivos": [
+      "package.json",
+      ".github/workflows/ci.yml"
+     ]
+    },
+    {
+     "repo": "framework-ecosystems-labs",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest",
+      "workflow"
+     ],
+     "archivos": [
+      "package.json",
+      ".github/workflows/ci.yml"
+     ]
+    },
+    {
+     "repo": "rootcause-bitcoin-defense",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest",
+      "workflow"
+     ],
+     "archivos": [
+      "package.json",
+      ".github/workflows/ci.yml"
+     ]
+    },
+    {
+     "repo": "rootcause-blockchain-security",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest",
+      "workflow"
+     ],
+     "archivos": [
+      "package.json",
+      ".github/workflows/ci.yml"
+     ]
+    },
+    {
+     "repo": "rootcause-chromeos-inspector",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest",
+      "workflow"
+     ],
+     "archivos": [
+      "package.json",
+      ".github/workflows/ci.yml"
+     ]
+    },
+    {
+     "repo": "rootcause-web-inspector",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest",
+      "workflow"
+     ],
+     "archivos": [
+      "package.json",
+      ".github/workflows/ci.yml"
+     ]
+    },
+    {
+     "repo": "aws-desktop-studio",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "package.json"
+     ]
+    },
+    {
+     "repo": "blockchain-learning-path",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "apps/event-indexer/package.json"
+     ]
+    },
+    {
+     "repo": "chromeos-file-explorer",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "package.json"
+     ]
+    },
+    {
+     "repo": "commerce-operating-system",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "package.json"
+     ]
+    },
+    {
+     "repo": "pdf-reader-windows-android",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "package.json"
+     ]
+    },
+    {
+     "repo": "sandbox-labs",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "control-center/package.json"
+     ]
+    },
+    {
+     "repo": "unikernel-labs",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/dashboard-localhost.yml"
      ]
     }
    ]
@@ -5783,6 +5987,16 @@
      ],
      "archivos": [
       "cases/16-idempotency-and-duplicate-effects/README.md"
+     ]
+    },
+    {
+     "repo": "python-data-science-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "classes/parte-5-ingenieria-de-datos/208-pipelines-etl-elt-con-airflow/img/idempotencia.svg"
      ]
     },
     {
@@ -7932,7 +8146,7 @@
       "manifest"
      ],
      "archivos": [
-      "requirements.txt"
+      "pyproject.toml"
      ]
     },
     {
@@ -8098,6 +8312,21 @@
      ],
      "archivos": [
       "analytics/powerbi/README.md"
+     ]
+    }
+   ]
+  },
+  "Metabase": {
+   "bloque": 4,
+   "repos": [
+    {
+     "repo": "social-bot-scheduler",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "analytics/metabase/__init__.py"
      ]
     }
    ]
@@ -11808,6 +12037,51 @@
     }
    ]
   },
+  "dpkg / .deb": {
+   "bloque": 5,
+   "repos": [
+    {
+     "repo": "chromeos-file-explorer",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/ci.yml"
+     ]
+    },
+    {
+     "repo": "guitarra-adventure",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/release.yml"
+     ]
+    },
+    {
+     "repo": "modern-software-engineering-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/apps.yml"
+     ]
+    },
+    {
+     "repo": "violin-adventure",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/release.yml"
+     ]
+    }
+   ]
+  },
   "Amplify": {
    "bloque": 6,
    "repos": [
@@ -13434,7 +13708,7 @@
       "manifest"
      ],
      "archivos": [
-      "requirements.txt"
+      "pyproject.toml"
      ]
     },
     {
@@ -13936,7 +14210,7 @@
       "workflow"
      ],
      "archivos": [
-      ".github/workflows/codeql.yml"
+      ".github/dependabot.yml"
      ]
     },
     {
@@ -13986,7 +14260,7 @@
       "workflow"
      ],
      "archivos": [
-      ".github/workflows/security.yml"
+      ".github/dependabot.yml"
      ]
     },
     {
@@ -14033,6 +14307,18 @@
     },
     {
      "repo": "neural-network-training-labs",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest",
+      "workflow"
+     ],
+     "archivos": [
+      "pyproject.toml",
+      ".github/workflows/security.yml"
+     ]
+    },
+    {
+     "repo": "python-data-science-program",
      "plataforma": "github",
      "evidencia": [
       "manifest",
@@ -14154,16 +14440,6 @@
      ]
     },
     {
-     "repo": "python-data-science-program",
-     "plataforma": "github",
-     "evidencia": [
-      "workflow"
-     ],
-     "archivos": [
-      ".github/workflows/security.yml"
-     ]
-    },
-    {
      "repo": "universal-api-orchestrator",
      "plataforma": "github",
      "evidencia": [
@@ -14251,6 +14527,16 @@
      ],
      "archivos": [
       ".github/workflows/build-windows.yml"
+     ]
+    },
+    {
+     "repo": "blockchain-learning-path",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/release.yml"
      ]
     },
     {
@@ -14638,6 +14924,16 @@
      ],
      "archivos": [
       ".github/workflows/build-windows.yml"
+     ]
+    },
+    {
+     "repo": "blockchain-learning-path",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/release.yml"
      ]
     },
     {
@@ -15422,7 +15718,7 @@
       "path"
      ],
      "archivos": [
-      "hub.ps1"
+      "analytics/dbt/run_dbt.ps1"
      ]
     },
     {
@@ -16123,6 +16419,31 @@
      ],
      "archivos": [
       "manifest.webmanifest"
+     ]
+    }
+   ]
+  },
+  "Browser extension (MV3)": {
+   "bloque": 11,
+   "repos": [
+    {
+     "repo": "rootcause-chromeos-inspector",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "extension/manifest.json"
+     ]
+    },
+    {
+     "repo": "rootcause-web-inspector",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "extension/manifest.json"
      ]
     }
    ]

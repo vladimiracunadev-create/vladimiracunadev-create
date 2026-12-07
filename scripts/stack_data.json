@@ -72,7 +72,9 @@
    "Axum",
    "SQLx",
    "Serde",
-   "gRPC"
+   "gRPC",
+   "Tk / Tkinter",
+   "node:test"
   ],
   [
    "Local-first",
@@ -123,6 +125,7 @@
   ],
   [
    "Power BI (.pbix ×3)",
+   "Metabase",
    "DAX",
    "Star schema",
    "Excel"
@@ -143,7 +146,8 @@
    "Make",
    "Inno Setup",
    "FinOps",
-   "CI/CD"
+   "CI/CD",
+   "dpkg / .deb"
   ],
   [
    "Amplify",
@@ -229,7 +233,8 @@
    "iOS",
    "Linux",
    "Android",
-   "Web / PWA"
+   "Web / PWA",
+   "Browser extension (MV3)"
   ],
   [
    "Cloudflare",

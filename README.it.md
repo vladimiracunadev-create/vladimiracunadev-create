@@ -93,7 +93,7 @@ Non è “un repo”: è un ecosistema con standard comuni.
 
 Tecnologie rilevate nei repository pubblici (manifest, dipendenze, container e codice), raggruppate per area. Comparire in un repository —inclusi laboratori e curricula— è evidenza di utilizzo, non un'affermazione di anni di esperienza in produzione.
 
-![🛠️ Stack tecnologico](docs/img/stack.it.cd1b6613.svg)
+![🛠️ Stack tecnologico](docs/img/stack.it.64649186.svg)
 
 👉 **[Da dove nasce lo Stack tecnologico](docs/STACK_SOURCES.it.md)**
 

@@ -94,7 +94,7 @@ Nie jest to "jeden repo": jest to ekosystem o wspólnych standardach.
 
 Technologie wykryte w publicznych repozytoriach (manifesty, zależności, kontenery i kod), pogrupowane według obszarów. Obecność w repozytorium —także w laboratoriach i programach nauczania— jest dowodem użycia, a nie deklaracją lat doświadczenia produkcyjnego.
 
-![🛠️ Stos technologiczny](docs/img/stack.pl.741c4f97.svg)
+![🛠️ Stos technologiczny](docs/img/stack.pl.93f46b22.svg)
 
 👉 **[Skąd bierze się stos technologiczny](docs/STACK_SOURCES.pl.md)**
 

@@ -94,7 +94,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 公開リポジトリで検出された技術（マニフェスト、依存関係、コンテナ、コード）を領域別に整理しています。リポジトリに登場することは（ラボやカリキュラムを含め）使用の証拠であり、長年の本番経験を主張するものではありません。
 
-![🛠️ 技術スタック](docs/img/stack.ja.42ae2635.svg)
+![🛠️ 技術スタック](docs/img/stack.ja.b2009b2f.svg)
 
 👉 **[技術スタックの出典](docs/STACK_SOURCES.ja.md)**
 
