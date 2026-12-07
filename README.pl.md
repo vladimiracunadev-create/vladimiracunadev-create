@@ -81,12 +81,12 @@ Nie jest to "jeden repo": jest to ekosystem o wspólnych standardach.
 | 🧪 **Pokrycie testami** | GabySQL**850 badań**+ rozmycie**503,8M zapytania**(0 paniki)·Empresa Operativa Chile**230 badań** ·Automa**150 pikseli** ·wieloOS CI |
 | 🤖 **Agenci na produkcji** | LangGraph RealWorld**25 / 25 operacyjnych oparć**(sprawy 01- 25, 100%)·Operacyjne środki do zwalczania ptasiej grypy**31**z**93 determinalistycznych wymienników** |
 | 🔗 **Integracja poliglotyczna** | **20 spraw**nadawca → n8n → odbiornik -**19 operacyjne**, indywidualnie skontrolowane z Docker -· **Silniki o mocy 18 + DB** · **20 + pojemniki** ·11 wzorów |
-| 📦 **Dystrybucja** | **194 wydaleń**w całym ekosystemie**73 będące własnością repozytoriów publicznych** ·instalatorzy i artefakty`.exe` · `.msi` · `.dmg` · `.apk`z sumami kontrolnymi i dowodami na budowę; w stosownych przypadkach w toku podpisów handlowych / sklepowych |
+| 📦 **Dystrybucja** | **192 wydaleń**w całym ekosystemie**73 będące własnością repozytoriów publicznych** ·instalatorzy i artefakty`.exe` · `.msi` · `.dmg` · `.apk`z sumami kontrolnymi i dowodami na budowę; w stosownych przypadkach w toku podpisów handlowych / sklepowych |
 | 🛡️ **Łańcuch dostaw** | CodeQL·Semgrep·Bandyta·Trivy·Typ·Gitleaks·TruffleHog Przewodniczący·CycloneDX SBOM·Wyniki |
 | 📚 **Programy nauczania** | **24 275 klas**weryfikowalne w 23 programach, policzone przez[a workflow](.github/workflows/stats.yml)ze struktury repozytorium rzeczywistego lub źródła weryfikowalnego zadeklarowanego w repozytorium - nie napisane ręcznie -·Każdy program deklaruje swój status redakcyjny i ograniczenia |
 | 🌐 **Portfolio** | Instalowalne PWA· **22 języków** · **154 PDF**generowane przez rurociąg·API danych CV·Capacitor Android·Latarnia morska 100 |
 | 🔒 **Telemetria** | Zero telemetrii w wyrobach kryminalistycznych i Empresa Operativa Chile - zweryfikowane w każdej budowie (nie Android`INTERNET`(pozwolenie) |
-| 🌐 **Opublikowane witryny** | **61 GitHub Pages sites** —60 landings, one per product, program, or ecosystem navigator, plus the portfolio— each deployed from its own repository · all 61 verified with HTTP `200` |
+| 🌐 **Opublikowane witryny** | **62 GitHub Pages sites** —61 landings, one per product, program, or ecosystem navigator, plus the portfolio— each deployed from its own repository · all 62 verified with HTTP `200` |
 
 <a id="stack"></a>
 
@@ -130,7 +130,7 @@ Technologie wykryte w publicznych repozytoriach (manifesty, zależności, konten
 
 ## 🗺️Ekosystem w odblasku
 
-![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.pl.74c69573.svg)
+![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.pl.08646cd6.svg)
 
 ## 🗂️ Ekosystem: produkty, laboratoria, stosowana AI, programy nauczania i obliczenia naukowe
 

@@ -26,7 +26,7 @@
 ## 可复用证据
 
 - **E1 — 技术履历：** 解决方案架构师、遗留系统现代化、高级全栈 / Tech Lead 与 AI 自动化；档案中声明16年以上。
-- **E2 — 交付与运维：** 73个自有公开仓库、194个发布版本、CI/CD、可观测性、运行手册、供应链安全和可安装制品。
+- **E2 — 交付与运维：** 73个自有公开仓库、192个发布版本、CI/CD、可观测性、运行手册、供应链安全和可安装制品。
 - **E3 — 商业与运营：** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile)、[Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system)、[创业](https://github.com/vladimiracunadev-create/modern-business-creation-program)、[营销与销售](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) 和 [高管领导力](https://github.com/vladimiracunadev-create/executive-leadership-founder-program)。它们是可验证的产品和内容，不能替代管理经验。
 - **E4 — 项目、流程与质量：** 路线图、issue、规格说明、测试、质量关卡、指标，以及分布在整个生态中的面向不同受众的文档。
 - **E5 — 安全与连续性：** RootCause 系列、控制措施、SBOM、风险分析、韧性、事件和可复现的证据。

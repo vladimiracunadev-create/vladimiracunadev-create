@@ -26,7 +26,7 @@
 ## أدلة قابلة لإعادة الاستخدام
 
 - **E1 — السجل التقني:** مهندس حلول، وتحديث الأنظمة القديمة، وSenior Full-Stack / Tech Lead، وأتمتة بالذكاء الاصطناعي؛ يُعلن الملف الشخصي أكثر من 16 عامًا.
-- **E2 — التسليم والتشغيل:** 73 مستودعًا عامًا خاصًا، و194 إصدارًا، وCI/CD، وقابلية المراقبة، وأدلة التشغيل، وأمن سلسلة التوريد، ومخرجات قابلة للتثبيت.
+- **E2 — التسليم والتشغيل:** 73 مستودعًا عامًا خاصًا، و192 إصدارًا، وCI/CD، وقابلية المراقبة، وأدلة التشغيل، وأمن سلسلة التوريد، ومخرجات قابلة للتثبيت.
 - **E3 — الأعمال والعمليات:** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile) و[Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system) و[تأسيس الأعمال](https://github.com/vladimiracunadev-create/modern-business-creation-program) و[التسويق والمبيعات](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) و[القيادة التنفيذية](https://github.com/vladimiracunadev-create/executive-leadership-founder-program). هي منتجات ومحتويات قابلة للتحقق؛ ولا تحل محل الخبرة الإدارية.
 - **E4 — المشاريع والعمليات والجودة:** خرائط طريق، وissues، ومواصفات، واختبارات، وبوابات، ومقاييس، وتوثيق موجّه لكل فئة من القراء منتشر في أنحاء المنظومة.
 - **E5 — الأمن والاستمرارية:** عائلة RootCause، وضوابط، وSBOM، وتحليل المخاطر، والمرونة، والحوادث، وأدلة قابلة لإعادة الإنتاج.

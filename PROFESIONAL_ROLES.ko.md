@@ -26,7 +26,7 @@
 ## 재사용 가능한 증거
 
 - **E1 — 기술 이력:** 솔루션 아키텍트, 레거시 현대화, 시니어 풀스택 / Tech Lead, AI 자동화. 프로필에 16년 이상으로 명시.
-- **E2 — 딜리버리와 운영:** 자체 공개 저장소 73개, 릴리스 194건, CI/CD, 관측 가능성, 런북, 공급망 보안, 설치 가능한 산출물.
+- **E2 — 딜리버리와 운영:** 자체 공개 저장소 73개, 릴리스 192건, CI/CD, 관측 가능성, 런북, 공급망 보안, 설치 가능한 산출물.
 - **E3 — 비즈니스와 운영:** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile), [Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system), [창업](https://github.com/vladimiracunadev-create/modern-business-creation-program), [마케팅과 영업](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program), [경영진 리더십](https://github.com/vladimiracunadev-create/executive-leadership-founder-program). 검증 가능한 제품과 콘텐츠이며, 관리 경력을 대체하지 않습니다.
 - **E4 — 프로젝트, 프로세스, 품질:** 로드맵, 이슈, 명세서, 테스트, 게이트, 지표, 그리고 생태계 전반에 흩어져 있는 독자별 문서.
 - **E5 — 보안과 연속성:** RootCause 제품군, 통제, SBOM, 리스크 분석, 복원력, 인시던트, 재현 가능한 증거.

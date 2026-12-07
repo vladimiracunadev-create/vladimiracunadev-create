@@ -10,7 +10,7 @@
 
 | Потреба | Що постачаю | Публічні підтвердження |
 |---|---|---|
-| 🏚️ **Застаріла система, що завдає болю** | Діагностика, поетапний план модернізації та рефакторинг без зупинки роботи | [Microsistemas](https://github.com/vladimiracunadev-create/devtools-learning-suite) · [Problem-Driven Systems Lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) |
+| 🏚️ **Застаріла система, що завдає болю** | Діагностика, поетапний план модернізації та рефакторинг без зупинки роботи | [DevTools Learning Suite](https://github.com/vladimiracunadev-create/devtools-learning-suite) · [Problem-Driven Systems Lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) |
 | 🔌 **Інтеграції та автоматизація** | Потоки n8n з ідемпотентністю, circuit breaker і чергою помилок; автоматизація робочого столу | [Social Bot Scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler) · [Automa PC](https://github.com/vladimiracunadev-create/automa-pc) |
 | 🤖 **Прикладний ШІ та агенти** | Агенти з типізованим станом, людськими контрольними точками й підтвердженнями; ШІ local-first; перевірювані набори даних | [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld) · [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents) · [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry) |
 | 📱 **Кросплатформні застосунки** | Android, Windows, macOS і PWA на Flutter чи Tauri, з релізами та контрольними сумами | [PDF Reader](https://github.com/vladimiracunadev-create/pdf-reader-windows-android) · [Universal Code Scanner](https://github.com/vladimiracunadev-create/universal-code-scanner) |

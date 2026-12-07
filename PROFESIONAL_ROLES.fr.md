@@ -26,7 +26,7 @@ Cette matrice élargit le champ professionnel sans transformer la formation, les
 ## Preuves réutilisables
 
 - **E1 — parcours technique :** Architecte de Solutions, modernisation de l'existant, Senior Full-Stack / Tech Lead et automatisation par l'IA ; plus de 16 ans déclarés dans le profil.
-- **E2 — livraison et exploitation :** 73 dépôts publics propres, 194 releases, CI/CD, observabilité, runbooks, sécurité de la chaîne d'approvisionnement et artefacts installables.
+- **E2 — livraison et exploitation :** 73 dépôts publics propres, 192 releases, CI/CD, observabilité, runbooks, sécurité de la chaîne d'approvisionnement et artefacts installables.
 - **E3 — métier et exploitation :** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile), [Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system), [création d'entreprise](https://github.com/vladimiracunadev-create/modern-business-creation-program), [marketing et ventes](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) et [leadership exécutif](https://github.com/vladimiracunadev-create/executive-leadership-founder-program). Ce sont des produits et contenus vérifiables, qui ne remplacent pas une expérience de direction.
 - **E4 — projets, processus et qualité :** roadmaps, issues, spécifications, tests, gates, métriques et documentation par public répartis dans l'écosystème.
 - **E5 — sécurité et continuité :** famille RootCause, contrôles, SBOM, analyse des risques, résilience, incidents et preuves reproductibles.

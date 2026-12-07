@@ -26,7 +26,7 @@ Matriks ini memperluas bidang profesional tanpa mengubah pendidikan, proyek prib
 ## Bukti yang dapat dipakai ulang
 
 - **E1 — rekam jejak teknis:** Solution Architect, modernisasi sistem lama, Senior Full-Stack / Tech Lead, dan otomasi AI; profil menyatakan lebih dari 16 tahun.
-- **E2 — pengiriman dan operasi:** 73 repositori publik milik sendiri, 194 rilis, CI/CD, observabilitas, runbook, keamanan rantai pasok, dan artefak yang dapat dipasang.
+- **E2 — pengiriman dan operasi:** 73 repositori publik milik sendiri, 192 rilis, CI/CD, observabilitas, runbook, keamanan rantai pasok, dan artefak yang dapat dipasang.
 - **E3 — bisnis dan operasi:** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile), [Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system), [pendirian bisnis](https://github.com/vladimiracunadev-create/modern-business-creation-program), [pemasaran dan penjualan](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program), dan [kepemimpinan eksekutif](https://github.com/vladimiracunadev-create/executive-leadership-founder-program). Semuanya produk dan konten yang dapat diverifikasi; tidak menggantikan pengalaman manajerial.
 - **E4 — proyek, proses, dan kualitas:** peta jalan, issue, spesifikasi, pengujian, gerbang mutu, metrik, dan dokumentasi per jenis pembaca yang tersebar di seluruh ekosistem.
 - **E5 — keamanan dan kesinambungan:** keluarga RootCause, kontrol, SBOM, analisis risiko, ketahanan, insiden, dan bukti yang dapat direproduksi.

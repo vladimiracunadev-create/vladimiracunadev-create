@@ -10,7 +10,7 @@ Saya menyelesaikan masalah perangkat lunak dari ujung ke ujung: diagnosis dahulu
 
 | Kebutuhan | Yang saya serahkan | Bukti publik |
 |---|---|---|
-| 🏚️ **Sistem lawas yang merepotkan** | Diagnosis, rencana modernisasi bertahap, dan refaktor tanpa menghentikan operasi | [Microsistemas](https://github.com/vladimiracunadev-create/devtools-learning-suite) · [Problem-Driven Systems Lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) |
+| 🏚️ **Sistem lawas yang merepotkan** | Diagnosis, rencana modernisasi bertahap, dan refaktor tanpa menghentikan operasi | [DevTools Learning Suite](https://github.com/vladimiracunadev-create/devtools-learning-suite) · [Problem-Driven Systems Lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) |
 | 🔌 **Integrasi dan otomatisasi** | Alur n8n dengan idempotensi, circuit breaker, dan antrean kesalahan; otomatisasi desktop | [Social Bot Scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler) · [Automa PC](https://github.com/vladimiracunadev-create/automa-pc) |
 | 🤖 **AI terapan dan agen** | Agen berstatus bertipe dengan gerbang manusia dan bukti; AI local-first; dataset yang dapat diaudit | [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld) · [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents) · [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry) |
 | 📱 **Aplikasi lintas platform** | Android, Windows, macOS, dan PWA dengan Flutter atau Tauri, dengan rilis dan checksum | [PDF Reader](https://github.com/vladimiracunadev-create/pdf-reader-windows-android) · [Universal Code Scanner](https://github.com/vladimiracunadev-create/universal-code-scanner) |

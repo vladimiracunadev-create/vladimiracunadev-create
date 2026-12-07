@@ -1,7 +1,7 @@
 {
  "meta": {
-  "fecha": "2026-11-30",
-  "repositorios_github": 68,
+  "fecha": "2026-12-07",
+  "repositorios_github": 72,
   "repositorios_gitlab": 1
  },
  "tecnologias": {
@@ -361,6 +361,14 @@
      "archivos": []
     },
     {
+     "repo": "rootcause-linux-inspector",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "mcp-ollama-local",
      "plataforma": "github",
      "evidencia": [
@@ -386,6 +394,14 @@
     },
     {
      "repo": "pdf-reader-windows-android",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "professional-recruitment-learning-path",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -651,6 +667,14 @@
      "archivos": []
     },
     {
+     "repo": "rootcause-chromeos-inspector",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "unikernel-labs",
      "plataforma": "github",
      "evidencia": [
@@ -764,6 +788,14 @@
     },
     {
      "repo": "chilean-school-learning-path",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "chromeos-file-explorer",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -912,6 +944,14 @@
      "archivos": []
     },
     {
+     "repo": "chromeos-file-explorer",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "commerce-operating-system",
      "plataforma": "github",
      "evidencia": [
@@ -1030,6 +1070,14 @@
     },
     {
      "repo": "framework-ecosystems-labs",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "chromeos-file-explorer",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -1692,6 +1740,14 @@
     },
     {
      "repo": "vladimiracunadev-create.github.io",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "chromeos-file-explorer",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -2429,6 +2485,14 @@
      "archivos": []
     },
     {
+     "repo": "rootcause-linux-inspector",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "rootcause-macos-inspector",
      "plataforma": "github",
      "evidencia": [
@@ -2437,7 +2501,23 @@
      "archivos": []
     },
     {
+     "repo": "rootcause-chromeos-inspector",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "qemu-kvm-labs",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "chromeos-file-explorer",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -2730,6 +2810,14 @@
      "archivos": []
     },
     {
+     "repo": "chromeos-file-explorer",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "aws-desktop-studio",
      "plataforma": "github",
      "evidencia": [
@@ -2795,6 +2883,22 @@
     },
     {
      "repo": "blockchain-learning-path",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "rootcause-linux-inspector",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "rootcause-chromeos-inspector",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -3022,6 +3126,16 @@
      ]
     },
     {
+     "repo": "chromeos-file-explorer",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "package.json"
+     ]
+    },
+    {
      "repo": "commerce-operating-system",
      "plataforma": "github",
      "evidencia": [
@@ -3039,6 +3153,16 @@
      ],
      "archivos": [
       "package.json"
+     ]
+    },
+    {
+     "repo": "devtools-learning-suite",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "apps/CicdLibrary/package.json"
      ]
     },
     {
@@ -3089,16 +3213,6 @@
      ],
      "archivos": [
       "package.json"
-     ]
-    },
-    {
-     "repo": "devtools-learning-suite",
-     "plataforma": "github",
-     "evidencia": [
-      "manifest"
-     ],
-     "archivos": [
-      "apps/CicdLibrary/package.json"
      ]
     },
     {
@@ -3193,6 +3307,16 @@
     },
     {
      "repo": "rootcause-blockchain-security",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "package.json"
+     ]
+    },
+    {
+     "repo": "rootcause-chromeos-inspector",
      "plataforma": "github",
      "evidencia": [
       "manifest"
@@ -3463,6 +3587,16 @@
     },
     {
      "repo": "chofyai-studio",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "package.json"
+     ]
+    },
+    {
+     "repo": "chromeos-file-explorer",
      "plataforma": "github",
      "evidencia": [
       "manifest"
@@ -3913,6 +4047,16 @@
    "repos": [
     {
      "repo": "chofyai-studio",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "package.json"
+     ]
+    },
+    {
+     "repo": "chromeos-file-explorer",
      "plataforma": "github",
      "evidencia": [
       "manifest"
@@ -4865,16 +5009,6 @@
      ]
     },
     {
-     "repo": "langgraph-realworld",
-     "plataforma": "github",
-     "evidencia": [
-      "manifest"
-     ],
-     "archivos": [
-      "cases/01-soporte-cliente-omnicanal/backend/requirements.txt"
-     ]
-    },
-    {
      "repo": "devtools-learning-suite",
      "plataforma": "github",
      "evidencia": [
@@ -4882,6 +5016,16 @@
      ],
      "archivos": [
       "mcp/pyproject.toml"
+     ]
+    },
+    {
+     "repo": "langgraph-realworld",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "cases/01-soporte-cliente-omnicanal/backend/requirements.txt"
      ]
     },
     {
@@ -4996,6 +5140,16 @@
    "repos": [
     {
      "repo": "chofyai-studio",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "src-tauri/Cargo.toml"
+     ]
+    },
+    {
+     "repo": "chromeos-file-explorer",
      "plataforma": "github",
      "evidencia": [
       "manifest"
@@ -5459,6 +5613,16 @@
      ],
      "archivos": [
       "src/web/static/manifest.webmanifest"
+     ]
+    },
+    {
+     "repo": "rootcause-chromeos-inspector",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "extension/manifest.json"
      ]
     },
     {
@@ -6090,6 +6254,16 @@
      ]
     },
     {
+     "repo": "chromeos-file-explorer",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "pnpm-workspace.yaml"
+     ]
+    },
+    {
      "repo": "commerce-operating-system",
      "plataforma": "github",
      "evidencia": [
@@ -6273,7 +6447,7 @@
      ]
     },
     {
-     "repo": "gabysql",
+     "repo": "devtools-learning-suite",
      "plataforma": "github",
      "evidencia": [
       "readme"
@@ -6283,7 +6457,7 @@
      ]
     },
     {
-     "repo": "devtools-learning-suite",
+     "repo": "gabysql",
      "plataforma": "github",
      "evidencia": [
       "readme"
@@ -6423,6 +6597,16 @@
      ]
     },
     {
+     "repo": "devtools-learning-suite",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "docs/adr/0001-contexto-y-decisiones-iniciales.md"
+     ]
+    },
+    {
      "repo": "gabysql",
      "plataforma": "github",
      "evidencia": [
@@ -6440,16 +6624,6 @@
      ],
      "archivos": [
       "docs/adr/0001-typescript-pnpm-monorepo.md"
-     ]
-    },
-    {
-     "repo": "devtools-learning-suite",
-     "plataforma": "github",
-     "evidencia": [
-      "path"
-     ],
-     "archivos": [
-      "docs/adr/0001-contexto-y-decisiones-iniciales.md"
      ]
     },
     {
@@ -6660,6 +6834,16 @@
      ]
     },
     {
+     "repo": "chromeos-file-explorer",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
      "repo": "claude-skills-toolkit",
      "plataforma": "github",
      "evidencia": [
@@ -6711,6 +6895,16 @@
     },
     {
      "repo": "decentraland-social-arcade",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
+     "repo": "devtools-learning-suite",
      "plataforma": "github",
      "evidencia": [
       "workflow"
@@ -6870,16 +7064,6 @@
      ]
     },
     {
-     "repo": "devtools-learning-suite",
-     "plataforma": "github",
-     "evidencia": [
-      "workflow"
-     ],
-     "archivos": [
-      ".github/dependabot.yml"
-     ]
-    },
-    {
      "repo": "modern-business-creation-program",
      "plataforma": "github",
      "evidencia": [
@@ -6980,6 +7164,16 @@
      ]
     },
     {
+     "repo": "professional-recruitment-learning-path",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/ci.yml"
+     ]
+    },
+    {
      "repo": "proyectos-aws",
      "plataforma": "github",
      "evidencia": [
@@ -7041,6 +7235,26 @@
     },
     {
      "repo": "rootcause-blockchain-security",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
+     "repo": "rootcause-chromeos-inspector",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/ci.yml"
+     ]
+    },
+    {
+     "repo": "rootcause-linux-inspector",
      "plataforma": "github",
      "evidencia": [
       "workflow"
@@ -8089,6 +8303,16 @@
    "bloque": 5,
    "repos": [
     {
+     "repo": "devtools-learning-suite",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "k8s/demo/deployment.yaml"
+     ]
+    },
+    {
      "repo": "docker-labs",
      "plataforma": "github",
      "evidencia": [
@@ -8116,16 +8340,6 @@
      ],
      "archivos": [
       "k8s/deploy.yaml"
-     ]
-    },
-    {
-     "repo": "devtools-learning-suite",
-     "plataforma": "github",
-     "evidencia": [
-      "path"
-     ],
-     "archivos": [
-      "k8s/demo/deployment.yaml"
      ]
     },
     {
@@ -8224,6 +8438,16 @@
      ]
     },
     {
+     "repo": "devtools-learning-suite",
+     "plataforma": "github",
+     "evidencia": [
+      "docker"
+     ],
+     "archivos": [
+      "Dockerfile"
+     ]
+    },
+    {
      "repo": "docker-labs",
      "plataforma": "github",
      "evidencia": [
@@ -8255,16 +8479,6 @@
     },
     {
      "repo": "mcp-ollama-local",
-     "plataforma": "github",
-     "evidencia": [
-      "docker"
-     ],
-     "archivos": [
-      "Dockerfile"
-     ]
-    },
-    {
-     "repo": "devtools-learning-suite",
      "plataforma": "github",
      "evidencia": [
       "docker"
@@ -8539,6 +8753,16 @@
      ]
     },
     {
+     "repo": "chromeos-file-explorer",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
      "repo": "claude-skills-toolkit",
      "plataforma": "github",
      "evidencia": [
@@ -8590,6 +8814,16 @@
     },
     {
      "repo": "decentraland-social-arcade",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
+     "repo": "devtools-learning-suite",
      "plataforma": "github",
      "evidencia": [
       "workflow"
@@ -8749,16 +8983,6 @@
      ]
     },
     {
-     "repo": "devtools-learning-suite",
-     "plataforma": "github",
-     "evidencia": [
-      "workflow"
-     ],
-     "archivos": [
-      ".github/dependabot.yml"
-     ]
-    },
-    {
      "repo": "modern-business-creation-program",
      "plataforma": "github",
      "evidencia": [
@@ -8869,6 +9093,16 @@
      ]
     },
     {
+     "repo": "professional-recruitment-learning-path",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/ci.yml"
+     ]
+    },
+    {
      "repo": "proyectos-aws",
      "plataforma": "github",
      "evidencia": [
@@ -8930,6 +9164,26 @@
     },
     {
      "repo": "rootcause-blockchain-security",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
+     "repo": "rootcause-chromeos-inspector",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/ci.yml"
+     ]
+    },
+    {
+     "repo": "rootcause-linux-inspector",
      "plataforma": "github",
      "evidencia": [
       "workflow"
@@ -9192,6 +9446,14 @@
      "archivos": []
     },
     {
+     "repo": "chromeos-file-explorer",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "claude-skills-toolkit",
      "plataforma": "github",
      "evidencia": [
@@ -9233,6 +9495,14 @@
     },
     {
      "repo": "decentraland-social-arcade",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "devtools-learning-suite",
      "plataforma": "github",
      "evidencia": [
       "all"
@@ -9360,14 +9630,6 @@
      "archivos": []
     },
     {
-     "repo": "devtools-learning-suite",
-     "plataforma": "github",
-     "evidencia": [
-      "all"
-     ],
-     "archivos": []
-    },
-    {
      "repo": "modern-business-creation-program",
      "plataforma": "github",
      "evidencia": [
@@ -9456,6 +9718,14 @@
      "archivos": []
     },
     {
+     "repo": "professional-recruitment-learning-path",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "proyectos-aws",
      "plataforma": "github",
      "evidencia": [
@@ -9513,6 +9783,22 @@
     },
     {
      "repo": "rootcause-blockchain-security",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "rootcause-chromeos-inspector",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "rootcause-linux-inspector",
      "plataforma": "github",
      "evidencia": [
       "all"
@@ -9749,6 +10035,14 @@
      "archivos": []
     },
     {
+     "repo": "chromeos-file-explorer",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "claude-skills-toolkit",
      "plataforma": "github",
      "evidencia": [
@@ -9790,6 +10084,14 @@
     },
     {
      "repo": "decentraland-social-arcade",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "devtools-learning-suite",
      "plataforma": "github",
      "evidencia": [
       "all"
@@ -9917,14 +10219,6 @@
      "archivos": []
     },
     {
-     "repo": "devtools-learning-suite",
-     "plataforma": "github",
-     "evidencia": [
-      "all"
-     ],
-     "archivos": []
-    },
-    {
      "repo": "modern-business-creation-program",
      "plataforma": "github",
      "evidencia": [
@@ -10013,6 +10307,14 @@
      "archivos": []
     },
     {
+     "repo": "professional-recruitment-learning-path",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "proyectos-aws",
      "plataforma": "github",
      "evidencia": [
@@ -10070,6 +10372,22 @@
     },
     {
      "repo": "rootcause-blockchain-security",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "rootcause-chromeos-inspector",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "rootcause-linux-inspector",
      "plataforma": "github",
      "evidencia": [
       "all"
@@ -10364,6 +10682,16 @@
      ]
     },
     {
+     "repo": "devtools-learning-suite",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "Makefile"
+     ]
+    },
+    {
      "repo": "docker-labs",
      "plataforma": "github",
      "evidencia": [
@@ -10395,16 +10723,6 @@
     },
     {
      "repo": "mcp-ollama-local",
-     "plataforma": "github",
-     "evidencia": [
-      "path"
-     ],
-     "archivos": [
-      "Makefile"
-     ]
-    },
-    {
-     "repo": "devtools-learning-suite",
      "plataforma": "github",
      "evidencia": [
       "path"
@@ -10495,6 +10813,16 @@
     },
     {
      "repo": "qemu-kvm-labs",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "Makefile"
+     ]
+    },
+    {
+     "repo": "rootcause-linux-inspector",
      "plataforma": "github",
      "evidencia": [
       "path"
@@ -10869,6 +11197,16 @@
      ]
     },
     {
+     "repo": "chromeos-file-explorer",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
      "repo": "claude-skills-toolkit",
      "plataforma": "github",
      "evidencia": [
@@ -10920,6 +11258,16 @@
     },
     {
      "repo": "decentraland-social-arcade",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
+     "repo": "devtools-learning-suite",
      "plataforma": "github",
      "evidencia": [
       "workflow"
@@ -11079,16 +11427,6 @@
      ]
     },
     {
-     "repo": "devtools-learning-suite",
-     "plataforma": "github",
-     "evidencia": [
-      "workflow"
-     ],
-     "archivos": [
-      ".github/dependabot.yml"
-     ]
-    },
-    {
      "repo": "modern-business-creation-program",
      "plataforma": "github",
      "evidencia": [
@@ -11199,6 +11537,16 @@
      ]
     },
     {
+     "repo": "professional-recruitment-learning-path",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/ci.yml"
+     ]
+    },
+    {
      "repo": "proyectos-aws",
      "plataforma": "github",
      "evidencia": [
@@ -11260,6 +11608,26 @@
     },
     {
      "repo": "rootcause-blockchain-security",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
+     "repo": "rootcause-chromeos-inspector",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/ci.yml"
+     ]
+    },
+    {
+     "repo": "rootcause-linux-inspector",
      "plataforma": "github",
      "evidencia": [
       "workflow"
@@ -12717,6 +13085,16 @@
      ]
     },
     {
+     "repo": "devtools-learning-suite",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "skills/system-architect/SKILL.md"
+     ]
+    },
+    {
      "repo": "langgraph-realworld",
      "plataforma": "github",
      "evidencia": [
@@ -12734,16 +13112,6 @@
      ],
      "archivos": [
       ".claude/skills/contenido-revisar/SKILL.md"
-     ]
-    },
-    {
-     "repo": "devtools-learning-suite",
-     "plataforma": "github",
-     "evidencia": [
-      "path"
-     ],
-     "archivos": [
-      "skills/system-architect/SKILL.md"
      ]
     },
     {
@@ -12892,6 +13260,16 @@
      ]
     },
     {
+     "repo": "professional-recruitment-learning-path",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "AGENTS.md"
+     ]
+    },
+    {
      "repo": "rootcause-server",
      "plataforma": "github",
      "evidencia": [
@@ -12952,18 +13330,6 @@
      ]
     },
     {
-     "repo": "mcp-ollama-local",
-     "plataforma": "github",
-     "evidencia": [
-      "manifest",
-      "path"
-     ],
-     "archivos": [
-      "pyproject.toml",
-      "host/mcp_bridge.py"
-     ]
-    },
-    {
      "repo": "devtools-learning-suite",
      "plataforma": "github",
      "evidencia": [
@@ -12973,6 +13339,18 @@
      "archivos": [
       "mcp/pyproject.toml",
       "mcp/README.md"
+     ]
+    },
+    {
+     "repo": "mcp-ollama-local",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest",
+      "path"
+     ],
+     "archivos": [
+      "pyproject.toml",
+      "host/mcp_bridge.py"
      ]
     },
     {
@@ -13264,6 +13642,16 @@
      ]
     },
     {
+     "repo": "professional-recruitment-learning-path",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "AGENTS.md"
+     ]
+    },
+    {
      "repo": "rootcause-server",
      "plataforma": "github",
      "evidencia": [
@@ -13442,6 +13830,16 @@
      ]
     },
     {
+     "repo": "devtools-learning-suite",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/ci.yml"
+     ]
+    },
+    {
      "repo": "education-pedagogy-learning-sciences-program",
      "plataforma": "github",
      "evidencia": [
@@ -13519,16 +13917,6 @@
      ],
      "archivos": [
       ".github/workflows/codeql.yml"
-     ]
-    },
-    {
-     "repo": "devtools-learning-suite",
-     "plataforma": "github",
-     "evidencia": [
-      "workflow"
-     ],
-     "archivos": [
-      ".github/workflows/ci.yml"
      ]
     },
     {
@@ -13801,6 +14189,16 @@
    "bloque": 10,
    "repos": [
     {
+     "repo": "devtools-learning-suite",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/ci.yml"
+     ]
+    },
+    {
      "repo": "docker-labs",
      "plataforma": "github",
      "evidencia": [
@@ -13818,16 +14216,6 @@
      ],
      "archivos": [
       ".github/workflows/security.yml"
-     ]
-    },
-    {
-     "repo": "devtools-learning-suite",
-     "plataforma": "github",
-     "evidencia": [
-      "workflow"
-     ],
-     "archivos": [
-      ".github/workflows/ci.yml"
      ]
     },
     {
@@ -13866,6 +14254,16 @@
      ]
     },
     {
+     "repo": "devtools-learning-suite",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/ci.yml"
+     ]
+    },
+    {
      "repo": "empresa-operativa-chile",
      "plataforma": "github",
      "evidencia": [
@@ -13893,16 +14291,6 @@
      ],
      "archivos": [
       ".github/workflows/security.yml"
-     ]
-    },
-    {
-     "repo": "devtools-learning-suite",
-     "plataforma": "github",
-     "evidencia": [
-      "workflow"
-     ],
-     "archivos": [
-      ".github/workflows/ci.yml"
      ]
     }
    ]
@@ -14148,16 +14536,6 @@
      ]
     },
     {
-     "repo": "human-genome-labs",
-     "plataforma": "github",
-     "evidencia": [
-      "workflow"
-     ],
-     "archivos": [
-      ".github/workflows/security.yml"
-     ]
-    },
-    {
      "repo": "devtools-learning-suite",
      "plataforma": "github",
      "evidencia": [
@@ -14165,6 +14543,16 @@
      ],
      "archivos": [
       ".github/workflows/secret-scanning.yml"
+     ]
+    },
+    {
+     "repo": "human-genome-labs",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/security.yml"
      ]
     },
     {
@@ -14253,6 +14641,16 @@
      ]
     },
     {
+     "repo": "devtools-learning-suite",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/ci.yml"
+     ]
+    },
+    {
      "repo": "empresa-operativa-chile",
      "plataforma": "github",
      "evidencia": [
@@ -14270,16 +14668,6 @@
      ],
      "archivos": [
       ".github/workflows/apps.yml"
-     ]
-    },
-    {
-     "repo": "devtools-learning-suite",
-     "plataforma": "github",
-     "evidencia": [
-      "workflow"
-     ],
-     "archivos": [
-      ".github/workflows/ci.yml"
      ]
     },
     {
@@ -14403,6 +14791,16 @@
      ]
     },
     {
+     "repo": "chromeos-file-explorer",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
      "repo": "claude-skills-toolkit",
      "plataforma": "github",
      "evidencia": [
@@ -14434,6 +14832,16 @@
     },
     {
      "repo": "decentraland-social-arcade",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
+     "repo": "devtools-learning-suite",
      "plataforma": "github",
      "evidencia": [
       "path"
@@ -14533,16 +14941,6 @@
      ]
     },
     {
-     "repo": "devtools-learning-suite",
-     "plataforma": "github",
-     "evidencia": [
-      "path"
-     ],
-     "archivos": [
-      ".github/dependabot.yml"
-     ]
-    },
-    {
      "repo": "multi-cloud-engineering-program",
      "plataforma": "github",
      "evidencia": [
@@ -14624,6 +15022,16 @@
     },
     {
      "repo": "rootcause-blockchain-security",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
+     "repo": "rootcause-linux-inspector",
      "plataforma": "github",
      "evidencia": [
       "path"
@@ -14768,6 +15176,16 @@
      ]
     },
     {
+     "repo": "devtools-learning-suite",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "hub.ps1"
+     ]
+    },
+    {
      "repo": "docker-labs",
      "plataforma": "github",
      "evidencia": [
@@ -14825,16 +15243,6 @@
      ],
      "archivos": [
       "scripts/preparar-otros-repositorios.ps1"
-     ]
-    },
-    {
-     "repo": "devtools-learning-suite",
-     "plataforma": "github",
-     "evidencia": [
-      "path"
-     ],
-     "archivos": [
-      "hub.ps1"
      ]
     },
     {
@@ -14935,6 +15343,16 @@
      ],
      "archivos": [
       "packaging/windows/RootCause-Blockchain-Security.iss"
+     ]
+    },
+    {
+     "repo": "rootcause-chromeos-inspector",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "scripts/ci-local.ps1"
      ]
     },
     {
@@ -15628,6 +16046,16 @@
      ]
     },
     {
+     "repo": "rootcause-chromeos-inspector",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "extension/manifest.json"
+     ]
+    },
+    {
      "repo": "rootcause-qr-inspector",
      "plataforma": "github",
      "evidencia": [
@@ -15812,6 +16240,16 @@
      ]
     },
     {
+     "repo": "chromeos-file-explorer",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/pages.yml"
+     ]
+    },
+    {
      "repo": "codex-skills-toolkit",
      "plataforma": "github",
      "evidencia": [
@@ -15843,6 +16281,16 @@
     },
     {
      "repo": "database-systems-labs",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/pages.yml"
+     ]
+    },
+    {
+     "repo": "devtools-learning-suite",
      "plataforma": "github",
      "evidencia": [
       "workflow"
@@ -15962,16 +16410,6 @@
      ]
     },
     {
-     "repo": "devtools-learning-suite",
-     "plataforma": "github",
-     "evidencia": [
-      "workflow"
-     ],
-     "archivos": [
-      ".github/workflows/pages.yml"
-     ]
-    },
-    {
      "repo": "modern-business-creation-program",
      "plataforma": "github",
      "evidencia": [
@@ -16082,6 +16520,16 @@
      ]
     },
     {
+     "repo": "professional-recruitment-learning-path",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/pages.yml"
+     ]
+    },
+    {
      "repo": "python-data-science-program",
      "plataforma": "github",
      "evidencia": [
@@ -16123,6 +16571,26 @@
     },
     {
      "repo": "rootcause-blockchain-security",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/deploy-landing.yml"
+     ]
+    },
+    {
+     "repo": "rootcause-chromeos-inspector",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/deploy-landing.yml"
+     ]
+    },
+    {
+     "repo": "rootcause-linux-inspector",
      "plataforma": "github",
      "evidencia": [
       "workflow"

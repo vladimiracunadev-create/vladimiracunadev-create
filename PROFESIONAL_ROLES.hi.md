@@ -26,7 +26,7 @@
 ## पुनः उपयोग योग्य प्रमाण
 
 - **E1 — तकनीकी कार्य-इतिहास:** सॉल्यूशन आर्किटेक्ट, लीगेसी आधुनिकीकरण, Senior Full-Stack / Tech Lead और AI स्वचालन; प्रोफ़ाइल में 16+ वर्ष घोषित हैं।
-- **E2 — डिलीवरी और संचालन:** 73 स्वयं के सार्वजनिक रिपॉज़िटरी, 194 रिलीज़, CI/CD, ऑब्ज़र्वेबिलिटी, रनबुक, सप्लाई-चेन सुरक्षा और इंस्टॉल करने योग्य कृतियाँ।
+- **E2 — डिलीवरी और संचालन:** 73 स्वयं के सार्वजनिक रिपॉज़िटरी, 192 रिलीज़, CI/CD, ऑब्ज़र्वेबिलिटी, रनबुक, सप्लाई-चेन सुरक्षा और इंस्टॉल करने योग्य कृतियाँ।
 - **E3 — व्यवसाय और संचालन:** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile), [Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system), [व्यवसाय निर्माण](https://github.com/vladimiracunadev-create/modern-business-creation-program), [मार्केटिंग और बिक्री](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) और [कार्यकारी नेतृत्व](https://github.com/vladimiracunadev-create/executive-leadership-founder-program)। ये सत्यापन योग्य उत्पाद और सामग्री हैं; ये प्रबंधन अनुभव का स्थान नहीं लेते।
 - **E4 — परियोजनाएँ, प्रक्रियाएँ और गुणवत्ता:** रोडमैप, issues, विनिर्देश, परीक्षण, गेट, मीट्रिक और पूरे इकोसिस्टम में फैला पाठक-वर्ग के अनुसार प्रलेखन।
 - **E5 — सुरक्षा और निरंतरता:** RootCause परिवार, नियंत्रण, SBOM, जोखिम विश्लेषण, सुदृढ़ता, घटनाएँ और पुनरुत्पादन योग्य प्रमाण।

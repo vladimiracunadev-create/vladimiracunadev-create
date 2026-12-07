@@ -10,7 +10,7 @@
 
 | ความต้องการ | สิ่งที่ฉันส่งมอบ | หลักฐานสาธารณะ |
 |---|---|---|
-| 🏚️ **ระบบเดิมที่สร้างปัญหา** | การวินิจฉัย แผนปรับปรุงแบบค่อยเป็นค่อยไป และการ refactor โดยไม่หยุดการดำเนินงาน | [Microsistemas](https://github.com/vladimiracunadev-create/devtools-learning-suite) · [Problem-Driven Systems Lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) |
+| 🏚️ **ระบบเดิมที่สร้างปัญหา** | การวินิจฉัย แผนปรับปรุงแบบค่อยเป็นค่อยไป และการ refactor โดยไม่หยุดการดำเนินงาน | [DevTools Learning Suite](https://github.com/vladimiracunadev-create/devtools-learning-suite) · [Problem-Driven Systems Lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) |
 | 🔌 **การเชื่อมต่อและระบบอัตโนมัติ** | โฟลว์ n8n ที่มี idempotency, circuit breaker และคิวข้อผิดพลาด การทำงานอัตโนมัติบนเดสก์ท็อป | [Social Bot Scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler) · [Automa PC](https://github.com/vladimiracunadev-create/automa-pc) |
 | 🤖 **AI ประยุกต์และเอเจนต์** | เอเจนต์ที่มีสถานะแบบกำหนดชนิด ด่านตรวจโดยมนุษย์และหลักฐาน AI แบบ local-first ชุดข้อมูลที่ตรวจสอบได้ | [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld) · [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents) · [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry) |
 | 📱 **แอปข้ามแพลตฟอร์ม** | Android, Windows, macOS และ PWA ด้วย Flutter หรือ Tauri พร้อมรีลีสและเช็กซัม | [PDF Reader](https://github.com/vladimiracunadev-create/pdf-reader-windows-android) · [Universal Code Scanner](https://github.com/vladimiracunadev-create/universal-code-scanner) |

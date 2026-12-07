@@ -26,7 +26,7 @@ This matrix widens the professional field without turning education, personal pr
 ## Reusable evidence
 
 - **E1 — technical track record:** Solution Architect, legacy modernization, Senior Full-Stack / Tech Lead and AI automation; 16+ years declared in the profile.
-- **E2 — delivery and operations:** 73 own public repositories, 194 releases, CI/CD, observability, runbooks, supply-chain security and installable artifacts.
+- **E2 — delivery and operations:** 73 own public repositories, 192 releases, CI/CD, observability, runbooks, supply-chain security and installable artifacts.
 - **E3 — business and operations:** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile), [Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system), [business creation](https://github.com/vladimiracunadev-create/modern-business-creation-program), [marketing and sales](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) and [executive leadership](https://github.com/vladimiracunadev-create/executive-leadership-founder-program). They are verifiable products and content; they do not replace management experience.
 - **E4 — projects, processes and quality:** roadmaps, issues, specifications, tests, gates, metrics and audience-specific documentation spread across the ecosystem.
 - **E5 — security and continuity:** RootCause family, controls, SBOM, risk analysis, resilience, incidents and reproducible evidence.

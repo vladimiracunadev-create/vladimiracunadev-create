@@ -26,7 +26,7 @@ Questa matrice amplia il campo professionale senza trasformare formazione, proge
 ## Evidenze riutilizzabili
 
 - **E1 — percorso tecnico:** Solution Architect, modernizzazione del legacy, Senior Full-Stack / Tech Lead e automazione con IA; oltre 16 anni dichiarati nel profilo.
-- **E2 — consegna e operatività:** 73 repository pubblici propri, 194 release, CI/CD, osservabilità, runbook, sicurezza della supply chain e artefatti installabili.
+- **E2 — consegna e operatività:** 73 repository pubblici propri, 192 release, CI/CD, osservabilità, runbook, sicurezza della supply chain e artefatti installabili.
 - **E3 — business e operatività:** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile), [Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system), [creazione d'impresa](https://github.com/vladimiracunadev-create/modern-business-creation-program), [marketing e vendite](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) e [leadership esecutiva](https://github.com/vladimiracunadev-create/executive-leadership-founder-program). Sono prodotti e contenuti verificabili, non sostituiscono l'esperienza manageriale.
 - **E4 — progetti, processi e qualità:** roadmap, issue, specifiche, test, gate, metriche e documentazione per pubblico distribuiti nell'ecosistema.
 - **E5 — sicurezza e continuità:** famiglia RootCause, controlli, SBOM, analisi dei rischi, resilienza, incidenti ed evidenza riproducibile.

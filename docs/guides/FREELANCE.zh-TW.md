@@ -10,7 +10,7 @@
 
 | 需求 | 我交付什麼 | 公開證據 |
 |---|---|---|
-| 🏚️ **令人頭痛的舊系統** | 診斷、漸進式現代化方案，以及不中斷營運的重構 | [Microsistemas](https://github.com/vladimiracunadev-create/devtools-learning-suite) · [Problem-Driven Systems Lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) |
+| 🏚️ **令人頭痛的舊系統** | 診斷、漸進式現代化方案，以及不中斷營運的重構 | [DevTools Learning Suite](https://github.com/vladimiracunadev-create/devtools-learning-suite) · [Problem-Driven Systems Lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) |
 | 🔌 **整合與自動化** | 具備冪等、斷路器與死信佇列的 n8n 流程；桌面自動化 | [Social Bot Scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler) · [Automa PC](https://github.com/vladimiracunadev-create/automa-pc) |
 | 🤖 **應用 AI 與代理** | 具備型別化狀態、人工關卡與證據的代理；local-first AI；可稽核的資料集 | [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld) · [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents) · [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry) |
 | 📱 **跨平台應用程式** | 使用 Flutter 或 Tauri 的 Android、Windows、macOS 與 PWA，附發行與校驗碼 | [PDF Reader](https://github.com/vladimiracunadev-create/pdf-reader-windows-android) · [Universal Code Scanner](https://github.com/vladimiracunadev-create/universal-code-scanner) |

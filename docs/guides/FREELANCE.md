@@ -10,7 +10,7 @@ Resuelvo problemas de software de punta a punta: diagnóstico primero, entrega r
 
 | Necesidad | Qué entrego | Evidencia pública |
 |---|---|---|
-| 🏚️ **Sistema heredado que duele** | Diagnóstico, plan de modernización incremental y refactor sin cortar la operación | [Microsistemas](https://github.com/vladimiracunadev-create/devtools-learning-suite) · [Problem-Driven Systems Lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) |
+| 🏚️ **Sistema heredado que duele** | Diagnóstico, plan de modernización incremental y refactor sin cortar la operación | [DevTools Learning Suite](https://github.com/vladimiracunadev-create/devtools-learning-suite) · [Problem-Driven Systems Lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) |
 | 🔌 **Integraciones y automatización** | Flujos n8n con idempotencia, circuit breaker y cola de errores; automatización de escritorio | [Social Bot Scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler) · [Automa PC](https://github.com/vladimiracunadev-create/automa-pc) |
 | 🤖 **IA aplicada y agentes** | Agentes con estado tipado, gates humanos y evidencia; IA local-first; datasets auditables | [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld) · [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents) · [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry) |
 | 📱 **Apps multiplataforma** | Android, Windows, macOS y PWA con Flutter o Tauri, con releases y checksums | [PDF Reader](https://github.com/vladimiracunadev-create/pdf-reader-windows-android) · [Universal Code Scanner](https://github.com/vladimiracunadev-create/universal-code-scanner) |

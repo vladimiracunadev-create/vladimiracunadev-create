@@ -10,7 +10,7 @@
 
 | الحاجة | ما أسلّمه | أدلة عامة |
 |---|---|---|
-| 🏚️ **نظام قديم يسبّب المتاعب** | تشخيص وخطة تحديث تدريجية وإعادة هيكلة دون إيقاف التشغيل | [Microsistemas](https://github.com/vladimiracunadev-create/devtools-learning-suite) · [Problem-Driven Systems Lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) |
+| 🏚️ **نظام قديم يسبّب المتاعب** | تشخيص وخطة تحديث تدريجية وإعادة هيكلة دون إيقاف التشغيل | [DevTools Learning Suite](https://github.com/vladimiracunadev-create/devtools-learning-suite) · [Problem-Driven Systems Lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) |
 | 🔌 **التكاملات والأتمتة** | تدفقات n8n بخاصية idempotency وcircuit breaker وطابور أخطاء؛ أتمتة سطح المكتب | [Social Bot Scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler) · [Automa PC](https://github.com/vladimiracunadev-create/automa-pc) |
 | 🤖 **الذكاء الاصطناعي التطبيقي والوكلاء** | وكلاء بحالة مُنمَّطة وبوابات بشرية وأدلة؛ ذكاء اصطناعي local-first؛ مجموعات بيانات قابلة للتدقيق | [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld) · [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents) · [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry) |
 | 📱 **تطبيقات متعددة المنصات** | Android وWindows وmacOS وPWA باستخدام Flutter أو Tauri، مع إصدارات وقيم تحقق | [PDF Reader](https://github.com/vladimiracunadev-create/pdf-reader-windows-android) · [Universal Code Scanner](https://github.com/vladimiracunadev-create/universal-code-scanner) |

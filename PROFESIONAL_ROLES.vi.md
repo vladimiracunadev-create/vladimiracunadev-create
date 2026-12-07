@@ -26,7 +26,7 @@ Ma trận này mở rộng phạm vi nghề nghiệp mà không biến học v�
 ## Bằng chứng có thể tái sử dụng
 
 - **E1 — quá trình làm việc kỹ thuật:** Solution Architect, hiện đại hóa hệ thống kế thừa, Senior Full-Stack / Tech Lead và tự động hóa AI; hồ sơ khai báo hơn 16 năm.
-- **E2 — triển khai và vận hành:** 73 kho mã công khai tự phát triển, 194 bản phát hành, CI/CD, khả năng quan sát, sổ tay vận hành, bảo mật chuỗi cung ứng và sản phẩm có thể cài đặt.
+- **E2 — triển khai và vận hành:** 73 kho mã công khai tự phát triển, 192 bản phát hành, CI/CD, khả năng quan sát, sổ tay vận hành, bảo mật chuỗi cung ứng và sản phẩm có thể cài đặt.
 - **E3 — kinh doanh và vận hành:** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile), [Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system), [khởi nghiệp](https://github.com/vladimiracunadev-create/modern-business-creation-program), [marketing và bán hàng](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) và [lãnh đạo điều hành](https://github.com/vladimiracunadev-create/executive-leadership-founder-program). Đó là sản phẩm và nội dung có thể kiểm chứng; chúng không thay thế kinh nghiệm quản lý.
 - **E4 — dự án, quy trình và chất lượng:** lộ trình, issue, đặc tả, kiểm thử, cổng chất lượng, chỉ số và tài liệu theo từng nhóm đối tượng trải khắp hệ sinh thái.
 - **E5 — bảo mật và liên tục:** họ RootCause, các biện pháp kiểm soát, SBOM, phân tích rủi ro, khả năng phục hồi, sự cố và bằng chứng có thể tái lập.

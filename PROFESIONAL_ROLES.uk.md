@@ -26,7 +26,7 @@
 ## Докази, придатні для повторного використання
 
 - **E1 — технічний послужний список:** Solution Architect, модернізація успадкованих систем, Senior Full-Stack / Tech Lead та автоматизація на основі ШІ; у профілі заявлено понад 16 років.
-- **E2 — постачання та експлуатація:** 73 власних публічних репозиторіїв, 194 релізів, CI/CD, спостережуваність, ранбуки, безпека ланцюга постачання та артефакти, що встановлюються.
+- **E2 — постачання та експлуатація:** 73 власних публічних репозиторіїв, 192 релізів, CI/CD, спостережуваність, ранбуки, безпека ланцюга постачання та артефакти, що встановлюються.
 - **E3 — бізнес та операції:** [Empresa Operativa Chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile), [Commerce OS](https://github.com/vladimiracunadev-create/commerce-operating-system), [створення бізнесу](https://github.com/vladimiracunadev-create/modern-business-creation-program), [маркетинг і продажі](https://github.com/vladimiracunadev-create/marketing-sales-growth-evolution-program) та [управлінське лідерство](https://github.com/vladimiracunadev-create/executive-leadership-founder-program). Це перевірювані продукти й матеріали; вони не замінюють управлінського досвіду.
 - **E4 — проєкти, процеси та якість:** дорожні карти, issues, специфікації, тести, гейти, метрики та документація для різних аудиторій по всій екосистемі.
 - **E5 — безпека та безперервність:** сімейство RootCause, контролі, SBOM, аналіз ризиків, стійкість, інциденти та відтворювані докази.

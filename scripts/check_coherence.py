@@ -158,6 +158,43 @@ if ref and len(ref) > 5:
         if not (total == sum(cats) == filas == int(ref[5])):
             err(f"{p}: forks inconsistentes (encabezado {total}, categorías {sum(cats)}, filas {filas}, contador {ref[5]})")
 
+# 8) la leyenda accesible <desc> de cada SVG de ecosistema debe llevar los mismos
+#    contadores de sección que declara el README. Se desincronizó en silencio:
+#    el 07-12-2026 los 22 SVG decían 25 productos y 22 currículos cuando las
+#    cajas del propio gráfico ya mostraban 27 y 23. Ningún chequeo lo miraba,
+#    porque <desc> no se ve en pantalla — solo lo lee un lector de pantalla.
+SECS = ["products", "labs", "ai", "curricula", "science", "forks"]
+_rd = read("README.md")
+_esperado = []
+for _sec in SECS:
+    _m = re.search(r"ECOSYSTEM\.md#" + _sec + r"\)\*{0,2} \((\d+)\)", _rd)
+    if _m:
+        _esperado.append(_m.group(1))
+if len(_esperado) != len(SECS):
+    err("README.md: no se pudieron leer los contadores de sección del ecosistema")
+else:
+    for _lg in [""] + LANGS:
+        _cand = glob.glob(f"docs/img/ecosystem.{_lg or 'es'}.*.svg")
+        if not _cand:
+            err(f"docs/img: falta el SVG de ecosistema para '{_lg or 'es'}'")
+            continue
+        _svg = read(_cand[0])
+        _m = re.search(r"<desc[^>]*>(.*?)</desc>", _svg, re.S)
+        if not _m:
+            err(f"{_cand[0]}: el SVG no tiene <desc> (leyenda accesible)")
+            continue
+        # El contador es el último número de cada segmento separado por «·».
+        # No vale buscar cualquier dígito: en coreano «제3자» (terceros) lleva un
+        # 3 dentro de la palabra y lo contaría como si fuera un contador.
+        _nums = []
+        for _seg in _m.group(1).split("·"):
+            _d = re.findall(r"\d+", _seg)
+            if _d:
+                _nums.append(_d[-1])
+        if _nums[:len(SECS)] != _esperado:
+            err(f"{_cand[0]}: la leyenda <desc> dice {_nums[:len(SECS)]} y el README "
+                f"declara {_esperado} (edita el SVG y ejecuta python scripts/graphic_names.py)")
+
 if errors:
     print(f"{len(errors)} problema(s):")
     for e in errors[:80]:
