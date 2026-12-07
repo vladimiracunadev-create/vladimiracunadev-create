@@ -79,7 +79,7 @@ This is not “one repo”: it is an ecosystem with shared standards.
 | Surface | Concrete evidence |
 |---|---|
 | 🧪 **Test coverage** | GabySQL **850 tests** + fuzzing over **503.8M queries** (0 panics) · Empresa Operativa Chile **230 tests** · Automa **150 pytest** · multi-OS CI |
-| 🤖 **Production-grade agents** | LangGraph RealWorld **25/25 operational backends** (cases 01–25, 100% coverage) · Operational AI Agents **31 agents** with **93 deterministic evals** |
+| 🤖 **Agents in production** | LangGraph RealWorld **25/25 operational backends** (cases 01–25, 100% coverage) · Operational AI Agents **31 agents** with **93 deterministic evals** |
 | 🔗 **Polyglot integration** | **20 cases** sender→n8n→receiver —**19 operational**, individually audited with Docker— · **18+ DB engines** · **20+ containers** · 11 patterns |
 | 📦 **Distribution** | **194 releases** across an ecosystem of **73 owned public repositories** · installers and artifacts `.exe` · `.msi` · `.dmg` · `.apk` with checksums and build evidence; commercial/store signatures in progress where applicable |
 | 🛡️ **Supply chain** | CodeQL · Semgrep · Bandit · Trivy · Grype · Gitleaks · TruffleHog · CycloneDX SBOM · Scorecard |
