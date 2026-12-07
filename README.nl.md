@@ -130,7 +130,7 @@ Technologieën die in de openbare repositories zijn aangetroffen (manifesten, af
 
 ## 🗺️Ecosysteem bij een glance
 
-![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.nl.53ae6b4c.svg)
+![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.nl.c4813cb8.svg)
 
 ## 🗂️ Ecosysteem: producten, laboratoria, toegepaste AI, curricula en wetenschappelijk rekenen
 

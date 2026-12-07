@@ -130,7 +130,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 ## 🗺️Ecosystem σε μια λάμψη
 
-![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.el.6b370e56.svg)
+![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.el.b6279818.svg)
 
 ## 🗂️ Οικοσύστημα: προϊόντα, εργαστήρια, εφαρμοσμένη ΤΝ, προγράμματα σπουδών και επιστημονικοί υπολογισμοί
 
