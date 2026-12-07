@@ -12,13 +12,13 @@
 
 [![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#scope)
 [![Products](https://img.shields.io/badge/products-verifiable%20artifacts-007c83?style=for-the-badge)](docs/ECOSYSTEM.th.md)
-[![Curricula](https://img.shields.io/badge/curricula-22%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.th.md#curricula)
+[![Curricula](https://img.shields.io/badge/curricula-23%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.th.md#curricula)
 
 <!-- STATS:START -->
 [![Public repos](https://img.shields.io/badge/public%20repos-73-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Published releases](https://img.shields.io/badge/published%20releases-191-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Languages](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ecosystem)
-[![Classes](https://img.shields.io/badge/curriculum%20classes-23884-3fb950?style=for-the-badge)](docs/ECOSYSTEM.th.md#curricula)
+[![Classes](https://img.shields.io/badge/curriculum%20classes-24275-3fb950?style=for-the-badge)](docs/ECOSYSTEM.th.md#curricula)
 [![Forks received](https://img.shields.io/badge/forks%20received-4-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Third-party forks](https://img.shields.io/badge/third-party%20forks-67-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.th.md#forks)
 [![Commits](https://img.shields.io/badge/commits-5345-238636?style=for-the-badge&logo=git)](https://github.com/vladimiracunadev-create?tab=repositories)
@@ -79,14 +79,14 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 | พื้นผิว | หลักฐานที่สรุปได้ |
 |---|---|
 | 🧪 **นําเสนอผลการตรวจสอบ** | แกบบีเอสQL**850 ทดสอบ**# พ่นน้ําออกมา**สี่เหลี่ยม**(0 ความตื่นตระหนก)·ชิลี**230 ทดสอบ** ·อัตโนมัติ**ไพย์ 150** ·CI หลายแบบ |
-| 🤖 **ตัวแสดงเกรดของการผลิต** | ลังกราฟเรียลเวิลด์**25/ 25 โปรแกรมเบื้องหลังการทํางาน**(เคสที่ 01–25, 100% ออกอากาศ)·ปฏิบัติการเอไอเอเจ้นท์**23 เจ้าหน้าที่**ด้วย**69 การ ประเมิน โดย ไม่ มี เงื่อนไข** |
+| 🤖 **ตัวแสดงเกรดของการผลิต** | ลังกราฟเรียลเวิลด์**25/ 25 โปรแกรมเบื้องหลังการทํางาน**(เคสที่ 01–25, 100% ออกอากาศ)·ปฏิบัติการเอไอเอเจ้นท์**31 เจ้าหน้าที่**ด้วย**93 การ ประเมิน โดย ไม่ มี เงื่อนไข** |
 | 🔗 **การรวมพาราเมทริก** | **20 คดี**ผู้ ส่ง ส่ง (Transs Itter) —**19 ปฏิบัติการ**แต่ละคนตรวจสอบกับโดเกอร์· **18+ เครื่องยนต์ DB** · **ภาชนะบรรจุ 20+** ·11 รูปแบบ |
 | 📦 **การกระจายตัว** | **194 เผยแพร่**ไปทั่วระบบนิเวศของ**การประชุมมหาชน 73 แห่ง** ·ตัวติดตั้งและวัตถุ`.exe` · `.msi` · `.dmg` · `.apk`ด้วย checksums และการสร้างหลักฐาน; ลายเซ็นพาณิชย์/ storition ในความคืบหน้าที่นําไปใช้ |
 | 🛡️ **ห่วงโซ่อุปทาน** | รหัสQL·เซ ม รี ป·แบนดิต·ไตรวี่·กราฟแสดงความถี่·กิตติม จิ·สับปะรด·CyloonDX SBOM·ไพ่คะแนน |
-| 📚 **เคอร์ริคูลา** | **23,884 คลาสเรียน พ.ศ.**ตรวจสอบได้ทั้ง 22 โปรแกรม นับด้วย[a workflow](.github/workflows/stats.yml)จากโครงสร้างของคลังสินค้า หรือแหล่งที่รับรองได้ ที่ถูกประกาศไว้ในคลังสินค้า·ทุกโปรแกรมประกาศสถานะและข้อจํากัดของรายการ |
+| 📚 **เคอร์ริคูลา** | **24,275 คลาสเรียน พ.ศ.**ตรวจสอบได้ทั้ง 23 โปรแกรม นับด้วย[a workflow](.github/workflows/stats.yml)จากโครงสร้างของคลังสินค้า หรือแหล่งที่รับรองได้ ที่ถูกประกาศไว้ในคลังสินค้า·ทุกโปรแกรมประกาศสถานะและข้อจํากัดของรายการ |
 | 🌐 **พอร์ตโฟลิโอ้** | โปรแกรม PWA ที่ติดตั้งได้· **22 ภาษา** · **154 PDF**สร้างโดยท่อส่งแก๊ส·API ข้อมูล CV·แคปซิเตอร์ แอนดรอยด์·ไลท์เฮาส์ 100 |
 | 🔒 **เส้นพริ้วไหว** | ซีโร่โทรเมชันในผลิตภัณฑ์นิติเวช และเอ็มพริซา โอเปราตีวา ชิลี — ได้รับการยืนยันในทุกอาคาร (โน อันดรอยด์)`INTERNET`อนุญาต |
-| 🌐 **เผยแพร่เว็บไซต์** | **60 เว็บไซต์ GitHub Pages**-59 เครื่องลงจอด 1 เครื่อง ต่อผลิตภัณฑ์ โปรแกรม หรือระบบนําทางระบบนิเวศ รวมกับชุดผลงาน แต่ละอันใช้จากคลังเก็บ·ทั้ง 60 คนตรวจสอบกับ HTTP`200` |
+| 🌐 **เผยแพร่เว็บไซต์** | **61 เว็บไซต์ GitHub Pages**-60 เครื่องลงจอด 1 เครื่อง ต่อผลิตภัณฑ์ โปรแกรม หรือระบบนําทางระบบนิเวศ รวมกับชุดผลงาน แต่ละอันใช้จากคลังเก็บ·ทั้ง 61 คนตรวจสอบกับ HTTP`200` |
 
 <a id="stack"></a>
 
@@ -100,7 +100,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 **สถาปัตยกรรมซอฟต์แวร์**
 
-<sub>Local-first → [empresa-operativa-chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile), [ai-dataset-foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry) · Event-driven → [social-bot-scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler) · Resilience → [problem-driven-systems-lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) · Ledger → [universal-payments-engineering-lab](https://github.com/vladimiracunadev-create/universal-payments-engineering-lab) · Plugins → [agentic-plugins-toolkit](https://github.com/vladimiracunadev-create/agentic-plugins-toolkit) · Agents → [langgraph-realworld](https://github.com/vladimiracunadev-create/langgraph-realworld), [operational-ai-agents](https://github.com/vladimiracunadev-create/operational-ai-agents) · Domain-first → [rhino-suite](https://github.com/vladimiracunadev-create/rhino-suite) · Micro-apps → [microsistemas](https://github.com/vladimiracunadev-create/microsistemas) · Embedded DB → [gabysql](https://github.com/vladimiracunadev-create/gabysql) · IaC → [proyectos-aws](https://github.com/vladimiracunadev-create/proyectos-aws)</sub>
+<sub>Local-first → [empresa-operativa-chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile), [ai-dataset-foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry) · Event-driven → [social-bot-scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler) · Resilience → [problem-driven-systems-lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) · Ledger → [universal-payments-engineering-lab](https://github.com/vladimiracunadev-create/universal-payments-engineering-lab) · Plugins → [agentic-plugins-toolkit](https://github.com/vladimiracunadev-create/agentic-plugins-toolkit) · Agents → [langgraph-realworld](https://github.com/vladimiracunadev-create/langgraph-realworld), [operational-ai-agents](https://github.com/vladimiracunadev-create/operational-ai-agents) · Domain-first → [rhino-suite](https://github.com/vladimiracunadev-create/rhino-suite) · Micro-apps → [devtools-learning-suite](https://github.com/vladimiracunadev-create/devtools-learning-suite) · Embedded DB → [gabysql](https://github.com/vladimiracunadev-create/gabysql) · IaC → [proyectos-aws](https://github.com/vladimiracunadev-create/proyectos-aws)</sub>
 
 **การวิเคราะห์ข้อมูลและ BI**
 
@@ -130,16 +130,16 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 ## 🗺️ภาพรวมระบบนิเวศ
 
-![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.th.5a64ecb7.svg)
+![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.th.ffd4676b.svg)
 
 ## 🗂️ ระบบนิเวศ: ผลิตภัณฑ์ ห้องปฏิบัติการ AI ประยุกต์ หลักสูตร และการคำนวณเชิงวิทยาศาสตร์
 
 ผลงานเชิงปฏิบัติของโปรไฟล์นี้อยู่ในเอกสารแยกต่างหาก ได้แก่ ซอฟต์แวร์ที่ดาวน์โหลดและติดตั้งได้ ห้องปฏิบัติการวิศวกรรม AI ประยุกต์ หลักสูตรเทคนิคฉบับสมบูรณ์ และการคำนวณเชิงวิทยาศาสตร์ พร้อมคำอธิบายของ fork โปรเจกต์ของบุคคลที่สามทุกรายการในบัญชี
 
-- 📦 [**ผลิตภัณฑ์ที่มีการเผยแพร่จริง**](docs/ECOSYSTEM.th.md#products) (25)
+- 📦 [**ผลิตภัณฑ์ที่มีการเผยแพร่จริง**](docs/ECOSYSTEM.th.md#products) (27)
 - 🧪 [**ห้องปฏิบัติการวิศวกรรม**](docs/ECOSYSTEM.th.md#labs) (12)
 - 🤖 [**ปรับใช้ AI**](docs/ECOSYSTEM.th.md#ai) (7)
-- 📚 [**หลักสูตรเทคนิคฉบับสมบูรณ์**](docs/ECOSYSTEM.th.md#curricula) (22)
+- 📚 [**หลักสูตรเทคนิคฉบับสมบูรณ์**](docs/ECOSYSTEM.th.md#curricula) (23)
 - 🔬 [**การประมวลผลเชิงวิทยาศาสตร์**](docs/ECOSYSTEM.th.md#science) (1)
 - 🍴 [**Fork ของโปรเจกต์บุคคลที่สาม**](docs/ECOSYSTEM.th.md#forks) (67)
 

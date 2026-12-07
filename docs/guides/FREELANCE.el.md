@@ -10,7 +10,7 @@
 
 | Ανάγκη | Τι παραδίδω | Δημόσια τεκμήρια |
 |---|---|---|
-| 🏚️ **Ένα σύστημα κληρονομιάς που πονάει** | Διάγνωση, σταδιακό σχέδιο εκσυγχρονισμού και refactoring χωρίς διακοπή της λειτουργίας | [Microsistemas](https://github.com/vladimiracunadev-create/microsistemas) · [Problem-Driven Systems Lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) |
+| 🏚️ **Ένα σύστημα κληρονομιάς που πονάει** | Διάγνωση, σταδιακό σχέδιο εκσυγχρονισμού και refactoring χωρίς διακοπή της λειτουργίας | [Microsistemas](https://github.com/vladimiracunadev-create/devtools-learning-suite) · [Problem-Driven Systems Lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) |
 | 🔌 **Ενσωματώσεις και αυτοματοποίηση** | Ροές n8n με ιδεοδυναμία, circuit breaker και ουρά σφαλμάτων· αυτοματοποίηση επιτραπέζιου | [Social Bot Scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler) · [Automa PC](https://github.com/vladimiracunadev-create/automa-pc) |
 | 🤖 **Εφαρμοσμένη ΤΝ και πράκτορες** | Πράκτορες με τυποποιημένη κατάσταση, ανθρώπινες πύλες και τεκμήρια· ΤΝ local-first· ελέγξιμα σύνολα δεδομένων | [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld) · [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents) · [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry) |
 | 📱 **Εφαρμογές πολλαπλών πλατφορμών** | Android, Windows, macOS και PWA με Flutter ή Tauri, με εκδόσεις και checksums | [PDF Reader](https://github.com/vladimiracunadev-create/pdf-reader-windows-android) · [Universal Code Scanner](https://github.com/vladimiracunadev-create/universal-code-scanner) |

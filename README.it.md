@@ -12,13 +12,13 @@
 
 [![Esperienza](https://img.shields.io/badge/esperienza-%2B16%20anni-e67e22?style=for-the-badge)](#scope)
 [![Prodotti](https://img.shields.io/badge/prodotti-artefatti%20verificabili-007c83?style=for-the-badge)](docs/ECOSYSTEM.it.md)
-[![Curricula](https://img.shields.io/badge/curricula-22%20programmi-3fb950?style=for-the-badge)](docs/ECOSYSTEM.it.md#curricula)
+[![Curricula](https://img.shields.io/badge/curricula-23%20programmi-3fb950?style=for-the-badge)](docs/ECOSYSTEM.it.md#curricula)
 
 <!-- STATS:START -->
 [![Repository pubblici](https://img.shields.io/badge/repository%20pubblici-73-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Release pubblicate](https://img.shields.io/badge/release%20pubblicate-191-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Linguaggi](https://img.shields.io/badge/linguaggi%20principali-10-0366d6?style=for-the-badge)](#ecosystem)
-[![Classi](https://img.shields.io/badge/classi%20curricolari-23884-3fb950?style=for-the-badge)](docs/ECOSYSTEM.it.md#curricula)
+[![Classi](https://img.shields.io/badge/classi%20curricolari-24275-3fb950?style=for-the-badge)](docs/ECOSYSTEM.it.md#curricula)
 [![Fork ricevuti](https://img.shields.io/badge/fork%20ricevuti-4-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Fork di terzi](https://img.shields.io/badge/fork%20di%20terzi-67-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.it.md#forks)
 [![Commit](https://img.shields.io/badge/commit-5345-238636?style=for-the-badge&logo=git)](https://github.com/vladimiracunadev-create?tab=repositories)
@@ -78,14 +78,14 @@ Non è “un repo”: è un ecosistema con standard comuni.
 | Superficie | Evidenza concreta |
 |---|---|
 | 🧪 **Copertura test** | GabySQL **850 test** + fuzz di **503,8 M query** (0 panic) · Empresa Operativa Chile **230 test** · Automa **150 pytest** · CI multi-OS |
-| 🤖 **Agenti in produzione** | LangGraph RealWorld **25/25 backend operativi** (casi 01–25, copertura 100 %) · Operational AI Agents **23 agenti** con **69 eval deterministici** |
+| 🤖 **Agenti in produzione** | LangGraph RealWorld **25/25 backend operativi** (casi 01–25, copertura 100 %) · Operational AI Agents **31 agenti** con **93 eval deterministici** |
 | 🔗 **Integrazione poliglotta** | **20 casi** emittente→n8n→ricevitore —**19 operativi**, auditati uno a uno con Docker— · **18+ motori DB** · **20+ container** · 11 pattern |
 | 📦 **Distribuzione** | **194 release** pubblicate in un ecosistema di **73 repository pubblici propri** · installer e artefatti `.exe` · `.msi` · `.dmg` · `.apk` con checksum e prove di build; firme commerciali/store in corso quando applicabile |
 | 🛡️ **Supply chain** | CodeQL · Semgrep · Bandit · Trivy · Grype · Gitleaks · TruffleHog · SBOM CycloneDX · Scorecard |
-| 📚 **Curricula** | **23.884 classi** verificabili in 22 programmi, contate da [un workflow](.github/workflows/stats.yml) sulla struttura reale o su una fonte verificabile dichiarata nel repository —non scritte a mano— · ogni programma dichiara il proprio stato editoriale e i propri limiti |
+| 📚 **Curricula** | **24.275 classi** verificabili in 23 programmi, contate da [un workflow](.github/workflows/stats.yml) sulla struttura reale o su una fonte verificabile dichiarata nel repository —non scritte a mano— · ogni programma dichiara il proprio stato editoriale e i propri limiti |
 | 🌐 **Portfolio** | PWA installabile · **22 lingue** · **154 PDF** via pipeline · CV Data API · Capacitor Android · Lighthouse 100 |
 | 🔒 **Telemetria** | Zero nei prodotti forensi e in Empresa Operativa Chile — verificata in ogni build (senza permesso Android `INTERNET`) |
-| 🌐 **Siti pubblicati** | **60 siti** su GitHub Pages —59 landing, una per prodotto, programma o navigatore dell'ecosistema, più il portfolio— tutti distribuiti dal proprio repository · tutti verificati con risposta `200` |
+| 🌐 **Siti pubblicati** | **61 siti** su GitHub Pages —60 landing, una per prodotto, programma o navigatore dell'ecosistema, più il portfolio— tutti distribuiti dal proprio repository · tutti verificati con risposta `200` |
 
 <a id="stack"></a>
 
@@ -99,7 +99,7 @@ Tecnologie rilevate nei repository pubblici (manifest, dipendenze, container e c
 
 **Architetture software**
 
-<sub>Local-first → [empresa-operativa-chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile), [ai-dataset-foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry) · Event-driven → [social-bot-scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler) · Resilience → [problem-driven-systems-lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) · Ledger → [universal-payments-engineering-lab](https://github.com/vladimiracunadev-create/universal-payments-engineering-lab) · Plugins → [agentic-plugins-toolkit](https://github.com/vladimiracunadev-create/agentic-plugins-toolkit) · Agents → [langgraph-realworld](https://github.com/vladimiracunadev-create/langgraph-realworld), [operational-ai-agents](https://github.com/vladimiracunadev-create/operational-ai-agents) · Domain-first → [rhino-suite](https://github.com/vladimiracunadev-create/rhino-suite) · Micro-apps → [microsistemas](https://github.com/vladimiracunadev-create/microsistemas) · Embedded DB → [gabysql](https://github.com/vladimiracunadev-create/gabysql) · IaC → [proyectos-aws](https://github.com/vladimiracunadev-create/proyectos-aws)</sub>
+<sub>Local-first → [empresa-operativa-chile](https://github.com/vladimiracunadev-create/empresa-operativa-chile), [ai-dataset-foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry) · Event-driven → [social-bot-scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler) · Resilience → [problem-driven-systems-lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) · Ledger → [universal-payments-engineering-lab](https://github.com/vladimiracunadev-create/universal-payments-engineering-lab) · Plugins → [agentic-plugins-toolkit](https://github.com/vladimiracunadev-create/agentic-plugins-toolkit) · Agents → [langgraph-realworld](https://github.com/vladimiracunadev-create/langgraph-realworld), [operational-ai-agents](https://github.com/vladimiracunadev-create/operational-ai-agents) · Domain-first → [rhino-suite](https://github.com/vladimiracunadev-create/rhino-suite) · Micro-apps → [devtools-learning-suite](https://github.com/vladimiracunadev-create/devtools-learning-suite) · Embedded DB → [gabysql](https://github.com/vladimiracunadev-create/gabysql) · IaC → [proyectos-aws](https://github.com/vladimiracunadev-create/proyectos-aws)</sub>
 
 **Analisi dei dati e BI**
 
@@ -129,16 +129,16 @@ Tecnologie rilevate nei repository pubblici (manifest, dipendenze, container e c
 
 ## 🗺️ Ecosistema In Sintesi
 
-![🧠 Criterio tecnico — architettura · modernizzazione · operazioni](docs/img/ecosystem.it.c73021cb.svg)
+![🧠 Criterio tecnico — architettura · modernizzazione · operazioni](docs/img/ecosystem.it.eb2b4409.svg)
 
 ## 🗂️ Ecosistema: prodotti, laboratori, IA applicata, curricula e calcolo scientifico
 
 Il lavoro pratico del profilo vive in un documento a parte: software da scaricare e installare, laboratori di ingegneria, IA applicata, curricula tecnici completi e calcolo scientifico, più la descrizione di ogni fork di progetti di terzi presente nell'account.
 
-- 📦 [**Prodotti Con Distribuzione Reale**](docs/ECOSYSTEM.it.md#products) (25)
+- 📦 [**Prodotti Con Distribuzione Reale**](docs/ECOSYSTEM.it.md#products) (27)
 - 🧪 [**Laboratori Di Ingegneria**](docs/ECOSYSTEM.it.md#labs) (12)
 - 🤖 [**IA Applicata**](docs/ECOSYSTEM.it.md#ai) (7)
-- 📚 [**Curricula Tecnici Completi**](docs/ECOSYSTEM.it.md#curricula) (22)
+- 📚 [**Curricula Tecnici Completi**](docs/ECOSYSTEM.it.md#curricula) (23)
 - 🔬 [**Calcolo Scientifico**](docs/ECOSYSTEM.it.md#science) (1)
 - 🍴 [**Fork di progetti di terzi**](docs/ECOSYSTEM.it.md#forks) (67)
 

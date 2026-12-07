@@ -10,7 +10,7 @@
 
 | ニーズ | 納品するもの | 公開されている証拠 |
 |---|---|---|
-| 🏚️ **手に負えないレガシーシステム** | 診断、段階的な近代化計画、運用を止めないリファクタリング | [Microsistemas](https://github.com/vladimiracunadev-create/microsistemas) · [Problem-Driven Systems Lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) |
+| 🏚️ **手に負えないレガシーシステム** | 診断、段階的な近代化計画、運用を止めないリファクタリング | [Microsistemas](https://github.com/vladimiracunadev-create/devtools-learning-suite) · [Problem-Driven Systems Lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) |
 | 🔌 **連携と自動化** | 冪等性・サーキットブレーカー・デッドレターキューを備えた n8n フロー、デスクトップ自動化 | [Social Bot Scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler) · [Automa PC](https://github.com/vladimiracunadev-create/automa-pc) |
 | 🤖 **応用 AI とエージェント** | 型付き状態、人による承認ゲート、証拠を備えたエージェント、ローカルファースト AI、監査可能なデータセット | [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld) · [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents) · [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry) |
 | 📱 **クロスプラットフォームアプリ** | Flutter または Tauri による Android・Windows・macOS・PWA、リリースとチェックサム付き | [PDF Reader](https://github.com/vladimiracunadev-create/pdf-reader-windows-android) · [Universal Code Scanner](https://github.com/vladimiracunadev-create/universal-code-scanner) |

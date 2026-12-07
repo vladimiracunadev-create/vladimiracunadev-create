@@ -10,7 +10,7 @@
 
 | ज़रूरत | मैं क्या देता हूँ | सार्वजनिक प्रमाण |
 |---|---|---|
-| 🏚️ **एक पुराना सिस्टम जो परेशान करता है** | निदान, क्रमिक आधुनिकीकरण योजना और संचालन रोके बिना रीफ़ैक्टरिंग | [Microsistemas](https://github.com/vladimiracunadev-create/microsistemas) · [Problem-Driven Systems Lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) |
+| 🏚️ **एक पुराना सिस्टम जो परेशान करता है** | निदान, क्रमिक आधुनिकीकरण योजना और संचालन रोके बिना रीफ़ैक्टरिंग | [Microsistemas](https://github.com/vladimiracunadev-create/devtools-learning-suite) · [Problem-Driven Systems Lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) |
 | 🔌 **इंटीग्रेशन और ऑटोमेशन** | idempotency, circuit breaker और त्रुटि-कतार वाले n8n फ़्लो; डेस्कटॉप ऑटोमेशन | [Social Bot Scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler) · [Automa PC](https://github.com/vladimiracunadev-create/automa-pc) |
 | 🤖 **अनुप्रयुक्त AI और एजेंट** | टाइप्ड स्टेट, मानवीय गेट और प्रमाण वाले एजेंट; local-first AI; ऑडिट-योग्य डेटासेट | [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld) · [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents) · [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry) |
 | 📱 **क्रॉस-प्लेटफ़ॉर्म ऐप** | Flutter या Tauri से Android, Windows, macOS और PWA, रिलीज़ और चेकसम के साथ | [PDF Reader](https://github.com/vladimiracunadev-create/pdf-reader-windows-android) · [Universal Code Scanner](https://github.com/vladimiracunadev-create/universal-code-scanner) |

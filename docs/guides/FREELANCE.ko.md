@@ -10,7 +10,7 @@
 
 | 필요 | 전달하는 것 | 공개된 근거 |
 |---|---|---|
-| 🏚️ **골치 아픈 레거시 시스템** | 진단, 점진적 현대화 계획, 운영을 멈추지 않는 리팩터링 | [Microsistemas](https://github.com/vladimiracunadev-create/microsistemas) · [Problem-Driven Systems Lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) |
+| 🏚️ **골치 아픈 레거시 시스템** | 진단, 점진적 현대화 계획, 운영을 멈추지 않는 리팩터링 | [Microsistemas](https://github.com/vladimiracunadev-create/devtools-learning-suite) · [Problem-Driven Systems Lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) |
 | 🔌 **통합과 자동화** | 멱등성, 서킷 브레이커, 데드레터 큐를 갖춘 n8n 흐름, 데스크톱 자동화 | [Social Bot Scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler) · [Automa PC](https://github.com/vladimiracunadev-create/automa-pc) |
 | 🤖 **응용 AI와 에이전트** | 타입 있는 상태, 사람 승인 게이트, 근거를 갖춘 에이전트, 로컬 우선 AI, 감사 가능한 데이터셋 | [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld) · [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents) · [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry) |
 | 📱 **크로스 플랫폼 앱** | Flutter 또는 Tauri 기반 Android·Windows·macOS·PWA, 릴리스와 체크섬 포함 | [PDF Reader](https://github.com/vladimiracunadev-create/pdf-reader-windows-android) · [Universal Code Scanner](https://github.com/vladimiracunadev-create/universal-code-scanner) |

@@ -10,7 +10,7 @@ Tôi giải quyết vấn đề phần mềm từ đầu đến cuối: chẩn �
 
 | Nhu cầu | Tôi bàn giao gì | Bằng chứng công khai |
 |---|---|---|
-| 🏚️ **Một hệ thống cũ gây đau đầu** | Chẩn đoán, kế hoạch hiện đại hóa từng bước và tái cấu trúc mà không dừng vận hành | [Microsistemas](https://github.com/vladimiracunadev-create/microsistemas) · [Problem-Driven Systems Lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) |
+| 🏚️ **Một hệ thống cũ gây đau đầu** | Chẩn đoán, kế hoạch hiện đại hóa từng bước và tái cấu trúc mà không dừng vận hành | [Microsistemas](https://github.com/vladimiracunadev-create/devtools-learning-suite) · [Problem-Driven Systems Lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) |
 | 🔌 **Tích hợp và tự động hóa** | Luồng n8n có idempotency, circuit breaker và hàng đợi lỗi; tự động hóa máy tính để bàn | [Social Bot Scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler) · [Automa PC](https://github.com/vladimiracunadev-create/automa-pc) |
 | 🤖 **AI ứng dụng và agent** | Agent có trạng thái định kiểu, cổng duyệt của con người và bằng chứng; AI local-first; bộ dữ liệu có thể kiểm toán | [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld) · [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents) · [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry) |
 | 📱 **Ứng dụng đa nền tảng** | Android, Windows, macOS và PWA với Flutter hoặc Tauri, kèm bản phát hành và checksum | [PDF Reader](https://github.com/vladimiracunadev-create/pdf-reader-windows-android) · [Universal Code Scanner](https://github.com/vladimiracunadev-create/universal-code-scanner) |

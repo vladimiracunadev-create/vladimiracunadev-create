@@ -10,7 +10,7 @@ Ik los softwareproblemen van begin tot eind op: eerst diagnose, daarna reproduce
 
 | Behoefte | Wat ik lever | Openbaar bewijs |
 |---|---|---|
-| 🏚️ **Een legacy-systeem dat pijn doet** | Diagnose, stapsgewijs moderniseringsplan en refactoring zonder de operatie stil te leggen | [Microsistemas](https://github.com/vladimiracunadev-create/microsistemas) · [Problem-Driven Systems Lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) |
+| 🏚️ **Een legacy-systeem dat pijn doet** | Diagnose, stapsgewijs moderniseringsplan en refactoring zonder de operatie stil te leggen | [Microsistemas](https://github.com/vladimiracunadev-create/devtools-learning-suite) · [Problem-Driven Systems Lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) |
 | 🔌 **Integraties en automatisering** | n8n-flows met idempotentie, circuit breaker en foutenwachtrij; desktopautomatisering | [Social Bot Scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler) · [Automa PC](https://github.com/vladimiracunadev-create/automa-pc) |
 | 🤖 **Toegepaste AI en agents** | Agents met getypte status, menselijke gates en bewijs; local-first AI; controleerbare datasets | [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld) · [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents) · [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry) |
 | 📱 **Cross-platform apps** | Android, Windows, macOS en PWA met Flutter of Tauri, met releases en checksums | [PDF Reader](https://github.com/vladimiracunadev-create/pdf-reader-windows-android) · [Universal Code Scanner](https://github.com/vladimiracunadev-create/universal-code-scanner) |

@@ -10,7 +10,7 @@
 
 | نیاز | آنچه تحویل می‌دهم | شواهد عمومی |
 |---|---|---|
-| 🏚️ **یک سیستم قدیمی دردسرساز** | تشخیص، برنامهٔ نوسازی تدریجی و بازآرایی بدون توقف عملیات | [Microsistemas](https://github.com/vladimiracunadev-create/microsistemas) · [Problem-Driven Systems Lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) |
+| 🏚️ **یک سیستم قدیمی دردسرساز** | تشخیص، برنامهٔ نوسازی تدریجی و بازآرایی بدون توقف عملیات | [Microsistemas](https://github.com/vladimiracunadev-create/devtools-learning-suite) · [Problem-Driven Systems Lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) |
 | 🔌 **یکپارچه‌سازی و خودکارسازی** | جریان‌های n8n با idempotency، circuit breaker و صف خطا؛ خودکارسازی دسکتاپ | [Social Bot Scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler) · [Automa PC](https://github.com/vladimiracunadev-create/automa-pc) |
 | 🤖 **هوش مصنوعی کاربردی و عامل‌ها** | عامل‌هایی با وضعیت نوع‌دار، دروازه‌های انسانی و شواهد؛ هوش مصنوعی local-first؛ مجموعه‌دادهٔ قابل‌ممیزی | [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld) · [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents) · [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry) |
 | 📱 **برنامه‌های چندپلتفرمی** | Android، Windows، macOS و PWA با Flutter یا Tauri، همراه با انتشار و checksum | [PDF Reader](https://github.com/vladimiracunadev-create/pdf-reader-windows-android) · [Universal Code Scanner](https://github.com/vladimiracunadev-create/universal-code-scanner) |

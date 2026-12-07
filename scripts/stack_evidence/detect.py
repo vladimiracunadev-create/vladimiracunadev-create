@@ -60,7 +60,7 @@ rule("gRPC", dep=dw("grpcio", "grpcio-tools", "tonic", "google\\.golang\\.org/gr
 # --- arquitecturas (curadas desde el README + detección en árbol y README) ---
 CUR = {"Local-first": ["empresa-operativa-chile", "ai-dataset-foundry"], "Event-driven (n8n)": ["social-bot-scheduler"], "Circuit breaker": ["problem-driven-systems-lab"],
        "Idempotency": ["problem-driven-systems-lab"], "Double-entry ledger": ["universal-payments-engineering-lab"], "Plugin architecture": ["agentic-plugins-toolkit"],
-       "Agent graphs": ["langgraph-realworld", "operational-ai-agents"], "Domain-first": ["rhino-suite"], "Micro-apps": ["microsistemas"], "Embedded database": ["gabysql"],
+       "Agent graphs": ["langgraph-realworld", "operational-ai-agents"], "Domain-first": ["rhino-suite"], "Micro-apps": ["devtools-learning-suite"], "Embedded database": ["gabysql"],
        "IaC / CI-CD": ["proyectos-aws"], "Dead-letter queue": ["social-bot-scheduler"]}
 rule("Local-first", readme=ci(r"local[- ]first"))
 rule("Offline-first / PWA", path=r"(^|/)(sw|service-?worker)\.js$|manifest\.(web)?(json|webmanifest)$", readme=ci(r"offline[- ]first"))

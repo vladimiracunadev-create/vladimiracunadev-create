@@ -10,7 +10,7 @@ I solve software problems end to end: diagnosis first, reproducible delivery aft
 
 | Need | What I deliver | Public evidence |
 |---|---|---|
-| 🏚️ **A legacy system that hurts** | Diagnosis, incremental modernization plan and refactoring without stopping operations | [Microsistemas](https://github.com/vladimiracunadev-create/microsistemas) · [Problem-Driven Systems Lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) |
+| 🏚️ **A legacy system that hurts** | Diagnosis, incremental modernization plan and refactoring without stopping operations | [Microsistemas](https://github.com/vladimiracunadev-create/devtools-learning-suite) · [Problem-Driven Systems Lab](https://github.com/vladimiracunadev-create/problem-driven-systems-lab) |
 | 🔌 **Integrations and automation** | n8n flows with idempotency, circuit breaker and dead-letter queue; desktop automation | [Social Bot Scheduler](https://github.com/vladimiracunadev-create/social-bot-scheduler) · [Automa PC](https://github.com/vladimiracunadev-create/automa-pc) |
 | 🤖 **Applied AI and agents** | Typed-state agents with human gates and evidence; local-first AI; auditable datasets | [LangGraph RealWorld](https://github.com/vladimiracunadev-create/langgraph-realworld) · [Operational AI Agents](https://github.com/vladimiracunadev-create/operational-ai-agents) · [AI Dataset Foundry](https://github.com/vladimiracunadev-create/ai-dataset-foundry) |
 | 📱 **Cross-platform apps** | Android, Windows, macOS and PWA with Flutter or Tauri, with releases and checksums | [PDF Reader](https://github.com/vladimiracunadev-create/pdf-reader-windows-android) · [Universal Code Scanner](https://github.com/vladimiracunadev-create/universal-code-scanner) |
