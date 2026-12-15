@@ -15,15 +15,15 @@
 [![课程](https://img.shields.io/badge/curricula-23%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.zh.md#curricula)
 
 <!-- STATS:START -->
-[![公共仓库](https://img.shields.io/badge/public%20repos-73-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![已发布版本](https://img.shields.io/badge/published%20releases-192-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![公共仓库](https://img.shields.io/badge/public%20repos-74-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![已发布版本](https://img.shields.io/badge/published%20releases-200-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![主要语言](https://img.shields.io/badge/main%20languages-10-0366d6?style=for-the-badge)](#ecosystem)
-[![课程数](https://img.shields.io/badge/curriculum%20classes-24275-3fb950?style=for-the-badge)](docs/ECOSYSTEM.zh.md#curricula)
+[![课程数](https://img.shields.io/badge/curriculum%20classes-25915-3fb950?style=for-the-badge)](docs/ECOSYSTEM.zh.md#curricula)
 [![已收到的 Fork](https://img.shields.io/badge/forks%20received-4-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![第三方 Fork](https://img.shields.io/badge/third-party%20forks-67-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.zh.md#forks)
-[![提交数](https://img.shields.io/badge/commits-5360-238636?style=for-the-badge&logo=git)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![PR](https://img.shields.io/badge/PRs-145-1f6feb?style=for-the-badge&logo=github)](https://github.com/pulls?q=author%3Avladimiracunadev-create+type%3Apr)
-[![Issue](https://img.shields.io/badge/issues-14-d29922?style=for-the-badge&logo=github)](https://github.com/issues?q=author%3Avladimiracunadev-create+type%3Aissue)
+[![第三方 Fork](https://img.shields.io/badge/third-party%20forks-77-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.zh.md#forks)
+[![提交数](https://img.shields.io/badge/commits-5487-238636?style=for-the-badge&logo=git)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![PR](https://img.shields.io/badge/PRs-148-1f6feb?style=for-the-badge&logo=github)](https://github.com/pulls?q=author%3Avladimiracunadev-create+type%3Apr)
+[![Issue](https://img.shields.io/badge/issues-19-d29922?style=for-the-badge&logo=github)](https://github.com/issues?q=author%3Avladimiracunadev-create+type%3Aissue)
 <!-- STATS:END -->
 
 [![Stars](https://img.shields.io/github/stars/vladimiracunadev-create?style=for-the-badge&logo=github&label=stars&color=e3b341)](https://github.com/vladimiracunadev-create?tab=repositories)
@@ -206,6 +206,6 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 [🛡️ 安全](SECURITY.zh.md) ·
 [⚖️ 行为准则](CODE_OF_CONDUCT.zh.md)
 
-<sub>README 已与公共仓库的可验证状态同步 —数字和变更通过 API 读取— · 最后验证：<!-- VERIFIED:START -->2026-12-07<!-- VERIFIED:END -->。</sub>
+<sub>README 已与公共仓库的可验证状态同步 —数字和变更通过 API 读取— · 最后验证：<!-- VERIFIED:START -->2026-12-15<!-- VERIFIED:END -->。</sub>
 
 </div>
