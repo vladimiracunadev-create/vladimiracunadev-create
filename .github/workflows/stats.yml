@@ -76,6 +76,13 @@ jobs:
           #      (fichero). La malla declara 391 clases y el árbol trae las
           #      desarrolladas: se cuentan las que existen, no las planificadas.
           #
+          #
+          #  13. Programas nuevos (diciembre de 2026). Aquí se suman las clases
+          #      DECLARADAS por cada repo. En psicología integral, matemática del
+          #      azar, derecho y escritura y edición la mayoría son fichas aún
+          #      sin desarrollar: el perfil las marca con * (en desarrollo) y
+          #      declara cuántas están desarrolladas. Cliodinámica e
+          #      investigación con IA cuentan clases ya redactadas.
           # Se exige la ruta completa: anclar solo al inicio contaría además
           # cada subcarpeta interna de la clase. Cada entrada del árbol se
           # evalúa una sola vez, así que ningún patrón la cuenta dos veces.
@@ -109,6 +116,40 @@ jobs:
                              .type == "blob"
                              and (.path | test("^01-learning-path/B[0-9]{2}/B[0-9]{2}-C[0-9]{2}\\.md$"))
                            )] | length' \
+                  2>/dev/null || echo 0)
+            elif [[ "$nombre" == "cliodynamics-and-social-systems-program" ]]; then
+              n=$(gh api "repos/$USUARIO/$nombre/git/trees/HEAD?recursive=1" \
+                    --jq '[.tree[] | select(
+                             .type == "blob"
+                             and (.path | test("^curriculum/B[0-9]+[^/]*/C[0-9]{3}-[^/]+\\.md$"))
+                           )] | length' \
+                  2>/dev/null || echo 0)
+            elif [[ "$nombre" == "ai-augmented-learning-and-research-program" ]]; then
+              n=$(gh api "repos/$USUARIO/$nombre/git/trees/HEAD?recursive=1" \
+                    --jq '[.tree[] | select(
+                             .type == "blob"
+                             and (.path | test("^curriculum/[0-9]+-[^/]+/B[0-9]+C[0-9]+-[^/]+\\.md$"))
+                           )] | length' \
+                  2>/dev/null || echo 0)
+            elif [[ "$nombre" == "integral-psychology-program" ]]; then
+              # Clases DECLARADAS: el repo lista «N/M con guía» por módulo y la
+              # suma de los M son las 2104. Solo N tienen guía de estudio, y el
+              # perfil las marca con * (en desarrollo).
+              n=$(gh api "repos/$USUARIO/$nombre/contents/README.md" --jq '.content' 2>/dev/null \
+                  | base64 -d | grep -oE '[0-9]+/[0-9]+ con guía' \
+                  | awk -F'[/ ]' '{s += $2} END {print s + 0}')
+            elif [[ "$nombre" == "mathematics-of-chance-and-uncertainty-program" ]]; then
+              # Clases PREVISTAS que declara el repo (hoy casi todas son fichas).
+              n=$(gh api "repos/$USUARIO/$nombre/contents/README.md" --jq '.content' 2>/dev/null \
+                  | base64 -d | grep -m1 -oE '[0-9.]+ clases previstas' | grep -oE '^[0-9.]+' | tr -d '.' || echo 0)
+            elif [[ "$nombre" == "integral-legal-studies-program" ]]; then
+              # Clases PLANIFICADAS: una fila por clase en el plan en CSV.
+              n=$(gh api "repos/$USUARIO/$nombre/contents/curriculum/plan_clases.csv" --jq '.content' 2>/dev/null \
+                  | base64 -d | tail -n +2 | grep -c . || echo 0)
+            elif [[ "$nombre" == "writing-publishing-and-editorial-program" ]]; then
+              # Una carpeta por clase (classes/NNNN); cada una es hoy una ficha.
+              n=$(gh api "repos/$USUARIO/$nombre/git/trees/HEAD?recursive=1" \
+                    --jq '[.tree[] | select(.type == "tree" and (.path | test("^classes/[0-9]{4}$")))] | length' \
                   2>/dev/null || echo 0)
             elif [[ "$nombre" == "chilean-school-learning-path" ]]; then
               n=$(gh api "repos/$USUARIO/$nombre" \
