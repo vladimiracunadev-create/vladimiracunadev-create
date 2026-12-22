@@ -135,17 +135,17 @@ jobs:
               # Clases DECLARADAS: el repo lista «N/M con guía» por módulo y la
               # suma de los M son las 2104. Solo N tienen guía de estudio, y el
               # perfil las marca con * (en desarrollo).
-              n=$(gh api "repos/$USUARIO/$nombre/contents/README.md" --jq '.content' 2>/dev/null \
-                  | base64 -d | grep -oE '[0-9]+/[0-9]+ con guía' \
+              n=$(gh api -H "Accept: application/vnd.github.raw" "repos/$USUARIO/$nombre/contents/README.md" 2>/dev/null \
+                  | grep -oE '[0-9]+/[0-9]+ con guía' \
                   | awk -F'[/ ]' '{s += $2} END {print s + 0}')
             elif [[ "$nombre" == "mathematics-of-chance-and-uncertainty-program" ]]; then
               # Clases PREVISTAS que declara el repo (hoy casi todas son fichas).
-              n=$(gh api "repos/$USUARIO/$nombre/contents/README.md" --jq '.content' 2>/dev/null \
-                  | base64 -d | grep -m1 -oE '[0-9.]+ clases previstas' | grep -oE '^[0-9.]+' | tr -d '.' || echo 0)
+              n=$(gh api -H "Accept: application/vnd.github.raw" "repos/$USUARIO/$nombre/contents/README.md" 2>/dev/null \
+                  | grep -m1 -oE '[0-9.]+ clases previstas' | grep -oE '^[0-9.]+' | tr -d '.' || true)
             elif [[ "$nombre" == "integral-legal-studies-program" ]]; then
               # Clases PLANIFICADAS: una fila por clase en el plan en CSV.
-              n=$(gh api "repos/$USUARIO/$nombre/contents/curriculum/plan_clases.csv" --jq '.content' 2>/dev/null \
-                  | base64 -d | tail -n +2 | grep -c . || echo 0)
+              n=$(gh api -H "Accept: application/vnd.github.raw" "repos/$USUARIO/$nombre/contents/curriculum/plan_clases.csv" 2>/dev/null \
+                  | tail -n +2 | grep -c . || true)
             elif [[ "$nombre" == "writing-publishing-and-editorial-program" ]]; then
               # Una carpeta por clase (classes/NNNN); cada una es hoy una ficha.
               n=$(gh api "repos/$USUARIO/$nombre/git/trees/HEAD?recursive=1" \
@@ -181,6 +181,8 @@ jobs:
                            )] | length' \
                   2>/dev/null || echo 0)
             fi
+            n=$(printf '%s' "${n:-0}" | tr -dc '0-9' | head -c 9); n=${n:-0}
+            case "$nombre" in *-program) echo "clases[$nombre]=$n" ;; esac
             clases=$((clases + ${n:-0}))
           done < repos.tsv
 
