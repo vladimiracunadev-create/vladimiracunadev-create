@@ -3,6 +3,10 @@
 Lo más reciente arriba. `scripts/inventario.py --guardar` agrega un bloque con las
 diferencias de los repositorios; las correcciones del perfil se anotan a mano.
 
+### 22-12-2026 · Veracidad: 27 puntos REVISAR leídos contra el README/CHANGELOG de cada repo
+- Corregido en ECOSYSTEM.md y los 21 idiomas: chilean-school 4.152 → 4.553 OA; Liderazgo ejecutivo 39 → 45 plantillas (46 ficheros en templates/ menos el README); Marketing 1,29 → 1,82 M palabras; Creación de empresas manual 1.548 → 1.756 páginas (PDF publicado cuenta 1.756); Operational AI Agents 82 → 87 tests (87 funciones de prueba contadas); RootCause QR 26 → 28 señales (contrato con 28 reglas).
+- Sin cambiar, la fuente se contradice: modern-business-creation README (1.756 en la tabla de estado y STATUS.md, 1.606 en otras dos líneas); social-bot-scheduler (badge 4.11.0 frente a CHANGELOG 4.12.0 y última release publicada v4.9.1).
+- Sin cambiar, imprecisas pero no falsas: Programación comparada «60 fichas en 15 familias» (el README separa 60 fichas de lenguaje y 39 cápsulas en 15 familias); GameDev «(301 comprobaciones)» (son las cuatro suites de las Partes 18–21, no los 10 labs).
 ### 22-12-2026 · Reflejo de los cambios en los 22 idiomas
 - 6 programas nuevos (cliodinámica, investigación con IA, psicología integral, matemática del azar, derecho, libro y edición): 23 → 29 programas, 24.275 → 34.203 clases **declaradas**; las 6.754 aún en desarrollo se marcan con * y se explican bajo la tabla.
 - `stats.yml` cuenta esas clases declaradas (4 reglas nuevas, lectura raw: la primera versión leía mal y dio 27.292). Nobel Knowledge Program no suma clases: su unidad es el expediente.
@@ -11,6 +15,10 @@ diferencias de los repositorios; las correcciones del perfil se anotan a mano.
 - Portada: 208 releases, 84 repos propios, 67 sitios (todos 200).
 - SVG del ecosistema ×22 rehechos (nuevo tamaño, sin desbordes). `check_coherence` acepta `*` en la celda de clases.
 - Sin resolver: versión del observatorio (README 0.1.0, CHANGELOG 0.1.1); 24 vs 23 por Lifelong (se mantiene como brújula).
+
+## 2026-12-22 · 1 cambios detectados
+
+- `ULTIMO_PUSH modern-software-engineering-program: '2026-12-04' -> '2026-12-23'`
 
 ## 2026-12-22 · 107 cambios detectados
 

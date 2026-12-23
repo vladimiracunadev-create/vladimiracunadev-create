@@ -51,7 +51,7 @@ Generado por `python -X utf8 scripts/inventario.py --guardar`. No editar a mano.
 | modern-business-creation-program | 1.2.0 | 0 | 0 | 2026-12-03 |
 | modern-cybersecurity-program |  | 4 | 0 | 2026-12-10 |
 | modern-gamedev-program |  | 1 | 0 | 2026-09-22 |
-| modern-software-engineering-program | 0.1.0 | 4 | 0 | 2026-12-04 |
+| modern-software-engineering-program | 0.1.0 | 4 | 0 | 2026-12-23 |
 | multi-cloud-engineering-program | 2.2.0 | 3 | 0 | 2026-11-01 |
 | neural-network-training-labs | 1.0.0 | 0 | 0 | 2026-09-10 |
 | nobel-knowledge-program | 0.3.0 | 0 | 0 | 2026-12-22 |
