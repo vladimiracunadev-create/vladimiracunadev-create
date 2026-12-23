@@ -238,7 +238,7 @@ for _svg in sorted(glob.glob("docs/img/ecosystem.*.svg")):
 # conserva un total de programas o de clases distinto al de la tabla.
 _eco = read("docs/ECOSYSTEM.md")
 _tabla = _eco[_eco.index('<a id="curricula">'):_eco.index('<a id="science">')]
-_filas = re.findall(r"^\| \[.*?github\.com/vladimiracunadev-create/([a-z0-9.-]+)\)[^|]*\| *([\d.]+) *\|", _tabla, re.M)
+_filas = re.findall(r"^\| \[.*?github\.com/vladimiracunadev-create/([a-z0-9.-]+)\)[^|]*\| *([\d.]+)(?:\\)?\*? *\|", _tabla, re.M)
 _total = sum(int(n.replace(".", "")) for _, n in _filas)
 for _g in glob.glob("docs/guides/LEARNER*.md"):
     _txt = read(_g)
