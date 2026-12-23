@@ -4,7 +4,7 @@
 
 ## In einer Zeile
 
-23 aufeinander aufbauende Programme auf Spanisch, mit 24.275 per Workflow gezählten Lektionen; jedes nennt seinen redaktionellen Status und seine Grenzen.
+29 aufeinander aufbauende Programme auf Spanisch, mit 34.203 per Workflow gezählten Lektionen; jedes nennt seinen redaktionellen Status und seine Grenzen.
 
 ## Nach Ziel wählen
 
@@ -22,6 +22,9 @@
 | Arbeit und Personalauswahl | [Personalauswahl](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
 | Wissenschaft und Messung | [Astronomie und Luft- und Raumfahrt](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [Psychometrie](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
 | Gebaute Umwelt und Handwerk | [Architektur](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [Maschinenführer](https://github.com/vladimiracunadev-create/machine-operator-program) |
+| Forschung und Sozialwissenschaften | [Forschen lernen mit KI](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program) · [Kliodynamik](https://github.com/vladimiracunadev-create/cliodynamics-and-social-systems-program) · [Mathematik des Zufalls](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program) |
+| Recht und Psychologie | [Recht](https://github.com/vladimiracunadev-create/integral-legal-studies-program) · [Integrale Psychologie](https://github.com/vladimiracunadev-create/integral-psychology-program) |
+| Buch und Verlagswesen | [Buch und Verlagswesen](https://github.com/vladimiracunadev-create/writing-publishing-and-editorial-program) |
 
 Unsicher, wohin? Das [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem) dient als Kompass durch 30 Lernpfade in 6 Bereichen.
 

@@ -12,7 +12,7 @@
 
 [![Experiencia](https://img.shields.io/badge/experiencia-%2B16%20años-e67e22?style=for-the-badge)](#scope)
 [![Productos](https://img.shields.io/badge/productos-artefactos%20verificables-007c83?style=for-the-badge)](docs/ECOSYSTEM.md)
-[![Currículos](https://img.shields.io/badge/currículos-23%20programas-3fb950?style=for-the-badge)](docs/ECOSYSTEM.md#curricula)
+[![Currículos](https://img.shields.io/badge/currículos-29%20programas-3fb950?style=for-the-badge)](docs/ECOSYSTEM.md#curricula)
 
 <!-- STATS:START -->
 [![Repos públicos](https://img.shields.io/badge/repos%20p%C3%BAblicos-84-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
@@ -81,12 +81,12 @@ No es «un repo»: es un ecosistema con estándares comunes.
 | 🧪 **Cobertura de pruebas** | GabySQL **850 tests** + fuzz de **503,8 M queries** (0 panics) · Empresa Operativa Chile **230 pruebas** · Automa **150 pytest** · CI multi-OS |
 | 🤖 **Agentes en producción** | LangGraph RealWorld **25/25 backends operativos** (casos 01–25, cobertura 100 %) · Operational AI Agents **31 agentes** con **93 evals deterministas** |
 | 🔗 **Integración políglota** | **20 casos** emisor→n8n→receptor —**19 operativos**, auditados uno a uno con Docker— · **18+ motores de BD** · **20+ contenedores** · 11 patrones |
-| 📦 **Distribución** | **192 releases** publicadas en un ecosistema de **73 repositorios públicos propios** · instaladores y artefactos `.exe` · `.msi` · `.dmg` · `.apk` con checksums y evidencia de build; firmas comerciales/en tiendas en trámite cuando aplica |
+| 📦 **Distribución** | **208 releases** publicadas en un ecosistema de **84 repositorios públicos propios** · instaladores y artefactos `.exe` · `.msi` · `.dmg` · `.apk` con checksums y evidencia de build; firmas comerciales/en tiendas en trámite cuando aplica |
 | 🛡️ **Cadena de suministro** | CodeQL · Semgrep · Bandit · Trivy · Grype · Gitleaks · TruffleHog · SBOM CycloneDX · Scorecard |
-| 📚 **Currículos** | **24.275 clases** verificables en 23 programas, contadas por [un workflow](.github/workflows/stats.yml) sobre estructura real o fuente verificable declarada en el repositorio —no escritas a mano— · cada programa declara su estado editorial y sus límites |
+| 📚 **Currículos** | **34.203 clases** declaradas en 29 programas —6.754 de ellas aún en desarrollo, marcadas con \* en el ecosistema—, contadas por [un workflow](.github/workflows/stats.yml) sobre estructura real o fuente verificable declarada en el repositorio —no escritas a mano— · cada programa declara su estado editorial y sus límites |
 | 🌐 **Portafolio** | PWA instalable · **22 idiomas** · **198 PDFs** por pipeline · CV Data API · Capacitor Android · Lighthouse 100 |
 | 🔒 **Telemetría** | Cero en los productos forenses y en Empresa Operativa Chile — verificada en cada build (sin permiso `INTERNET` en Android) |
-| 🌐 **Sitios publicados** | **62 sitios** en GitHub Pages —61 landings, una por producto, programa o navegador del ecosistema, más el portafolio— cada uno desplegado desde su propio repositorio · los 62 comprobados con respuesta `200` |
+| 🌐 **Sitios publicados** | **67 sitios** en GitHub Pages —66 landings, una por producto, programa o navegador del ecosistema, más el portafolio— cada uno desplegado desde su propio repositorio · los 67 comprobados con respuesta `200` |
 
 <a id="stack"></a>
 
@@ -130,18 +130,18 @@ Tecnologías detectadas en los repositorios públicos (manifiestos, dependencias
 
 ## 🗺️ El ecosistema de un vistazo
 
-![🧠 Criterio técnico — arquitectura · modernización · operación](docs/img/ecosystem.es.6a2c73c6.svg)
+![🧠 Criterio técnico — arquitectura · modernización · operación](docs/img/ecosystem.es.4edd900e.svg)
 
 ## 🗂️ Ecosistema: productos, laboratorios, IA aplicada, currículos y computación científica
 
 La obra práctica del perfil vive en un documento propio: software que se descarga e instala, laboratorios de ingeniería, IA aplicada, currículos técnicos completos y computación científica, además de la descripción de cada fork de proyectos de terceros que hay en la cuenta.
 
-- 📦 [**Productos con distribución real**](docs/ECOSYSTEM.md#products) (27)
+- 📦 [**Productos con distribución real**](docs/ECOSYSTEM.md#products) (29)
 - 🧪 [**Laboratorios de ingeniería**](docs/ECOSYSTEM.md#labs) (12)
-- 🤖 [**IA aplicada**](docs/ECOSYSTEM.md#ai) (7)
-- 📚 [**Currículos técnicos completos**](docs/ECOSYSTEM.md#curricula) (23)
+- 🤖 [**IA aplicada**](docs/ECOSYSTEM.md#ai) (9)
+- 📚 [**Currículos técnicos completos**](docs/ECOSYSTEM.md#curricula) (29)
 - 🔬 [**Computación científica**](docs/ECOSYSTEM.md#science) (1)
-- 🍴 [**Forks de proyectos de terceros**](docs/ECOSYSTEM.md#forks) (67)
+- 🍴 [**Forks de proyectos de terceros**](docs/ECOSYSTEM.md#forks) (79)
 
 👉 **[Ver el ecosistema completo](docs/ECOSYSTEM.md)** · [🍴 Forks de proyectos de terceros](docs/ECOSYSTEM.md#forks)
 
@@ -155,7 +155,7 @@ La obra práctica del perfil vive en un documento propio: software que se descar
 - **Honestidad sobre el estado** — un repo se renombró (`Multisimulador` → `machine-operator-program`) para no prometer software que aún no existe.
 - **Los badges son señales, no evidencia** — cada repo declara también **lo que NO hace**.
 - **Del modelo hacia afuera** — el dominio se diseña primero; la interfaz es una proyección.
-- **Lo ajeno se declara ajeno** — los [67 forks](docs/ECOSYSTEM.md#forks) de proyectos de terceros se describen uno a uno y quedan fuera de todas las cifras de obra propia de este perfil.
+- **Lo ajeno se declara ajeno** — los [79 forks](docs/ECOSYSTEM.md#forks) de proyectos de terceros se describen uno a uno y quedan fuera de todas las cifras de obra propia de este perfil.
 
 <a id="hackathon"></a>
 

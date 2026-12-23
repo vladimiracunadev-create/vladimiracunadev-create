@@ -12,7 +12,7 @@
 
 [![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#scope)
 [![Products](https://img.shields.io/badge/products-verifiable%20artifacts-007c83?style=for-the-badge)](docs/ECOSYSTEM.ar.md)
-[![Curricula](https://img.shields.io/badge/curricula-23%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.ar.md#curricula)
+[![Curricula](https://img.shields.io/badge/curricula-29%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.ar.md#curricula)
 
 <!-- STATS:START -->
 [![Public repos](https://img.shields.io/badge/public%20repos-84-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
@@ -81,12 +81,12 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 | 🧪 **تغطية الاختبارات** | GabySQL**850 اختبارا**"و تذمر"**503.8M queries**(0 ذعر)·Empresa Operativa Chile**230 اختبارا** ·Automa**150 باوند** ·منظمة العفو الدولية المتعددة الأطراف |
 | 🤖 **وكلاء في الإنتاج** | LangGraph RealWorld **25/25 operational backends** (cases 01–25, 100% coverage) · Operational AI Agents **31 agents** with **93 deterministic evals** |
 | 🔗 **تكامل متعدد اللغات** | **20 حالة**مرسل**19 تشغيلية**"مراجعة بشكل فردي مع "دوكر· **18+ محركات ثنائي الفينيل متعدد البروم** · **20+ حاويات** ·11 نمطا |
-| 📦 **التوزيع** | **192 بلاغا**عبر نظام إيكولوجي**73 مستودعاً عمومياً** ·المثبتات والقطع الأثرية`.exe` · `.msi` · `.dmg` · `.apk`مع إجراء فحصات وإثباتات؛ وتوقيعات تجارية/موقعة جارية حيثما ينطبق ذلك |
+| 📦 **التوزيع** | **208 بلاغا**عبر نظام إيكولوجي**84 مستودعاً عمومياً** ·المثبتات والقطع الأثرية`.exe` · `.msi` · `.dmg` · `.apk`مع إجراء فحصات وإثباتات؛ وتوقيعات تجارية/موقعة جارية حيثما ينطبق ذلك |
 | 🛡️ **سلسلة التوريد** | CodeQL·Semgrep·Bandit·Trivy·Grype·Gitleaks·TruffleHog·CycloneDX SBOM·بطاقة الإسكوار |
-| 📚 **المناهج** | **24,275 فصلا**يمكن التحقق منها عبر 23 برنامجاً، حسب ما يُحسب[a workflow](.github/workflows/stats.yml)من هيكل المستودع الحقيقي أو مصدر قابل للتحقق معلن في المستودع - غير مكتوب باليد -·كل برنامج يعلن عن مركزه التحريري ومحدوديةه |
+| 📚 **المناهج** | **34,203 حصة** معلنة في 29 برنامجًا —منها 6,754 ما زالت قيد التطوير، ومعلَّمة بـ \* في المنظومة—، يحصيها [سير عمل](.github/workflows/stats.yml) من بنية فعلية أو مصدر قابل للتحقق معلن في المستودع —لا بالكتابة اليدوية— · يعلن كل برنامج حالته التحريرية وحدوده |
 | 🌐 **معرض الأعمال** | PWA غير القابلة للتركيب· **22 لغات** · **198 PDFs**منشأ خط أنابيب·CV Data API·Capacitor Android·Lighthouse 100 |
 | 🔒 **القياس عن بُعد** | عدم إجراء أي قياس عن بعد في منتجات الطب الشرعي والإمبريسا أوبيراتيفا شيلي - تحقق من كل بناء (لا أندرويد)`INTERNET`إذن) |
-| 🌐 **المواقع المنشورة** | **62 موقعاً لصفحة جيب**- 61 هبوطاً، واحد لكل منتج أو برنامج أو ملاح للنظم الإيكولوجية، بالإضافة إلى حافظة كل منها من مستودعها الخاص·جميع الـ 62 تم التحقق منها`200` |
+| 🌐 **المواقع المنشورة** | **67 موقعاً لصفحة جيب**- 66 هبوطاً، واحد لكل منتج أو برنامج أو ملاح للنظم الإيكولوجية، بالإضافة إلى حافظة كل منها من مستودعها الخاص·جميع الـ 67 تم التحقق منها`200` |
 
 <a id="stack"></a>
 
@@ -130,18 +130,18 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 ## 🗺️النظام الإيكولوجي في غلاف
 
-![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.ar.7b43d755.svg)
+![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.ar.9c9cd86e.svg)
 
 ## 🗂️ المنظومة: المنتجات والمختبرات والذكاء الاصطناعي التطبيقي والمناهج والحوسبة العلمية
 
 العمل التطبيقي لهذا الملف الشخصي موجود في وثيقة مستقلة: برمجيات تُنزَّل وتُثبَّت، ومختبرات هندسية، وذكاء اصطناعي تطبيقي، ومناهج تقنية كاملة، وحوسبة علمية، إضافةً إلى وصف كل fork لمشاريع الأطراف الثالثة الموجودة في الحساب.
 
-- 📦 [**المنتجات ذات التوزيع الحقيقي**](docs/ECOSYSTEM.ar.md#products) (27)
+- 📦 [**المنتجات ذات التوزيع الحقيقي**](docs/ECOSYSTEM.ar.md#products) (29)
 - 🧪 [**المختبرات الهندسية**](docs/ECOSYSTEM.ar.md#labs) (12)
-- 🤖 [**الذكاء الاصطناعي التطبيقي**](docs/ECOSYSTEM.ar.md#ai) (7)
-- 📚 [**المناهج التقنية الكاملة**](docs/ECOSYSTEM.ar.md#curricula) (23)
+- 🤖 [**الذكاء الاصطناعي التطبيقي**](docs/ECOSYSTEM.ar.md#ai) (9)
+- 📚 [**المناهج التقنية الكاملة**](docs/ECOSYSTEM.ar.md#curricula) (29)
 - 🔬 [**الحوسبة العلمية**](docs/ECOSYSTEM.ar.md#science) (1)
-- 🍴 [**forks لمشاريع أطراف ثالثة**](docs/ECOSYSTEM.ar.md#forks) (67)
+- 🍴 [**forks لمشاريع أطراف ثالثة**](docs/ECOSYSTEM.ar.md#forks) (79)
 
 👉 **[عرض المنظومة كاملة](docs/ECOSYSTEM.ar.md)** · [🍴 forks لمشاريع أطراف ثالثة](docs/ECOSYSTEM.ar.md#forks)
 
@@ -155,7 +155,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 - **الصدق بشأن المركز**- أعيد تسمية إعادة واحدة )أ(`Multisimulador` → `machine-operator-program`() تجنب البرمجيات الواعدة التي لا توجد بعد.
 - **(بادجز) هي إشارات، وليس دليلاً**- كل مذكرة أيضا تعلن**ما لا يفعله**.
 - **النموذج الخارجي**- تم تصميم المجال أولا؛ والواجهة هي إسقاط.
-- **يُعلن عن العمل الخارجي كعمل خارجي** — توصف [67 fork](docs/ECOSYSTEM.ar.md#forks) لمشاريع الأطراف الثالثة واحداً واحداً وتبقى خارج جميع أرقام الأعمال الخاصة في هذا الملف.
+- **يُعلن عن العمل الخارجي كعمل خارجي** — توصف [79 fork](docs/ECOSYSTEM.ar.md#forks) لمشاريع الأطراف الثالثة واحداً واحداً وتبقى خارج جميع أرقام الأعمال الخاصة في هذا الملف.
 
 <a id="hackathon"></a>
 

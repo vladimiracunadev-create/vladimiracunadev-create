@@ -4,7 +4,7 @@
 
 ## Dalam satu baris
 
-23 program berurutan dalam bahasa Spanyol, dengan 24.275 kelas yang dihitung oleh workflow, masing-masing menyatakan status editorial dan batasannya.
+29 program berurutan dalam bahasa Spanyol, dengan 34.203 kelas yang dihitung oleh workflow, masing-masing menyatakan status editorial dan batasannya.
 
 ## Pilih sesuai tujuan
 
@@ -22,6 +22,9 @@
 | Pekerjaan dan seleksi karyawan | [Seleksi karyawan](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
 | Sains dan pengukuran | [Astronomi dan kedirgantaraan](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [Psikometri](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
 | Lingkungan binaan dan keterampilan | [Arsitektur](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [Operator mesin](https://github.com/vladimiracunadev-create/machine-operator-program) |
+| Riset dan ilmu sosial | [Belajar meneliti dengan AI](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program) · [Kliodinamika](https://github.com/vladimiracunadev-create/cliodynamics-and-social-systems-program) · [Matematika peluang](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program) |
+| Hukum dan psikologi | [Hukum](https://github.com/vladimiracunadev-create/integral-legal-studies-program) · [Psikologi integral](https://github.com/vladimiracunadev-create/integral-psychology-program) |
+| Buku dan penerbitan | [Buku dan penerbitan](https://github.com/vladimiracunadev-create/writing-publishing-and-editorial-program) |
 
 Bingung harus ke mana? [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem) berfungsi sebagai kompas di antara 30 jalur dalam 6 area.
 

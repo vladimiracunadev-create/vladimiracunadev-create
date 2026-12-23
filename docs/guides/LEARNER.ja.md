@@ -4,7 +4,7 @@
 
 ## 一言で
 
-スペイン語の連続した 23 のプログラム。ワークフローが数えた 24,275 クラスがあり、それぞれが編集状態と限界を明示しています。
+スペイン語の連続した 29 のプログラム。ワークフローが数えた 34,203 クラスがあり、それぞれが編集状態と限界を明示しています。
 
 ## 目的で選ぶ
 
@@ -22,6 +22,9 @@
 | 就職と人材選考 | [人材選考](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
 | 科学と測定 | [天文学と航空宇宙](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [心理測定学](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
 | 建築環境と技能職 | [建築学](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [機械オペレーター](https://github.com/vladimiracunadev-create/machine-operator-program) |
+| 研究と社会科学 | [AI で研究を学ぶ](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program) · [クリオダイナミクス](https://github.com/vladimiracunadev-create/cliodynamics-and-social-systems-program) · [偶然の数学](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program) |
+| 法学と心理学 | [法学](https://github.com/vladimiracunadev-create/integral-legal-studies-program) · [統合心理学](https://github.com/vladimiracunadev-create/integral-psychology-program) |
+| 書籍と編集 | [書籍と編集](https://github.com/vladimiracunadev-create/writing-publishing-and-editorial-program) |
 
 どこから始めるか迷ったら？[Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem)が、6 つの領域にわたる 30 の学習パスのコンパスになります。
 

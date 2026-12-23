@@ -4,7 +4,7 @@
 
 ## In één regel
 
-23 opeenvolgende programma's in het Spaans, met 24.275 lessen geteld door een workflow; elk vermeldt zijn redactionele status en zijn grenzen.
+29 opeenvolgende programma's in het Spaans, met 34.203 lessen geteld door een workflow; elk vermeldt zijn redactionele status en zijn grenzen.
 
 ## Kies op basis van je doel
 
@@ -22,6 +22,9 @@
 | Werk en personeelsselectie | [Personeelsselectie](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
 | Wetenschap en meten | [Astronomie en lucht- en ruimtevaart](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [Psychometrie](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
 | Gebouwde omgeving en vakwerk | [Architectuur](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [Machinist](https://github.com/vladimiracunadev-create/machine-operator-program) |
+| Onderzoek en sociale wetenschappen | [Leren onderzoeken met AI](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program) · [Cliodynamica](https://github.com/vladimiracunadev-create/cliodynamics-and-social-systems-program) · [Wiskunde van het toeval](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program) |
+| Recht en psychologie | [Recht](https://github.com/vladimiracunadev-create/integral-legal-studies-program) · [Integrale psychologie](https://github.com/vladimiracunadev-create/integral-psychology-program) |
+| Boek en redactie | [Boek en redactie](https://github.com/vladimiracunadev-create/writing-publishing-and-editorial-program) |
 
 Weet je niet waar te beginnen? Het [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem) werkt als kompas over 30 paden in 6 gebieden.
 

@@ -4,7 +4,7 @@
 
 ## Trong một dòng
 
-23 chương trình tuần tự bằng tiếng Tây Ban Nha, với 24.275 bài học do workflow đếm, mỗi chương trình nêu trạng thái biên tập và giới hạn của mình.
+29 chương trình tuần tự bằng tiếng Tây Ban Nha, với 34.203 bài học do workflow đếm, mỗi chương trình nêu trạng thái biên tập và giới hạn của mình.
 
 ## Chọn theo mục tiêu
 
@@ -22,6 +22,9 @@
 | Việc làm và tuyển chọn nhân sự | [Tuyển chọn nhân sự](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
 | Khoa học và đo lường | [Thiên văn và hàng không vũ trụ](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [Đo lường tâm lý](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
 | Môi trường xây dựng và nghề | [Kiến trúc](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [Vận hành máy](https://github.com/vladimiracunadev-create/machine-operator-program) |
+| Nghiên cứu và khoa học xã hội | [Học cách nghiên cứu với AI](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program) · [Cliodynamics](https://github.com/vladimiracunadev-create/cliodynamics-and-social-systems-program) · [Toán học của ngẫu nhiên](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program) |
+| Luật và tâm lý học | [Luật](https://github.com/vladimiracunadev-create/integral-legal-studies-program) · [Tâm lý học tích hợp](https://github.com/vladimiracunadev-create/integral-psychology-program) |
+| Sách và biên tập xuất bản | [Sách và biên tập xuất bản](https://github.com/vladimiracunadev-create/writing-publishing-and-editorial-program) |
 
 Chưa biết đi đâu? [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem) đóng vai trò la bàn giữa 30 lộ trình trong 6 mảng.
 

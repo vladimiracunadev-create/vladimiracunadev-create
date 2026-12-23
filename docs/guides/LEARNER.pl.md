@@ -4,7 +4,7 @@
 
 ## W jednym zdaniu
 
-23 sekwencyjnych programów po hiszpańsku, z 24 275 zajęciami liczonymi przez workflow; każdy deklaruje swój status redakcyjny i ograniczenia.
+29 sekwencyjnych programów po hiszpańsku, z 34 203 zajęciami liczonymi przez workflow; każdy deklaruje swój status redakcyjny i ograniczenia.
 
 ## Wybierz według celu
 
@@ -22,6 +22,9 @@
 | Praca i rekrutacja | [Dobór personelu](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
 | Nauka i pomiar | [Astronomia i lotnictwo kosmiczne](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [Psychometria](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
 | Środowisko zbudowane i zawody | [Architektura](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [Operator maszyn](https://github.com/vladimiracunadev-create/machine-operator-program) |
+| Badania i nauki społeczne | [Nauka badania z AI](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program) · [Kliodynamika](https://github.com/vladimiracunadev-create/cliodynamics-and-social-systems-program) · [Matematyka przypadku](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program) |
+| Prawo i psychologia | [Prawo](https://github.com/vladimiracunadev-create/integral-legal-studies-program) · [Psychologia integralna](https://github.com/vladimiracunadev-create/integral-psychology-program) |
+| Książka i redakcja | [Książka i redakcja](https://github.com/vladimiracunadev-create/writing-publishing-and-editorial-program) |
 
 Nie wiesz, od czego zacząć? [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem) działa jak kompas wśród 30 ścieżek w 6 obszarach.
 

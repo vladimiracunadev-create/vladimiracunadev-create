@@ -4,7 +4,7 @@
 
 ## Σε μία γραμμή
 
-23 διαδοχικά προγράμματα στα ισπανικά, με 24.275 μαθήματα που μετρά ένα workflow, το καθένα με δηλωμένη εκδοτική κατάσταση και όρια.
+29 διαδοχικά προγράμματα στα ισπανικά, με 34.203 μαθήματα που μετρά ένα workflow, το καθένα με δηλωμένη εκδοτική κατάσταση και όρια.
 
 ## Επιλέξτε ανάλογα με τον στόχο
 
@@ -22,6 +22,9 @@
 | Εργασία και επιλογή προσωπικού | [Επιλογή προσωπικού](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
 | Επιστήμη και μέτρηση | [Αστρονομία και αεροδιαστημική](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [Ψυχομετρία](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
 | Δομημένο περιβάλλον και επαγγέλματα | [Αρχιτεκτονική](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [Χειριστής μηχανημάτων](https://github.com/vladimiracunadev-create/machine-operator-program) |
+| Έρευνα και κοινωνικές επιστήμες | [Μαθαίνω να ερευνώ με ΤΝ](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program) · [Κλιοδυναμική](https://github.com/vladimiracunadev-create/cliodynamics-and-social-systems-program) · [Μαθηματικά της τύχης](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program) |
+| Δίκαιο και ψυχολογία | [Δίκαιο](https://github.com/vladimiracunadev-create/integral-legal-studies-program) · [Ολιστική ψυχολογία](https://github.com/vladimiracunadev-create/integral-psychology-program) |
+| Βιβλίο και έκδοση | [Βιβλίο και έκδοση](https://github.com/vladimiracunadev-create/writing-publishing-and-editorial-program) |
 
 Δεν ξέρετε από πού να ξεκινήσετε; Το [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem) λειτουργεί ως πυξίδα ανάμεσα σε 30 διαδρομές σε 6 τομείς.
 

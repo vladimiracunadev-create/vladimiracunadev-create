@@ -4,7 +4,7 @@
 
 ## एक पंक्ति में
 
-स्पेनिश में 23 क्रमबद्ध कार्यक्रम, जिनकी 24,275 कक्षाएँ एक वर्कफ़्लो गिनता है; हर कार्यक्रम अपनी संपादकीय स्थिति और सीमाएँ बताता है।
+स्पेनिश में 29 क्रमबद्ध कार्यक्रम, जिनकी 34,203 कक्षाएँ एक वर्कफ़्लो गिनता है; हर कार्यक्रम अपनी संपादकीय स्थिति और सीमाएँ बताता है।
 
 ## लक्ष्य के अनुसार चुनें
 
@@ -22,6 +22,9 @@
 | रोज़गार और कार्मिक चयन | [कार्मिक चयन](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
 | विज्ञान और मापन | [खगोल विज्ञान और एयरोस्पेस](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [मनोमिति](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
 | निर्मित परिवेश और व्यवसाय | [वास्तुकला](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [मशीन ऑपरेटर](https://github.com/vladimiracunadev-create/machine-operator-program) |
+| शोध और सामाजिक विज्ञान | [AI के साथ शोध करना सीखना](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program) · [क्लियोडायनामिक्स](https://github.com/vladimiracunadev-create/cliodynamics-and-social-systems-program) · [संयोग का गणित](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program) |
+| कानून और मनोविज्ञान | [कानून](https://github.com/vladimiracunadev-create/integral-legal-studies-program) · [समग्र मनोविज्ञान](https://github.com/vladimiracunadev-create/integral-psychology-program) |
+| पुस्तक और प्रकाशन | [पुस्तक और प्रकाशन](https://github.com/vladimiracunadev-create/writing-publishing-and-editorial-program) |
 
 कहाँ से शुरू करें, पता नहीं? [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem) 6 क्षेत्रों के 30 मार्गों के बीच दिशासूचक का काम करता है।
 

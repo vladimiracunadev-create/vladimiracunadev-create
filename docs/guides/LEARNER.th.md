@@ -4,7 +4,7 @@
 
 ## ในหนึ่งบรรทัด
 
-23 โปรแกรมต่อเนื่องเป็นภาษาสเปน มี 24,275 คลาสที่นับด้วยเวิร์กโฟลว์ แต่ละโปรแกรมระบุสถานะบรรณาธิการและข้อจำกัดของตน
+29 โปรแกรมต่อเนื่องเป็นภาษาสเปน มี 34,203 คลาสที่นับด้วยเวิร์กโฟลว์ แต่ละโปรแกรมระบุสถานะบรรณาธิการและข้อจำกัดของตน
 
 ## เลือกตามเป้าหมาย
 
@@ -22,6 +22,9 @@
 | การจ้างงานและการคัดเลือกบุคลากร | [การคัดเลือกบุคลากร](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
 | วิทยาศาสตร์และการวัด | [ดาราศาสตร์และอวกาศยาน](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [จิตมิติ](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
 | สิ่งแวดล้อมสรรค์สร้างและอาชีพ | [สถาปัตยกรรม](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [ผู้ควบคุมเครื่องจักร](https://github.com/vladimiracunadev-create/machine-operator-program) |
+| การวิจัยและสังคมศาสตร์ | [เรียนรู้การวิจัยด้วย AI](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program) · [คลิโอไดนามิกส์](https://github.com/vladimiracunadev-create/cliodynamics-and-social-systems-program) · [คณิตศาสตร์ของความบังเอิญ](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program) |
+| กฎหมายและจิตวิทยา | [กฎหมาย](https://github.com/vladimiracunadev-create/integral-legal-studies-program) · [จิตวิทยาเชิงบูรณาการ](https://github.com/vladimiracunadev-create/integral-psychology-program) |
+| หนังสือและการจัดพิมพ์ | [หนังสือและการจัดพิมพ์](https://github.com/vladimiracunadev-create/writing-publishing-and-editorial-program) |
 
 ไม่แน่ใจว่าจะไปทางไหน [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem)ทำหน้าที่เป็นเข็มทิศท่ามกล่าง 30 เส้นทางใน 6 ด้าน
 

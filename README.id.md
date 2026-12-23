@@ -12,7 +12,7 @@
 
 [![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#scope)
 [![Products](https://img.shields.io/badge/products-verifiable%20artifacts-007c83?style=for-the-badge)](docs/ECOSYSTEM.id.md)
-[![Curricula](https://img.shields.io/badge/curricula-23%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.id.md#curricula)
+[![Curricula](https://img.shields.io/badge/curricula-29%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.id.md#curricula)
 
 <!-- STATS:START -->
 [![Public repos](https://img.shields.io/badge/public%20repos-84-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
@@ -81,12 +81,12 @@ Ini bukan "satu repo": ini adalah ekosistem dengan standar bersama.
 | 🧪 **Cakupan pengujian** | GabySQL**850 tes**+ fuzzing over**Kueri 503.8M**(0 panik)·Empresa Operativa Chile**230 tests** ·Automa**150 pytest** ·multi- OS CI |
 | 🤖 **Agen di produksi** | LangGrafik RealWorld**25 / 25 backend operasional**(kasus 01- 25, 100% cakupan)·Agen AI Operasional**31 agen**dengan**93 deterministik eval** |
 | 🔗 **Integrasi poliglot** | **20 kasus**- = Sender Avern8n Penerima = -**19 operasional**, secara individual diaudit dengan Docker -· **18 + mesin DB** · **20 + kontainer** ·11 pola |
-| 📦 **Distribusi** | **192 rilis**di seluruh ekosistem**73 repositori publik milik** ·installers dan artifak`.exe` · `.msi` · `.dmg` · `.apk`dengan jumlah dan bukti yang ada; tanda tangan komersial / toko dalam proses dimana dapat diterapkan |
+| 📦 **Distribusi** | **208 rilis**di seluruh ekosistem**84 repositori publik milik** ·installers dan artifak`.exe` · `.msi` · `.dmg` · `.apk`dengan jumlah dan bukti yang ada; tanda tangan komersial / toko dalam proses dimana dapat diterapkan |
 | 🛡️ **Rantai pasokan** | CodeQL·Semgrep·Bandit·Trivy·Grype·Gitleaks·TruffleHog·CycloneDX SBOM·Scorecard |
-| 📚 **Kurikulum** | **Kelas 24,275**diverifikasi di seluruh 23 program, dihitung oleh[a workflow](.github/workflows/stats.yml)dari struktur repositori nyata atau sumber yang dapat diverifikasi dideklarasikan dalam repositori - tidak ditulis dengan tangan -·setiap program mendeklarasikan status editorial dan keterbatasan |
+| 📚 **Kurikulum** | **34.203 kelas** dinyatakan di 29 program —6.754 di antaranya masih dalam pengembangan, ditandai \* di ekosistem—, dihitung oleh [sebuah workflow](.github/workflows/stats.yml) dari struktur nyata atau sumber yang dapat diverifikasi yang dinyatakan di repositori —tidak ditulis tangan— · setiap program menyatakan status editorial dan batasnya |
 | 🌐 **Portofolio** | PWA yang dapat dipasang· **22 bahasa** · **198 PDFs**dihasilkan oleh pipeline·API Data CV·Capacitor Android·Lighthouse 100 |
 | 🔒 **Telemetri** | Zero telemetry in forensic products and Empresa operativa Chile - verified in every build (no Android`INTERNET`ijin) |
-| 🌐 **Situs yang dipublikasikan** | **62 Situs Halaman GitHub**- 61 pendaratan, satu per produk, program, atau navigator ekosistem, ditambah portofolio - masing-masing dikerahkan dari repositori sendiri·semua 62 diverifikasi dengan HTTP`200` |
+| 🌐 **Situs yang dipublikasikan** | **67 Situs Halaman GitHub**- 66 pendaratan, satu per produk, program, atau navigator ekosistem, ditambah portofolio - masing-masing dikerahkan dari repositori sendiri·semua 67 diverifikasi dengan HTTP`200` |
 
 <a id="stack"></a>
 
@@ -130,18 +130,18 @@ Teknologi yang terdeteksi di repositori publik (manifes, dependensi, kontainer, 
 
 ## 🗺️Ekosistem Pada A Glance
 
-![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.id.d8b321ef.svg)
+![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.id.65b5c80e.svg)
 
 ## 🗂️ Ekosistem: produk, laboratorium, AI terapan, kurikulum, dan komputasi ilmiah
 
 Karya praktis profil ini ada di dokumen tersendiri: perangkat lunak yang diunduh dan dipasang, laboratorium rekayasa, AI terapan, kurikulum teknis lengkap, dan komputasi ilmiah, beserta deskripsi setiap fork proyek pihak ketiga yang ada di akun.
 
-- 📦 [**Produk Dengan Distribusi Nyata**](docs/ECOSYSTEM.id.md#products) (27)
+- 📦 [**Produk Dengan Distribusi Nyata**](docs/ECOSYSTEM.id.md#products) (29)
 - 🧪 [**Laboratorium Teknik**](docs/ECOSYSTEM.id.md#labs) (12)
-- 🤖 [**AI Terapan**](docs/ECOSYSTEM.id.md#ai) (7)
-- 📚 [**Curricula Teknis Lengkap**](docs/ECOSYSTEM.id.md#curricula) (23)
+- 🤖 [**AI Terapan**](docs/ECOSYSTEM.id.md#ai) (9)
+- 📚 [**Curricula Teknis Lengkap**](docs/ECOSYSTEM.id.md#curricula) (29)
 - 🔬 [**Komputer Ilmiah**](docs/ECOSYSTEM.id.md#science) (1)
-- 🍴 [**Fork proyek pihak ketiga**](docs/ECOSYSTEM.id.md#forks) (67)
+- 🍴 [**Fork proyek pihak ketiga**](docs/ECOSYSTEM.id.md#forks) (79)
 
 👉 **[Lihat ekosistem lengkap](docs/ECOSYSTEM.id.md)** · [🍴 Fork proyek pihak ketiga](docs/ECOSYSTEM.id.md#forks)
 
@@ -155,7 +155,7 @@ Karya praktis profil ini ada di dokumen tersendiri: perangkat lunak yang diunduh
 - **Kejujuran tentang status**- satu repo diganti namanya (`Multisimulador` → `machine-operator-program`) untuk menghindari perangkat lunak yang menjanjikan yang belum ada.
 - **Lencana adalah sinyal, bukan bukti**- Setiap repo juga menyatakan**apa TIDAK DILAKUKAN**.
 - **Model keluar**- domain dirancang pertama; antarmuka adalah proyeksi.
-- **Pekerjaan eksternal dinyatakan sebagai eksternal** — [67 fork](docs/ECOSYSTEM.id.md#forks) proyek pihak ketiga dijelaskan satu per satu dan berada di luar semua angka karya sendiri di profil ini.
+- **Pekerjaan eksternal dinyatakan sebagai eksternal** — [79 fork](docs/ECOSYSTEM.id.md#forks) proyek pihak ketiga dijelaskan satu per satu dan berada di luar semua angka karya sendiri di profil ini.
 
 <a id="hackathon"></a>
 

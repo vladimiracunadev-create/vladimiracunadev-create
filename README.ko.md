@@ -12,7 +12,7 @@
 
 [![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#scope)
 [![Products](https://img.shields.io/badge/products-verifiable%20artifacts-007c83?style=for-the-badge)](docs/ECOSYSTEM.ko.md)
-[![Curricula](https://img.shields.io/badge/curricula-23%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.ko.md#curricula)
+[![Curricula](https://img.shields.io/badge/curricula-29%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.ko.md#curricula)
 
 <!-- STATS:START -->
 [![Public repos](https://img.shields.io/badge/public%20repos-84-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
@@ -81,12 +81,12 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 | 🧪 **테스트 커버리지** | 프로젝트**850 테스트**+ 훈제 이상**503.8M 쿼리**(0개의 판)·Empresa, 칠레**230 테스트** ·오토마**150 파이트** ·멀티OS CI |
 | 🤖 **프로덕션 운영 에이전트** | 랭그라프 RealWorld**25/25 운영한 후원**(케이스 01-25, 100% 적용)·운영 AI 에이전트**31 대리인**으로**93개의 신중한 evals** |
 | 🔗 **폴리글랏 통합** | **20 건**sender→n8n→receiver —**19 운영**, 독수리로 개별적으로 감사-· **18+ DB 엔진** · **20 + 용기** ·11 패턴 |
-| 📦 **배포** | **192 릴리스**생태계의 전반**73개 소유의 공공 저장소** ·설치 및 artifacts`.exe` · `.msi` · `.dmg` · `.apk`checksums와 build proof; 적용 가능한 진행 상황을 위한 상용/스토어 서명 |
+| 📦 **배포** | **208 릴리스**생태계의 전반**84개 소유의 공공 저장소** ·설치 및 artifacts`.exe` · `.msi` · `.dmg` · `.apk`checksums와 build proof; 적용 가능한 진행 상황을 위한 상용/스토어 서명 |
 | 🛡️ **공급망** | 코드QL·뚱 베어·팟캐스트·팟캐스트·뚱 베어·팟캐스트·TruffleHog의 특징·사이클론디X SBOM·팟캐스트 |
-| 📚 **커리큘럼** | **24,275 클래스**23개 프로그램 전반에 걸쳐 검증 가능[a workflow](.github/workflows/stats.yml)실제 저장소 구조 또는 저장소에 선언 된 검증 가능한 소스에서 - 손으로 작성하지 않음·각 프로그램은 편집 상태 및 제한을 선언합니다. |
+| 📚 **커리큘럼** | **34,203개 수업** 이 29개 프로그램에서 선언됨(그중 6,754개는 개발 중이며 에코시스템에서 \* 로 표시). 실제 구조 또는 저장소에 선언된 검증 가능한 출처를 기준으로 [workflow](.github/workflows/stats.yml) 가 집계하며, 손으로 쓴 숫자가 아님 · 각 프로그램은 편집 상태와 한계를 명시 |
 | 🌐 **포트폴리오** | PWA 설치· **22 개 언어** · **198 PDF의**생성물 : 파이프라인·CV 자료 API·축전기 인조 인간·등대 100 |
 | 🔒 **텔레메트리** | forensic 제품 및 Empresa Operativa Chile의 Zero telemetry - 모든 빌드에서 확인 (안드로이드 없음)`INTERNET`(주) |
-| 🌐 **공개된 사이트** | **62 GitHub 페이지 사이트**—61 착륙, 제품, 프로그램, 또는 생태계 항해자 당 하나, 포트폴리오 플러스 - 각각 자체 저장소에서 배치·모든 62 HTTP로 확인`200` |
+| 🌐 **공개된 사이트** | **67 GitHub 페이지 사이트**—66 착륙, 제품, 프로그램, 또는 생태계 항해자 당 하나, 포트폴리오 플러스 - 각각 자체 저장소에서 배치·모든 67 HTTP로 확인`200` |
 
 <a id="stack"></a>
 
@@ -130,18 +130,18 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 ## 🗺️한눈에 보는 생태계
 
-![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.ko.70c63057.svg)
+![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.ko.452e49a7.svg)
 
 ## 🗂️ 생태계: 제품, 연구소, 응용 AI, 교육과정, 과학 컴퓨팅
 
 이 프로필의 실무 성과는 별도 문서에 모여 있습니다. 다운로드해 설치하는 소프트웨어, 엔지니어링 연구소, 응용 AI, 완전한 기술 교육과정, 과학 컴퓨팅, 그리고 계정에 있는 제3자 프로젝트 포크 각각에 대한 설명입니다.
 
-- 📦 [**Real Distribution을 통한 제품**](docs/ECOSYSTEM.ko.md#products) (27)
+- 📦 [**Real Distribution을 통한 제품**](docs/ECOSYSTEM.ko.md#products) (29)
 - 🧪 [**엔지니어링 연구소**](docs/ECOSYSTEM.ko.md#labs) (12)
-- 🤖 [**응용 AI**](docs/ECOSYSTEM.ko.md#ai) (7)
-- 📚 [**완전한 기술 교육과정**](docs/ECOSYSTEM.ko.md#curricula) (23)
+- 🤖 [**응용 AI**](docs/ECOSYSTEM.ko.md#ai) (9)
+- 📚 [**완전한 기술 교육과정**](docs/ECOSYSTEM.ko.md#curricula) (29)
 - 🔬 [**과학 컴퓨팅**](docs/ECOSYSTEM.ko.md#science) (1)
-- 🍴 [**제3자 프로젝트의 포크**](docs/ECOSYSTEM.ko.md#forks) (67)
+- 🍴 [**제3자 프로젝트의 포크**](docs/ECOSYSTEM.ko.md#forks) (79)
 
 👉 **[전체 생태계 보기](docs/ECOSYSTEM.ko.md)** · [🍴 제3자 프로젝트의 포크](docs/ECOSYSTEM.ko.md#forks)
 
@@ -155,7 +155,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 - **상태에 대해 정직**— 1개의 repo는 이름이 되었습니다 (`Multisimulador` → `machine-operator-program`) 아직 존재하지 않는 Promising 소프트웨어를 피하기 위해.
 - **배지는 신호, 증거가 아닙니다**— 각 repo는 또한 선언합니다**그것은하지 않습니다**.
 - **모델 outward**— 도메인은 먼저 설계; 인터페이스는 투사입니다.
-- **외부 작업은 외부로 선언됩니다.** — 제3자 프로젝트의 [포크 67개](docs/ECOSYSTEM.ko.md#forks)는 하나씩 설명하며, 이 프로필의 자체 작업물 수치에서 제외됩니다.
+- **외부 작업은 외부로 선언됩니다.** — 제3자 프로젝트의 [포크 79개](docs/ECOSYSTEM.ko.md#forks)는 하나씩 설명하며, 이 프로필의 자체 작업물 수치에서 제외됩니다.
 
 <a id="hackathon"></a>
 

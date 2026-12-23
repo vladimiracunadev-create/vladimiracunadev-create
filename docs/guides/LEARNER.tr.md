@@ -4,7 +4,7 @@
 
 ## Tek satırda
 
-İspanyolca 23 ardışık program; bir workflow ile sayılan 24.275 ders; her biri editoryal durumunu ve sınırlarını beyan eder.
+İspanyolca 29 ardışık program; bir workflow ile sayılan 34.203 ders; her biri editoryal durumunu ve sınırlarını beyan eder.
 
 ## Hedefe göre seçin
 
@@ -22,6 +22,9 @@
 | İş ve personel seçimi | [Personel seçimi](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
 | Bilim ve ölçme | [Astronomi ve havacılık-uzay](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [Psikometri](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
 | Yapılı çevre ve meslekler | [Mimarlık](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [Makine operatörü](https://github.com/vladimiracunadev-create/machine-operator-program) |
+| Araştırma ve sosyal bilimler | [Yapay zekâ ile araştırma öğrenme](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program) · [Kliodinamik](https://github.com/vladimiracunadev-create/cliodynamics-and-social-systems-program) · [Rastlantı matematiği](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program) |
+| Hukuk ve psikoloji | [Hukuk](https://github.com/vladimiracunadev-create/integral-legal-studies-program) · [Bütünsel psikoloji](https://github.com/vladimiracunadev-create/integral-psychology-program) |
+| Kitap ve yayıncılık | [Kitap ve yayıncılık](https://github.com/vladimiracunadev-create/writing-publishing-and-editorial-program) |
 
 Nereye gideceğinizden emin değil misiniz? [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem) 6 alandaki 30 yol arasında pusula işlevi görür.
 

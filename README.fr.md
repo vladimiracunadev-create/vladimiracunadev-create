@@ -80,12 +80,12 @@ Ce n’est pas « un repo » : c’est un écosystème avec des standards commun
 | 🧪 **Couverture de tests** | GabySQL **850 tests** + fuzz de **503,8 M requêtes** (0 panic) · Empresa Operativa Chile **230 tests** · Automa **150 pytest** · CI multi-OS |
 | 🤖 **Agents en production** | LangGraph RealWorld **25/25 backends opérationnels** (cas 01–25, couverture 100 %) · Operational AI Agents **31 agents** avec **93 evals déterministes** |
 | 🔗 **Intégration polyglotte** | **20 cas** émetteur→n8n→récepteur —**19 opérationnels**, audités un par un avec Docker— · **18+ moteurs BD** · **20+ conteneurs** · 11 patterns |
-| 📦 **Distribution** | **192 releases** publiées dans un écosystème de **73 dépôts publics propres** · installateurs et artefacts `.exe` · `.msi` · `.dmg` · `.apk` avec checksums et preuves de build ; signatures commerciales/store en cours quand applicable |
+| 📦 **Distribution** | **208 releases** publiées dans un écosystème de **84 dépôts publics propres** · installateurs et artefacts `.exe` · `.msi` · `.dmg` · `.apk` avec checksums et preuves de build ; signatures commerciales/store en cours quand applicable |
 | 🛡️ **Chaîne d’approvisionnement** | CodeQL · Semgrep · Bandit · Trivy · Grype · Gitleaks · TruffleHog · SBOM CycloneDX · Scorecard |
-| 📚 **Cursus** | **24 275 classes** vérifiables dans 23 programmes, comptées par [un workflow](.github/workflows/stats.yml) depuis la structure réelle ou une source vérifiable déclarée dans le dépôt —pas écrites à la main— · chaque programme déclare son état éditorial et ses limites |
+| 📚 **Cursus** | **34 203 classes** déclarées dans 29 programmes —dont 6 754 encore en développement, marquées d'un \* dans l'écosystème—, comptées par [un workflow](.github/workflows/stats.yml) sur la structure réelle ou une source vérifiable déclarée dans le dépôt —non écrites à la main— · chaque programme déclare son état éditorial et ses limites |
 | 🌐 **Portfolio** | PWA installable · **22 langues** · **198 PDF** par pipeline · CV Data API · Capacitor Android · Lighthouse 100 |
 | 🔒 **Télémétrie** | Zéro dans les produits forensiques et Empresa Operativa Chile — vérifié à chaque build (aucune permission Android `INTERNET`) |
-| 🌐 **Sites publiés** | **62 sites** GitHub Pages —61 landings, une par produit, programme ou navigateur de l'écosystème, plus le portfolio— chacun déployé depuis son propre dépôt · les 62 vérifiés avec réponse `200` |
+| 🌐 **Sites publiés** | **67 sites** GitHub Pages —66 landings, une par produit, programme ou navigateur de l'écosystème, plus le portfolio— chacun déployé depuis son propre dépôt · les 67 vérifiés avec réponse `200` |
 
 <a id="stack"></a>
 
@@ -129,18 +129,18 @@ Technologies détectées dans les dépôts publics (manifestes, dépendances, co
 
 ## 🗺️ L’Écosystème En Un Coup D’Œil
 
-![🧠 Jugement technique — architecture · modernisation · opération](docs/img/ecosystem.fr.f83fbcd8.svg)
+![🧠 Jugement technique — architecture · modernisation · opération](docs/img/ecosystem.fr.63841161.svg)
 
 ## 🗂️ Écosystème : produits, laboratoires, IA appliquée, cursus et calcul scientifique
 
 Le travail concret du profil vit dans un document à part : logiciels à télécharger et installer, laboratoires d'ingénierie, IA appliquée, cursus techniques complets et calcul scientifique, ainsi que la description de chaque fork de projets tiers présent dans le compte.
 
-- 📦 [**Produits Avec Distribution Réelle**](docs/ECOSYSTEM.fr.md#products) (27)
+- 📦 [**Produits Avec Distribution Réelle**](docs/ECOSYSTEM.fr.md#products) (29)
 - 🧪 [**Laboratoires D’Ingénierie**](docs/ECOSYSTEM.fr.md#labs) (12)
-- 🤖 [**IA Appliquée**](docs/ECOSYSTEM.fr.md#ai) (7)
-- 📚 [**Cursus Techniques Complets**](docs/ECOSYSTEM.fr.md#curricula) (23)
+- 🤖 [**IA Appliquée**](docs/ECOSYSTEM.fr.md#ai) (9)
+- 📚 [**Cursus Techniques Complets**](docs/ECOSYSTEM.fr.md#curricula) (29)
 - 🔬 [**Calcul Scientifique**](docs/ECOSYSTEM.fr.md#science) (1)
-- 🍴 [**Forks de projets tiers**](docs/ECOSYSTEM.fr.md#forks) (67)
+- 🍴 [**Forks de projets tiers**](docs/ECOSYSTEM.fr.md#forks) (79)
 
 👉 **[Voir l'écosystème complet](docs/ECOSYSTEM.fr.md)** · [🍴 Forks de projets tiers](docs/ECOSYSTEM.fr.md#forks)
 
@@ -154,7 +154,7 @@ Le travail concret du profil vit dans un document à part : logiciels à téléc
 - **Honnêteté sur l’état** — un repo a été renommé (`Multisimulador` → `machine-operator-program`) pour ne pas promettre un logiciel qui n’existe pas encore.
 - **Les badges sont des signaux, pas des preuves** — chaque repo déclare aussi **ce qu’il ne fait PAS**.
 - **Du modèle vers l’extérieur** — le domaine est conçu d’abord ; l’interface est une projection.
-- **Ce qui est externe est déclaré** — les [67 forks](docs/ECOSYSTEM.fr.md#forks) de projets tiers sont décrits un par un et restent en dehors de tous les chiffres d'œuvre personnelle de ce profil.
+- **Ce qui est externe est déclaré** — les [79 forks](docs/ECOSYSTEM.fr.md#forks) de projets tiers sont décrits un par un et restent en dehors de tous les chiffres d'œuvre personnelle de ce profil.
 
 <a id="hackathon"></a>
 

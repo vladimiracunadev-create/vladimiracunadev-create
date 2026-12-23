@@ -1,7 +1,7 @@
 {
  "meta": {
-  "fecha": "2026-12-07",
-  "repositorios_github": 72,
+  "fecha": "2026-12-22",
+  "repositorios_github": 83,
   "repositorios_gitlab": 1
  },
  "tecnologias": {
@@ -97,7 +97,7 @@
      "archivos": []
     },
     {
-     "repo": "finance-and-banking-evolution-program",
+     "repo": "modern-cybersecurity-program",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -105,7 +105,7 @@
      "archivos": []
     },
     {
-     "repo": "modern-cybersecurity-program",
+     "repo": "finance-and-banking-evolution-program",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -217,6 +217,14 @@
      "archivos": []
     },
     {
+     "repo": "education-pedagogy-learning-sciences-program",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "universal-payments-engineering-lab",
      "plataforma": "github",
      "evidencia": [
@@ -241,14 +249,6 @@
      "archivos": []
     },
     {
-     "repo": "education-pedagogy-learning-sciences-program",
-     "plataforma": "github",
-     "evidencia": [
-      "lang"
-     ],
-     "archivos": []
-    },
-    {
      "repo": "sandbox-labs",
      "plataforma": "github",
      "evidencia": [
@@ -265,7 +265,31 @@
      "archivos": []
     },
     {
+     "repo": "devtools-learning-suite",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "modern-gamedev-program",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "operational-ai-bots",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "professional-recruitment-learning-path",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -289,7 +313,55 @@
      "archivos": []
     },
     {
+     "repo": "nobel-knowledge-program",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "integral-legal-studies-program",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "ai-augmented-learning-and-research-program",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "writing-publishing-and-editorial-program",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "cliodynamics-and-social-systems-program",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "lifelong-learning-ecosystem",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "mathematics-of-chance-and-uncertainty-program",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -306,6 +378,14 @@
     },
     {
      "repo": "rootcause-qr-inspector",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "integral-psychology-program",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -337,7 +417,7 @@
      "archivos": []
     },
     {
-     "repo": "devtools-learning-suite",
+     "repo": "universal-web-research",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -369,14 +449,6 @@
      "archivos": []
     },
     {
-     "repo": "professional-recruitment-learning-path",
-     "plataforma": "github",
-     "evidencia": [
-      "lang"
-     ],
-     "archivos": []
-    },
-    {
      "repo": "mcp-ollama-local",
      "plataforma": "github",
      "evidencia": [
@@ -394,6 +466,14 @@
     },
     {
      "repo": "guitarra-adventure",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "state-of-knowledge-observatory",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -465,6 +545,14 @@
      "archivos": []
     },
     {
+     "repo": "chromeos-file-explorer",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "commerce-operating-system",
      "plataforma": "github",
      "evidencia": [
@@ -495,6 +583,14 @@
    "repos": [
     {
      "repo": "applied-data-analysis-and-assessment-lab",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "cliodynamics-and-social-systems-program",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -579,6 +675,14 @@
      "archivos": []
     },
     {
+     "repo": "rootcause-chromeos-inspector",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "python-data-science-program",
      "plataforma": "github",
      "evidencia": [
@@ -595,7 +699,7 @@
      "archivos": []
     },
     {
-     "repo": "vladimiracunadev-create.github.io",
+     "repo": "modern-cybersecurity-program",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -603,7 +707,7 @@
      "archivos": []
     },
     {
-     "repo": "modern-cybersecurity-program",
+     "repo": "vladimiracunadev-create.github.io",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -667,14 +771,6 @@
      "archivos": []
     },
     {
-     "repo": "rootcause-chromeos-inspector",
-     "plataforma": "github",
-     "evidencia": [
-      "lang"
-     ],
-     "archivos": []
-    },
-    {
      "repo": "unikernel-labs",
      "plataforma": "github",
      "evidencia": [
@@ -684,6 +780,14 @@
     },
     {
      "repo": "social-bot-scheduler",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "professional-recruitment-learning-path",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -771,6 +875,14 @@
      "archivos": []
     },
     {
+     "repo": "chromeos-file-explorer",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "chilean-school-learning-path",
      "plataforma": "github",
      "evidencia": [
@@ -788,14 +900,6 @@
     },
     {
      "repo": "modern-gamedev-program",
-     "plataforma": "github",
-     "evidencia": [
-      "lang"
-     ],
-     "archivos": []
-    },
-    {
-     "repo": "chromeos-file-explorer",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -883,6 +987,14 @@
      "archivos": []
     },
     {
+     "repo": "ai-augmented-learning-and-research-program",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "codex-skills-toolkit",
      "plataforma": "github",
      "evidencia": [
@@ -928,6 +1040,14 @@
      "archivos": []
     },
     {
+     "repo": "chromeos-file-explorer",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "human-genome-labs",
      "plataforma": "github",
      "evidencia": [
@@ -937,14 +1057,6 @@
     },
     {
      "repo": "framework-ecosystems-labs",
-     "plataforma": "github",
-     "evidencia": [
-      "lang"
-     ],
-     "archivos": []
-    },
-    {
-     "repo": "chromeos-file-explorer",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -1053,6 +1165,14 @@
      "archivos": []
     },
     {
+     "repo": "chromeos-file-explorer",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "chofyai-studio",
      "plataforma": "github",
      "evidencia": [
@@ -1069,7 +1189,7 @@
      "archivos": []
     },
     {
-     "repo": "framework-ecosystems-labs",
+     "repo": "chromeos-system-manager",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -1077,7 +1197,7 @@
      "archivos": []
     },
     {
-     "repo": "chromeos-file-explorer",
+     "repo": "framework-ecosystems-labs",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -1223,7 +1343,7 @@
      "archivos": []
     },
     {
-     "repo": "modern-gamedev-program",
+     "repo": "rootcause-chromeos-inspector",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -1232,6 +1352,14 @@
     },
     {
      "repo": "pdf-reader-windows-android",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "modern-gamedev-program",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -1255,6 +1383,30 @@
      "archivos": []
     },
     {
+     "repo": "devtools-learning-suite",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "chromeos-file-explorer",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "professional-recruitment-learning-path",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "commerce-operating-system",
      "plataforma": "github",
      "evidencia": [
@@ -1264,6 +1416,14 @@
     },
     {
      "repo": "vladimiracunadev-create.github.io",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "ai-augmented-learning-and-research-program",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -1755,6 +1915,14 @@
      "archivos": []
     },
     {
+     "repo": "chromeos-system-manager",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "operational-ai-agents",
      "plataforma": "github",
      "evidencia": [
@@ -1828,6 +1996,14 @@
     },
     {
      "repo": "agentic-plugins-toolkit",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "rootcause-chromeos-inspector",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -2073,6 +2249,14 @@
     },
     {
      "repo": "modern-software-engineering-program",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "rootcause-chromeos-inspector",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -2413,6 +2597,14 @@
      "archivos": []
     },
     {
+     "repo": "chromeos-file-explorer",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "aws-desktop-studio",
      "plataforma": "github",
      "evidencia": [
@@ -2430,6 +2622,14 @@
     },
     {
      "repo": "universal-payments-engineering-lab",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "universal-web-research",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -2485,6 +2685,14 @@
      "archivos": []
     },
     {
+     "repo": "rootcause-chromeos-inspector",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "rootcause-linux-inspector",
      "plataforma": "github",
      "evidencia": [
@@ -2501,14 +2709,6 @@
      "archivos": []
     },
     {
-     "repo": "rootcause-chromeos-inspector",
-     "plataforma": "github",
-     "evidencia": [
-      "lang"
-     ],
-     "archivos": []
-    },
-    {
      "repo": "qemu-kvm-labs",
      "plataforma": "github",
      "evidencia": [
@@ -2517,7 +2717,15 @@
      "archivos": []
     },
     {
-     "repo": "chromeos-file-explorer",
+     "repo": "professional-recruitment-learning-path",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "nobel-knowledge-program",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -2542,6 +2750,14 @@
     },
     {
      "repo": "marketing-sales-growth-evolution-program",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "mathematics-of-chance-and-uncertainty-program",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -2714,6 +2930,14 @@
      "archivos": []
     },
     {
+     "repo": "chromeos-file-explorer",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "unikernel-labs",
      "plataforma": "github",
      "evidencia": [
@@ -2810,14 +3034,6 @@
      "archivos": []
     },
     {
-     "repo": "chromeos-file-explorer",
-     "plataforma": "github",
-     "evidencia": [
-      "lang"
-     ],
-     "archivos": []
-    },
-    {
      "repo": "aws-desktop-studio",
      "plataforma": "github",
      "evidencia": [
@@ -2827,6 +3043,14 @@
     },
     {
      "repo": "multi-cloud-engineering-program",
+     "plataforma": "github",
+     "evidencia": [
+      "lang"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "rootcause-chromeos-inspector",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -2898,7 +3122,7 @@
      "archivos": []
     },
     {
-     "repo": "rootcause-chromeos-inspector",
+     "repo": "professional-recruitment-learning-path",
      "plataforma": "github",
      "evidencia": [
       "lang"
@@ -2963,6 +3187,26 @@
      ],
      "archivos": [
       "classes/parte-4-datos/058-migraciones/implementaciones/hibernate/src/main/resources/db/migration/V1__crear_tareas.sql"
+     ]
+    },
+    {
+     "repo": "mathematics-of-chance-and-uncertainty-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "knowledge-base/schema.sql"
+     ]
+    },
+    {
+     "repo": "operational-ai-bots",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "integrations/sql-server/outbox.sql"
      ]
     },
     {
@@ -3216,6 +3460,16 @@
      ]
     },
     {
+     "repo": "mathematics-of-chance-and-uncertainty-program",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "package.json"
+     ]
+    },
+    {
      "repo": "modern-cybersecurity-program",
      "plataforma": "github",
      "evidencia": [
@@ -3410,6 +3664,16 @@
   "Express": {
    "bloque": 1,
    "repos": [
+    {
+     "repo": "chromeos-file-explorer",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "android/build.gradle"
+     ]
+    },
     {
      "repo": "docker-labs",
      "plataforma": "github",
@@ -3796,6 +4060,16 @@
      ]
     },
     {
+     "repo": "universal-web-research",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "pyproject.toml"
+     ]
+    },
+    {
      "repo": "video-transcript-studio",
      "plataforma": "github",
      "evidencia": [
@@ -4141,6 +4415,16 @@
      ]
     },
     {
+     "repo": "devtools-learning-suite",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "packaging/desktop/package.json"
+     ]
+    },
+    {
      "repo": "modern-gamedev-program",
      "plataforma": "github",
      "evidencia": [
@@ -4416,6 +4700,16 @@
      ]
     },
     {
+     "repo": "cliodynamics-and-social-systems-program",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "pyproject.toml"
+     ]
+    },
+    {
      "repo": "computational-mathematics-program",
      "plataforma": "github",
      "evidencia": [
@@ -4468,6 +4762,16 @@
      ],
      "archivos": [
       "programa/clases/B07/B07-C13-entornos-y-dependencias-con-uv/proyecto_laboratorios/pyproject.toml"
+     ]
+    },
+    {
+     "repo": "cliodynamics-and-social-systems-program",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "pyproject.toml"
      ]
     },
     {
@@ -4553,6 +4857,16 @@
      ],
      "archivos": [
       "programa/clases/B07/B07-C13-entornos-y-dependencias-con-uv/proyecto_laboratorios/pyproject.toml"
+     ]
+    },
+    {
+     "repo": "cliodynamics-and-social-systems-program",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "pyproject.toml"
      ]
     },
     {
@@ -4896,6 +5210,16 @@
      ]
     },
     {
+     "repo": "universal-web-research",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "pyproject.toml"
+     ]
+    },
+    {
      "repo": "video-transcript-studio",
      "plataforma": "github",
      "evidencia": [
@@ -4920,6 +5244,18 @@
      "archivos": [
       "pyproject.toml",
       "cases/bip_lugares_carga/cuaderno/colab.ipynb"
+     ]
+    },
+    {
+     "repo": "cliodynamics-and-social-systems-program",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest",
+      "path"
+     ],
+     "archivos": [
+      "pyproject.toml",
+      "notebooks/B01.ipynb"
      ]
     },
     {
@@ -4976,6 +5312,16 @@
      ],
      "archivos": [
       "notebooks/01-funnel-metrics.ipynb"
+     ]
+    },
+    {
+     "repo": "mathematics-of-chance-and-uncertainty-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "notebooks/L01.ipynb"
      ]
     }
    ]
@@ -5080,6 +5426,16 @@
     },
     {
      "repo": "universal-api-orchestrator",
+     "plataforma": "github",
+     "evidencia": [
+      "manifest"
+     ],
+     "archivos": [
+      "pyproject.toml"
+     ]
+    },
+    {
+     "repo": "universal-web-research",
      "plataforma": "github",
      "evidencia": [
       "manifest"
@@ -5650,6 +6006,26 @@
      ]
     },
     {
+     "repo": "chromeos-file-explorer",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "android/app/src/main/res/raw/web_app_manifest.json"
+     ]
+    },
+    {
+     "repo": "cliodynamics-and-social-systems-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "curriculum/manifest.json"
+     ]
+    },
+    {
      "repo": "commerce-operating-system",
      "plataforma": "github",
      "evidencia": [
@@ -5667,6 +6043,16 @@
      ],
      "archivos": [
       "site/manifest.webmanifest"
+     ]
+    },
+    {
+     "repo": "devtools-learning-suite",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "apps/SolutionArchitectTrainer/manifest.webmanifest"
      ]
     },
     {
@@ -5717,6 +6103,16 @@
      ],
      "archivos": [
       "apps/web-lab/public/manifest.webmanifest"
+     ]
+    },
+    {
+     "repo": "integral-legal-studies-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "manifest.json"
      ]
     },
     {
@@ -5897,6 +6293,16 @@
      ],
      "archivos": [
       "manifest.webmanifest"
+     ]
+    },
+    {
+     "repo": "writing-publishing-and-editorial-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "data/manifest.json"
      ]
     },
     {
@@ -6190,6 +6596,16 @@
      ]
     },
     {
+     "repo": "operational-ai-bots",
+     "plataforma": "github",
+     "evidencia": [
+      "readme"
+     ],
+     "archivos": [
+      "README.md"
+     ]
+    },
+    {
      "repo": "proyectos-aws-gitlab",
      "plataforma": "gitlab",
      "evidencia": [
@@ -6242,6 +6658,16 @@
      ],
      "archivos": [
       "classes/part-09-data-messaging-serverless-integration/116-sagas-outbox-idempotencia-y-deduplicacion/README.md"
+     ]
+    },
+    {
+     "repo": "operational-ai-bots",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "integrations/sql-server/outbox.sql"
      ]
     },
     {
@@ -6611,16 +7037,6 @@
      "archivos": [
       "README.md"
      ]
-    },
-    {
-     "repo": "vladimiracunadev-create.github.io",
-     "plataforma": "github",
-     "evidencia": [
-      "readme"
-     ],
-     "archivos": [
-      "README.md"
-     ]
     }
    ]
   },
@@ -6661,6 +7077,16 @@
      ]
     },
     {
+     "repo": "chromeos-system-manager",
+     "plataforma": "github",
+     "evidencia": [
+      "readme"
+     ],
+     "archivos": [
+      "README.md"
+     ]
+    },
+    {
      "repo": "devtools-learning-suite",
      "plataforma": "github",
      "evidencia": [
@@ -6682,6 +7108,16 @@
     },
     {
      "repo": "operational-ai-agents",
+     "plataforma": "github",
+     "evidencia": [
+      "readme"
+     ],
+     "archivos": [
+      "README.md"
+     ]
+    },
+    {
+     "repo": "operational-ai-bots",
      "plataforma": "github",
      "evidencia": [
       "readme"
@@ -6919,6 +7355,16 @@
      "archivos": [
       "docs/adr/0001-rust-first-cross-platform.md"
      ]
+    },
+    {
+     "repo": "universal-web-research",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "docs/adr/0001-provider-agnostic.md"
+     ]
     }
    ]
   },
@@ -6945,6 +7391,16 @@
      ],
      "archivos": [
       ".github/dependabot.yml"
+     ]
+    },
+    {
+     "repo": "ai-augmented-learning-and-research-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/codigo.yml"
      ]
     },
     {
@@ -7058,6 +7514,16 @@
      ]
     },
     {
+     "repo": "chromeos-system-manager",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
      "repo": "claude-skills-toolkit",
      "plataforma": "github",
      "evidencia": [
@@ -7065,6 +7531,16 @@
      ],
      "archivos": [
       ".github/dependabot.yml"
+     ]
+    },
+    {
+     "repo": "cliodynamics-and-social-systems-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/ci.yml"
      ]
     },
     {
@@ -7218,6 +7694,26 @@
      ]
     },
     {
+     "repo": "integral-legal-studies-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
+     "repo": "integral-psychology-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/test.yml"
+     ]
+    },
+    {
      "repo": "langgraph-realworld",
      "plataforma": "github",
      "evidencia": [
@@ -7268,6 +7764,16 @@
      ]
     },
     {
+     "repo": "mathematics-of-chance-and-uncertainty-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
      "repo": "mcp-ollama-local",
      "plataforma": "github",
      "evidencia": [
@@ -7294,7 +7800,7 @@
       "workflow"
      ],
      "archivos": [
-      ".github/workflows/ci.yml"
+      ".github/workflows/atlas-update.yml"
      ]
     },
     {
@@ -7328,6 +7834,16 @@
      ]
     },
     {
+     "repo": "nobel-knowledge-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
      "repo": "operational-ai-agents",
      "plataforma": "github",
      "evidencia": [
@@ -7335,6 +7851,16 @@
      ],
      "archivos": [
       ".github/dependabot.yml"
+     ]
+    },
+    {
+     "repo": "operational-ai-bots",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/ci.yml"
      ]
     },
     {
@@ -7464,7 +7990,7 @@
       "workflow"
      ],
      "archivos": [
-      ".github/workflows/ci.yml"
+      ".github/workflows/apk.yml"
      ]
     },
     {
@@ -7558,6 +8084,16 @@
      ]
     },
     {
+     "repo": "state-of-knowledge-observatory",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/pages.yml"
+     ]
+    },
+    {
      "repo": "unikernel-labs",
      "plataforma": "github",
      "evidencia": [
@@ -7598,6 +8134,16 @@
      ]
     },
     {
+     "repo": "universal-web-research",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
      "repo": "video-transcript-studio",
      "plataforma": "github",
      "evidencia": [
@@ -7625,6 +8171,16 @@
      ],
      "archivos": [
       ".github/workflows/ci.yml"
+     ]
+    },
+    {
+     "repo": "writing-publishing-and-editorial-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
      ]
     },
     {
@@ -7874,6 +8430,26 @@
      ],
      "archivos": [
       "cases/13-bi-analista-datos/data/bi_database.sqlite"
+     ]
+    },
+    {
+     "repo": "mathematics-of-chance-and-uncertainty-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "knowledge-base/catalog.sqlite"
+     ]
+    },
+    {
+     "repo": "operational-ai-bots",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "bots/09-informes/ventas.sqlite"
      ]
     }
    ]
@@ -8387,6 +8963,16 @@
      ]
     },
     {
+     "repo": "ai-augmented-learning-and-research-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "templates/para-llenar/05-presupuesto.xlsx"
+     ]
+    },
+    {
      "repo": "architecture-built-environment-learning-program",
      "plataforma": "github",
      "evidencia": [
@@ -8707,6 +9293,16 @@
      ]
     },
     {
+     "repo": "mathematics-of-chance-and-uncertainty-program",
+     "plataforma": "github",
+     "evidencia": [
+      "docker"
+     ],
+     "archivos": [
+      "Dockerfile"
+     ]
+    },
+    {
      "repo": "mcp-ollama-local",
      "plataforma": "github",
      "evidencia": [
@@ -8857,6 +9453,16 @@
      ]
     },
     {
+     "repo": "universal-web-research",
+     "plataforma": "github",
+     "evidencia": [
+      "docker"
+     ],
+     "archivos": [
+      "Dockerfile"
+     ]
+    },
+    {
      "repo": "wsl-labs",
      "plataforma": "github",
      "evidencia": [
@@ -8879,6 +9485,16 @@
      ],
      "archivos": [
       ".github/dependabot.yml"
+     ]
+    },
+    {
+     "repo": "ai-augmented-learning-and-research-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/codigo.yml"
      ]
     },
     {
@@ -8992,6 +9608,16 @@
      ]
     },
     {
+     "repo": "chromeos-system-manager",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
      "repo": "claude-skills-toolkit",
      "plataforma": "github",
      "evidencia": [
@@ -8999,6 +9625,16 @@
      ],
      "archivos": [
       ".github/dependabot.yml"
+     ]
+    },
+    {
+     "repo": "cliodynamics-and-social-systems-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/ci.yml"
      ]
     },
     {
@@ -9152,6 +9788,26 @@
      ]
     },
     {
+     "repo": "integral-legal-studies-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
+     "repo": "integral-psychology-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/test.yml"
+     ]
+    },
+    {
      "repo": "langgraph-realworld",
      "plataforma": "github",
      "evidencia": [
@@ -9202,6 +9858,16 @@
      ]
     },
     {
+     "repo": "mathematics-of-chance-and-uncertainty-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
      "repo": "mcp-ollama-local",
      "plataforma": "github",
      "evidencia": [
@@ -9228,7 +9894,7 @@
       "workflow"
      ],
      "archivos": [
-      ".github/workflows/ci.yml"
+      ".github/workflows/atlas-update.yml"
      ]
     },
     {
@@ -9272,6 +9938,16 @@
      ]
     },
     {
+     "repo": "nobel-knowledge-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
      "repo": "operational-ai-agents",
      "plataforma": "github",
      "evidencia": [
@@ -9279,6 +9955,16 @@
      ],
      "archivos": [
       ".github/dependabot.yml"
+     ]
+    },
+    {
+     "repo": "operational-ai-bots",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/ci.yml"
      ]
     },
     {
@@ -9408,7 +10094,7 @@
       "workflow"
      ],
      "archivos": [
-      ".github/workflows/ci.yml"
+      ".github/workflows/apk.yml"
      ]
     },
     {
@@ -9499,6 +10185,16 @@
      ],
      "archivos": [
       ".github/dependabot.yml"
+     ]
+    },
+    {
+     "repo": "state-of-knowledge-observatory",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/pages.yml"
      ]
     },
     {
@@ -9542,6 +10238,16 @@
      ]
     },
     {
+     "repo": "universal-web-research",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
      "repo": "video-transcript-studio",
      "plataforma": "github",
      "evidencia": [
@@ -9572,6 +10278,16 @@
      ]
     },
     {
+     "repo": "writing-publishing-and-editorial-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
      "repo": "wsl-labs",
      "plataforma": "github",
      "evidencia": [
@@ -9588,6 +10304,14 @@
    "repos": [
     {
      "repo": "agentic-plugins-toolkit",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "ai-augmented-learning-and-research-program",
      "plataforma": "github",
      "evidencia": [
       "all"
@@ -9683,7 +10407,23 @@
      "archivos": []
     },
     {
+     "repo": "chromeos-system-manager",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "claude-skills-toolkit",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "cliodynamics-and-social-systems-program",
      "plataforma": "github",
      "evidencia": [
       "all"
@@ -9811,6 +10551,22 @@
      "archivos": []
     },
     {
+     "repo": "integral-legal-studies-program",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "integral-psychology-program",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "langgraph-realworld",
      "plataforma": "github",
      "evidencia": [
@@ -9844,6 +10600,14 @@
     },
     {
      "repo": "marketing-sales-growth-evolution-program",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "mathematics-of-chance-and-uncertainty-program",
      "plataforma": "github",
      "evidencia": [
       "all"
@@ -9907,7 +10671,23 @@
      "archivos": []
     },
     {
+     "repo": "nobel-knowledge-program",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "operational-ai-agents",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "operational-ai-bots",
      "plataforma": "github",
      "evidencia": [
       "all"
@@ -10107,6 +10887,14 @@
      "archivos": []
     },
     {
+     "repo": "state-of-knowledge-observatory",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "unikernel-labs",
      "plataforma": "github",
      "evidencia": [
@@ -10139,6 +10927,14 @@
      "archivos": []
     },
     {
+     "repo": "universal-web-research",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "video-transcript-studio",
      "plataforma": "github",
      "evidencia": [
@@ -10156,6 +10952,14 @@
     },
     {
      "repo": "vladimiracunadev-create.github.io",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "writing-publishing-and-editorial-program",
      "plataforma": "github",
      "evidencia": [
       "all"
@@ -10184,6 +10988,14 @@
      "archivos": []
     },
     {
+     "repo": "ai-augmented-learning-and-research-program",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "ai-dataset-foundry",
      "plataforma": "github",
      "evidencia": [
@@ -10272,7 +11084,23 @@
      "archivos": []
     },
     {
+     "repo": "chromeos-system-manager",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "claude-skills-toolkit",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "cliodynamics-and-social-systems-program",
      "plataforma": "github",
      "evidencia": [
       "all"
@@ -10400,6 +11228,22 @@
      "archivos": []
     },
     {
+     "repo": "integral-legal-studies-program",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "integral-psychology-program",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "langgraph-realworld",
      "plataforma": "github",
      "evidencia": [
@@ -10433,6 +11277,14 @@
     },
     {
      "repo": "marketing-sales-growth-evolution-program",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "mathematics-of-chance-and-uncertainty-program",
      "plataforma": "github",
      "evidencia": [
       "all"
@@ -10496,7 +11348,23 @@
      "archivos": []
     },
     {
+     "repo": "nobel-knowledge-program",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "operational-ai-agents",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "operational-ai-bots",
      "plataforma": "github",
      "evidencia": [
       "all"
@@ -10696,6 +11564,14 @@
      "archivos": []
     },
     {
+     "repo": "state-of-knowledge-observatory",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "unikernel-labs",
      "plataforma": "github",
      "evidencia": [
@@ -10728,6 +11604,14 @@
      "archivos": []
     },
     {
+     "repo": "universal-web-research",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
      "repo": "video-transcript-studio",
      "plataforma": "github",
      "evidencia": [
@@ -10745,6 +11629,14 @@
     },
     {
      "repo": "vladimiracunadev-create.github.io",
+     "plataforma": "github",
+     "evidencia": [
+      "all"
+     ],
+     "archivos": []
+    },
+    {
+     "repo": "writing-publishing-and-editorial-program",
      "plataforma": "github",
      "evidencia": [
       "all"
@@ -10981,6 +11873,16 @@
      ]
     },
     {
+     "repo": "nobel-knowledge-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "Makefile"
+     ]
+    },
+    {
      "repo": "operational-ai-agents",
      "plataforma": "github",
      "evidencia": [
@@ -11115,6 +12017,16 @@
   "Inno Setup": {
    "bloque": 5,
    "repos": [
+    {
+     "repo": "ai-augmented-learning-and-research-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "empaquetado/instalador.iss"
+     ]
+    },
     {
      "repo": "automa-pc",
      "plataforma": "github",
@@ -11326,6 +12238,16 @@
      ]
     },
     {
+     "repo": "ai-augmented-learning-and-research-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/codigo.yml"
+     ]
+    },
+    {
      "repo": "ai-dataset-foundry",
      "plataforma": "github",
      "evidencia": [
@@ -11436,6 +12358,16 @@
      ]
     },
     {
+     "repo": "chromeos-system-manager",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
      "repo": "claude-skills-toolkit",
      "plataforma": "github",
      "evidencia": [
@@ -11443,6 +12375,16 @@
      ],
      "archivos": [
       ".github/dependabot.yml"
+     ]
+    },
+    {
+     "repo": "cliodynamics-and-social-systems-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/ci.yml"
      ]
     },
     {
@@ -11596,6 +12538,26 @@
      ]
     },
     {
+     "repo": "integral-legal-studies-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
+     "repo": "integral-psychology-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/test.yml"
+     ]
+    },
+    {
      "repo": "langgraph-realworld",
      "plataforma": "github",
      "evidencia": [
@@ -11646,6 +12608,16 @@
      ]
     },
     {
+     "repo": "mathematics-of-chance-and-uncertainty-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
      "repo": "mcp-ollama-local",
      "plataforma": "github",
      "evidencia": [
@@ -11672,7 +12644,7 @@
       "workflow"
      ],
      "archivos": [
-      ".github/workflows/ci.yml"
+      ".github/workflows/atlas-update.yml"
      ]
     },
     {
@@ -11716,6 +12688,16 @@
      ]
     },
     {
+     "repo": "nobel-knowledge-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
      "repo": "operational-ai-agents",
      "plataforma": "github",
      "evidencia": [
@@ -11723,6 +12705,16 @@
      ],
      "archivos": [
       ".github/dependabot.yml"
+     ]
+    },
+    {
+     "repo": "operational-ai-bots",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/ci.yml"
      ]
     },
     {
@@ -11852,7 +12844,7 @@
       "workflow"
      ],
      "archivos": [
-      ".github/workflows/ci.yml"
+      ".github/workflows/apk.yml"
      ]
     },
     {
@@ -11946,6 +12938,16 @@
      ]
     },
     {
+     "repo": "state-of-knowledge-observatory",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/pages.yml"
+     ]
+    },
+    {
      "repo": "unikernel-labs",
      "plataforma": "github",
      "evidencia": [
@@ -11986,6 +12988,16 @@
      ]
     },
     {
+     "repo": "universal-web-research",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
      "repo": "video-transcript-studio",
      "plataforma": "github",
      "evidencia": [
@@ -12016,6 +13028,16 @@
      ]
     },
     {
+     "repo": "writing-publishing-and-editorial-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
      "repo": "wsl-labs",
      "plataforma": "github",
      "evidencia": [
@@ -12041,6 +13063,16 @@
    "bloque": 5,
    "repos": [
     {
+     "repo": "ai-augmented-learning-and-research-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/release.yml"
+     ]
+    },
+    {
      "repo": "chromeos-file-explorer",
      "plataforma": "github",
      "evidencia": [
@@ -12048,6 +13080,26 @@
      ],
      "archivos": [
       ".github/workflows/ci.yml"
+     ]
+    },
+    {
+     "repo": "chromeos-system-manager",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/ci.yml"
+     ]
+    },
+    {
+     "repo": "devtools-learning-suite",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/release-apps.yml"
      ]
     },
     {
@@ -12068,6 +13120,16 @@
      ],
      "archivos": [
       ".github/workflows/apps.yml"
+     ]
+    },
+    {
+     "repo": "rootcause-chromeos-inspector",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/release.yml"
      ]
     },
     {
@@ -13274,6 +14336,16 @@
      ]
     },
     {
+     "repo": "universal-web-research",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      ".claude/agents/investigador-web.md"
+     ]
+    },
+    {
      "repo": "violin-adventure",
      "plataforma": "github",
      "evidencia": [
@@ -13306,6 +14378,16 @@
      ],
      "archivos": [
       "plugins/learning-program-studio/skills/learning-program-studio-workflow/SKILL.md"
+     ]
+    },
+    {
+     "repo": "ai-augmented-learning-and-research-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "skills/research-methodology/SKILL.md"
      ]
     },
     {
@@ -13389,6 +14471,16 @@
      ]
     },
     {
+     "repo": "mathematics-of-chance-and-uncertainty-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "skills/curriculum-authoring/SKILL.md"
+     ]
+    },
+    {
      "repo": "proyectos-aws-gitlab",
      "plataforma": "gitlab",
      "evidencia": [
@@ -13406,6 +14498,16 @@
      ],
      "archivos": [
       ".claude/skills/bitcoin-custody-audit/SKILL.md"
+     ]
+    },
+    {
+     "repo": "universal-web-research",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      ".claude/skills/buscar-web/SKILL.md"
      ]
     },
     {
@@ -13454,7 +14556,27 @@
      ]
     },
     {
+     "repo": "ai-augmented-learning-and-research-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "AGENTS.md"
+     ]
+    },
+    {
      "repo": "astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "AGENTS.md"
+     ]
+    },
+    {
+     "repo": "chromeos-system-manager",
      "plataforma": "github",
      "evidencia": [
       "path"
@@ -13484,7 +14606,37 @@
      ]
     },
     {
+     "repo": "integral-legal-studies-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "AGENTS.md"
+     ]
+    },
+    {
+     "repo": "integral-psychology-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "AGENTS.md"
+     ]
+    },
+    {
      "repo": "lifelong-learning-ecosystem",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "AGENTS.md"
+     ]
+    },
+    {
+     "repo": "mathematics-of-chance-and-uncertainty-program",
      "plataforma": "github",
      "evidencia": [
       "path"
@@ -13505,6 +14657,16 @@
     },
     {
      "repo": "modern-software-engineering-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "AGENTS.md"
+     ]
+    },
+    {
+     "repo": "nobel-knowledge-program",
      "plataforma": "github",
      "evidencia": [
       "path"
@@ -13554,6 +14716,16 @@
      ]
     },
     {
+     "repo": "state-of-knowledge-observatory",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "AGENTS.md"
+     ]
+    },
+    {
      "repo": "universal-api-orchestrator",
      "plataforma": "github",
      "evidencia": [
@@ -13565,6 +14737,16 @@
     },
     {
      "repo": "violin-adventure",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "AGENTS.md"
+     ]
+    },
+    {
+     "repo": "writing-publishing-and-editorial-program",
      "plataforma": "github",
      "evidencia": [
       "path"
@@ -13712,6 +14894,16 @@
      ]
     },
     {
+     "repo": "ai-augmented-learning-and-research-program",
+     "plataforma": "github",
+     "evidencia": [
+      "readme"
+     ],
+     "archivos": [
+      "README.md"
+     ]
+    },
+    {
      "repo": "ai-dataset-foundry",
      "plataforma": "github",
      "evidencia": [
@@ -13780,6 +14972,16 @@
      "archivos": [
       "README.md"
      ]
+    },
+    {
+     "repo": "state-of-knowledge-observatory",
+     "plataforma": "github",
+     "evidencia": [
+      "readme"
+     ],
+     "archivos": [
+      "README.md"
+     ]
     }
    ]
   },
@@ -13836,7 +15038,27 @@
      ]
     },
     {
+     "repo": "ai-augmented-learning-and-research-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "AGENTS.md"
+     ]
+    },
+    {
      "repo": "astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "AGENTS.md"
+     ]
+    },
+    {
+     "repo": "chromeos-system-manager",
      "plataforma": "github",
      "evidencia": [
       "path"
@@ -13866,7 +15088,37 @@
      ]
     },
     {
+     "repo": "integral-legal-studies-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "AGENTS.md"
+     ]
+    },
+    {
+     "repo": "integral-psychology-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "AGENTS.md"
+     ]
+    },
+    {
      "repo": "lifelong-learning-ecosystem",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "AGENTS.md"
+     ]
+    },
+    {
+     "repo": "mathematics-of-chance-and-uncertainty-program",
      "plataforma": "github",
      "evidencia": [
       "path"
@@ -13887,6 +15139,16 @@
     },
     {
      "repo": "modern-software-engineering-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "AGENTS.md"
+     ]
+    },
+    {
+     "repo": "nobel-knowledge-program",
      "plataforma": "github",
      "evidencia": [
       "path"
@@ -13936,6 +15198,16 @@
      ]
     },
     {
+     "repo": "state-of-knowledge-observatory",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "AGENTS.md"
+     ]
+    },
+    {
      "repo": "universal-api-orchestrator",
      "plataforma": "github",
      "evidencia": [
@@ -13947,6 +15219,16 @@
     },
     {
      "repo": "violin-adventure",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "AGENTS.md"
+     ]
+    },
+    {
+     "repo": "writing-publishing-and-editorial-program",
      "plataforma": "github",
      "evidencia": [
       "path"
@@ -14272,6 +15554,16 @@
      "archivos": [
       ".github/workflows/security.yml"
      ]
+    },
+    {
+     "repo": "universal-web-research",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/codeql.yml"
+     ]
     }
    ]
   },
@@ -14421,6 +15713,16 @@
     },
     {
      "repo": "multi-cloud-engineering-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/security.yml"
+     ]
+    },
+    {
+     "repo": "nobel-knowledge-program",
      "plataforma": "github",
      "evidencia": [
       "workflow"
@@ -14609,6 +15911,18 @@
      ]
     },
     {
+     "repo": "mathematics-of-chance-and-uncertainty-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow",
+      "path"
+     ],
+     "archivos": [
+      ".github/workflows/security.yml",
+      ".gitleaks.toml"
+     ]
+    },
+    {
      "repo": "modern-business-creation-program",
      "plataforma": "github",
      "evidencia": [
@@ -14669,6 +15983,18 @@
      ]
     },
     {
+     "repo": "nobel-knowledge-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow",
+      "path"
+     ],
+     "archivos": [
+      ".github/workflows/security.yml",
+      ".gitleaks.toml"
+     ]
+    },
+    {
      "repo": "polyglot-programming-labs",
      "plataforma": "github",
      "evidencia": [
@@ -14714,6 +16040,18 @@
      "archivos": [
       ".github/workflows/security.yml",
       ".gitleaksignore"
+     ]
+    },
+    {
+     "repo": "writing-publishing-and-editorial-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow",
+      "path"
+     ],
+     "archivos": [
+      ".github/workflows/security.yml",
+      ".gitleaks.toml"
      ]
     },
     {
@@ -15097,6 +16435,16 @@
      ]
     },
     {
+     "repo": "chromeos-system-manager",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
      "repo": "claude-skills-toolkit",
      "plataforma": "github",
      "evidencia": [
@@ -15187,6 +16535,16 @@
      ]
     },
     {
+     "repo": "integral-legal-studies-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
      "repo": "langgraph-realworld",
      "plataforma": "github",
      "evidencia": [
@@ -15227,6 +16585,16 @@
      ]
     },
     {
+     "repo": "mathematics-of-chance-and-uncertainty-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
      "repo": "mcp-ollama-local",
      "plataforma": "github",
      "evidencia": [
@@ -15238,6 +16606,16 @@
     },
     {
      "repo": "multi-cloud-engineering-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
+     "repo": "nobel-knowledge-program",
      "plataforma": "github",
      "evidencia": [
       "path"
@@ -15405,6 +16783,26 @@
      "archivos": [
       ".github/dependabot.yml"
      ]
+    },
+    {
+     "repo": "universal-web-research",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
+    },
+    {
+     "repo": "writing-publishing-and-editorial-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      ".github/dependabot.yml"
+     ]
     }
    ]
   },
@@ -15419,6 +16817,16 @@
      ],
      "archivos": [
       "scripts/install.ps1"
+     ]
+    },
+    {
+     "repo": "ai-augmented-learning-and-research-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "empaquetado/instalador.iss"
      ]
     },
     {
@@ -15439,6 +16847,16 @@
      ],
      "archivos": [
       "scripts/win/common.ps1"
+     ]
+    },
+    {
+     "repo": "chromeos-file-explorer",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "android/gradlew.bat"
      ]
     },
     {
@@ -15927,6 +17345,16 @@
    "bloque": 11,
    "repos": [
     {
+     "repo": "ai-augmented-learning-and-research-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "empaquetado/android/app/build.gradle"
+     ]
+    },
+    {
      "repo": "ai-dataset-foundry",
      "plataforma": "github",
      "evidencia": [
@@ -15967,6 +17395,16 @@
      ]
     },
     {
+     "repo": "chromeos-file-explorer",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "android/app/build.gradle"
+     ]
+    },
+    {
      "repo": "commerce-operating-system",
      "plataforma": "github",
      "evidencia": [
@@ -15974,6 +17412,16 @@
      ],
      "archivos": [
       "android/.gitignore"
+     ]
+    },
+    {
+     "repo": "devtools-learning-suite",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "packaging/android/app/build.gradle"
      ]
     },
     {
@@ -16057,6 +17505,16 @@
      ]
     },
     {
+     "repo": "professional-recruitment-learning-path",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "apps/android/AndroidManifest.xml"
+     ]
+    },
+    {
      "repo": "proyectos-aws-gitlab",
      "plataforma": "gitlab",
      "evidencia": [
@@ -16074,6 +17532,16 @@
      ],
      "archivos": [
       "mobile/android/.gitignore"
+     ]
+    },
+    {
+     "repo": "rootcause-chromeos-inspector",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "packages/android/AndroidManifest.xml"
      ]
     },
     {
@@ -16172,6 +17640,26 @@
      ]
     },
     {
+     "repo": "chromeos-file-explorer",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "android/app/src/main/res/raw/web_app_manifest.json"
+     ]
+    },
+    {
+     "repo": "cliodynamics-and-social-systems-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "curriculum/manifest.json"
+     ]
+    },
+    {
      "repo": "commerce-operating-system",
      "plataforma": "github",
      "evidencia": [
@@ -16189,6 +17677,16 @@
      ],
      "archivos": [
       "site/manifest.webmanifest"
+     ]
+    },
+    {
+     "repo": "devtools-learning-suite",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "apps/SolutionArchitectTrainer/manifest.webmanifest"
      ]
     },
     {
@@ -16239,6 +17737,16 @@
      ],
      "archivos": [
       "apps/web-lab/public/manifest.webmanifest"
+     ]
+    },
+    {
+     "repo": "integral-legal-studies-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "manifest.json"
      ]
     },
     {
@@ -16420,6 +17928,16 @@
      "archivos": [
       "manifest.webmanifest"
      ]
+    },
+    {
+     "repo": "writing-publishing-and-editorial-program",
+     "plataforma": "github",
+     "evidencia": [
+      "path"
+     ],
+     "archivos": [
+      "data/manifest.json"
+     ]
     }
    ]
   },
@@ -16472,6 +17990,16 @@
    "repos": [
     {
      "repo": "agentic-plugins-toolkit",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/pages.yml"
+     ]
+    },
+    {
+     "repo": "ai-augmented-learning-and-research-program",
      "plataforma": "github",
      "evidencia": [
       "workflow"
@@ -16711,6 +18239,16 @@
      ]
     },
     {
+     "repo": "integral-legal-studies-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/pages.yml"
+     ]
+    },
+    {
      "repo": "lifelong-learning-ecosystem",
      "plataforma": "github",
      "evidencia": [
@@ -16722,6 +18260,16 @@
     },
     {
      "repo": "marketing-sales-growth-evolution-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/pages.yml"
+     ]
+    },
+    {
+     "repo": "mathematics-of-chance-and-uncertainty-program",
      "plataforma": "github",
      "evidencia": [
       "workflow"
@@ -16788,6 +18336,16 @@
      ],
      "archivos": [
       ".github/workflows/deploy-pages.yml"
+     ]
+    },
+    {
+     "repo": "nobel-knowledge-program",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/pages.yml"
      ]
     },
     {
@@ -17001,6 +18559,16 @@
      ]
     },
     {
+     "repo": "state-of-knowledge-observatory",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/pages.yml"
+     ]
+    },
+    {
      "repo": "unikernel-labs",
      "plataforma": "github",
      "evidencia": [
@@ -17022,6 +18590,16 @@
     },
     {
      "repo": "universal-payments-engineering-lab",
+     "plataforma": "github",
+     "evidencia": [
+      "workflow"
+     ],
+     "archivos": [
+      ".github/workflows/pages.yml"
+     ]
+    },
+    {
+     "repo": "universal-web-research",
      "plataforma": "github",
      "evidencia": [
       "workflow"

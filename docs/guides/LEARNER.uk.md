@@ -4,7 +4,7 @@
 
 ## Одним рядком
 
-23 послідовна програма іспанською, 24 275 занять, підрахованих workflow; кожна оголошує свій редакційний статус і обмеження.
+29 послідовна програма іспанською, 34 203 занять, підрахованих workflow; кожна оголошує свій редакційний статус і обмеження.
 
 ## Оберіть за метою
 
@@ -22,6 +22,9 @@
 | Працевлаштування та добір персоналу | [Добір персоналу](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
 | Наука та вимірювання | [Астрономія та аерокосмос](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [Психометрія](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
 | Збудоване середовище та професії | [Архітектура](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [Оператор машин](https://github.com/vladimiracunadev-create/machine-operator-program) |
+| Дослідження та соціальні науки | [Вчимося досліджувати зі ШІ](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program) · [Кліодинаміка](https://github.com/vladimiracunadev-create/cliodynamics-and-social-systems-program) · [Математика випадковості](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program) |
+| Право та психологія | [Право](https://github.com/vladimiracunadev-create/integral-legal-studies-program) · [Інтегральна психологія](https://github.com/vladimiracunadev-create/integral-psychology-program) |
+| Книга та видавнича справа | [Книга та видавнича справа](https://github.com/vladimiracunadev-create/writing-publishing-and-editorial-program) |
 
 Не знаєте, з чого почати? [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem) править за компас серед 30 маршрутів у 6 напрямах.
 

@@ -12,7 +12,7 @@
 
 [![经验](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#scope)
 [![产品](https://img.shields.io/badge/products-verifiable%20artifacts-007c83?style=for-the-badge)](docs/ECOSYSTEM.zh.md)
-[![课程](https://img.shields.io/badge/curricula-23%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.zh.md#curricula)
+[![课程](https://img.shields.io/badge/curricula-29%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.zh.md#curricula)
 
 <!-- STATS:START -->
 [![公共仓库](https://img.shields.io/badge/public%20repos-84-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
@@ -80,12 +80,12 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 | 🧪 **测试覆盖率** | GabySQL **850 tests** + **503.8M queries** fuzz（0 panics）· Empresa Operativa Chile **230 tests** · Automa **150 pytest** · multi-OS CI |
 | 🤖 **生产环境中的智能体** | LangGraph RealWorld **25/25 operational backends**（cases 01–25，100% 覆盖）· Operational AI Agents **31 agents** 和 **93 deterministic evals** |
 | 🔗 **多语言集成** | **20 cases** sender→n8n→receiver —**19 operational**，逐一用 Docker 审计— · **18+ DB engines** · **20+ containers** · 11 patterns |
-| 📦 **分发** | 在 **73 个自有公共仓库**生态中发布 **192 releases** · `.exe` · `.msi` · `.dmg` · `.apk` 安装器和制品，带 checksum 与 build 证据；适用时商业/商店签名标注为进行中 |
+| 📦 **分发** | 在 **84 个自有公共仓库**生态中发布 **208 releases** · `.exe` · `.msi` · `.dmg` · `.apk` 安装器和制品，带 checksum 与 build 证据；适用时商业/商店签名标注为进行中 |
 | 🛡️ **供应链** | CodeQL · Semgrep · Bandit · Trivy · Grype · Gitleaks · TruffleHog · CycloneDX SBOM · Scorecard |
-| 📚 **课程体系** | **24,275 classes**，覆盖 23 个项目，由 [workflow](.github/workflows/stats.yml) 从真实仓库结构或仓库内声明的可验证来源统计 —不是手写数字— · 每个项目都声明其编辑状态和限制 |
+| 📚 **课程体系** | **34,203 节课** 已在 29 个课程项目中声明(其中 6,754 节仍在开发中,在生态系统中以 \* 标注),由 [workflow](.github/workflows/stats.yml) 依据真实结构或仓库内声明的可验证来源统计,而非手写 · 每个课程项目都声明其编辑状态与局限 |
 | 🌐 **作品集** | 可安装 PWA · **22 种语言** · pipeline 生成 **198 PDFs** · CV Data API · Capacitor Android · Lighthouse 100 |
 | 🔒 **遥测** | 取证产品和 Empresa Operativa Chile 中为零 — 每次 build 验证（Android 无 `INTERNET` 权限） |
-| 🌐 **已发布站点** | **62 个 GitHub Pages 站点** —61 个产品、项目或生态导航 landing 加主作品集— 每个都从自己的仓库部署 · 62 个均验证 HTTP `200` |
+| 🌐 **已发布站点** | **67 个 GitHub Pages 站点** —66 个产品、项目或生态导航 landing 加主作品集— 每个都从自己的仓库部署 · 67 个均验证 HTTP `200` |
 
 <a id="stack"></a>
 
@@ -129,18 +129,18 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 ## 🗺️ 生态系统概览
 
-![🧠 技术判断 — architecture · modernization · operations](docs/img/ecosystem.zh.ce9a9917.svg)
+![🧠 技术判断 — architecture · modernization · operations](docs/img/ecosystem.zh.70ade7ed.svg)
 
 ## 🗂️ 生态系统：产品、实验室、应用 AI、课程与科学计算
 
 本档案的实践成果集中在独立文档中：可下载安装的软件、工程实验室、应用 AI、完整技术课程与科学计算，以及账号中每个第三方项目 fork 的说明。
 
-- 📦 [**真实分发的产品**](docs/ECOSYSTEM.zh.md#products) (27)
+- 📦 [**真实分发的产品**](docs/ECOSYSTEM.zh.md#products) (29)
 - 🧪 [**工程实验室**](docs/ECOSYSTEM.zh.md#labs) (12)
-- 🤖 [**应用 AI**](docs/ECOSYSTEM.zh.md#ai) (7)
-- 📚 [**完整技术课程**](docs/ECOSYSTEM.zh.md#curricula) (23)
+- 🤖 [**应用 AI**](docs/ECOSYSTEM.zh.md#ai) (9)
+- 📚 [**完整技术课程**](docs/ECOSYSTEM.zh.md#curricula) (29)
 - 🔬 [**科学计算**](docs/ECOSYSTEM.zh.md#science) (1)
-- 🍴 [**第三方项目的 fork**](docs/ECOSYSTEM.zh.md#forks) (67)
+- 🍴 [**第三方项目的 fork**](docs/ECOSYSTEM.zh.md#forks) (79)
 
 👉 **[查看完整生态系统](docs/ECOSYSTEM.zh.md)** · [🍴 第三方项目的 fork](docs/ECOSYSTEM.zh.md#forks)
 
@@ -154,7 +154,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 - **Honesty about status** — 一个 repo 从 `Multisimulador` 改名为 `machine-operator-program`，避免承诺尚不存在的软件。
 - **Badges are signals, not evidence** — 每个 repo 也声明**它不做什么**。
 - **Model outward** — 先设计 domain，interface 只是 projection。
-- **外部作品会明确标注** — 第三方项目的 [67 个 fork](docs/ECOSYSTEM.zh.md#forks) 逐一说明，并不计入本档案任何自有作品数字。
+- **外部作品会明确标注** — 第三方项目的 [79 个 fork](docs/ECOSYSTEM.zh.md#forks) 逐一说明，并不计入本档案任何自有作品数字。
 
 <a id="hackathon"></a>
 

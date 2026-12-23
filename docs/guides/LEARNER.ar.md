@@ -4,7 +4,7 @@
 
 ## في سطر واحد
 
-23 برنامجًا متسلسلًا بالإسبانية، بـ24,275 درسًا يحصيها سير عمل آلي، وكلٌّ منها يعلن حالته التحريرية وحدوده.
+29 برنامجًا متسلسلًا بالإسبانية، بـ34,203 درسًا يحصيها سير عمل آلي، وكلٌّ منها يعلن حالته التحريرية وحدوده.
 
 ## اختر حسب الهدف
 
@@ -22,6 +22,9 @@
 | التوظيف واختيار الأفراد | [اختيار الأفراد](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
 | العلوم والقياس | [الفلك والفضاء الجوي](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [القياس النفسي](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
 | البيئة المبنية والمهن | [العمارة](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [مشغّل الآلات](https://github.com/vladimiracunadev-create/machine-operator-program) |
+| البحث والعلوم الاجتماعية | [تعلّم البحث بالذكاء الاصطناعي](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program) · [الكليوديناميكا](https://github.com/vladimiracunadev-create/cliodynamics-and-social-systems-program) · [رياضيات الصدفة](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program) |
+| القانون وعلم النفس | [القانون](https://github.com/vladimiracunadev-create/integral-legal-studies-program) · [علم النفس المتكامل](https://github.com/vladimiracunadev-create/integral-psychology-program) |
+| الكتاب والنشر | [الكتاب والنشر](https://github.com/vladimiracunadev-create/writing-publishing-and-editorial-program) |
 
 لا تعرف من أين تبدأ؟ يعمل [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem) كبوصلة بين 30 مسارًا في 6 مجالات.
 

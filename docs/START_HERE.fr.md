@@ -13,14 +13,14 @@ Choisissez votre cas et allez droit à l'essentiel. Chaque guide se lit en 1 à 
 | 🛠️ **Direction technique, CTO ou pair** | Évaluer le jugement et la qualité d'ingénierie en 10 minutes | [Évaluation technique](guides/TECH_LEAD.fr.md) |
 | 🏢 **Business, gestion ou secteur public** | Postes sans programmation et produits orientés gestion | [Business et gestion](guides/BUSINESS.fr.md) |
 | 🤝 **Collaboration, open source ou sécurité** | Contribuer, signaler une vulnérabilité, licences | [Collaboration et sécurité](guides/COLLABORATOR.fr.md) |
-| 🎓 **Apprendre ou enseigner** | Choisir parmi les 23 programmes selon l'objectif | [Apprendre ou enseigner](guides/LEARNER.fr.md) |
+| 🎓 **Apprendre ou enseigner** | Choisir parmi les 29 programmes selon l'objectif | [Apprendre ou enseigner](guides/LEARNER.fr.md) |
 | 🛰️ **Hackathon et travail en équipe** | Voir le dernier projet d'équipe : AstroTrack · SPHEREx (NASA Space Apps 2026) | [Hackathon](HACKATHON.fr.md) |
 
 ## ⏱️ Si vous n'avez que 60 secondes
 
 - **Qui :** Ingénieur en Informatique et Calcul et Administrateur d'Entreprise, plus de 16 ans à construire et exploiter des logiciels.
 - **Ce que je fais :** architecture de solutions, modernisation de systèmes hérités, automatisation et IA appliquée, ainsi que leur livraison et leur exploitation.
-- **Preuves :** 73 dépôts publics propres, 192 releases, tests et CI dans les produits, et chaque dépôt déclare aussi ce qu'il **ne** fait **pas**.
+- **Preuves :** 74 dépôts publics propres, 195 releases, tests et CI dans les produits, et chaque dépôt déclare aussi ce qu'il **ne** fait **pas**.
 - **Modalité :** à distance ou hybride, selon la tâche ou le projet.
 - **Contact:** [vladimir.acuna.dev@gmail.com](mailto:vladimir.acuna.dev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29/) · [Portfolio](https://vladimiracunadev-create.github.io/)
 

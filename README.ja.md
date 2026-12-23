@@ -12,7 +12,7 @@
 
 [![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#scope)
 [![Products](https://img.shields.io/badge/products-verifiable%20artifacts-007c83?style=for-the-badge)](docs/ECOSYSTEM.ja.md)
-[![Curricula](https://img.shields.io/badge/curricula-23%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.ja.md#curricula)
+[![Curricula](https://img.shields.io/badge/curricula-29%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.ja.md#curricula)
 
 <!-- STATS:START -->
 [![Public repos](https://img.shields.io/badge/public%20repos-84-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
@@ -81,12 +81,12 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 | 🧪 **テストカバレッジ** | ガビーSQL**850 件のテスト**+ 上でのしゃべり**503.8M のクエリ**(0 パンク)·Empresa Operativa チリ**230 件のテスト** ·オートマチック**150 ピテスト** ·マルチOS CI |
 | 🤖 **本番稼働中のエージェント** | LangGraph リアルワールド**25/25 操作バックエンド**(ケース 01–25、100% のカバレッジ)·運用AIエージェント**31 代理店**とりあえず**93 の決定的な楕円** |
 | 🔗 **ポリグロット統合** | **20件**sender→n8n→receiver — の**19 業務**, 個別にドッカーで監査· **18 + DBエンジン** · **20以上のコンテナ** ·11パターン |
-| 📦 **配布** | **192 リリース**生態系全体**73 所有の公共リポジトリ** ·インストーラーとアーティファクト`.exe` · `.msi` · `.dmg` · `.apk`チェックサムと証拠をビルドする; 商業/ストアのシグネチャは、該当する進行中の |
+| 📦 **配布** | **208 リリース**生態系全体**84 所有の公共リポジトリ** ·インストーラーとアーティファクト`.exe` · `.msi` · `.dmg` · `.apk`チェックサムと証拠をビルドする; 商業/ストアのシグネチャは、該当する進行中の |
 | 🛡️ **サプライチェーン** | コードQL·セルムレプ·バンドイト·トリビー·グリペ·ジトルク·トラッフルホッグ·CycloneDX SBOM(サイクロンDX SBOM)·スコアカード |
-| 📚 **カリキュラム** | **24,275 クラス**23プログラム全体で検証可能、カウント[a workflow](.github/workflows/stats.yml)リポジトリ構造やリポジトリで宣言された検証可能なソースから、手書きではなく、·すべてのプログラムが編集者の状態と制限を宣言します |
+| 📚 **カリキュラム** | **34,203 レッスン** を 29 のプログラムで宣言(うち 6,754 は開発中で、エコシステムでは \* で表示)。実際の構造、またはリポジトリ内で宣言された検証可能な出典に基づき、[workflow](.github/workflows/stats.yml) が集計しており、手書きではありません · 各プログラムは編集状態と限界を明示 |
 | 🌐 **ポートフォリオ** | インストール可能なPWA· **22 の言語** · **PDF198枚**パイプラインによって生成される·CVデータAPI·コンデンサーのアンドロイド·灯台 100 |
 | 🔒 **テレメトリー** | フォレンジック製品とエンドレスバ・オペラティバ・チリのゼロテレメトリー — あらゆるビルドで検証 (Android なし)`INTERNET`許可) |
-| 🌐 **公開サイト** | **62 GitHub ページサイト**—61 のランディング、製品、プログラム、またはエコシステム・ナビゲーター、およびポートフォリオごとに1つ、それぞれが独自のリポジトリから展開·全て 62 検証済み HTTP で検証済み`200` |
+| 🌐 **公開サイト** | **67 GitHub ページサイト**—66 のランディング、製品、プログラム、またはエコシステム・ナビゲーター、およびポートフォリオごとに1つ、それぞれが独自のリポジトリから展開·全て 67 検証済み HTTP で検証済み`200` |
 
 <a id="stack"></a>
 
@@ -130,18 +130,18 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 ## 🗺️地球の環境システム
 
-![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.ja.f8c11c55.svg)
+![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.ja.3aa48090.svg)
 
 ## 🗂️ エコシステム：プロダクト、ラボ、応用AI、カリキュラム、科学計算
 
 このプロフィールの実践的な成果は独立したドキュメントにまとめています。ダウンロードしてインストールできるソフトウェア、エンジニアリングラボ、応用AI、完全な技術カリキュラム、科学計算に加え、アカウント内にあるサードパーティプロジェクトの各フォークの説明も含みます。
 
-- 📦 [**実質の配分を用いるプロダクト**](docs/ECOSYSTEM.ja.md#products) (27)
+- 📦 [**実質の配分を用いるプロダクト**](docs/ECOSYSTEM.ja.md#products) (29)
 - 🧪 [**エンジニアリング研究所**](docs/ECOSYSTEM.ja.md#labs) (12)
-- 🤖 [**応用AI**](docs/ECOSYSTEM.ja.md#ai) (7)
-- 📚 [**完全な技術的なカリキュラム**](docs/ECOSYSTEM.ja.md#curricula) (23)
+- 🤖 [**応用AI**](docs/ECOSYSTEM.ja.md#ai) (9)
+- 📚 [**完全な技術的なカリキュラム**](docs/ECOSYSTEM.ja.md#curricula) (29)
 - 🔬 [**科学コンピューティング**](docs/ECOSYSTEM.ja.md#science) (1)
-- 🍴 [**サードパーティプロジェクトのフォーク**](docs/ECOSYSTEM.ja.md#forks) (67)
+- 🍴 [**サードパーティプロジェクトのフォーク**](docs/ECOSYSTEM.ja.md#forks) (79)
 
 👉 **[エコシステム全体を見る](docs/ECOSYSTEM.ja.md)** · [🍴 サードパーティプロジェクトのフォーク](docs/ECOSYSTEM.ja.md#forks)
 
@@ -155,7 +155,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 - **ステータスに関する正直**— 1つのリポジトリの名前を変更しました()`Multisimulador` → `machine-operator-program`) 未だに存在しない有望なソフトウェアを避けるため。
 - **バッジは、証拠ではなく、信号です**— 各リポジトリも宣言します**何をしない**.
 - **型式 出力**— ドメインは最初に設計され、インターフェイスは投影です。
-- **外部の作業は外部の作業として宣言されます** — サードパーティプロジェクトの[67件のフォーク](docs/ECOSYSTEM.ja.md#forks)は一つずつ説明し、このプロフィールの自作に関する数値には含めません。
+- **外部の作業は外部の作業として宣言されます** — サードパーティプロジェクトの[79件のフォーク](docs/ECOSYSTEM.ja.md#forks)は一つずつ説明し、このプロフィールの自作に関する数値には含めません。
 
 <a id="hackathon"></a>
 

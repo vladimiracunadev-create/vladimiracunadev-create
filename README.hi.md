@@ -12,7 +12,7 @@
 
 [![Experience](https://img.shields.io/badge/experience-%2B16%20years-e67e22?style=for-the-badge)](#scope)
 [![Products](https://img.shields.io/badge/products-verifiable%20artifacts-007c83?style=for-the-badge)](docs/ECOSYSTEM.hi.md)
-[![Curricula](https://img.shields.io/badge/curricula-23%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.hi.md#curricula)
+[![Curricula](https://img.shields.io/badge/curricula-29%20programs-3fb950?style=for-the-badge)](docs/ECOSYSTEM.hi.md#curricula)
 
 <!-- STATS:START -->
 [![Public repos](https://img.shields.io/badge/public%20repos-84-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
@@ -81,12 +81,12 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 | 🧪 **टेस्ट कवरेज** | GabySQL**850 टेस्ट**+ फ्यूज़िंग ओवर**503.8M क्वेरीज़**(0 panics)·Empresa ओपेरा चिल**230 परीक्षण** ·ऑटोमा**150 pytest** ·बहु-OS CI |
 | 🤖 **प्रोडक्शन में एजेंट** | लैंग्वेज रियलवर्ल्ड**25/25 परिचालन परिवर्धन**(मामसूम 01-25, 100% कवरेज)·ऑपरेशनल एआई एजेंट**31 एजेंट**साथ**93 नियतिवादी evals** |
 | 🔗 **बहुभाषी एकीकरण** | **20 मामले**प्रेषक → n8n → receiver —**19 परिचालन**व्यक्तिगत रूप से डॉकर के साथ लेखा परीक्षा· **18+ DB इंजन** · **20+ कंटेनर** ·11 पैटर्न |
-| 📦 **वितरण** | **192 रिलीज़**एक पारिस्थितिकी तंत्र के पार**73 स्वामित्व वाली सार्वजनिक भंडार** ·संस्थापक और कलाकृतियों`.exe` · `.msi` · `.dmg` · `.apk`चेकसम और साक्ष्य का निर्माण; प्रगति पर वाणिज्यिक / स्टोर हस्ताक्षर जहां लागू हो |
+| 📦 **वितरण** | **208 रिलीज़**एक पारिस्थितिकी तंत्र के पार**84 स्वामित्व वाली सार्वजनिक भंडार** ·संस्थापक और कलाकृतियों`.exe` · `.msi` · `.dmg` · `.apk`चेकसम और साक्ष्य का निर्माण; प्रगति पर वाणिज्यिक / स्टोर हस्ताक्षर जहां लागू हो |
 | 🛡️ **आपूर्ति श्रृंखला** | कोड·Semgrep·बंदी·त्रिवी·Grype·गिटलाक·TruffleHog·चक्रवातDX SBOM·स्कोरकार्ड |
-| 📚 **पाठ्यक्रम** | **24,275 classes** verifiable across 23 programs, counted by [a workflow](.github/workflows/stats.yml) from real repository structure or a verifiable source declared in the repository —not written by hand— · every program declares its editorial status and limitations |
+| 📚 **पाठ्यक्रम** | **34,203 कक्षाएँ** 29 कार्यक्रमों में घोषित —इनमें से 6,754 अभी विकासाधीन हैं, पारिस्थितिकी तंत्र में \* से चिह्नित—, [एक वर्कफ़्लो](.github/workflows/stats.yml) द्वारा वास्तविक संरचना या रिपॉज़िटरी में घोषित सत्यापन-योग्य स्रोत के आधार पर गिनी गईं —हाथ से नहीं लिखी गईं— · हर कार्यक्रम अपनी संपादकीय स्थिति और सीमाएँ घोषित करता है |
 | 🌐 **पोर्टफोलियो** | इंस्टॉल करने योग्य PWA· **22 भाषाएँ** · **198 PDF**पाइपलाइन द्वारा उत्पन्न·CV डेटा API·संधारित्र एंड्रॉयड·लाइटहाउस 100 |
 | 🔒 **टेलीमेट्री** | फोरेंसिक उत्पादों और Empresa ओपेरा चिले में शून्य टेलीमेट्री - हर निर्माण में सत्यापित (कोई Android नहीं)`INTERNET`अनुमति |
-| 🌐 **प्रकाशित साइटें** | **62 GitHub पेज साइटें**-61 लैंडिंग, एक प्रति उत्पाद, कार्यक्रम, या पारिस्थितिकी तंत्र नेविगेटर, साथ ही पोर्टफोलियो- प्रत्येक अपने स्वयं के भंडार से तैनात·सभी 62 HTTP के साथ सत्यापित`200` |
+| 🌐 **प्रकाशित साइटें** | **67 GitHub पेज साइटें**-66 लैंडिंग, एक प्रति उत्पाद, कार्यक्रम, या पारिस्थितिकी तंत्र नेविगेटर, साथ ही पोर्टफोलियो- प्रत्येक अपने स्वयं के भंडार से तैनात·सभी 67 HTTP के साथ सत्यापित`200` |
 
 <a id="stack"></a>
 
@@ -130,18 +130,18 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 ## 🗺️पारिस्थितिकी तंत्र एक झलक में
 
-![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.hi.83e463ee.svg)
+![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.hi.04a63925.svg)
 
 ## 🗂️ पारिस्थितिकी तंत्र: उत्पाद, प्रयोगशालाएँ, अनुप्रयुक्त AI, पाठ्यक्रम और वैज्ञानिक कम्प्यूटिंग
 
 इस प्रोफ़ाइल का व्यावहारिक कार्य एक अलग दस्तावेज़ में है: डाउनलोड और इंस्टॉल होने वाला सॉफ़्टवेयर, इंजीनियरिंग प्रयोगशालाएँ, अनुप्रयुक्त AI, पूर्ण तकनीकी पाठ्यक्रम और वैज्ञानिक कम्प्यूटिंग, साथ ही खाते में मौजूद तृतीय-पक्ष प्रोजेक्ट्स के हर fork का विवरण।
 
-- 📦 [**उत्पाद रियल डिस्ट्रीब्यूशन के साथ**](docs/ECOSYSTEM.hi.md#products) (27)
+- 📦 [**उत्पाद रियल डिस्ट्रीब्यूशन के साथ**](docs/ECOSYSTEM.hi.md#products) (29)
 - 🧪 [**इंजीनियरिंग प्रयोगशाला**](docs/ECOSYSTEM.hi.md#labs) (12)
-- 🤖 [**नुप्रयुक्त AI**](docs/ECOSYSTEM.hi.md#ai) (7)
-- 📚 [**तकनीकी पाठ्यक्रम**](docs/ECOSYSTEM.hi.md#curricula) (23)
+- 🤖 [**नुप्रयुक्त AI**](docs/ECOSYSTEM.hi.md#ai) (9)
+- 📚 [**तकनीकी पाठ्यक्रम**](docs/ECOSYSTEM.hi.md#curricula) (29)
 - 🔬 [**वैज्ञानिक कम्प्यूटिंग**](docs/ECOSYSTEM.hi.md#science) (1)
-- 🍴 [**तृतीय-पक्ष प्रोजेक्ट्स के fork**](docs/ECOSYSTEM.hi.md#forks) (67)
+- 🍴 [**तृतीय-पक्ष प्रोजेक्ट्स के fork**](docs/ECOSYSTEM.hi.md#forks) (79)
 
 👉 **[पूरा पारिस्थितिकी तंत्र देखें](docs/ECOSYSTEM.hi.md)** · [🍴 तृतीय-पक्ष प्रोजेक्ट्स के fork](docs/ECOSYSTEM.hi.md#forks)
 
@@ -155,7 +155,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 - **स्थिति के बारे में ईमानदारी**— एक रेपो का नाम बदल दिया गया था (`Multisimulador` → `machine-operator-program`) आशाजनक सॉफ्टवेयर से बचने के लिए जो अभी तक मौजूद नहीं है।
 - **बैज संकेत हैं, सबूत नहीं**प्रत्येक रेपो भी घोषणा करता है**क्या नहीं करना चाहिए**.
 - **मॉडल बाहरी**- डोमेन को पहले डिजाइन किया गया है; इंटरफ़ेस एक प्रक्षेपण है।
-- **बाह्य कार्य को बाह्य घोषित किया जाता है** — तृतीय-पक्ष प्रोजेक्ट्स के [67 fork](docs/ECOSYSTEM.hi.md#forks) एक-एक करके वर्णित हैं और इस प्रोफ़ाइल की स्वयं के कार्य की सभी संख्याओं से बाहर रहते हैं।
+- **बाह्य कार्य को बाह्य घोषित किया जाता है** — तृतीय-पक्ष प्रोजेक्ट्स के [79 fork](docs/ECOSYSTEM.hi.md#forks) एक-एक करके वर्णित हैं और इस प्रोफ़ाइल की स्वयं के कार्य की सभी संख्याओं से बाहर रहते हैं।
 
 <a id="hackathon"></a>
 

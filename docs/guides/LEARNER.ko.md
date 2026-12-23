@@ -4,7 +4,7 @@
 
 ## 한 줄로
 
-스페인어로 된 순차적인 23개 프로그램과 워크플로가 센 24,275개 수업이 있으며, 각 프로그램은 편집 상태와 한계를 밝힙니다.
+스페인어로 된 순차적인 29개 프로그램과 워크플로가 센 34,203개 수업이 있으며, 각 프로그램은 편집 상태와 한계를 밝힙니다.
 
 ## 목표에 따라 선택
 
@@ -22,6 +22,9 @@
 | 취업과 인재 선발 | [인재 선발](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
 | 과학과 측정 | [천문학과 항공우주](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [심리측정학](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
 | 건축 환경과 기능직 | [건축학](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [장비 운전원](https://github.com/vladimiracunadev-create/machine-operator-program) |
+| 연구와 사회과학 | [AI로 연구하는 법 배우기](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program) · [클리오다이내믹스](https://github.com/vladimiracunadev-create/cliodynamics-and-social-systems-program) · [우연의 수학](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program) |
+| 법학과 심리학 | [법학](https://github.com/vladimiracunadev-create/integral-legal-studies-program) · [통합 심리학](https://github.com/vladimiracunadev-create/integral-psychology-program) |
+| 도서와 편집 | [도서와 편집](https://github.com/vladimiracunadev-create/writing-publishing-and-editorial-program) |
 
 어디서 시작할지 모르겠다면? [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem)가 6개 영역의 30개 경로를 안내하는 나침반이 됩니다.
 

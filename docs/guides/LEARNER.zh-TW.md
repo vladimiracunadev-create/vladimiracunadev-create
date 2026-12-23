@@ -4,7 +4,7 @@
 
 ## 一句話
 
-23 個循序漸進的西班牙語課程，共 24,275 堂課，由工作流程統計，每個課程都聲明自己的編輯狀態與限制。
+29 個循序漸進的西班牙語課程，共 34,203 堂課，由工作流程統計，每個課程都聲明自己的編輯狀態與限制。
 
 ## 依目標選擇
 
@@ -22,6 +22,9 @@
 | 就業與人才甄選 | [人才甄選](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
 | 科學與測量 | [天文與航太](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [心理計量學](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
 | 建成環境與職業技能 | [建築學](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [機械操作員](https://github.com/vladimiracunadev-create/machine-operator-program) |
+| 研究與社會科學 | [藉助 AI 學習研究](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program) · [克里奧動力學](https://github.com/vladimiracunadev-create/cliodynamics-and-social-systems-program) · [隨機數學](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program) |
+| 法律與心理學 | [法律](https://github.com/vladimiracunadev-create/integral-legal-studies-program) · [整合心理學](https://github.com/vladimiracunadev-create/integral-psychology-program) |
+| 圖書與出版 | [圖書與出版](https://github.com/vladimiracunadev-create/writing-publishing-and-editorial-program) |
 
 不確定從哪裡開始？[Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem)可作為羅盤，涵蓋 6 個領域的 30 條路徑。
 

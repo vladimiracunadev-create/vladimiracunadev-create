@@ -4,7 +4,7 @@
 
 ## 一句话
 
-23 个循序渐进的西班牙语课程，共 24,275 节课，由工作流统计，每个课程都声明自己的编辑状态与限制。
+29 个循序渐进的西班牙语课程，共 34,203 节课，由工作流统计，每个课程都声明自己的编辑状态与限制。
 
 ## 按目标选择
 
@@ -22,6 +22,9 @@
 | 就业与人才甄选 | [人才甄选](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
 | 科学与测量 | [天文与航空航天](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [心理测量学](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
 | 建成环境与职业技能 | [建筑学](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [机械操作员](https://github.com/vladimiracunadev-create/machine-operator-program) |
+| 研究与社会科学 | [借助 AI 学习研究](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program) · [克里奥动力学](https://github.com/vladimiracunadev-create/cliodynamics-and-social-systems-program) · [随机数学](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program) |
+| 法律与心理学 | [法律](https://github.com/vladimiracunadev-create/integral-legal-studies-program) · [整合心理学](https://github.com/vladimiracunadev-create/integral-psychology-program) |
+| 图书与出版 | [图书与出版](https://github.com/vladimiracunadev-create/writing-publishing-and-editorial-program) |
 
 不确定从哪里开始？[Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem)可作为罗盘，涵盖 6 个领域的 30 条路径。
 

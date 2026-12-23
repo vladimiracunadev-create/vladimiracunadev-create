@@ -4,7 +4,7 @@
 
 ## In one line
 
-23 sequential programs in Spanish, with 24,275 classes counted by a workflow, each declaring its editorial status and its limits.
+29 sequential programs in Spanish, with 34,203 classes counted by a workflow, each declaring its editorial status and its limits.
 
 ## Choose by goal
 
@@ -22,6 +22,9 @@
 | Jobs and hiring | [Recruitment and selection](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
 | Science and measurement | [Astronomy and aerospace](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [Psychometrics](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
 | Built environment and trades | [Architecture](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [Machine operator](https://github.com/vladimiracunadev-create/machine-operator-program) |
+| Research and social sciences | [Learning to Research with AI](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program) · [Cliodynamics](https://github.com/vladimiracunadev-create/cliodynamics-and-social-systems-program) · [Mathematics of Chance](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program) |
+| Law and psychology | [Law](https://github.com/vladimiracunadev-create/integral-legal-studies-program) · [Integral Psychology](https://github.com/vladimiracunadev-create/integral-psychology-program) |
+| Book and Editing | [Book and Editing](https://github.com/vladimiracunadev-create/writing-publishing-and-editorial-program) |
 
 Not sure where to go? The [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem) works as a compass across 30 paths in 6 areas.
 

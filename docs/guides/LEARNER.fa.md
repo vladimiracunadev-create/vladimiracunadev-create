@@ -4,7 +4,7 @@
 
 ## در یک خط
 
-۲۳ برنامهٔ پی‌درپی به زبان اسپانیایی، با ۲۴٬۲۷۵ درس که یک گردش‌کار می‌شمارد؛ هر برنامه وضعیت تحریری و محدودیت‌هایش را اعلام می‌کند.
+۲۹ برنامهٔ پی‌درپی به زبان اسپانیایی، با ۳۴٬۲۰۳ درس که یک گردش‌کار می‌شمارد؛ هر برنامه وضعیت تحریری و محدودیت‌هایش را اعلام می‌کند.
 
 ## بر اساس هدف انتخاب کنید
 
@@ -22,6 +22,9 @@
 | اشتغال و گزینش نیرو | [گزینش نیرو](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path) |
 | علم و اندازه‌گیری | [نجوم و هوافضا](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program) · [روان‌سنجی](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program) |
 | محیط ساخته‌شده و مهارت‌ها | [معماری](https://github.com/vladimiracunadev-create/architecture-built-environment-learning-program) · [اپراتور ماشین‌آلات](https://github.com/vladimiracunadev-create/machine-operator-program) |
+| پژوهش و علوم اجتماعی | [یادگیری پژوهش با هوش مصنوعی](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program) · [کلیودینامیک](https://github.com/vladimiracunadev-create/cliodynamics-and-social-systems-program) · [ریاضیات شانس](https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program) |
+| حقوق و روان‌شناسی | [حقوق](https://github.com/vladimiracunadev-create/integral-legal-studies-program) · [روان‌شناسی جامع](https://github.com/vladimiracunadev-create/integral-psychology-program) |
+| کتاب و نشر | [کتاب و نشر](https://github.com/vladimiracunadev-create/writing-publishing-and-editorial-program) |
 
 نمی‌دانید از کجا شروع کنید؟ [Lifelong Learning Ecosystem](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem) مثل قطب‌نما در میان ۳۰ مسیر در ۶ حوزه عمل می‌کند.
 
