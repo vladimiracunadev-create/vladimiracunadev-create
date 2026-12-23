@@ -130,7 +130,7 @@ Teknologi yang terdeteksi di repositori publik (manifes, dependensi, kontainer, 
 
 ## 🗺️Ekosistem Pada A Glance
 
-![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.id.65b5c80e.svg)
+![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.id.6a480a6d.svg)
 
 ## 🗂️ Ekosistem: produk, laboratorium, AI terapan, kurikulum, dan komputasi ilmiah
 

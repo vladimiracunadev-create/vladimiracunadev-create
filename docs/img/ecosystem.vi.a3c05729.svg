@@ -29,7 +29,7 @@
 <text x="686" y="163" font-size="12" font-weight="normal" fill="#1f2328">🧩 Agentic Plugins ×6</text>
 <text x="686" y="180" font-size="12" font-weight="normal" fill="#1f2328">🧠 MCP + Ollama local</text>
 <text x="686" y="197" font-size="12" font-weight="normal" fill="#1f2328">📚 Learning Path Datasets</text>
-<text x="686" y="214" font-size="12" font-weight="normal" fill="#1f2328">🤖 Operational AI Bots ×15 · 🔭 Observatory</text>
+<text x="686" y="214" textLength="284" lengthAdjust="spacingAndGlyphs" font-size="12" font-weight="normal" fill="#1f2328">🤖 Operational AI Bots ×15 · 🔭 State of Knowledge Obs.</text>
 <rect x="16" y="242" width="640" height="243" rx="8" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.4"/>
 <text x="30" y="264" font-size="13" font-weight="bold" fill="#0f3d1e">📚 Máy tính trình duyệt kỹ thuật toàn bộ · 29 · 34,203 Hạng*</text>
 <text x="30" y="286" font-size="12" font-weight="normal" fill="#1f2328">🛡️ Cybersecurity (385) · 🎮 Game Development (352) · 🐍 Python Data Science (232)</text>
@@ -42,8 +42,8 @@
 <text x="30" y="405" font-size="12" font-weight="normal" fill="#1f2328">🏫 Chilean School Path (17,327) · 🌌 Astronomy &amp; Aerospace (2.077) · 🧠 Psychology (2,104*)</text>
 <text x="30" y="422" font-size="12" font-weight="normal" fill="#1f2328">📐 Math of Chance (2,743*) · ⚖️ Legal Studies (2,015*) · 📚 Writing &amp; Publishing (1,097*)</text>
 <text x="30" y="439" font-size="12" font-weight="normal" fill="#1f2328">🏛️ Cliodynamics (120) · 🎓 AI-Augmented Research (209)</text>
-<text x="30" y="456" font-size="12" font-weight="normal" fill="#1f2328">🧭 Lifelong Learning Ecosystem</text>
-<text x="30" y="473" font-size="11" font-weight="normal" font-style="italic" fill="#57606a">* declared classes, still in development</text>
+<text x="30" y="456" font-size="12" font-weight="normal" fill="#1f2328">🧭 Lifelong Learning Ecosystem · 🏅 Nobel Knowledge Program (not counted)</text>
+<text x="30" y="473" font-size="11" font-weight="normal" font-style="italic" fill="#57606a">* declared classes, still in development · Lifelong and Nobel add no classes</text>
 <rect x="672" y="242" width="312" height="243" rx="8" fill="#ffeff7" stroke="#bf3989" stroke-width="1.4"/>
 <text x="686" y="264" font-size="13" font-weight="bold" fill="#5c1541">🔬 Tính toán khoa học · 1</text>
 <text x="686" y="286" font-size="12" font-weight="normal" fill="#1f2328">🧬 Human Genome Labs</text>

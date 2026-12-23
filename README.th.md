@@ -130,7 +130,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 ## 🗺️ภาพรวมระบบนิเวศ
 
-![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.th.4d29c937.svg)
+![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.th.c4ac03ec.svg)
 
 ## 🗂️ ระบบนิเวศ: ผลิตภัณฑ์ ห้องปฏิบัติการ AI ประยุกต์ หลักสูตร และการคำนวณเชิงวิทยาศาสตร์
 
