@@ -21,7 +21,7 @@
 [![Classi](https://img.shields.io/badge/classi%20curricolari-34203-3fb950?style=for-the-badge)](docs/ECOSYSTEM.it.md#curricula)
 [![Fork ricevuti](https://img.shields.io/badge/fork%20ricevuti-6-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Fork di terzi](https://img.shields.io/badge/fork%20di%20terzi-79-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.it.md#forks)
-[![Commit](https://img.shields.io/badge/commit-5865-238636?style=for-the-badge&logo=git)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![Commit](https://img.shields.io/badge/commit-5868-238636?style=for-the-badge&logo=git)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![PR](https://img.shields.io/badge/PR-148-1f6feb?style=for-the-badge&logo=github)](https://github.com/pulls?q=author%3Avladimiracunadev-create+type%3Apr)
 [![Issue](https://img.shields.io/badge/issue-19-d29922?style=for-the-badge&logo=github)](https://github.com/issues?q=author%3Avladimiracunadev-create+type%3Aissue)
 <!-- STATS:END -->
@@ -206,6 +206,6 @@ La mia doppia formazione —**Ingegneria Informatica + Amministrazione d'Impresa
 [🛡️ Sicurezza](SECURITY.it.md) ·
 [⚖️ Codice di condotta](CODE_OF_CONDUCT.it.md)
 
-<sub>README sincronizzato con lo stato verificabile dei repository pubblici —cifre e cambiamenti letti via API— · ultima verifica: <!-- VERIFIED:START -->2026-12-22<!-- VERIFIED:END -->.</sub>
+<sub>README sincronizzato con lo stato verificabile dei repository pubblici —cifre e cambiamenti letti via API— · ultima verifica: <!-- VERIFIED:START -->2026-12-23<!-- VERIFIED:END -->.</sub>
 
 </div>

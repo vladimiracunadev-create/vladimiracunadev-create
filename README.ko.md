@@ -21,7 +21,7 @@
 [![Classes](https://img.shields.io/badge/curriculum%20classes-34203-3fb950?style=for-the-badge)](docs/ECOSYSTEM.ko.md#curricula)
 [![Forks received](https://img.shields.io/badge/forks%20received-6-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Third-party forks](https://img.shields.io/badge/third-party%20forks-79-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.ko.md#forks)
-[![Commits](https://img.shields.io/badge/commits-5865-238636?style=for-the-badge&logo=git)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![Commits](https://img.shields.io/badge/commits-5868-238636?style=for-the-badge&logo=git)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![PRs](https://img.shields.io/badge/PRs-148-1f6feb?style=for-the-badge&logo=github)](https://github.com/pulls?q=author%3Avladimiracunadev-create+type%3Apr)
 [![Issues](https://img.shields.io/badge/issues-19-d29922?style=for-the-badge&logo=github)](https://github.com/issues?q=author%3Avladimiracunadev-create+type%3Aissue)
 <!-- STATS:END -->
@@ -207,6 +207,6 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 [🛡️ Security](SECURITY.ko.md) ·
 [⚖️ Code of Conduct](CODE_OF_CONDUCT.ko.md)
 
-<sub>README는 공개 저장소의 검증 가능한 상태와 동기화되어 있습니다 —수치와 변경 사항은 API로 읽음— · 최종 검증: <!-- VERIFIED:START -->2026-12-22<!-- VERIFIED:END -->.</sub>
+<sub>README는 공개 저장소의 검증 가능한 상태와 동기화되어 있습니다 —수치와 변경 사항은 API로 읽음— · 최종 검증: <!-- VERIFIED:START -->2026-12-23<!-- VERIFIED:END -->.</sub>
 
 </div>

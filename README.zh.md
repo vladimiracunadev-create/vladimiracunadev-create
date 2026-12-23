@@ -21,7 +21,7 @@
 [![课程数](https://img.shields.io/badge/curriculum%20classes-34203-3fb950?style=for-the-badge)](docs/ECOSYSTEM.zh.md#curricula)
 [![已收到的 Fork](https://img.shields.io/badge/forks%20received-6-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![第三方 Fork](https://img.shields.io/badge/third-party%20forks-79-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.zh.md#forks)
-[![提交数](https://img.shields.io/badge/commits-5865-238636?style=for-the-badge&logo=git)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![提交数](https://img.shields.io/badge/commits-5868-238636?style=for-the-badge&logo=git)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![PR](https://img.shields.io/badge/PRs-148-1f6feb?style=for-the-badge&logo=github)](https://github.com/pulls?q=author%3Avladimiracunadev-create+type%3Apr)
 [![Issue](https://img.shields.io/badge/issues-19-d29922?style=for-the-badge&logo=github)](https://github.com/issues?q=author%3Avladimiracunadev-create+type%3Aissue)
 <!-- STATS:END -->
@@ -206,6 +206,6 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 [🛡️ 安全](SECURITY.zh.md) ·
 [⚖️ 行为准则](CODE_OF_CONDUCT.zh.md)
 
-<sub>README 已与公共仓库的可验证状态同步 —数字和变更通过 API 读取— · 最后验证：<!-- VERIFIED:START -->2026-12-22<!-- VERIFIED:END -->。</sub>
+<sub>README 已与公共仓库的可验证状态同步 —数字和变更通过 API 读取— · 最后验证：<!-- VERIFIED:START -->2026-12-23<!-- VERIFIED:END -->。</sub>
 
 </div>
