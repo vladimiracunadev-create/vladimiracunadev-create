@@ -2,83 +2,94 @@
 
 Generado por `python -X utf8 scripts/inventario.py --guardar`. No editar a mano.
 
-**72 propios · 67 forks · 192 releases publicadas**
+**83 propios · 79 forks · 208 releases publicadas**
 
 ## Resumen
 
 | Repositorio | Versión | Releases | Skills | Último push |
 |---|---|---:|---:|---|
 | agentic-plugins-toolkit | 0.2.0 | 0 | 6 | 2026-11-01 |
+| ai-augmented-learning-and-research-program | 0.1.0 | 1 | 1 | 2026-12-17 |
 | ai-dataset-foundry | 0.2.0 | 1 | 0 | 2026-11-09 |
 | applied-data-analysis-and-assessment-lab | 0.11.0 | 12 | 0 | 2026-11-28 |
 | architecture-built-environment-learning-program |  | 1 | 0 | 2026-10-30 |
-| artificial-intelligence-evolution-program | 0.19.0 | 13 | 0 | 2026-12-03 |
+| artificial-intelligence-evolution-program | 0.19.0 | 13 | 0 | 2026-12-09 |
 | astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program | 0.2.0 | 2 | 7 | 2026-11-14 |
 | automa-pc | 0.3.0 | 3 | 0 | 2026-08-27 |
-| aws-desktop-studio | 0.1.1 | 1 | 1 | 2026-12-07 |
-| blockchain-learning-path | 0.17.1 | 19 | 0 | 2026-12-07 |
-| chilean-school-learning-path | 1.0.0 | 0 | 4 | 2026-12-02 |
+| aws-desktop-studio | 0.1.1 | 1 | 1 | 2026-12-21 |
+| blockchain-learning-path | 0.17.1 | 19 | 0 | 2026-12-21 |
+| chilean-school-learning-path | 1.0.0 | 0 | 4 | 2026-12-09 |
 | chofyai-studio | 0.5.1 | 0 | 0 | 2026-08-28 |
-| chromeos-file-explorer | 0.1.1 | 2 | 0 | 2026-12-07 |
+| chromeos-file-explorer | 0.3.0 | 4 | 0 | 2026-12-21 |
+| chromeos-system-manager | 0.1.0 | 1 | 0 | 2026-12-21 |
 | claude-skills-toolkit | 0.2.0 | 1 | 22 | 2026-11-03 |
+| cliodynamics-and-social-systems-program | 0.2.0 | 0 | 0 | 2026-12-17 |
 | codex-skills-toolkit | 0.1.0 | 1 | 19 | 2026-09-25 |
 | commerce-operating-system | 0.3.0 | 3 | 0 | 2026-10-01 |
 | computational-mathematics-program | 0.2.0 | 0 | 0 | 2026-12-04 |
 | database-systems-labs | 3.0.0 | 0 | 0 | 2026-11-01 |
 | decentraland-social-arcade |  | 0 | 0 | 2026-11-09 |
-| devtools-learning-suite | 4.0.0 | 2 | 1 | 2026-12-07 |
+| devtools-learning-suite | 4.1.0 | 3 | 1 | 2026-12-22 |
 | docker-labs | 1.5.0 | 7 | 0 | 2026-12-03 |
-| education-pedagogy-learning-sciences-program | 2.1.0 | 1 | 0 | 2026-10-13 |
-| empresa-operativa-chile | 1.8.0 | 7 | 0 | 2026-12-07 |
+| education-pedagogy-learning-sciences-program | 3.1.0 | 2 | 0 | 2026-12-14 |
+| empresa-operativa-chile | 1.8.0 | 7 | 0 | 2026-12-21 |
 | executive-leadership-founder-program | 2.3.0 | 0 | 0 | 2026-11-25 |
 | finance-and-banking-evolution-program | 2.4.0 | 3 | 0 | 2026-12-07 |
 | framework-ecosystems-labs | 0.12.0 | 0 | 0 | 2026-10-05 |
 | gabysql |  | 3 | 0 | 2026-10-12 |
 | guitarra-adventure | 1.0.0 | 1 | 0 | 2026-08-27 |
 | human-genome-labs | 1.0.0 | 1 | 0 | 2026-09-07 |
+| integral-legal-studies-program | 0.2.0 | 0 | 0 | 2026-12-21 |
+| integral-psychology-program | 0.1.0 | 0 | 0 | 2026-12-21 |
 | langgraph-realworld |  | 0 | 3 | 2026-10-12 |
 | learning-path-datasets | 0.2.0 | 0 | 5 | 2026-11-26 |
-| lifelong-learning-ecosystem | 0.1.0 | 0 | 0 | 2026-12-07 |
+| lifelong-learning-ecosystem | 0.1.0 | 0 | 0 | 2026-12-21 |
 | machine-operator-program | 0.1.0 | 0 | 0 | 2026-10-26 |
 | marketing-sales-growth-evolution-program | 1.6.0 | 1 | 0 | 2026-11-25 |
+| mathematics-of-chance-and-uncertainty-program | 0.1.0 | 0 | 6 | 2026-12-20 |
 | mcp-ollama-local | 0.2.0 | 0 | 0 | 2026-11-30 |
 | modern-business-creation-program | 1.2.0 | 0 | 0 | 2026-12-03 |
-| modern-cybersecurity-program |  | 4 | 0 | 2026-12-02 |
+| modern-cybersecurity-program |  | 4 | 0 | 2026-12-10 |
 | modern-gamedev-program |  | 1 | 0 | 2026-09-22 |
 | modern-software-engineering-program | 0.1.0 | 4 | 0 | 2026-12-04 |
 | multi-cloud-engineering-program | 2.2.0 | 3 | 0 | 2026-11-01 |
 | neural-network-training-labs | 1.0.0 | 0 | 0 | 2026-09-10 |
+| nobel-knowledge-program | 0.3.0 | 0 | 0 | 2026-12-22 |
 | operational-ai-agents | 0.3.0 | 0 | 0 | 2026-11-30 |
+| operational-ai-bots | 0.5.0 | 4 | 0 | 2026-12-15 |
 | panuelo-al-viento-cueca-app | 0.2.0 | 2 | 0 | 2026-09-08 |
-| pdf-reader-windows-android | 0.3.4 | 7 | 0 | 2026-12-04 |
+| pdf-reader-windows-android | 0.4.0 | 8 | 0 | 2026-12-22 |
 | polyglot-programming-labs | 1.1.0 | 3 | 0 | 2026-08-24 |
-| problem-driven-systems-lab |  | 0 | 0 | 2026-10-26 |
-| professional-recruitment-learning-path | 0.3.0 | 0 | 1 | 2026-12-07 |
+| problem-driven-systems-lab |  | 0 | 0 | 2026-12-21 |
+| professional-recruitment-learning-path | 0.7.0 | 2 | 11 | 2026-12-11 |
 | proyectos-aws | 5.0.0 | 0 | 0 | 2026-11-02 |
-| psychometrics-and-assessment-program | 0.1.0 | 0 | 0 | 2026-11-13 |
+| psychometrics-and-assessment-program | 0.2.0 | 0 | 0 | 2026-12-09 |
 | python-data-science-program | 3.12.0 | 6 | 0 | 2026-12-03 |
 | qemu-kvm-labs | 1.0.0 | 0 | 0 | 2026-09-08 |
 | rhino-suite | 0.7.0 | 0 | 0 | 2026-08-27 |
 | rootcause-bitcoin-defense | 0.3.0 | 2 | 2 | 2026-12-07 |
 | rootcause-blockchain-security | 0.3.0 | 1 | 0 | 2026-12-07 |
-| rootcause-chromeos-inspector | 0.1.0 | 1 | 0 | 2026-12-07 |
-| rootcause-linux-inspector | 0.1.0 | 1 | 0 | 2026-12-07 |
+| rootcause-chromeos-inspector | 0.3.0 | 2 | 0 | 2026-12-09 |
+| rootcause-linux-inspector | 0.1.0 | 1 | 0 | 2026-12-21 |
 | rootcause-macos-inspector |  | 1 | 0 | 2026-12-07 |
 | rootcause-mobile-inspector | 0.8.0 | 10 | 0 | 2026-12-07 |
 | rootcause-qr-inspector | 0.2.0 | 6 | 0 | 2026-12-01 |
-| rootcause-server | 0.2.0 | 0 | 0 | 2026-12-07 |
+| rootcause-server | 0.2.0 | 0 | 0 | 2026-12-21 |
 | rootcause-web-inspector | 0.2.0 | 0 | 0 | 2026-12-07 |
 | rootcause-windows-inspector |  | 16 | 0 | 2026-12-07 |
 | sandbox-labs | 0.7.0 | 0 | 0 | 2026-11-30 |
-| social-bot-scheduler | 4.12.0 | 8 | 0 | 2026-12-04 |
+| social-bot-scheduler | 4.12.0 | 8 | 0 | 2026-12-22 |
 | spherex-releases | 0.4.2 | 7 | 0 | 2026-11-15 |
+| state-of-knowledge-observatory | 0.1.1 | 0 | 0 | 2026-12-17 |
 | unikernel-labs | 2.0.0 | 2 | 0 | 2026-07-09 |
-| universal-api-orchestrator | 0.3.0 | 0 | 0 | 2026-12-01 |
+| universal-api-orchestrator | 0.3.0 | 0 | 0 | 2026-12-17 |
 | universal-code-scanner | 1.1.0 | 2 | 0 | 2026-10-01 |
 | universal-payments-engineering-lab | 0.1.0 | 0 | 0 | 2026-12-07 |
+| universal-web-research | 0.2.0 | 1 | 1 | 2026-12-08 |
 | video-transcript-studio | 0.2.0 | 1 | 0 | 2026-08-27 |
 | violin-adventure | 1.3.0 | 5 | 0 | 2026-08-27 |
-| vladimiracunadev-create.github.io |  | 6 | 10 | 2026-12-07 |
+| vladimiracunadev-create.github.io |  | 7 | 10 | 2026-12-08 |
+| writing-publishing-and-editorial-program | 0.1.0 | 0 | 0 | 2026-12-20 |
 | wsl-labs | 0.4.1 | 8 | 0 | 2026-08-20 |
 
 ## Detalle
@@ -90,6 +101,14 @@ Generado por `python -X utf8 scripts/inventario.py --guardar`. No editar a mano.
 - Web: https://vladimiracunadev-create.github.io/agentic-plugins-toolkit/
 - Última release: 
 - Contadores declarados: agentes 10; plugins 6; pruebas 55
+
+### ai-augmented-learning-and-research-program
+
+- Título: 🎓 Programa de Aprendizaje Avanzado e Investigación Aumentada por IA
+- Descripción: 🎓 Programa de aprendizaje en español para aprender a investigar: método, fuentes, datos, escritura, publicación, carrera y reconocimiento, con la IA como apoyo · 209 clases · 44 bloques · 788 h · ejercicios con solución y gráficos SVG
+- Web: https://vladimiracunadev-create.github.io/ai-augmented-learning-and-research-program/
+- Última release: v0.1.0
+- Contadores declarados: bloques 44; clases 209, 8; horas 788
 
 ### ai-dataset-foundry
 
@@ -158,10 +177,10 @@ Generado por `python -X utf8 scripts/inventario.py --guardar`. No editar a mano.
 ### chilean-school-learning-path
 
 - Título: 🇨🇱 Trayectoria Escolar Chile
-- Descripción: 🎓 Currículum escolar chileno abierto: 15.795 clases + 4.156 integraciones; 4.152 OA oficiales de 1° básico a 4° medio, 27 electivos HC, 35 especialidades TP, EPJA (1.392 clases) y Religión optativa (969 clases: Católica, Evangélica, Ortodoxa y Bahá'í; sin revisión religiosa ni humana). Guías y portal en GitHub Pages.
+- Descripción: 🎓 Currículum escolar chileno abierto: 17.327 clases + 4.156 integraciones: 1° básico a 4° medio, electivos HC, 35 especialidades TP, EPJA (2.352), Religión (969), Francés (860) y diccionarios (originarios, alemán, italiano, portugués, mandarín, japonés). Sin revisión humana. Portal en GitHub Pages.
 - Web: https://vladimiracunadev-create.github.io/chilean-school-learning-path/
 - Última release: 
-- Contadores declarados: clases 15795, 1392, 969, 466, 691, 721; instrumentos 13; pruebas 80; recorridos 6
+- Contadores declarados: clases 17327, 466, 691, 721, 757, 811; instrumentos 13; módulos 120; pruebas 80; recorridos 6
 
 ### chofyai-studio
 
@@ -174,10 +193,18 @@ Generado por `python -X utf8 scripts/inventario.py --guardar`. No editar a mano.
 ### chromeos-file-explorer
 
 - Título: ChromeOS File Explorer
-- Descripción: 🗂️ Explorador de archivos de escritorio para Chromebook con Linux (Crostini) · v0.1.0 · interfaz estilo Windows 11: pestañas, barra de comandos, ruta por segmentos, 3 vistas y panel de detalles · Tauri 2 + Rust, sin Electron · nunca sobrescribe ni borra en permanente · .deb con checksum verificado en CI · validación en Chromebook pendiente 🪟🐧
+- Descripción: 🗂️ Explorador de archivos para Chromebook · v0.3.0 · PWA sin Linux o .deb con papelera, ZIP, doble panel y CLI · 10.000 archivos: 745 → 335 MB de RAM · binario 12,0 → 8,3 MB · nunca sobrescribe ni borra en permanente · 🛡️
 - Web: https://vladimiracunadev-create.github.io/chromeos-file-explorer/
-- Última release: v0.1.1
-- Contadores declarados: ninguno
+- Última release: v0.3.0
+- Contadores declarados: pruebas 19
+
+### chromeos-system-manager
+
+- Título: ChromeOS System Manager
+- Descripción: 🖥️ Administrador de escritorio para Debian en Chromebook (Crostini) · Rust + GTK4 · 9 paneles · ≈ 250 KB .deb · amd64/arm64 · sin telemetría ni Electron 🛡️
+- Web: https://github.com/vladimiracunadev-create/chromeos-system-manager#readme
+- Última release: v0.1.0
+- Contadores declarados: pruebas 4
 
 ### claude-skills-toolkit
 
@@ -186,6 +213,14 @@ Generado por `python -X utf8 scripts/inventario.py --guardar`. No editar a mano.
 - Web: https://github.com/vladimiracunadev-create/claude-skills-toolkit#-catálogo
 - Última release: v0.2.0
 - Contadores declarados: fuentes 12; skills 22, 23, 14; tests 87
+
+### cliodynamics-and-social-systems-program
+
+- Título: 🏛️ Programa de Cliodinámica y Sistemas Sociales
+- Descripción: 🏛️ Programa abierto de cliodinámica y sistemas sociales en español · 120 clases en 16 bloques · historia cuantitativa, demografía, teoría estructural-demográfica, simulación e IA · evidencia declarada por clase, 16 laboratorios en Python verificados en CI · mirada desde Chile y América Latina 🇨🇱
+- Web: https://github.com/vladimiracunadev-create/cliodynamics-and-social-systems-program#readme
+- Última release: 
+- Contadores declarados: bloques 16; clases 120; laboratorios 16; notebooks 16; términos 600
 
 ### codex-skills-toolkit
 
@@ -232,8 +267,8 @@ Generado por `python -X utf8 scripts/inventario.py --guardar`. No editar a mano.
 - Título: Microsistemas
 - Descripción: 🧰 Suite local de 14 microapps web para diagnóstico, soporte, DevOps, aprendizaje y modernización PHP · dashboard único + Hub CLI · Docker o PHP CLI · servidor MCP de solo lectura para agentes de IA · hardening en 3 fases: CSRF, rate limiting y escaneo de cadena de suministro · PHP 8.6 + MySQL 8.4 LTS · v4.0.0 · todo en español 🛡️
 - Web: https://vladimiracunadev-create.github.io/devtools-learning-suite/
-- Última release: v4.0.0
-- Contadores declarados: microapps 14, 13
+- Última release: v4.1.0
+- Contadores declarados: microapps 14
 
 ### docker-labs
 
@@ -246,10 +281,10 @@ Generado por `python -X utf8 scripts/inventario.py --guardar`. No editar a mano.
 ### education-pedagogy-learning-sciences-program
 
 - Título: 🎓 Programa de Pedagogía, Docencia y Ciencias del Aprendizaje
-- Descripción: 🎓 Pedagogía, Docencia y Ciencias del Aprendizaje v2.0.0 · 300 clases en 25 partes · El programa de formación pedagógica más completo en español: aprendizaje, didáctica, inclusión, currículum, evaluación, convivencia, IA educativa y liderazgo · Evidencia declarada por clase, 14 rutas por rol, 60 actividades de aula y portal offline 🇨🇱
+- Descripción: 🎓 Pedagogía, Docencia y Ciencias del Aprendizaje · 336 clases en 28 partes · Aprendizaje, didáctica, inclusión, currículum, evaluación, convivencia, IA educativa, liderazgo, política y ciudadanía · Evidencia declarada por clase, 18 rutas por rol, 72 actividades de aula y portal web 🇨🇱
 - Web: https://vladimiracunadev-create.github.io/education-pedagogy-learning-sciences-program/
-- Última release: v2.0.0
-- Contadores declarados: casos 25, 8; clases 300, 12, 216; fuentes 116; horas 750; laboratorios 10; obras 489, 451; partes 25, 18; pruebas 38; rutas 14; términos 1097
+- Última release: v3.1.0
+- Contadores declarados: casos 28, 8; clases 336, 12; diagramas 364; fuentes 135; horas 840; laboratorios 10; obras 594; partes 28; rutas 18; términos 1238
 
 ### empresa-operativa-chile
 
@@ -307,11 +342,27 @@ Generado por `python -X utf8 scripts/inventario.py --guardar`. No editar a mano.
 - Última release: v1.0.0
 - Contadores declarados: ninguno
 
+### integral-legal-studies-program
+
+- Título: ⚖️ Integral Legal Studies Program
+- Descripción: ⚖️ Programa integral de Derecho, justicia y práctica jurídica · Chile · 2.015 clases · 95 módulos · 9 bloques · 47 rutas por rol · 418 reuniones y audiencias catalogadas · glosarios con 3.273 términos + 590 expresiones · CC BY-NC-SA / MIT
+- Web: https://vladimiracunadev-create.github.io/integral-legal-studies-program/
+- Última release: 
+- Contadores declarados: bloques 9; clases 2015; laboratorios 21; módulos 95; rutas 47; términos 3273
+
+### integral-psychology-program
+
+- Título: 🧠 Integral Psychology Program
+- Descripción: 🧠 Programa integral de psicología en español · 17 bloques · 116 módulos · 2.104 clases (1.200 redactadas) · 16 rutas · casos, laboratorios y glosarios · fuentes en verificación
+- Web: https://github.com/vladimiracunadev-create/integral-psychology-program#readme
+- Última release: 
+- Contadores declarados: bloques 17; clases 2104; módulos 116; rutas 16
+
 ### langgraph-realworld
 
 - Título: 🤖 LangGraph Realworld
 - Descripción: 🤖 25 casos de uso empresariales con LangGraph + FastAPI. 25/25 backends operativos (01-25, cobertura 100%): streaming NDJSON, DEMO/LIVE, OAuth2 opt-in, observabilidad LangSmith, /metrics, 8 capas de seguridad, cadena de custodia SHA-256. Python 3.11 · Docker · pytest · uv opcional. v4.15.0
-- Web: 
+- Web: https://github.com/vladimiracunadev-create/langgraph-realworld#readme
 - Última release: 
 - Contadores declarados: backends 25; casos 25
 
@@ -319,7 +370,7 @@ Generado por `python -X utf8 scripts/inventario.py --guardar`. No editar a mano.
 
 - Título: 📚 learning-path-datasets
 - Descripción: 📚 Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+
-- Web: 
+- Web: https://github.com/vladimiracunadev-create/learning-path-datasets#readme
 - Última release: 
 - Contadores declarados: agentes 2, 5; clases 10, 887; fuentes 15, 4; skills 4; ítems 16386
 
@@ -347,11 +398,19 @@ Generado por `python -X utf8 scripts/inventario.py --guardar`. No editar a mano.
 - Última release: v1.0.0
 - Contadores declarados: casos 24; clases 336, 14; horas 1256; laboratorios 48; labs 48; obras 97, 103, 110; partes 24; pruebas 96; rutas 17
 
+### mathematics-of-chance-and-uncertainty-program
+
+- Título: 🎲 Matemática del Azar y la Incertidumbre
+- Descripción: 📐 Programa de aprendizaje e investigación en matemática del azar, incertidumbre y computación inteligente · 108 bloques con guía de estudio · 2.743 clases previstas · 5 desarrolladas · 20 laboratorios · 20 notebooks · 50 jurisdicciones
+- Web: https://github.com/vladimiracunadev-create/mathematics-of-chance-and-uncertainty-program#readme
+- Última release: 
+- Contadores declarados: bloques 108; clases 2743, 5; diagramas 3; laboratorios 20; notebooks 20
+
 ### mcp-ollama-local
 
 - Título: 🧠 MCP Ollama Local
 - Descripción: 🧠 MCP + Ollama Local · FastAPI web con chat, tools MCP (sandbox) e historial SQLite. LLMs locales con tool calling sin enviar datos a la nube. 🔒
-- Web: 
+- Web: https://github.com/vladimiracunadev-create/mcp-ollama-local#readme
 - Última release: 
 - Contadores declarados: ninguno
 
@@ -366,10 +425,10 @@ Generado por `python -X utf8 scripts/inventario.py --guardar`. No editar a mano.
 ### modern-cybersecurity-program
 
 - Título: 🛡️ Programa de Ciberseguridad Moderna
-- Descripción: 🛡️ Programa de Ciberseguridad Moderna · 381 clases, 22 partes · fundamentos → Red Team, Blue Team/DFIR, cloud/DevSecOps, IA, Game Security, CWE/CVE/CVSS e ingeniería social · casos reales mensuales de CVE y CISA KEV con fichas, laboratorios y detecciones · Python + Pages + app offline · 🐧🍎🪟
+- Descripción: 🛡️ Programa de Ciberseguridad Moderna · 385 clases, 23 partes · de fundamentos a Red Team, Blue Team/DFIR, cloud/DevSecOps, seguridad de IA con MITRE ATLAS, Game Security, CWE/CVE/CVSS e ingeniería social · casos reales mensuales de CVE y CISA KEV con laboratorios y detecciones · Python + Pages + app offline · 🐧🍎🪟
 - Web: https://vladimiracunadev-create.github.io/modern-cybersecurity-program/
 - Última release: v1.3.0
-- Contadores declarados: clases 381; diagramas 404; laboratorios 11; obras 839; partes 22
+- Contadores declarados: clases 385; diagramas 457; laboratorios 22; obras 868; partes 23
 
 ### modern-gamedev-program
 
@@ -403,6 +462,14 @@ Generado por `python -X utf8 scripts/inventario.py --guardar`. No editar a mano.
 - Última release: 
 - Contadores declarados: clases 31; fuentes 19; horas 214; módulos 7; notebooks 93; obras 113
 
+### nobel-knowledge-program
+
+- Título: 🏅 Nobel Knowledge Program
+- Descripción: 🏅 Exploración pedagógica de cada Premio Nobel (1901–2026) · 688 ediciones · 1 028 galardonados · 6 disciplinas · 126 años de integración · 20 unidades por expediente
+- Web: https://vladimiracunadev-create.github.io/nobel-knowledge-program/
+- Última release: 
+- Contadores declarados: clases 8; diagramas 215
+
 ### operational-ai-agents
 
 - Título: 🤖 operational-ai-agents
@@ -410,6 +477,14 @@ Generado por `python -X utf8 scripts/inventario.py --guardar`. No editar a mano.
 - Web: https://vladimiracunadev-create.github.io/operational-ai-agents/
 - Última release: 
 - Contadores declarados: agentes 31, 10; casos 3
+
+### operational-ai-bots
+
+- Título: 🤖 Operational AI Bots
+- Descripción: 🤖 15 bots operativos con simulador incluido · v0.5.0 · monitoreo, ETL, backups, informes, IA local y por API, LinkedIn, YouTube, WhatsApp, Slack · cola en SQLite, reintentos y auditoría · guías de producción, seguridad y costos · Python 3.11+, sin dependencias 🐧
+- Web: https://github.com/vladimiracunadev-create/operational-ai-bots#readme
+- Última release: v0.5.0
+- Contadores declarados: ninguno
 
 ### panuelo-al-viento-cueca-app
 
@@ -422,10 +497,10 @@ Generado por `python -X utf8 scripts/inventario.py --guardar`. No editar a mano.
 ### pdf-reader-windows-android
 
 - Título: PDF Reader
-- Descripción: 📄 Lector de PDF local, Android-first y de solo lectura · v0.3.3 · lectura continua sin parpadeo, áreas seguras, miniaturas acotadas e historial reabrible · 🤖 Android 7+ · 🪟 Windows · 🌐 Web · 🔒 cero cuentas, permisos sensibles y telemetría · APK firmado
+- Descripción: 📄 Lector de PDF local, Android-first y de solo lectura: zoom, búsqueda, miniaturas e historial reabrible · 🤖 Android 8+ · 🪟 Windows · 🌐 Web · 🔒 sin cuentas, permisos sensibles ni telemetría · APK firmado
 - Web: https://vladimiracunadev-create.github.io/pdf-reader-windows-android/
-- Última release: v0.3.4
-- Contadores declarados: casos 47, 21; pruebas 29
+- Última release: v0.4.0
+- Contadores declarados: pruebas 29
 
 ### polyglot-programming-labs
 
@@ -446,26 +521,26 @@ Generado por `python -X utf8 scripts/inventario.py --guardar`. No editar a mano.
 ### professional-recruitment-learning-path
 
 - Título: 🎯 Professional Recruitment Learning Path
-- Descripción: 🎯 Programa abierto en español sobre selección de personas · 391 clases en 32 bloques y 8 etapas, con guía y mapa por bloque, 25 rutas por situación y rol, glosario y PDF · CV, entrevistas, evaluaciones, concursos públicos, derechos laborales en Chile, negociación, incorporación, diseño de selección e IA · sin revisión experta independiente
+- Descripción: 🎯 Selección de personas en español · 449 clases, 32 bloques, 8 etapas, 30 rutas, 121 escenarios · simulador, guías, mapas, glosario, PDF y dosier por oferta · CV, entrevistas, pruebas, protocolo y reuniones presenciales y remotas, concursos públicos, derecho laboral en Chile, negociación, incorporación, selección e IA · sin revisión experta
 - Web: https://vladimiracunadev-create.github.io/professional-recruitment-learning-path/
-- Última release: 
-- Contadores declarados: bloques 32; clases 391; obras 1000; rutas 25
+- Última release: v0.7.0
+- Contadores declarados: bloques 32; clases 449, 36; obras 1000; rutas 30
 
 ### proyectos-aws
 
 - Título: GitHub Actions Journey — Proyectos AWS
 - Descripción: ☁️ Proyectos AWS · Laboratorio de aprendizaje caso a caso: S3, Amplify, CI/CD, CloudFront y más. Proyectos personales en constante evolución. 🚀
-- Web: 
+- Web: https://github.com/vladimiracunadev-create/proyectos-aws#readme
 - Última release: 
 - Contadores declarados: casos 11
 
 ### psychometrics-and-assessment-program
 
 - Título: 🧠 Psychometrics and Assessment Program
-- Descripción: 🧠 psychometrics-and-assessment-program · 🧪 5 instrumentos · 📝 344 ítems · 📐 81 escalas · ⚙️ scoring auditable · 🎓 currículo: 40 clases (5 escritas) · ⚖️ licencias trazables · 🐍 Python 3.11–3.13 · ✅ 57 tests
+- Descripción: 🧠 Programa abierto de psicometría en español · 210 clases en 21 partes con laboratorios deterministas · 177 fichas de instrumentos y 6 ejecutables (368 ítems) · fiabilidad, validez, TRI, habilidades, competencias, selección y uso ético · motor declarativo en Python con licencias trazables · v0.2.0 · sin revisión por pares
 - Web: https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program#readme
 - Última release: 
-- Contadores declarados: clases 40, 200; escalas 81; instrumentos 5; partes 20; tests 57; ítems 344, 68
+- Contadores declarados: clases 210; partes 21; ítems 368, 92, 68
 
 ### python-data-science-program
 
@@ -487,7 +562,7 @@ Generado por `python -X utf8 scripts/inventario.py --guardar`. No editar a mano.
 
 - Título: 🦏 Rhino Suite
 - Descripción: 🦏 Rhino Suite · Suite ofimática web y de escritorio construida desde cero — editor de documentos con modelo estructurado, motores Rust/WASM + motor TypeScript compatible, API Go, intercambio DOCX/ODT y monorepo evolutivo por fases 📝
-- Web: 
+- Web: https://github.com/vladimiracunadev-create/rhino-suite#readme
 - Última release: 
 - Contadores declarados: ninguno
 
@@ -510,10 +585,10 @@ Generado por `python -X utf8 scripts/inventario.py --guardar`. No editar a mano.
 ### rootcause-chromeos-inspector
 
 - Título: RootCause ChromeOS Inspector
-- Descripción: 🧪 Sensor forense local para Chromebook: extensión Manifest V3 que mide presión de CPU, RAM y capacidad de discos, y declara en pantalla cada superficie que NO puede inspeccionar. Export JSON con huella SHA-256, panel ES/EN, 31 pruebas, cero dependencias y telemetría cero verificada en CI. No es un antivirus 🔒
+- Descripción: 🧪 Sensor forense local para Chromebook en cuatro modalidades que corren en ChromeOS: extensión Manifest V3 que mide el anfitrión, app web instalable, APK de Android y paquete .deb para Crostini. Las de contenedor lo declaran en cada informe y nunca dan veredicto limpio. Export JSON con huella SHA-256, 52 pruebas, cero dependencias 🔒
 - Web: https://vladimiracunadev-create.github.io/rootcause-chromeos-inspector/
-- Última release: v0.1.0
-- Contadores declarados: pruebas 31
+- Última release: v0.2.0
+- Contadores declarados: pruebas 52, 71
 
 ### rootcause-linux-inspector
 
@@ -595,6 +670,14 @@ Generado por `python -X utf8 scripts/inventario.py --guardar`. No editar a mano.
 - Última release: v0.4.2
 - Contadores declarados: pruebas 46; releases 7
 
+### state-of-knowledge-observatory
+
+- Título: 🔭 State of Knowledge Observatory
+- Descripción: 🔭 Observatorio federado que conecta 78 repositorios con necesidades de Chile, oportunidades y licitaciones · 25 pruebas · 0 dependencias · informes offline · revisión humana siempre
+- Web: https://vladimiracunadev-create.github.io/state-of-knowledge-observatory/
+- Última release: 
+- Contadores declarados: pruebas 25
+
 ### unikernel-labs
 
 - Título: 🪂 unikernel-labs
@@ -627,6 +710,14 @@ Generado por `python -X utf8 scripts/inventario.py --guardar`. No editar a mano.
 - Última release: 
 - Contadores declarados: recorridos 28
 
+### universal-web-research
+
+- Título: 🌐 Universal Web Research
+- Descripción: 🌐 Busca e investiga en la web sin depender de Google · v0.2.0 alfa · índices independientes (Mwmbl, Marginalia) y SearXNG propio, sin claves obligatorias · cada fuente dice si se leyó la página o solo el resumen · CLI + API + web local · Python 3.12+ · FastAPI · Docker 🔎
+- Web: https://vladimiracunadev-create.github.io/universal-web-research/
+- Última release: v0.2.0
+- Contadores declarados: ninguno
+
 ### video-transcript-studio
 
 - Título: Video Transcript Studio
@@ -648,8 +739,16 @@ Generado por `python -X utf8 scripts/inventario.py --guardar`. No editar a mano.
 - Título: 🚀 Vladimir Acuña / Portafolio Profesional
 - Descripción: 💼 Portafolio profesional · SPA en 22 idiomas · 154 PDFs generados por pipeline Python · PWA instalable · CV Data API JSON · software y herramientas por disciplina · Capacitor Android
 - Web: https://vladimiracunadev-create.github.io/
-- Última release: v2.5.0
+- Última release: v2.6.0
 - Contadores declarados: clases 232, 480, 8841; partes 9, 40; recorridos 30; releases 11; rutas 22
+
+### writing-publishing-and-editorial-program
+
+- Título: 📚 Programa Integral del Libro y la Edición
+- Descripción: 📚 Programa integral del libro y la edición en español: escritura, edición, publicación, guion y producción · v0.1.0 · 1.097 clases · 50 partes · 57 roles · 29 rutas · 3 atlas
+- Web: https://github.com/vladimiracunadev-create/writing-publishing-and-editorial-program#readme
+- Última release: 
+- Contadores declarados: bloques 50; clases 1097, 39; partes 50; rutas 29
 
 ### wsl-labs
 
@@ -687,9 +786,11 @@ Generado por `python -X utf8 scripts/inventario.py --guardar`. No editar a mano.
 - DeepInfer
 - deepseek-harness
 - diagram-design
+- doublecmd
 - elephant-goldfish-model
 - erpnext
 - fast-anything
+- FreeHand
 - freellmapi
 - ghidra
 - goose
@@ -697,15 +798,21 @@ Generado por `python -X utf8 scripts/inventario.py --guardar`. No editar a mano.
 - headcount
 - heretic
 - hermes-agent
+- hrms
 - jmeter
 - kander
 - manim
+- MarginaliaSearch
 - marin
 - math
 - mautic
+- MiniCPM-V
+- moodle
+- mwmbl
 - n8n
 - n8n-mcp
 - nod
+- obs-studio
 - odoo
 - Olmo-core
 - open-code-review
@@ -720,11 +827,15 @@ Generado por `python -X utf8 scripts/inventario.py --guardar`. No editar a mano.
 - qwen-code
 - raptor
 - rea
+- Resume-Matcher
 - ScopeSentry
+- searxng
 - security-audit-skill
+- Shuffle
 - siteone-crawler
 - SkillSpector
 - SpacePixels
 - SPHEREX
 - traccar
 - treg
+- wazuh
