@@ -130,7 +130,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 ## 🗺️النظام الإيكولوجي في غلاف
 
-![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.ar.2e0a06da.svg)
+![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.ar.4a2b04da.svg)
 
 ## 🗂️ المنظومة: المنتجات والمختبرات والذكاء الاصطناعي التطبيقي والمناهج والحوسبة العلمية
 

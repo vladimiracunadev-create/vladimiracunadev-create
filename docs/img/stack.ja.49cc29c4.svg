@@ -628,7 +628,7 @@
 <use href="#i115" x="884.0" y="757"/>
 <text x="906.0" y="769" font-size="11" fill="#1f2328">k6</text>
 <rect x="504" y="798" width="480" height="96" rx="8" fill="#fbefff" stroke="#8250df" stroke-width="1.4"/>
-<text x="516" y="820" font-size="13" font-weight="bold" fill="#3b1d73">🤖 AI-Assisted Development Flow(AI-Assisted Development Flow) 開発実績 · 6</text>
+<text x="516" y="820" font-size="13" font-weight="bold" fill="#3b1d73">🤖 AI-Assisted Development Flow 開発実績 · 6</text>
 <rect x="516" y="832" width="99.0" height="22" rx="11" fill="#ffffff" stroke="#8250df" stroke-opacity="0.55"/>
 <use href="#i31" x="520" y="835"/>
 <text x="542" y="847" font-size="11" fill="#1f2328">Claude Code</text>

@@ -94,7 +94,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 公開リポジトリで検出された技術（マニフェスト、依存関係、コンテナ、コード）を領域別に整理しています。リポジトリに登場することは（ラボやカリキュラムを含め）使用の証拠であり、長年の本番経験を主張するものではありません。
 
-![🛠️ 技術スタック](docs/img/stack.ja.b2009b2f.svg)
+![🛠️ 技術スタック](docs/img/stack.ja.49cc29c4.svg)
 
 👉 **[技術スタックの出典](docs/STACK_SOURCES.ja.md)**
 
@@ -130,7 +130,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 ## 🗺️地球の環境システム
 
-![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.ja.6054c6e4.svg)
+![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.ja.1b190311.svg)
 
 ## 🗂️ エコシステム：プロダクト、ラボ、応用AI、カリキュラム、科学計算
 

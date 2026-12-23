@@ -94,7 +94,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 Τεχνολογίες που εντοπίστηκαν στα δημόσια αποθετήρια (manifests, εξαρτήσεις, containers και κώδικας), ομαδοποιημένες ανά τομέα. Η εμφάνιση σε ένα αποθετήριο —συμπεριλαμβανομένων εργαστηρίων και προγραμμάτων σπουδών— αποτελεί ένδειξη χρήσης, όχι δήλωση ετών εμπειρίας παραγωγής.
 
-![🛠️ Στοίβα τεχνολογιών](docs/img/stack.el.dc652edd.svg)
+![🛠️ Στοίβα τεχνολογιών](docs/img/stack.el.abf5da37.svg)
 
 👉 **[Από πού προέρχεται το τεχνολογικό stack](docs/STACK_SOURCES.el.md)**
 
@@ -130,7 +130,7 @@ PHP 8 · Python · Rust · Go · Node/TS · Java 21 · .NET 8 · Dart/Flutter ·
 
 ## 🗺️Ecosystem σε μια λάμψη
 
-![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.el.05a51553.svg)
+![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.el.2cd6fd46.svg)
 
 ## 🗂️ Οικοσύστημα: προϊόντα, εργαστήρια, εφαρμοσμένη ΤΝ, προγράμματα σπουδών και επιστημονικοί υπολογισμοί
 

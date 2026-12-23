@@ -130,7 +130,7 @@ Technologies detected in the public repositories (manifests, dependencies, conta
 
 ## 🗺️ Ecosystem At A Glance
 
-![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.en.2e1041e7.svg)
+![🧠 Technical judgment — architecture · modernization · operations](docs/img/ecosystem.en.d9d84eea.svg)
 
 ## 🗂️ Ecosystem: products, labs, applied AI, curricula and scientific computing
 
