@@ -15,14 +15,14 @@
 [![Currículos](https://img.shields.io/badge/curr%C3%ADculos-29%20programas-3fb950?style=for-the-badge)](docs/ECOSYSTEM.pt.md#curricula)
 
 <!-- STATS:START -->
-[![Repositórios públicos](https://img.shields.io/badge/reposit%C3%B3rios%20p%C3%BAblicos-84-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Releases publicadas](https://img.shields.io/badge/releases%20publicadas-208-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![Repositórios públicos](https://img.shields.io/badge/reposit%C3%B3rios%20p%C3%BAblicos-91-7c5cff?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![Releases publicadas](https://img.shields.io/badge/releases%20publicadas-212-f39c12?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
 [![Linguagens](https://img.shields.io/badge/linguagens%20principais-10-0366d6?style=for-the-badge)](#ecosystem)
-[![Aulas](https://img.shields.io/badge/aulas%20de%20curr%C3%ADculo-34203-3fb950?style=for-the-badge)](docs/ECOSYSTEM.pt.md#curricula)
+[![Aulas](https://img.shields.io/badge/aulas%20de%20curr%C3%ADculo-32521-3fb950?style=for-the-badge)](docs/ECOSYSTEM.pt.md#curricula)
 [![Forks recebidos](https://img.shields.io/badge/forks%20recebidos-6-8957e5?style=for-the-badge&logo=github)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![Forks de terceiros](https://img.shields.io/badge/forks%20de%20terceiros-79-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.pt.md#forks)
-[![Commits](https://img.shields.io/badge/commits-5868-238636?style=for-the-badge&logo=git)](https://github.com/vladimiracunadev-create?tab=repositories)
-[![PRs](https://img.shields.io/badge/PRs-148-1f6feb?style=for-the-badge&logo=github)](https://github.com/pulls?q=author%3Avladimiracunadev-create+type%3Apr)
+[![Forks de terceiros](https://img.shields.io/badge/forks%20de%20terceiros-99-6e7681?style=for-the-badge&logo=github)](docs/ECOSYSTEM.pt.md#forks)
+[![Commits](https://img.shields.io/badge/commits-6294-238636?style=for-the-badge&logo=git)](https://github.com/vladimiracunadev-create?tab=repositories)
+[![PRs](https://img.shields.io/badge/PRs-153-1f6feb?style=for-the-badge&logo=github)](https://github.com/pulls?q=author%3Avladimiracunadev-create+type%3Apr)
 [![Issues](https://img.shields.io/badge/issues-19-d29922?style=for-the-badge&logo=github)](https://github.com/issues?q=author%3Avladimiracunadev-create+type%3Aissue)
 <!-- STATS:END -->
 
@@ -206,6 +206,6 @@ Minha formação dupla —**Engenharia em Informática e Computação + Administ
 [🛡️ Segurança](SECURITY.pt.md) ·
 [⚖️ Código de conduta](CODE_OF_CONDUCT.pt.md)
 
-<sub>README sincronizado com o estado verificável dos repositórios públicos —números e mudanças lidos por API— · última verificação: <!-- VERIFIED:START -->2026-12-23<!-- VERIFIED:END -->.</sub>
+<sub>README sincronizado com o estado verificável dos repositórios públicos —números e mudanças lidos por API— · última verificação: <!-- VERIFIED:START -->2026-12-28<!-- VERIFIED:END -->.</sub>
 
 </div>
